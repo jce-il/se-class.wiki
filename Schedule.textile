@@ -1,14 +1,14 @@
 *Attention*: Future plans are subject to change till links become active
 
-|_. W |_. Date |_. Team Submission |_. Personal Submission |_. Lecture (Demo/Workshop) |_. Lab |
+|_. W |_. Date |_. Team Submission |_. Personal Submission |_. Lecture (Demo/Workshop) |_. Lab - Wed. |
 | 1 | 21/10 | - | course registration | "Introduction":https://github.com/downloads/jce-il/se-class/se13a-01-intro.pdf (Project Demo)| "Writing Project Proposal":https://github.com/downloads/jce-il/se-class/se_lab1_proposal.pptx |
 | 2 | 28/10 | "Project Proposal":https://github.com/downloads/jce-il/se-class/se13a-proj01-proposal.pdf + "Presentations":../wiki/Meetings | - | "Teams & Processes":https://github.com/downloads/jce-il/se-class/se13a-02-team-process.pdf (Group Formation)| "Github & Project Wiki":https://github.com/downloads/jce-il/se-class/se_lab2_github_wiki.pptx |
 | 3 | 4/11 | Project Inception | | Requirements	(Req. game) | req. demo |
 | 4 | 11/11 | SRS | Use Case |	Design & Arch.	(CRC Cards) | req. review |
-| 5 | 18/11 | SDS | Design with CRC<br/>reading:git parble | Estimation, Planning (Poker Planning) <br/>Version Control I | Backlog |
+| 5 | 18/11 | SDS | Design with CRC<br/>reading: "The git parable":http://tom.preston-werner.com/2009/05/19/the-git-parable.html | Estimation, Planning (Poker Planning) <br/>Version Control I | Backlog |
 | 6 | 25 /11 | ZFR |  |	Version Control	II<br/>(trygit workshop)<br/>Agile / Scrum | trygit workshop II |
 | 7 | 2/12 | | trygit badge |	 Testing I	(TDD) | Unit Testing |
-| 8 | 9/12 | Iteration 1 | |		חנוכה		| (Iteration 1 Review) |
+| 8 | 9/12 | Iteration 1 | |	!http://www.kan-naim.co.il/ArtPic/sufgania_100_001.jpg(חנוכה)!		| (Iteration 1 Review) |
 | 9 | 16/12 | | unit testing | Testing II |	TDD |
 |10 | 23/12 | Iteration 2 |  | Guest/OOD I	| |
 |11 | 30/12 | |reading:solid	 | OOD II |	 |
