@@ -1,7 +1,7 @@
 ***
 
 ## 28/10 Project Proposals
-_Please upload your files [here](../downloads)_
+_Please upload your files [here](../downloads) or to your own repository_
 
 Project Name (student names) | Link to uploaded presentations
 
