@@ -1,0 +1,16 @@
+|_. W |_. Date |_. Submission (Personal) |_. Lecture (Workshop) |_. Lab |
+| 1 | 21/10 | - | "Introduction":../downloads/se13a-01-intro.pdf (Project Demo)| "Writing Project Proposal":../downloads/se_lab1_proposal.pptx |
+| 2 | 28/10 | Project Proposal + Presentation | "Teams & Processes":../downloads/se13a-02-team-process.pdf (Group Formation)| "Github & Project Wiki":../downloads/se_lab2_github_wiki.pptx |
+| 3 | 4/11 | Project Inception	| Requirements	(Req. game) | req. demo |
+| 4 | 11/11 | SRS (Small uc) |	Design & Arch.	(CRC Cards) | req. review |
+| 5 | 18/11 | SDS (Small crc, git reading) |	Version Control	(Git workshop)	| git workshop2 |
+| 6 | 25 /11 |(trygit badge) |	Estimation, Planning (Poker Planning) |	pivotal? |
+| 7 | 2/12 |ZFR |	Agile / Scrum	(Game?) | |
+| 8 | 9/12 |    |		חנוכה		| git3? |
+| 9 | 16/12 | Iteration 1	| Testing I	(TDD ex.) |	TDD |
+|10 | 23/12 | (unit testing ex.) |	Testing II | |
+|11 | 30/12 |	Iteration 2 | Guest?/OOD I |	Design Review? |
+|12 | 6/1 |             OOD II	| |
+|13 | 13/1 | Iteration 3	 |UX	|Code Review	|
+|14 | 20/1 |	|	Tools II |  Refactoring		|
+|15 | 27/1 |	Iteration 4| Summary	(Final Presentations) | |
