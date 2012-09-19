@@ -1,6 +1,8 @@
+h2. Future plan are subject to change till links become active
+
 |_. W |_. Date |_. Submission (Personal) |_. Lecture (Workshop) |_. Lab |
 | 1 | 21/10 | - | "Introduction":../downloads/se13a-01-intro.pdf (Project Demo)| "Writing Project Proposal":../downloads/se_lab1_proposal.pptx |
-| 2 | 28/10 | Project Proposal + Presentation | "Teams & Processes":../downloads/se13a-02-team-process.pdf (Group Formation)| "Github & Project Wiki":../downloads/se_lab2_github_wiki.pptx |
+| 2 | 28/10 | "Project Proposal":../downloads/se13a-proj01-proposal.pdf + "Presentations":../wiki/Meetings | "Teams & Processes":../downloads/se13a-02-team-process.pdf (Group Formation)| "Github & Project Wiki":../downloads/se_lab2_github_wiki.pptx |
 | 3 | 4/11 | Project Inception	| Requirements	(Req. game) | req. demo |
 | 4 | 11/11 | SRS (Small uc) |	Design & Arch.	(CRC Cards) | req. review |
 | 5 | 18/11 | SDS (Small crc) | Estimation, Planning (Poker Planning) | pivotal? |
