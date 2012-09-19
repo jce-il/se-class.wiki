@@ -1,5 +1,6 @@
 Welcome to the se-class wiki!
 
-[Home](..)
+[[Home]]
+[[Schedule]]
 [[Meetings]]
 [[Projects]]
