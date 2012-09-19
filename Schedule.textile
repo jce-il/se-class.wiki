@@ -1,4 +1,4 @@
-h2. Future plan are subject to change till links become active
+*Attention*: Future plans are subject to change till links become active
 
 |_. W |_. Date |_. Submission (Personal) |_. Lecture (Workshop) |_. Lab |
 | 1 | 21/10 | - | "Introduction":../downloads/se13a-01-intro.pdf (Project Demo)| "Writing Project Proposal":../downloads/se_lab1_proposal.pptx |
