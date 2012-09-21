@@ -4,7 +4,7 @@
 | 1 | 21/10 | - | course registration | "Introduction":https://github.com/downloads/jce-il/se-class/se13a-01-intro.pdf (Project Demo)| "Writing Project Proposal":https://github.com/downloads/jce-il/se-class/se_lab1_proposal.pptx |
 | 2 | 28/10 | "Project Proposal":https://github.com/downloads/jce-il/se-class/se13a-proj01-proposal.pdf + "Presentations":../wiki/Meetings | - | "Teams & Processes":https://github.com/downloads/jce-il/se-class/se13a-02-team-process.pdf (Group Formation)| "Github & Project Wiki":https://github.com/downloads/jce-il/se-class/se_lab2_github_wiki.pptx |
 | 3 | 4/11 | Project Inception | | Requirements	(Req. game) | req. demo |
-| 4 | 11/11 | SRS | Use Case |	Design & Arch.	(CRC Cards) | req. review |
+| 4 | 11/11 | SRS | <-?Use Case |	Design & Arch.	(CRC Cards) | req. review |
 | 5 | 18/11 | SDS | Design with CRC<br/>reading: "The git parable":http://tom.preston-werner.com/2009/05/19/the-git-parable.html | Estimation, Planning (Poker Planning) <br/>Version Control I | Backlog |
 | 6 | 25 /11 | ZFR |  |	Version Control	II<br/>(trygit workshop)<br/>Agile / Scrum | trygit workshop II |
 | 7 | 2/12 | | trygit badge |	 Testing I	(TDD) | Unit Testing |
