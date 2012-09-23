@@ -1,17 +1,17 @@
 *Attention*: Future plans are subject to change till links become active
 
 |_. W |_. Date |_. Team Submission |_. Personal Submission |_. Lecture (Demo/Workshop) |_. Lab - Wed. |
-| 1 | 21/10 | - | course registration | "Introduction":https://github.com/downloads/jce-il/se-class/se13a-01-intro.pdf (Project Demo)| "Writing Project Proposal":https://github.com/downloads/jce-il/se-class/se_lab1_proposal.pptx |
-| 2 | 28/10 | "Project Proposal":https://github.com/downloads/jce-il/se-class/se13a-proj01-proposal.pdf + "Presentations":../wiki/Meetings | - | "Teams & Processes":https://github.com/downloads/jce-il/se-class/se13a-02-team-process.pdf (Group Formation)| "Github & Project Wiki":https://github.com/downloads/jce-il/se-class/se_lab2_github_wiki.pptx |
-| 3 | 4/11 | Project Inception | | Requirements	(Req. game) | req. demo |
-| 4 | 11/11 | SRS | <-?Use Case |	Design & Arch.	(CRC Cards) | req. review |
-| 5 | 18/11 | SDS | Design with CRC<br/>reading: "The git parable":http://tom.preston-werner.com/2009/05/19/the-git-parable.html | Estimation, Planning (Poker Planning) <br/>Version Control I | Backlog |
-| 6 | 25 /11 | ZFR |  |	Version Control	II<br/>(trygit workshop)<br/>Agile / Scrum | trygit workshop II |
-| 7 | 2/12 | | trygit badge |	 Testing I	(TDD) | Unit Testing |
-| 8 | 9/12 | Iteration 1 | |	!http://www.kan-naim.co.il/ArtPic/sufgania_100_001.jpg(חנוכה)!		| (Iteration 1 Review) |
-| 9 | 16/12 | | unit testing | Testing II |	TDD |
-|10 | 23/12 | Iteration 2 |  | Guest/OOD I	| |
-|11 | 30/12 | |reading:solid	 | OOD II |	 |
-|12 | 6/1 |  Iteration 3 |reading:technical debt  |      UX (Refactoring) | Design Review |
-|13 | 13/1 | | legacy code	 | Tools II 	|Code Review	|
-|14 | 20/1 |	Iteration 4| Code Review | Summary	(Final Presentations) | |
+| 1 | 21/10 | - | course registration | 1. "Introduction":https://github.com/downloads/jce-il/se-class/se13a-01-intro.pdf (Project Demo)| "Writing Project Proposal":https://github.com/downloads/jce-il/se-class/se_lab1_proposal.pptx |
+| 2 | 28/10 | 1."Project Proposal":https://github.com/downloads/jce-il/se-class/se13a-proj01-proposal.pdf + "Presentations":../wiki/Meetings | - | 2. "Teams & Processes":https://github.com/downloads/jce-il/se-class/se13a-02-team-process.pdf (Group Formation)| "Github & Project Wiki":https://github.com/downloads/jce-il/se-class/se_lab2_github_wiki.pptx |
+| 3 | 4/11 | 2.Project Inception | | 3. Requirements	(Req. game) | req. demo |
+| 4 | 11/11 | 3.SRS | <-?Use Case |  4. Design & Arch.	(CRC Cards) | req. review |
+| 5 | 18/11 | 4.SDS | Design with CRC<br/>reading: "The git parable":http://tom.preston-werner.com/2009/05/19/the-git-parable.html | 5.Estimation, Planning (Poker Planning) <br/>Version Control I | Backlog |
+| 6 | 25 /11 | 5.ZFR |  |	6. Version Control	II<br/>(trygit workshop)<br/>Agile / Scrum | trygit workshop II |
+| 7 | 2/12 | | trygit badge |	7. Testing I	(TDD) | Unit Testing |
+| 8 | 9/12 | 6.Iteration 1 | |	!http://www.kan-naim.co.il/ArtPic/sufgania_100_001.jpg(חנוכה)!		| (Iteration 1 Review) |
+| 9 | 16/12 | | unit testing | 8. Testing II |	TDD |
+|10 | 23/12 | 7.Iteration 2 |  | 9. Guest/OOD I	| |
+|11 | 30/12 | |reading:solid	 | 10. OOD II |	 |
+|12 | 6/1 |  8.Iteration 3 |reading:technical debt  |      11. UX (Refactoring) | Design Review |
+|13 | 13/1 | | legacy code	 | 12. Tools II 	|Code Review	|
+|14 | 20/1 | 9.Iteration 4| Code Review | 13. Summary	(Final Presentations) | |
