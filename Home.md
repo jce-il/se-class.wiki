@@ -1,8 +1,8 @@
 Welcome to the se-class wiki!
 
-# [Main](..)
+Back to [Main](https://github.com/jce-il/se-class) page (readme)
 
-Wiki [[Home]]
+Wiki [[Home]] (this page)
 
 [[Schedule]]
 
