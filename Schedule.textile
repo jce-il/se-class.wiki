@@ -1,4 +1,4 @@
-*Attention*: Future plans are subject to change till links become active
+*Attention*: Future plans are subject to change (usually till links become active)
 
 |_. W |_. Date |_. Team Submission |_. Personal Submission |_. Lecture (Demo/Workshop) |_. Lab - Wed. |
 | 1 | 21/10 | - | "course registration":https://piazza.com/class#winter2013/se10014/5 | 1. "Introduction":https://github.com/downloads/jce-il/se-class/se13a-01-intro.pdf (Project Demo)| "Writing Project Proposal":https://github.com/downloads/jce-il/se-class/se_lab1_proposal.pptx |
