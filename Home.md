@@ -1,8 +1,13 @@
 Welcome to the se-class wiki!
 
-[Main](..)
+# [Main](..)
 
-[[Home]]
+Wiki [[Home]]
+
 [[Schedule]]
+
 [[Meetings]]
+
 [[Projects]]
+
+[[PastProjects]]
