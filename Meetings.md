@@ -8,4 +8,4 @@ Project Name (student (nick*)names) | Link to uploaded presentations
 1. SAS (Itzhak Razi) [Name of file](link)
 2. 
 
-* if you want privacy
+\* if you want privacy (this is currently a public site)
