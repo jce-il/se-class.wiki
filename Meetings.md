@@ -3,7 +3,9 @@
 ## 28/10 Project Proposals
 _Please upload your files [here](../downloads) or to your own repository_
 
-Project Name (student names) | Link to uploaded presentations
+Project Name (student (nick*)names) | Link to uploaded presentations
 
 1. SAS (Itzhak Razi) [Name of file](link)
 2. 
+
+* if you want privacy
