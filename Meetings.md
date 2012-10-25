@@ -9,7 +9,7 @@ Then add yourself to the list with:
 
 Project Name (student (nick*)names) | Link to uploaded presentations
 
-1. 
+1. MyScreen (noam tzumie , david krantz) Presentation #[https://github.com/downloads/jce-il/se-class/SOW%20MyScreen.pdf]
 
 2. 
 
