@@ -11,6 +11,6 @@ Project Name (student (nick*)names) | Link to uploaded presentations
 
 1. MyScreen (noam tzumie , david krantz) [Presentation] (https://github.com/downloads/jce-il/se-class/MyScreen%20pres.pptx) [Proposal] (https://github.com/downloads/jce-il/se-class/SOW%20MyScreen.pdf)
 
-2. 
+2. CIS-Lawyers Firm(Jbareen Saleh, Atwa Slam)[Presentation] (https://github.com/downloads/jce-il/se-class/PRESENTION%20CIS-Lawyers%20Firm.pdf) [SOW] (https://github.com/downloads/jce-il/se-class/SOW%20CIS-Lawyer%20Firm.pdf)
 
 \* if you want privacy (this is currently a public site)
