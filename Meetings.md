@@ -13,4 +13,6 @@ Project Name (student (nick*)names) | Link to uploaded presentations
 
 2. CIS-Lawyers Firm(Jbareen Saleh, Atwa Slam)[Presentation] (https://github.com/downloads/jce-il/se-class/PRESENTION%20CIS-Lawyers%20Firm.pdf) [SOW] (https://github.com/downloads/jce-il/se-class/SOW%20CIS-Lawyer%20Firm.pdf)
 
+3. CCF - Closest Center Finder (Raz Cohen, Yogev Gershon ) [Presentation]  (https://github.com/downloads/jce-il/se-class/CCF%20presentation.pptx)  [Proposal]  (https://github.com/downloads/jce-il/se-class/CCF_SOW.pdf)
+
 \* if you want privacy (this is currently a public site)
