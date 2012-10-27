@@ -15,4 +15,6 @@ Project Name (student (nick*)names) | Link to uploaded presentations
 
 3. CCF - Closest Center Finder (Raz Cohen, Yogev Gershon ) [Presentation]  (https://github.com/downloads/jce-il/se-class/CCF%20presentation.pptx)  [Proposal]  (https://github.com/downloads/jce-il/se-class/CCF_SOW.pdf)
 
+4.  JCE Shedule (Dima Movchan, Danil Iskusnov ) [Presentation]  (https://github.com/downloads/jce-il/se-class/SOW%20JCE%20Shedule.pptx)  [Proposal]  (https://github.com/downloads/jce-il/se-class/Presentation%20JCE%20Shedule.docx)
+
 \* if you want privacy (this is currently a public site)
