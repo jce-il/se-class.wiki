@@ -29,4 +29,5 @@ Project Name (student (nick*)names) | Link to uploaded presentations
 9. HELP - (Yaron Yitzhak, Itay Cohen, Itay Pahima) [Presentation] (https://github.com/downloads/jce-il/se-class/HELP.pptx) [Proposal] (https://github.com/downloads/jce-il/se-class/HELP%20-%20Sow.docx)
 
 10. VirtuClass - (Ilay zeidman, Gilad Bruchian, Oshri Ben Moshe) [Presentation] (https://github.com/downloads/jce-il/se-class/VirtuClass.pptx) [Proposal] (https://github.com/downloads/jce-il/se-class/VirtuClass.docx)
+
 \* if you want privacy (this is currently a public site)
