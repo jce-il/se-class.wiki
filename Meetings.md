@@ -34,4 +34,7 @@ Project Name (student (nick*)names) | Link to uploaded presentations
 
 12. Lecturer Scheduler - (Einat Schaefer, Haviv Haim-Zada, Hadas Shalom) [Presentation] (https://github.com/downloads/jce-il/se-class/Lecturer Scheduler - Presentation.pptx) [Proposal] (https://github.com/downloads/jce-il/se-class/Lecturer Scheduler - SOW.docx)
 
+13. A.S.S Kick - (Assignment Scheduler for Students (Vlad and Tamar)[Proposal](https://github.com/downloads/jce-il/se-class/ASS_Kick.docx)
+[Presentation](https://github.com/downloads/jce-il/se-class/Project%20Ass%20KickP.ppsx)[Presentation]
+
 \* if you want privacy (this is currently a public site)
