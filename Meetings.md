@@ -17,4 +17,6 @@ Project Name (student (nick*)names) | Link to uploaded presentations
 
 4.  JCE Shedule (Dima Movchan, Danil Iskusnov ) [Presentation]  (https://github.com/downloads/jce-il/se-class/SOW%20JCE%20Shedule.pptx)  [Proposal]  (https://github.com/downloads/jce-il/se-class/Presentation%20JCE%20Shedule.docx)
 
+5. EP - Easy as Pi (Ibrahim Shweiki, Mariane Raad) [Presentation] (https://github.com/downloads/jce-il/se-class/EP%2PRESENTATION%20PROJECT.ppt) [Proposal] (https://github.com/downloads/jce-il/se-class/SOW%20EP.doc)
+
 \* if you want privacy (this is currently a public site)
