@@ -19,5 +19,6 @@ Project Name (student (nick*)names) | Link to uploaded presentations
 
 5. EP - Easy as Pi (Ibrahim Shweiki, Mariane Raad) [Presentation] (https://github.com/downloads/jce-il/se-class/EP%20PRESENTATION%20PROJECT.ppt) [Proposal] (https://github.com/downloads/jce-il/se-class/SOW%20EP.doc)
 6. who's in? (yogev cohen, itai ezra, nachum shpigelman ) [Presentation]  (https://github.com/downloads/jce-il/se-class/Who%E2%80%99s%20In.pptx)  [Proposal]  (https://github.com/downloads/jce-il/se-class/whos%20in.pdf)
+7. Drunk@Home - Dov Tuchman, Moshe Shpilman, Igor Osetinsky (Presentation -  https://github.com/downloads/jce-il/se-class/SE%20Project%201%20-%20Drunk@Home(1).pptx) (SOW - https://github.com/downloads/jce-il/se-class/SE%20Project%201%20-%20Drunk@Home%20SOW.pdf)
 
 \* if you want privacy (this is currently a public site)
