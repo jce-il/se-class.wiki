@@ -24,4 +24,8 @@ Project Name (student (nick*)names) | Link to uploaded presentations
 7. Drunk@Home - (Dov Tuchman, Moshe Shpilman, Igor Osetinsky) [Presentation] (https://github.com/downloads/jce-il/se-class/SE%20Project%201%20-%20Drunk@Home.pptx)
  [Proposal] (https://github.com/downloads/jce-il/se-class/SE%20Project%201%20-%20Drunk@Home%20SOW.pdf)
 
+8. ElectME - (Gilad Eshkoli, Niv Cohen) [Presentation] (https://github.com/downloads/jce-il/se-class/ElectMe.pptx) [Proposal] (https://github.com/downloads/jce-il/se-class/ElectMe_SOW.docx)
+
+9.HELP - (Yaron Yitzhak, Etay Cohen, Etay Pahima) [Presentation] (https://github.com/downloads/jce-il/se-class/HELP.pptx) [Proposal] (https://github.com/downloads/jce-il/se-class/HELP%20-%20Sow.docx)
+
 \* if you want privacy (this is currently a public site)
