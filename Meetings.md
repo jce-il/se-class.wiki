@@ -19,4 +19,5 @@ Project Name (student (nick*)names) | Link to uploaded presentations
 
 5. EP - Easy as Pi (Ibrahim Shweiki, Mariane Raad) [Presentation] (https://github.com/downloads/jce-il/se-class/EP%20PRESENTATION%20PROJECT.ppt) [Proposal] (https://github.com/downloads/jce-il/se-class/SOW%20EP.doc)
 6. who's in? (yogev cohen, itai ezra, nachum shpigelman ) [Presentation]  (https://github.com/downloads/jce-il/se-class/Who%E2%80%99s%20In.pptx)  [Proposal]  (https://github.com/downloads/jce-il/se-class/whos%20in.pdf)
+
 \* if you want privacy (this is currently a public site)
