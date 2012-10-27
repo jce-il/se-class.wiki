@@ -30,4 +30,6 @@ Project Name (student (nick*)names) | Link to uploaded presentations
 
 10. VirtuClass - (Ilay zeidman, Gilad Bruchian, Oshri Ben Moshe) [Presentation] (https://github.com/downloads/jce-il/se-class/VirtuClass.pptx) [Proposal] (https://github.com/downloads/jce-il/se-class/VirtuClass.docx)
 
+11. Inventory Manager - (Ilan Ben Tal, Eran Naor) [Presentation] (https://github.com/downloads/jce-il/se-class/se_project.pptx) [SOW] (https://github.com/downloads/jce-il/se-class/SOW.docx)
+
 \* if you want privacy (this is currently a public site)
