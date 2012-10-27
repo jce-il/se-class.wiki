@@ -32,6 +32,6 @@ Project Name (student (nick*)names) | Link to uploaded presentations
 
 11. Inventory Manager - (Ilan Ben Tal, Eran Naor) [Presentation] (https://github.com/downloads/jce-il/se-class/se_project.pptx) [SOW] (https://github.com/downloads/jce-il/se-class/SOW.docx)
 
-12. Lecturer Scheduler - (Einat Schaefer, Haviv Haim-Zada, Hadas Shalom)[Presentation] (https://github.com/downloads/jce-il/se-class/Lecturer Scheduler - Presentation.pptx) [Proposal] (https://github.com/downloads/jce-il/se-class/Lecturer Scheduler - SOW.docx)
+12. Lecturer Scheduler - (Einat Schaefer, Haviv Haim-Zada, Hadas Shalom) [Presentation] (https://github.com/downloads/jce-il/se-class/Lecturer Scheduler - Presentation.pptx) [Proposal] (https://github.com/downloads/jce-il/se-class/Lecturer Scheduler - SOW.docx)
 
 \* if you want privacy (this is currently a public site)
