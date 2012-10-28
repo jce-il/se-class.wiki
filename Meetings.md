@@ -45,7 +45,7 @@ Project Name (student (nick*)names) | Link to uploaded presentations
 
 16. MyEvent - (Neta Shilo, Dvora Berko) - [Presentation] (https://github.com/downloads/jce-il/se-class/%D7%94%D7%90%D7%99%D7%A8%D7%95%D7%A2%20%D7%A9%D7%9C%D7%99.pdf) [Proposal] (https://github.com/downloads/jce-il/se-class/MyEvent.pdf)
 
-17.frequent buyer - it help to manage a customer service(Eli and Yuval )[Proposal](https://github.com/downloads/jce-il/se-class/freqbuyer.docx)
+17. frequent buyer - it help to manage a customer service(Eli and Yuval )[Proposal](https://github.com/downloads/jce-il/se-class/freqbuyer.docx)
 [Presentation](https://github.com/downloads/jce-il/se-class/FreBuy.pptx)
 
 
