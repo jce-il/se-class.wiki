@@ -41,7 +41,7 @@ Project Name (student (nick*)names) | Link to uploaded presentations
 [Presentation](https://github.com/downloads/jce-il/se-class/Product%20Backlog.pptx)
 
 15. Express lane- Express lane - Project Shopping From the phone (Yoav and Eitan)[Proposal](https://github.com/downloads/jce-il/se-class/Express%20lane.docx)
-[Presentation](https://github.com/downloads/jce-il/se-class/Product%20Backlog.pptx)
+[Presentation](https://github.com/downloads/jce-il/se-class/Presentation1.pptx)
 
 
 \* if you want privacy (this is currently a public site)
