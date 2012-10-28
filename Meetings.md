@@ -34,7 +34,7 @@ Project Name (student (nick*)names) | Link to uploaded presentations
 
 12. Lecturer Scheduler - (Einat Schaefer, Haviv Haim-Zada, Hadas Shalom) [Presentation] (https://github.com/downloads/jce-il/se-class/Lecturer Scheduler - Presentation.pptx) [Proposal] (https://github.com/downloads/jce-il/se-class/Lecturer Scheduler - SOW.docx)
 
-13. A.S.S Kick - Assignment Scheduler for Students (Vlad and Tamar)[Proposal](https://github.com/downloads/jce-il/se-class/ASS_Kick.docx)
+13. A.S.S Kick - Assignment Scheduler for Students (Vladimir Novikov and Tamar Litvak)[Proposal](https://github.com/downloads/jce-il/se-class/ASS_Kick.docx)
 [Presentation](https://github.com/downloads/jce-il/se-class/Project%20Ass%20KickP.ppsx)
 
 14. SCRUM- Backlog - Project management tool for everyone who work in teams (Anton and Natan)[Proposal](https://github.com/downloads/jce-il/se-class/Product%20Backlog.docx)
