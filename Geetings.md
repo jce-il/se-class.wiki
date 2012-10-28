@@ -113,23 +113,23 @@ Grade - 92
 [Presentation](https://github.com/downloads/jce-il/se-class/FreBuy.pptx)
 
 Loaded - V
-Comments -  
-Grade -
+Comments - text slides, good diagram
+Grade - 99
 
 18. SLT
 
-Loaded - V
+Loaded - V (was removed)
 Comments -   Nice problem, no implementation
 Grade - 92
 
-
-Loaded - V
-Comments -  
+19. Inventory Management Software
+Loaded - 1/2V uploaded not registered
+Comments -  info. system, no implementation
 Grade -
 
-
-Loaded - V
-Comments -  
-Grade -
+20. HappyVote
+Loaded - X
+Comments -  Nice motivation, no implementation
+Grade - 85
 
 \* if you want privacy (this is currently a public site)
