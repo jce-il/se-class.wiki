@@ -48,5 +48,8 @@ Project Name (student (nick*)names) | Link to uploaded presentations
 17. frequent buyer - it help to manage a customer service(Eli and Yuval )[Proposal](https://github.com/downloads/jce-il/se-class/freqbuyer.docx)
 [Presentation](https://github.com/downloads/jce-il/se-class/FreBuy.pptx)
 
+18. SLT - (Natali Grinberg (Moshe), Tzufit Sarid)[Proposal](https://github.com/downloads/jce-il/se-class/SLT.docx)
+[Presentation](https://github.com/downloads/jce-il/se-class/SLTpresentation.pptx)
+
 
 \* if you want privacy (this is currently a public site)
