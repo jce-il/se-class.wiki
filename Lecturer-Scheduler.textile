@@ -1,4 +1,4 @@
-Welcome to Lecturer Scheduler wiki page
+**Welcome to Lecturer Scheduler wiki page
 
 **Lecturer Scheduler Vision:**
 
@@ -20,8 +20,8 @@ Welcome to Lecturer Scheduler wiki page
 
 
 **Lecturer Scheduler- Documents Project**
-1. "SOW":https://github.com/downloads/jce-il/se-class/Lecturer%20Scheduler%20-%20SOW.docx**** 
-2. Presentation
+1. "SOW":https://github.com/downloads/jce-il/se-class/Lecturer%20Scheduler%20-%20SOW.docx
+2. "Presentaition":https://github.com/downloads/jce-il/se-class/Lecturer%20Scheduler%20-%20Presentation.pptx
 
 **Lecturer Scheduler - Project Team**
 
