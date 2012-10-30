@@ -46,7 +46,7 @@
 
 לצורך העניין הלקוח שלנו הוא המרצה מר שי תבור.
 
-**Lecturer Scheduler -Development method
+**Lecturer Scheduler -Development method**
 
 נעבוד על פי שיטת הפיתוח:
 Agile
