@@ -1,9 +1,5 @@
 ****Welcome to Lecturer Scheduler wiki page
 
-
-=יכיעחכעח=----
-
-
 **Lecturer Scheduler Vision:**
 
 המטרה העיקרית שלנו היא לבנות מערכת נוחה וחדישה שתקל ותייעל 
@@ -20,12 +16,13 @@
 * Haviv Haim-Zada
 * Einat Schaefer
 
-**Lecturer Scheduler - Team Evaluation **
+**Lecturer Scheduler - Team Moral**
+אנו כיחידים וכקבוצה שואפים ללמידה, התפתחות, ומצוינות ביצועית.
+ אמונים על ערכי תקשורת, הוגנות, ושיתוף פעולה פורה בין חברי הקבוצה שיובילו להשגת המטרות
+ המשותפות לאורך כל שלבי הפרויקט.
 
 **Lecturer Scheduler - Sponsers And Customers**
 
 המוצר הסופי מוכוון מטרה עבור אגף המחשוב של המכללה האקדמית להנדסה ירושלים,
 אך יוכל למצוא בו עניין כל מוסד שמנהל משמרות של עובדים.
-
-----
 
