@@ -1,4 +1,4 @@
-****Welcome to Lecturer Scheduler wiki page
+"SOW":https://github.com/downloads/jce-il/se-class/Lecturer%20Scheduler%20-%20SOW.docx****Welcome to Lecturer Scheduler wiki page
 
 **Lecturer Scheduler Vision:**
 
@@ -8,7 +8,20 @@
 
 **Lecturer Scheduler - Project Stages**
 
+1.Project Proposal + Presentations 
+2.Project Inception
+3.SRS 
+4.SDS
+5.ZFR 
+6.Iteration 1 
+7.Iteration 2 
+8.Iteration 3 
+9.Iteration 4
+
+
 **Lecturer Scheduler- Documents Project**
+1. SOW 
+2. Presentation
 
 **Lecturer Scheduler - Project Team**
 
@@ -16,7 +29,7 @@
 * Haviv Haim-Zada
 * Einat Schaefer
 
-**Lecturer Scheduler - Team Moral**
+**Lecturer Scheduler - Team's Moral**
 אנו כיחידים וכקבוצה שואפים ללמידה, התפתחות, ומצוינות ביצועית.
  אמונים על ערכי תקשורת, הוגנות, ושיתוף פעולה פורה בין חברי הקבוצה שיובילו להשגת המטרות
  המשותפות לאורך כל שלבי הפרויקט.
