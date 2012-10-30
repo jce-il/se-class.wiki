@@ -51,5 +51,7 @@ Project Name (student (nick*)names) | Link to uploaded presentations
 18. SLT - (Natali Grinberg (Moshe), Tzufit Sarid)[Proposal](https://github.com/downloads/jce-il/se-class/SLT.docx)
 [Presentation](https://github.com/downloads/jce-il/se-class/SLTpresentation.pptx)
 
+19. iJoyStick - (Nir Levi, Eyal Ben David)[Proposal](https://github.com/downloads/jce-il/se-class/iJoyStick%20sow.docx)
+[Presentation](https://github.com/downloads/jce-il/se-class/iJoyStick.pptx)
 
 \* if you want privacy (this is currently a public site)
