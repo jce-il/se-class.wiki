@@ -1,1 +1,1 @@
-1- CIS-Lawyers Firm (Jbareen Saleh, Atwa Slam , Mariane Raad, Ibrahim Shweiki) [Project Page]      (https://github.com/AQsaleh/JCE-SE-2013-a-CIS_Lawyers-Firm.git) 
+1- CIS-Lawyers Firm (Jbareen Saleh, Atwa Slam , Mariane Raad, Ibrahim Shweiki) [Project Page]      (https://github.com/AQsaleh/CIS-LawyersFirm.git) 
