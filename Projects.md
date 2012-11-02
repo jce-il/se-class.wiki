@@ -1,4 +1,4 @@
-1. CIS-Lawyers Firm (Jbareen Saleh, Atwa Slam , Mariane Raad, Ibrahim Shweiki)[ ![Project](http://cloud.github.com/downloads/AQsaleh/CIS-LawyersFirm/super_mini_cis_logo.png) ] (https://github.com/AQsaleh/CIS-LawyersFirm/wiki)
+1. CIS-Lawyers Firm (Jbareen Saleh, Atwa Slam , Mariane Raad, Ibrahim Shweiki)    [ ![Project](http://cloud.github.com/downloads/AQsaleh/CIS-LawyersFirm/super_mini_cis_logo.png) ] (https://github.com/AQsaleh/CIS-LawyersFirm/wiki)
 
 2. MyScreen (noam tzumie, david krantz, ilan ben tal, eran naor) [Project Page]      (https://github.com/davidkrantzy/My-Screen)
 
