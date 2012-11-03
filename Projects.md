@@ -8,3 +8,5 @@
 4. Backlog (Anton Litovka, Dima Movchan, Natan Braslavskiy, Danil Iskusnov) [Project Page] (https://github.com/danilis/Backlog)
 
 5. HELP (Niv Cohen, Gilad Eshkoli, Itay Pahima, Itay Cohen, Yaron Yitzhak) [Project Page] (https://github.com/nivco/HELP)
+
+6. iJoyStick (Eyal Ben David, Nir Levi, Aviad Man) [Project Page] (https://github.com/eyalbe/iJoyStick)
