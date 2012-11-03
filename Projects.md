@@ -6,3 +6,5 @@
 (https://github.com/ilayze/VirtuClass.git)
 
 4. Backlog (Anton Litovka, Dima Movchan, Natan Braslavskiy, Danil Iskusnov) [Project Page] (https://github.com/danilis/Backlog)
+
+5. HELP (Niv Cohen, Gilad Eshkoli, Itay Pahima, Itay Cohen, Yaron Yitzhak) [Project Page] (https://github.com/nivco/HELP)
