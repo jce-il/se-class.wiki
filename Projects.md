@@ -2,8 +2,7 @@
 
 2. MyScreen (noam tzumie, david krantz, ilan ben tal, eran naor) [Project Page]      (https://github.com/davidkrantzy/My-Screen)
 
-3. VirtuClass (Ilay Zeidman, Raz Cohen , Gilad Baruchian, Oshri Ben Moshe, Yogev Gershon) [ ![Project] 
-(https://github.com/downloads/ilayze/VirtuClass/logo2.jpg)  ] 
+3. VirtuClass (Ilay Zeidman, Raz Cohen , Gilad Baruchian, Oshri Ben Moshe, Yogev Gershon) [Project Page]
 (https://github.com/ilayze/VirtuClass.git)
 
 4. Backlog (Anton Litovka, Dima Movchan, Natan Braslavskiy, Danil Iskusnov) [Project Page] (https://github.com/danilis/Backlog)
