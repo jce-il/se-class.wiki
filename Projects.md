@@ -14,3 +14,5 @@
 7. Drunk@Home (Moshe Shpilman, Dov Tuchman, Igor Osetinsky) [Project Page] (https://github.com/igoros/Drunk-Home/wiki)
 
 8. FrequentBuyer (Yoav Fuchs, Eli Levi, Yuval Zargari, Eitan Nosraty) [Project Page] (https://github.com/elile/freq_buyer/wiki)
+
+9. SLT (Neta Shilo, Tzufit Sarid, Natali Grinberg(Moshe), Dvora Berko) [Project Page] (https://github.com/tzufits/SLT)
