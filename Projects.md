@@ -12,3 +12,5 @@
 6. iJoyStick (Eyal Ben David, Nir Levi, Aviad Man) [Project Page] (https://github.com/eyalbe/iJoyStick)
 
 7. Drunk@Home (Moshe Shpilman, Dov Tuchman, Igor Osetinsky) [Project Page] (https://github.com/igoros/Drunk-Home/wiki)
+
+8. FrequentBuyer (Yoav Fuchs, Eli Levi, Yuval Zargari, Eitan Nosraty) [Project Page] (https://github.com/elile/freq_buyer/wiki)
