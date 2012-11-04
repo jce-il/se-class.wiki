@@ -16,3 +16,5 @@
 8. FrequentBuyer (Yoav Fuchs, Eli Levi, Yuval Zargari, Eitan Nosraty) [Project Page] (https://github.com/elile/freq_buyer/wiki)
 
 9. SLT (Neta Shilo, Tzufit Sarid, Natali Grinberg(Moshe), Dvora Berko) [Project Page] (https://github.com/tzufits/SLT)
+
+10. A.S.S Kick (Vladimir Nuvokov, Zvika Yamin, Tamar Litvak)[This is it!](https://github.com/litvak/assKick/wiki/A.S.S-Kick---Project-Intro)
