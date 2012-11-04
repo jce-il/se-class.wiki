@@ -11,4 +11,4 @@
 
 6. iJoyStick (Eyal Ben David, Nir Levi, Aviad Man) [Project Page] (https://github.com/eyalbe/iJoyStick)
 
-7. Drunk@Home (Moshe Shpilman, Dov Tuchman, Igor Osetinsky) (https://github.com/igoros/Drunk-Home/wiki)
+7. Drunk@Home (Moshe Shpilman, Dov Tuchman, Igor Osetinsky) [Project Page] (https://github.com/igoros/Drunk-Home/wiki)
