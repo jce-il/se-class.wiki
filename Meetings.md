@@ -4,7 +4,7 @@
 
 1.
 
-2.
+2. [A.S.S Kick](https://github.com/litvak/assKick/wiki/A.S.S-Kick---Project-Intro)
 
 
 ## 14/11 SRS Review - Tirgul 1
