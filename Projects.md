@@ -17,4 +17,4 @@
 
 9. SLT (Neta Shilo, Tzufit Sarid, Natali Grinberg(Moshe), Dvora Berko) [Project Page] (https://github.com/tzufits/SLT)
 
-10. A.S.S Kick (Vladimir Nuvokov, Zvika Yamin, Tamar Litvak)[Project Page](https://github.com/litvak/assKick/wiki/A.S.S-Kick---Project-Intro)
+10. A.S.S Kick (Vladimir Nuvokov, Zvika Yamin, Tamar Litvak) [Project Page](https://github.com/litvak/assKick/wiki/A.S.S-Kick---Project-Intro)
