@@ -1,13 +1,13 @@
 ***
 
-## 4/11 SRS Review - Lecture
+## 11/11 SRS Review - Lecture
 
 1.
 
 2.
 
 
-## 7/11 SRS Review - Tirgul 1
+## 14/11 SRS Review - Tirgul 1
 
 1.
 
@@ -20,7 +20,7 @@
 5.
 
 
-## 7/11 SRS Review - Tirgul 2
+## 14/11 SRS Review - Tirgul 2
 
 1.
 
