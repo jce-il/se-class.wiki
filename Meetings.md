@@ -2,7 +2,7 @@
 
 ## 11/11 SRS Review - Lecture
 
-1. CIS-Lawyers Firm (Jbareen Saleh, Atwa Slam , Mariane Raad, Ibrahim Shweiki)    [ ![Project](http://cloud.github.com/downloads/AQsaleh/CIS-LawyersFirm/super_mini_cis_logo.png) ] (https://github.com/AQsaleh/CIS-LawyersFirm/wiki)
+1. [ ![Project](http://cloud.github.com/downloads/AQsaleh/CIS-LawyersFirm/super_mini_cis_logo.png) ] (https://github.com/AQsaleh/CIS-LawyersFirm/wiki)
 
 
 2. [A.S.S Kick](https://github.com/litvak/assKick/wiki/A.S.S-Kick---Project-Intro)
