@@ -1,0 +1,18 @@
+Software Engineering
+
+h1. 2013
+
+table{border:1px solid black}.
+{background:#bbb}.|_. # |_. Site | Logo/Remarks | Notes |
+| 1| "Lecturer-Scheduler (Haviv Haim-Zada, Einat Schaefer, Hadas Shalom)":https://github.com/havivha/Lecturer-Scheduler/wiki |!https://github.com/downloads/havivha/Lecturer-Scheduler/Lecturer%20Scheduler.jpg(L.S. logo)!|  - |
+| 2| "CIS-Lawyers Firm (Jbareen Saleh, Atwa Slam , Mariane Raad, Ibrahim Shweiki)":https://github.com/AQsaleh/CIS-LawyersFirm/wiki |!http://cloud.github.com/downloads/AQsaleh/CIS-LawyersFirm/super_mini_cis_logo.png(___ logo)!|  - |
+| 3| "MyScreen (noam tzumie, david krantz, ilan ben tal, eran naor)":https://github.com/davidkrantzy/My-Screen/wiki |!<put your logo here>(___ logo)!|  - |
+| 4| "VirtuClass (Ilay Zeidman, Raz Cohen , Gilad Baruchian, Oshri Ben Moshe, Yogev Gershon)":https://github.com/ilayze/VirtuClass.git |!<put your logo here>(___ logo)!|  - |
+| 5| "Backlog (Anton Litovka, Dima Movchan, Natan Braslavskiy, Danil Iskusnov)":https://github.com/danilis/Backlog/wiki |!<put your logo here>(___ logo)!|  - |
+| 6| "HELP (Niv Cohen, Gilad Eshkoli, Itay Pahima, Itay Cohen, Yaron Yitzhak)":https://github.com/nivco/HELP/wiki |!<put your logo here>(___ logo)!|  - |
+| 7| "iJoyStick (Eyal Ben David, Nir Levi, Aviad Man)":https://github.com/eyalbe/iJoyStick/wiki |!<put your logo here>(___ logo)!|  - |
+| 8| "Drunk@Home (Moshe Shpilman, Dov Tuchman, Igor Osetinsky)":https://github.com/igoros/Drunk-Home/wiki |!<put your logo here>(___ logo)!|  - |
+| 9| "FrequentBuyer (Yoav Fuchs, Eli Levi, Yuval Zargari, Eitan Nosraty)":https://github.com/elile/freq_buyer/wiki |!<put your logo here>(___ logo)!|  - |
+| 10| "SLT (Neta Shilo, Tzufit Sarid, Natali Grinberg(Moshe), Dvora Berko)":https://github.com/tzufits/SLT/wiki |!<put your logo here>(___ logo)!|  - |
+| 11| "A.S.S Kick (Vladimir Nuvokov, Zvika Yamin, Tamar Litvak)":https://github.com/litvak/assKick/wiki/A.S.S-Kick---Project-Intro |!<put your logo here>(___ logo)!|  - |
+| 12| "Inventory Management Software - IMS (Sharon Yarmovsky, Koren Tavoh, Erez Ben David, Yoni Touitou)":https://github.com/yonito/IMS/wiki/IMS-:-Inventory-Management-Software |!<put your logo here>(___ logo)!|  - |
