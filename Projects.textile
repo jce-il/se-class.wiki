@@ -14,5 +14,5 @@ table{border:1px solid black}.
 | 8| "Drunk@Home (Moshe Shpilman, Dov Tuchman, Igor Osetinsky)":https://github.com/igoros/Drunk-Home/wiki |!<put your logo here>(D@H logo)!|  - |
 | 9| "FrequentBuyer (Yoav Fuchs, Eli Levi, Yuval Zargari, Eitan Nosraty)":https://github.com/elile/freq_buyer/wiki |!https://github.com/downloads/elile/freq_buyer/לוגו2.png(FB logo)!|  - |
 | 10| "SLT (Neta Shilo, Tzufit Sarid, Natali Grinberg(Moshe), Dvora Berko)":https://github.com/tzufits/SLT/wiki |!https://github.com/downloads/tzufits/SLT/תמונת%20לוגו2.jpg(SLT logo)!|  - |
-| 11| "A.S.S Kick (Vladimir Nuvokov, Zvika Yamin, Tamar Litvak)":https://github.com/litvak/assKick/wiki/A.S.S-Kick---Project-Intro |!https://github.com/litvak/assKick/blob/master/AssLOGO2.png(A.S.S logo)!|  - |
+| 11| "A.S.S Kick (Vladimir Nuvokov, Zvika Yamin, Tamar Litvak)":https://github.com/litvak/assKick/wiki/A.S.S-Kick---Project-Intro |!https://raw.github.com/litvak/assKick/master/AssLOGO2.png(A.S.S logo)!|  - |
 | 12| "Inventory Management Software - IMS (Sharon Yarmovsky, Koren Tavoh, Erez Ben David, Yoni Touitou)":https://github.com/yonito/IMS/wiki/IMS-:-Inventory-Management-Software |!<put your logo here>(IMS logo)!|  - |
