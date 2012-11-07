@@ -20,3 +20,5 @@
 10. A.S.S Kick (Vladimir Nuvokov, Zvika Yamin, Tamar Litvak) [Project Page](https://github.com/litvak/assKick/wiki/A.S.S-Kick---Project-Intro)
 
 11. Inventory Management Software - IMS (Sharon Yarmovsky, Koren Tavoh, Erez Ben David, Yoni Touitou)[Project Page](https://github.com/yonito/IMS/wiki/IMS-:-Inventory-Management-Software)
+
+12. Lecturer-Scheduler (Haviv Haim-Zada, Einat Schaefer, Hadas Shalom)    [ ![Project](https://github.com/downloads/havivha/Lecturer-Scheduler/Lecturer%20Scheduler.jpg) ] (https://github.com/havivha/Lecturer-Scheduler/wiki)
