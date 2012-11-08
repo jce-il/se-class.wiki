@@ -25,7 +25,7 @@
 
 1.[myScreen](https://github.com/davidkrantzy/My-Screen)
 
-2.
+2.[Frequent Buyer](https://github.com/elile/freq_buyer)
 
 3.
 
