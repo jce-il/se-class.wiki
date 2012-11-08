@@ -90,4 +90,7 @@ Project Name (student (nick*)names) | Link to uploaded presentations
 19. iJoyStick - (Nir Levi, Eyal Ben David)[Proposal](https://github.com/downloads/jce-il/se-class/iJoyStick%20sow.docx)
 [Presentation](https://github.com/downloads/jce-il/se-class/iJoyStick.pptx)
 
+20. IMS - (Sharon Yarmovski, Yoni Touitou) [Proposal] (https://github.com/downloads/jce-il/se-class/IMS_SOW.docx)
+[Presentation] (https://github.com/downloads/jce-il/se-class/IMS.pptx)
+
 \* if you want privacy (this is currently a public site)
