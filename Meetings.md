@@ -27,7 +27,7 @@
 
 2.[Frequent Buyer](https://github.com/elile/freq_buyer)
 
-3.
+3.[iJoyStick](https://github.com/eyalbe/iJoyStick/wiki)
 
 4.[SLT] (https://github.com/tzufits/SLT/wiki)
 
