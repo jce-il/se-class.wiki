@@ -12,7 +12,7 @@
 
 1.[Backlog](https://github.com/danilis/Backlog/wiki)
 
-2.
+2.[HELP](https://github.com/nivco/HELP/wiki)
 
 3.
 
