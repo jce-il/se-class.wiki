@@ -16,7 +16,7 @@
 
 3.[VirtuClass](https://github.com/ilayze/VirtuClass/wiki)
 
-4.
+4.[Lecturer Scheduler](https://github.com/havivha/Lecturer-Scheduler/wiki)
 
 5.
 
