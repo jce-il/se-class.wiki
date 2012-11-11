@@ -7,6 +7,8 @@
 
 2. [A.S.S Kick](https://github.com/litvak/assKick/wiki)
 
+3. [IMS](https://github.com/downloads/jce-il/se-class/SRS%20IMS.pdf)
+
 
 ## 14/11 SRS Review - Tirgul 1
 
