@@ -5,7 +5,7 @@
 1. [ ![Project](http://cloud.github.com/downloads/AQsaleh/CIS-LawyersFirm/super_mini_cis_logo.png) ] (https://github.com/AQsaleh/CIS-LawyersFirm/wiki)
 
 
-2. [A.S.S Kick](https://github.com/litvak/assKick/wiki/A.S.S-Kick---Project-Intro)
+2. [A.S.S Kick](https://github.com/litvak/assKick/wiki)
 
 
 ## 14/11 SRS Review - Tirgul 1
