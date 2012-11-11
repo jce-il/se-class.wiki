@@ -1,3 +1,11 @@
+11/11 srs review at lecture
+
+Ics
+14+1
+
+A.S.S kick
+14+1
+
 ***
 
 ## 28/10 Project Proposals
