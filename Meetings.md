@@ -1,3 +1,36 @@
+## 25/11 Iteration 0 Review + Iteration 1 Planning - Lecture
+
+1.
+
+2.
+
+3.
+
+## 28/11 Iteration 0 Review + Iteration 1 Planning - Tirgul 1
+
+1.
+
+2.
+
+3.
+
+4.
+
+5.
+
+## 28/11 Iteration 0 Review + Iteration 1 Planning - Tirgul 2
+
+1.
+
+2.
+
+3.
+
+4.
+
+5.
+
+
 ***
 
 ## 11/11 SRS Review - Lecture
