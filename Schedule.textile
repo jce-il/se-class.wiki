@@ -5,13 +5,13 @@
 | 2 | 28/10 | 1."Project Proposal":https://github.com/downloads/jce-il/se-class/se13a-proj01-proposal_.pdf + "Presentations":../wiki/Meetings | Reading: Brooks, "No Silver Bullet: Essence and Accidents of Software Engineering":http://www.cs.nott.ac.uk/~cah/G51ISS/Documents/NoSilverBullet.html (submit answer to question at last lecture slide!) | 2. "Teams & Processes":https://github.com/downloads/jce-il/se-class/se13a-02-team-process.pdf (Group Formation + Project Proposals)| "Github & Project Wiki":https://github.com/downloads/jce-il/se-class/se_lab2_github_.pptx |
 | 3 | 4/11 | 2."Project Inception":https://github.com/downloads/jce-il/se-class/se13a-proj02-inception1.pdf | Reading: Eric Sink, "Requirements":http://www.ericsink.com/articles/Requirements.html | 3. "Requirements":https://github.com/downloads/jce-il/se-class/se13a-03-requirements.pdf (Req. game + Workshop) | SRS Demo |
 | 4 | 11/11 | 3."SRS":https://github.com/downloads/jce-il/se-class/se13a-proj03-srs.pdf ("docx":https://github.com/downloads/jce-il/se-class/se13a-proj03-srs.docx) | Reading(bonus): Booch, "Draw Me a Picture":http://www.computer.org/portal/web/csdl/doi/10.1109/MS.2011.4 (read@ "library":http://library.jce.ac.il/ periodicals (ieeexplore) or just "listen":http://media.computer.org/sponsored/podcast/onarchitecture/onarch-029-v.mp3) |  4. "Design & Arch":https://github.com/downloads/jce-il/se-class/se13a-04-design.pdf.	(CRC Cards + SRS Review) | SDS Demo + SRS Review |
-| 5 | 18/11 | 4."SDS":https://github.com/downloads/jce-il/se-class/se13a-proj04-sds.pdf | Design with CRC<br/>Reading: "The git parable":http://tom.preston-werner.com/2009/05/19/the-git-parable.html | 5.Estimation, Planning (Poker Planning) <br/>Version Control I | Backlog? + SDS Review |
-| 6 | 25 /11 | 5.Iteration 0 - ZFR |  |	6. Version Control	II<br/>(trygit workshop)<br/>Agile / Scrum | trygit workshop II? + Iter0 Review|
-| 7 | 2/12 | | trygit badge |	7. Testing I	(TDD) | Unit Testing |
+| 5 | 18/11 | 4."SDS":https://github.com/downloads/jce-il/se-class/se13a-proj04-sds.pdf | Reading: "The git parable":http://tom.preston-werner.com/2009/05/19/the-git-parable.html | 5.Estimation, Planning (Poker Planning?) <br/>Version Control I (git demo)| Github issues + SDS Review |
+| 6 | 25 /11 | 5.Iteration 0 - ZFR | "trygit":http://try.github.com |	6. Version Control II<br/>(trygit workshop)<br/>Agile / Scrum | trygit workshop II? + Iter0 Review|
+| 7 | 2/12 | |  |	7. Testing I	(TDD) | Unit Testing |
 | 8 | 9/12 | 6.Iteration 1 | |	!http://www.kan-naim.co.il/ArtPic/sufgania_100_001.jpg(חנוכה)!		| (Iteration 1 Review) |
 | 9 | 16/12 | | unit testing | 8. Testing II |	TDD |
 |10 | 23/12 | 7.Iteration 2 |  | 9. Guest/OOD I	| Iteration 2 Review|
 |11 | 30/12 | |reading:solid	 | 10. OOD II |	 |
 |12 | 6/1 |  8.Iteration 3 |reading:technical debt  |      11. UX (Refactoring) | Design Review |
-|13 | 13/1 | | legacy code	 | 12. Tools II 	|Code Review	|
+|13 | 13/1 | | work with legacy code	 | 12. Tools II 	|Code Review	|
 |14 | 20/1 | 9.Iteration 4| Code Review | 13. Summary	(Final Presentations) | |
