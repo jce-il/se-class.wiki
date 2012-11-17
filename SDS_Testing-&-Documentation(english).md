@@ -32,28 +32,48 @@ C.	Frequency in using the tests:
 
 
 2. Planning System Tests:
+
 A.	What is the test:
+
 •	Control between the components in the system.
+
 •	The functionality of the application to make sure that the application works correctly when some components bring data at the same time.
+
 •	To check if the components are tested on the same versions of development. 
+
 B.	Development of the test and by whom:
+
 •	A script that will run from point S to point T and back using a transition that will cover all the components.
+
 •	Running more than processes and threats at the same time –parallel.
+
 •	Make sure every developer has the same version and working environment.
+
 -     The development of the testing will be done by the development team using the “ קופסה לבנה “ method.
+
 C.	Frequency in using the tests:
+
 •	When more than one user requests the same requests from different computers.
 
 
 2. Planning Usability Tests:
-D.	What is the test:
+
+A.	What is the test:
+
 •	Browser supports and subsidies.
+
 •	View settings
-E.	Development of the test and by whom:
+
+B.	Development of the test and by whom:
+
 •	A script that will check the name of the browser’s company and the version with selected companies. After that it will check if the view settings of the computer pass at least by a minimum number of view requests in the website.
+
 -     The development of the testing will be done by the development team using the “ קופסה לבנה “ method.
+
 F.	Frequency in using the tests:
+
 •	When entering the website.
+
 
 
 
