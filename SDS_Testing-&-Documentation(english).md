@@ -1,19 +1,34 @@
 Testing Plan:
 
+
 1.  Planning Unit Tests:
+
 A.	What is the test:
+
 •	Internet services.
+
 •	Connecting to the server.
+
 •	Connecting to the data base.
+
 •	Sending requests and receiving responses etc.
+
 B.	Development of the test and by whom:
+
 •	A script that will check the connection with the internet if it exists or not then it will take requests and try to connect to the server. It will -after connecting with the server- access the data base and carry out those requests. After that it will wait for responses to return it –using the same route back- as an output to the request.
+
 -     The development of the testing will be done by the development team using the “ קופסה לבנה “ method.
+
 C.	Frequency in using the tests:
+
 •	When entering the website.
+
 •	When the website first loads on the browser.
+
 •	When clicking on a button that requests data from the data base.
+
 •	When traveling between pages.
+
 
 
 2. Planning System Tests:
