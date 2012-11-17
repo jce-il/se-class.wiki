@@ -45,8 +45,13 @@ F.	Frequency in using the tests:
 
 
 Documentation Plan:
+
 •	User Guide that contains explanation to the 3 layers of approach to the application.
+
 •	A help icon beside each row that requests data input.
+
 •	General help menu.
+
 •	Contact us.
+
 
