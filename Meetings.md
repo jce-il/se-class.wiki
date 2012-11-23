@@ -23,7 +23,7 @@
 
 2.
 
-3.iJoyStick
+3.[iJoyStick] (https://github.com/eyalbe/iJoyStick/wiki)
 
 4.
 
