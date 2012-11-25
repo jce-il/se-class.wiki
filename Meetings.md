@@ -129,4 +129,6 @@ Project Name (student (nick*)names) | Link to uploaded presentations
 20. IMS - (Sharon Yarmovski, Yoni Touitou) [Proposal] (https://github.com/downloads/jce-il/se-class/IMS_SOW.docx)
 [Presentation] (https://github.com/downloads/jce-il/se-class/IMS.pptx)
 
+21. Happy vote - (Koren Tavoch, Erez Ben David) [Proposal](https://github.com/downloads/jce-il/se-class/HappyVote.pptx) [Presentation](https://github.com/downloads/jce-il/se-class/Happy%20vote.docx)
+
 \* if you want privacy (this is currently a public site)
