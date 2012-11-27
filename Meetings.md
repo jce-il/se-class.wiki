@@ -9,7 +9,7 @@
 ## 28/11 Iteration 0 Review + Iteration 1 Planning - Tirgul 1
 1.[ ![Project](http://cloud.github.com/downloads/AQsaleh/CIS-LawyersFirm/super_mini_cis_logo.png) ] (https://github.com/AQsaleh/CIS-LawyersFirm/wiki)
 
-2.
+2.[Lecturer Scheduler](https://github.com/havivha/Lecturer-Scheduler/wiki)  
 
 3.
 
