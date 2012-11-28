@@ -39,7 +39,7 @@
 
 2.[Lecturer Scheduler](https://github.com/havivha/Lecturer-Scheduler/wiki)  
 
-3.
+3.[VirtuClass](https://github.com/ilayze/VirtuClass)
 
 4.[HELP](https://github.com/nivco/HELP/wiki)
 
