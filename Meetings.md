@@ -15,7 +15,7 @@
 
 4.
 
-5.
+5.[frequent buyer](https://github.com/elile/freq_buyer/wiki)
 
 ## 28/11 Iteration 0 Review + Iteration 1 Planning - Tirgul 2
 
