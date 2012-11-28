@@ -14,7 +14,7 @@
 
 ## 12/12 Iteration 1 Review + Iteration 2 Planning - Tirgul 2
 
-7.[myScreen](https://github.com/davidkrantzy/My-Screen)
+7.
 
 8.
 
@@ -58,6 +58,8 @@
 4.[Who's in?](https://github.com/yogevco/Whos-in)
 
 5.[SLT] (https://github.com/tzufits/SLT/wiki)
+
+6.[myScreen](https://github.com/davidkrantzy/My-Screen)
 
 
 
