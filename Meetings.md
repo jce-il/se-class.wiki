@@ -33,9 +33,6 @@
 
 1.
 
-2.
-
-3.
 
 ## 28/11 Iteration 0 Review + Iteration 1 Planning - Tirgul 1
 1.
