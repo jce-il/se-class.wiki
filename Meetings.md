@@ -41,7 +41,7 @@
 
 3.
 
-4.
+4. [HELP](https://github.com/nivco/HELP/wiki)
 
 5.[frequent buyer](https://github.com/elile/freq_buyer/wiki)
 
