@@ -11,7 +11,7 @@
 | 8 | 9/12 | 6.Iteration 1 | |	!http://www.kan-naim.co.il/ArtPic/sufgania_100_001.jpg(חנוכה)!		| Iteration 1 Review |
 | 9 | 16/12 | | unit testing | 8. Testing II |	Test Review |
 |10 | 23/12 | 7.Iteration 2 |  | 9. Guest/OOD I	| Iteration 2 Review|
-|11 | 30/12 | |reading:solid	 | 10. OOD II |	 |
-|12 | 6/1 |  8.Iteration 3 |reading:technical debt  |      11. UX (Refactoring) | Design Review |
+|11 | 30/12 | |reading:solid	 | 10. OOD II | Design Review |
+|12 | 6/1 |  8.Iteration 3 |reading:technical debt  |      11. UX (Refactoring) | Iteration 3 Review |
 |13 | 13/1 | | work with legacy code	 | 12. Tools II 	|Code Review	|
-|14 | 20/1 | 9.Iteration 4| Code Review | 13. Summary	(Final Presentations) | |
+|14 | 20/1 | 9.Iteration 4| Code Review | 13. Summary	(Final Presentations) |Iteration 4 Review |
