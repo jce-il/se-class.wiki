@@ -1,3 +1,34 @@
+## 12/12 Iteration 1 Review + Iteration 2 Planning - Tirgul 1 (no lecture this week)
+
+1.
+
+2.
+
+3.
+
+4.
+
+5.
+
+6.
+
+## 12/12 Iteration 1 Review + Iteration 2 Planning - Tirgul 2
+
+7.
+
+8.
+
+9.
+
+10.
+
+11.
+
+12.
+
+
+***
+
 ## 25/11 Iteration 0 Review + Iteration 1 Planning - Lecture
 
 1.
