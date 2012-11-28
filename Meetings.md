@@ -14,7 +14,7 @@
 
 ## 12/12 Iteration 1 Review + Iteration 2 Planning - Tirgul 2
 
-7.
+7. [A.S.S Kick](https://github.com/litvak/assKick/wiki)
 
 8.
 
