@@ -1,3 +1,40 @@
+## 16/12 Test Review - Lecture
+
+1. 
+
+2. 
+
+## 19/12 Test Review - Tirgul 1
+
+1.
+
+2.
+
+3.
+
+4.
+
+5.
+
+
+## 19/12 Test Review - Tirgul 2
+
+1.
+
+2.
+
+3.
+
+4.
+
+5.
+
+
+***
+
+
+
+
 ## 12/12 Iteration 1 Review + Iteration 2 Planning - Tirgul 1 (no lecture this week)
 
 1.
