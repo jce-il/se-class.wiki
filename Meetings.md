@@ -37,7 +37,7 @@
 
 ## 12/12 Iteration 1 Review + Iteration 2 Planning - Tirgul 1 (no lecture this week)
 
-1.
+1. [Lecturer Scheduler](https://github.com/havivha/Lecturer-Scheduler/wiki)
 
 2.
 
