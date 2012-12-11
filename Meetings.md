@@ -39,7 +39,7 @@
 
 1. [Lecturer Scheduler](https://github.com/havivha/Lecturer-Scheduler/wiki)
 
-2. [HELP] (https://github.com/nivco/HELP)
+2. [HELP] (https://github.com/nivco/HELP/wiki)
 
 3.
 
