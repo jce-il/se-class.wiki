@@ -41,8 +41,7 @@
 
 2. [HELP] (https://github.com/nivco/HELP/wiki)
 
-3. [VirtuClass](https://github.com/ilayze/VirtuClass/wiki)
-
+3. 
 4.
 
 5.
@@ -62,7 +61,8 @@
 11. [Backlog](https://github.com/danilis/Backlog/wiki/MS1)
 
 12.[FB](https://github.com/elile/freq_buyer/wiki)
-13. [VirtuClass](https://github.com/ilayze/VirtuClass/wiki)
+
+13.[VirtuClass](https://github.com/ilayze/VirtuClass/wiki)
 
 
 
