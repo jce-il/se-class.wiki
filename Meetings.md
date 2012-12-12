@@ -41,7 +41,7 @@
 
 2. [HELP] (https://github.com/nivco/HELP/wiki)
 
-3.
+3. [VirtuClass](https://github.com/ilayze/VirtuClass/wiki)
 
 4.
 
