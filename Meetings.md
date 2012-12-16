@@ -1,37 +1,16 @@
-## 16/12 Test Review - Lecture
+## 23/12 Test Review - at Lecture only
 
 1. 
 
 2. 
 
-## 19/12 Test Review - Tirgul 1
-
-1.
-
-2.
-
 3.
 
 4.
 
 5.
-
-
-## 19/12 Test Review - Tirgul 2
-
-1.
-
-2.
-
-3.
-
-4.
-
-5.
-
 
 ***
-
 
 
 
