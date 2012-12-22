@@ -11,7 +11,7 @@
 | 8 | 9/12 | 6.Iteration 1 | |	!http://www.kan-naim.co.il/ArtPic/sufgania_100_001.jpg(חנוכה)!		| Iteration 1 Review |
 | 9 | 16/12 | | Roman Numerals unit testing ("fork":https://github.com/jce-il/RomanNumerals) | 8. "Testing II - mocks":https://github.com/jce-il/se-class/blob/master/lecture/se13a-08-unittesting2-mocks.pdf?raw=true |	Test Help |
 |10 | 23/12 | 7.Iteration 2 |  | 9. Testing II take 2 (Test Review)	| Iteration 2 Review|
-|11 | 30/12 | |reading:"SRP":http://weblogs.asp.net/arturtrosin/archive/2009/01/26/separation-of-concern-vs-single-responsibility-principle-soc-vs-srp.aspx	 | 10. OOD I | Design Review |
+|11 | 30/12 | |reading:"Soc vs SRP":http://weblogs.asp.net/arturtrosin/archive/2009/01/26/separation-of-concern-vs-single-responsibility-principle-soc-vs-srp.aspx	 | 10. OOD I | Design Review |
 |12 | 6/1 |  8.Iteration 3 |reading:technical debt  |      11. Guest / UX (Refactoring X) | Iteration 3 Review |
 |13 | 13/1 | | work with legacy code	 | 12. OOD II / Tools II 	|Code Review	|
 |14 | 20/1 | 9.Iteration 4| Code Review | 13. Summary (Code Review)	 |Iteration 4 Review - Final Presentations |
