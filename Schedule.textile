@@ -13,5 +13,5 @@
 |10 | 23/12 | 7.Iteration 2 |  | 9. Testing II "take 2":https://gist.github.com/4361873 (Test Review)	| Iteration 2 Review|
 |11 | 30/12 | |reading:"Soc vs SRP":http://weblogs.asp.net/arturtrosin/archive/2009/01/26/separation-of-concern-vs-single-responsibility-principle-soc-vs-srp.aspx	 | 10. OOD I | Design Review |
 |12 | 6/1 |  8.Iteration 3 |reading:"Code Smell":http://martinfowler.com/bliki/CodeSmell.html  |      11. Guest - More on Testing / OOD II | Iteration 3 Review |
-|13 | 13/1 |reading:Lazar, "Senior Usability":http://mags.acm.org/interactions/20090102/?pg=35#pg35 ("Hebrew":http://goo.gl/cLTJC) | work with legacy code	 | 12.  UX (Tools II) 	|Code Review	|
+|13 | 13/1 | | reading:Lazar, "Senior Usability":http://mags.acm.org/interactions/20090102/?pg=35#pg35 ("Hebrew":http://goo.gl/cLTJC) | 12.  UX (Tools II) 	|Code Review	|
 |14 | 20/1 | 9.Iteration 4| Code Review | 13. Summary (Code Review)	 |Iteration 4 Review - Final Presentations |
