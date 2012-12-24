@@ -1,3 +1,34 @@
+## 26/12 Iteration 2 Review (+3 planning) - Tirgul 1
+
+1.
+
+2.
+
+3.
+
+4.
+
+5.
+
+6.
+
+## 26/12 Iteration 2 Review (+3 planning) - Tirgul 2
+
+1.
+
+2.
+
+3.
+
+4.
+
+5.
+
+6.
+
+***
+
+
 ## 23/12 Test Review - at Lecture only
 
 1. 
