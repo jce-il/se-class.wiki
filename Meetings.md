@@ -1,6 +1,6 @@
 ## 26/12 Iteration 2 Review (+3 planning) - Tirgul 1
 
-1.
+1. Help
 
 2.
 
