@@ -28,6 +28,8 @@
 
 7.[FrequentBuyer](https://github.com/elile/freq_buyer/wiki)
 
+8.SLT
+
 ***
 
 
