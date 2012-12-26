@@ -26,6 +26,7 @@
 
 6.  [ ![Project](http://cloud.github.com/downloads/AQsaleh/CIS-LawyersFirm/super_mini_cis_logo.png) ] (https://github.com/AQsaleh/CIS-LawyersFirm/wiki)
 
+7.[FrequentBuyer](https://github.com/elile/freq_buyer/wiki)
 
 ***
 
