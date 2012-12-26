@@ -6,7 +6,7 @@
 
 3. [IMS] (https://github.com/yonito/IMS/wiki)
 
-4.
+4. [Lecturer Scheduler](https://github.com/havivha/Lecturer-Scheduler/wiki)
 
 5.
 
