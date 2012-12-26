@@ -24,7 +24,8 @@
 
 5.
 
-6.
+6.  [ ![Project](http://cloud.github.com/downloads/AQsaleh/CIS-LawyersFirm/super_mini_cis_logo.png) ] (https://github.com/AQsaleh/CIS-LawyersFirm/wiki)
+
 
 ***
 
