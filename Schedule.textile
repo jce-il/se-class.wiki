@@ -13,7 +13,7 @@
 |10 | 23/12 | 7.Iteration 2 |  | 9. Testing II "take 2":https://gist.github.com/4361873 (Test Review)	| Iteration 2 Review|
 |11 | 30/12 | |reading:"Soc vs SRP":http://weblogs.asp.net/arturtrosin/archive/2009/01/26/separation-of-concern-vs-single-responsibility-principle-soc-vs-srp.aspx	 | 10. "Working with Legacy Code":https://github.com/jce-il/se-class/blob/master/lecture/se13a-09-legacy-oodp1.pdf?raw=true (OOD I + DR) | Design Review |
 |12 | 6/1 |  8.Iteration 3 |Working with Legacy Code (cancelled)  |      11. Guest - More on Testing / Refactoring to Design Patterns | Iteration 3 Review |
-|13 | 13/1 | | reading: | 12.  UX (Tools II) 	|Code Review	|
+|13 | 13/1 | | reading: Nielsen, "10 Usability Heuristics":http://www.nngroup.com/articles/ten-usability-heuristics/ ("Hebrew":http://yosefwaysman.co.il/2012/05/05/jakob-nielsen-usability-heuristics/#more-757)  | 12.  UX (Tools II) 	|Code Review	|
 |14 | 20/1 | 9.Iteration 4| Code Review | 13. Summary (Code Review)	 |Iteration 4 Review - Final Presentations |
 
 Lazar, "Senior Usability":http://mags.acm.org/interactions/20090102/?pg=35#pg35 ("Hebrew":http://goo.gl/cLTJC)
