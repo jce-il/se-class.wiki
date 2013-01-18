@@ -1,3 +1,8 @@
+## 20/1/2013 Final Project Review - Lecture
+
+1. [Lecturer Scheduler](https://github.com/havivha/Lecturer-Scheduler/wiki)
+
+
 ## 26/12 Iteration 2 Review (+3 planning) - Tirgul 1
 
 1. [Help] (https://github.com/nivco/HELP/wiki)
