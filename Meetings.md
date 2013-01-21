@@ -4,7 +4,8 @@
 
 2.
 
-3. [HELP](https://github.com/nivco/HELP)
+3. [HELP](https://github.com/nivco/HELP/wiki)
+
 
 ## 23/1/2013 Final Project Review - Tirgul 2
 
