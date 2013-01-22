@@ -2,7 +2,7 @@
 
 1.[MyScreen](https://github.com/davidkrantzy/My-Screen)
 
-2. IMS : Inventory Manager Software
+2.[IMS : Inventory Manager Software] (https://github.com/yonito/IMS)
 
 3.[HELP](https://github.com/nivco/HELP/wiki)
 
