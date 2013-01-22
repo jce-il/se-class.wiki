@@ -16,6 +16,8 @@
 3.[iJoyStick](https://github.com/eyalbe/iJoyStick/wiki/MS4)
 
 4.[CiS] (https://github.com/AQsaleh/CIS-LawyersFirm/wiki)
+
+5.[Frequent Buyer] (https://github.com/elile/freq_buyer/wiki)
 ## 20/1/2013 Final Project Review - Lecture
 
 1. [Lecturer Scheduler](https://github.com/havivha/Lecturer-Scheduler/wiki)
