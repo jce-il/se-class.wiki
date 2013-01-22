@@ -15,6 +15,7 @@
 
 3.[iJoyStick](https://github.com/eyalbe/iJoyStick/wiki/MS4)
 
+4. [ ![Project](http://cloud.github.com/downloads/AQsaleh/CIS-LawyersFirm/super_mini_cis_logo.png) ] (https://github.com/AQsaleh/CIS-LawyersFirm/wiki)
 ## 20/1/2013 Final Project Review - Lecture
 
 1. [Lecturer Scheduler](https://github.com/havivha/Lecturer-Scheduler/wiki)
