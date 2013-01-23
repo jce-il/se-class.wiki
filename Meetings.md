@@ -8,7 +8,7 @@
 
 4.[MyScreen](https://github.com/davidkrantzy/My-Screen)\
 
-5.[Baclog](https://github.com/danilis/Backlog/wiki)
+5.[Backlog](https://github.com/danilis/Backlog/wiki)
 
 
 ## 23/1/2013 Final Project Review - Tirgul 2
