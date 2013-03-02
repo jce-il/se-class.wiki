@@ -1,7 +1,10 @@
 ## 11/3 Project Proposals
 1. [Andro-Kosher] (https://github.com/danwe/androkosher/wiki)
 
-## 28/10 Project Proposals
+
+***
+
+## 28/10/12 Project Proposals Previous Semester
 
 **Please upload your files [here](../downloads) or BETTER to your own repository**
 
