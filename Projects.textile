@@ -4,6 +4,7 @@ h1. 2013
 
 table{border:1px solid black}.
 {background:#bbb}.|_. # |_. Site | Logo/Remarks | Notes |
+| 0| "Andro-Kosher (Dan Weill, Assaf Weinrib)":https://github.com/danwe/androkosher/wiki |!https://github.com/downloads/danwe/androkosher/AKLogo.png(Andro-Kosher Logo)!| -|
 | 1| "Lecturer-Scheduler (Haviv Haim-Zada, Einat Schaefer, Hadas Shalom)":https://github.com/havivha/Lecturer-Scheduler/wiki |!https://github.com/downloads/havivha/Lecturer-Scheduler/Lecturer%20Scheduler.jpg(L.S. logo)!|  - |
 | 2| "CIS-Lawyers Firm (Jbareen Saleh, Atwa Slam , Mariane Raad, Ibrahim Shweiki)":https://github.com/AQsaleh/CIS-LawyersFirm/wiki |!http://cloud.github.com/downloads/AQsaleh/CIS-LawyersFirm/super_mini_cis_logo.png(___ logo)!|  - |
 | 3| "MyScreen (noam tzumie, david krantz, ilan ben tal, eran naor)":https://github.com/davidkrantzy/My-Screen/wiki |!https://github.com/downloads/davidkrantzy/My-Screen/myScreenLogo2.jpg(MS logo)!|  - |
