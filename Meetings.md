@@ -1,5 +1,5 @@
-## 11/3 Project Proposals
-1. [Andro-Kosher] (https://github.com/danwe/androkosher/wiki)
+## 11/3 Project Proposals (@lecture)
+0. [Andro-Kosher](https://github.com/danwe/androkosher/wiki) (example, remove)
 
 
 ***
