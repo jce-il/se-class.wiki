@@ -1,5 +1,5 @@
 ## 11/3 Project Proposals (@lecture)
-0. [Andro-Kosher](https://github.com/danwe/androkosher/wiki) (example, remove)
+0. [Andro-Kosher](https://github.com/jce-il/se-class/blob/master/downloads/SOW/Andro-Kosher-SOW.pdf) (example, remove)
 
 
 ***
