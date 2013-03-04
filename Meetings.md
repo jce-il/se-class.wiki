@@ -1,6 +1,8 @@
-## 11/3 Project Proposals
-1. [Andro-Kosher] (https://github.com/danwe/androkosher/wiki)
-
+## 11/3 Project Proposals (@lecture)
+0. Andro-Kosher (Dan W., Assaf W.) 
+[SOW](https://github.com/jce-il/se-class/blob/master/downloads/SOW/Andro-Kosher-SOW.pdf),
+[Presentation](https://github.com/downloads/danwe/androkosher/%D7%90%D7%A0%D7%93%D7%A8%D7%95%D7%9B%D7%95%D7%A9%D7%A8.pptx)
+(example, remove)
 
 ***
 

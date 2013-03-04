@@ -1,5 +1,23 @@
 Links are provided so you can also learn from past projects.
 
+h1. 2013a
+
+table{border:1px solid black}.
+{background:#bbb}.|_. # |_. Site | Logo/Remarks | Notes |
+| 1| "Lecturer-Scheduler (Haviv Haim-Zada, Einat Schaefer, Hadas Shalom)":https://github.com/havivha/Lecturer-Scheduler/wiki |!https://github.com/downloads/havivha/Lecturer-Scheduler/Lecturer%20Scheduler.jpg(L.S. logo)!|  - |
+| 2| "CIS-Lawyers Firm (Jbareen Saleh, Atwa Slam , Mariane Raad, Ibrahim Shweiki)":https://github.com/AQsaleh/CIS-LawyersFirm/wiki |!http://cloud.github.com/downloads/AQsaleh/CIS-LawyersFirm/super_mini_cis_logo.png(___ logo)!|  - |
+| 3| "MyScreen (noam tzumie, david krantz, ilan ben tal, eran naor)":https://github.com/davidkrantzy/My-Screen/wiki |!https://github.com/downloads/davidkrantzy/My-Screen/myScreenLogo2.jpg(MS logo)!|  - |
+| 4| "VirtuClass (Ilay Zeidman, Raz Cohen , Gilad Baruchian, Oshri Ben Moshe, Yogev Gershon)":https://github.com/ilayze/VirtuClass.git |!https://github.com/downloads/ilayze/VirtuClass/logo.jpg(VC logo)!|  - |
+| 5| "Backlog (Anton Litovka, Dima Movchan, Natan Braslavskiy, Danil Iskusnov)":https://github.com/danilis/Backlog/wiki |!https://github.com/downloads/danilis/Backlog/Logo.JPG(Backlog logo)!|  - |
+| 6| "HELP (Niv Cohen, Gilad Eshkoli, Itay Pahima, Itay Cohen, Yaron Yitzhak)":https://github.com/nivco/HELP/wiki |!https://github.com/downloads/nivco/HELP/Help%20-%20LOGO.jpeg(HELP logo)!|  - |
+| 7| "iJoyStick (Eyal Ben David, Nir Levi, Aviad Man)":https://github.com/eyalbe/iJoyStick/wiki |!https://github.com/downloads/eyalbe/iJoyStick/logo.jpg(iJS logo)!|  - |
+| 8| "Drunk@Home (Moshe Shpilman, Dov Tuchman, Igor Osetinsky)":https://github.com/igoros/Drunk-Home/wiki |!http://img141.imageshack.us/img141/462/logolxk.jpg(D@H logo)!|  - |
+| 9| "FrequentBuyer (Yoav Fuchs, Eli Levi, Yuval Zargari, Eitan Nosraty)":https://github.com/elile/freq_buyer/wiki |!http://cloud.github.com/downloads/elile/freq_buyer/image2.png(FB logo)!|  - |
+| 10| "SLT (Neta Shilo, Tzufit Sarid, Natali Grinberg(Moshe), Dvora Berko)":https://github.com/tzufits/SLT/wiki |!https://github.com/downloads/tzufits/SLT/תמונת%20לוגו2.jpg(SLT logo)!|  - |
+| 11| "A.S.S Kick (Vladimir Nuvokov, Zvika Yamin, Tamar Litvak)":https://github.com/litvak/assKick/wiki/A.S.S-Kick---Project-Intro |!https://raw.github.com/litvak/assKick/master/AssLOGO2.png(A.S.S logo)!|  - |
+| 12| "IMS - Invetory Managment Software":https://github.com/yonito/IMS/wiki|!https://a248.e.akamai.net/camo.github.com/39721f079d515597ff7cdff38196abde1acf84c3/687474703a2f2f696d6731352e686f7374696e67706963732e6e65742f706963732f363733333438494d532e6a7067(IMS logo)!|  - |
+| 13| "Who's In? (Yogev Cohen, Itai Ezra, Nachum Shpigelman)":https://github.com/yogevco/Whos-in/wiki |!https://lh6.googleusercontent.com/-7I_6Zy_4kXQ/UJKqc01_T_I/AAAAAAAAAGA/ayb0lKnNNrk/s230/logo.png(Who's in? logo)!|  - |
+
 h1. 2012
 
 table{border:1px solid black}.
