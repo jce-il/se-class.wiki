@@ -3,7 +3,7 @@
 ***
 
 ## 28/10/12 Project Proposals Previous Semester
-0. Andro-Kosher (Assaf Weinrib) [Presentation] (https://github.com/downloads/danwe/androkosher/%D7%90%D7%A0%D7%93%D7%A8%D7%95%D7%9B%D7%95%D7%A9%D7%A8.pptx)  
+0. Andro-Kosher (Assaf Weinrib) [Presentation] (https://github.com/downloads/danwe/androkosher/%D7%90%D7%A0%D7%93%D7%A8%D7%95%D7%9B%D7%95%D7%A9%D7%A8.pptx) [Paper](missing)  
 
 **Please upload your files [here](../downloads) or BETTER to your own repository**
 
