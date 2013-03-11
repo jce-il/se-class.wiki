@@ -9,7 +9,8 @@
 
 5. amigos (avichay, hanan, ) | [presentation](https://www.dropbox.com/s/p8yxh6jvng4bo3f/amigos.pptx) [Paper] (https://www.dropbox.com/s/avsmppnv9unwsqz/Amigos.docx)
 
-6. Customeroid
+6. Customeroid (Matan Zarifi, Aharon Weizman) | [Presentation](https://www.dropbox.com/s/ikww9k6eahi2rfa/Customeroid.pptx)
+ [Paper](https://www.dropbox.com/s/esdzuomuqdomb0v/Statement%20of%20work.docx)
 
 7.control room(matan, yaakov) | [presentation] (http://www.streamitup.com/TEMP/matantests/control%20room.pptx)
  [Paper] (http://www.streamitup.com/TEMP/matantests/example.docx)
