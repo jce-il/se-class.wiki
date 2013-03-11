@@ -3,6 +3,8 @@
 
 2. FaceWorld (Ben Ohana, Hadar Pikali) | [presentation](http://prezi.com/h_htti6s9iqe/untitled-prezi/?kw=view-h_htti6s9iqe&rc=ref-34135507) [Paper] (https://github.com/Benoh/SE_Files/blob/master/FaceWorld-SOW.pdf?raw=true)
 
+3. ShifterMan (Vladimir Novikov, Daniel Shwarzman, Stanislav Kuzmin) | [presentation](https://github.com/kakifish/ShifterMan/blob/master/Documents/shifterMan%20presentation.pptx) [proposal](https://github.com/kakifish/ShifterMan/blob/master/Documents/shifterMan%20Proposal.docx)
+
 ***
 
 ## 28/10/12 Project Proposals Previous Semester
