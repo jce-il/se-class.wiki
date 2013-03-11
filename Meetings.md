@@ -3,7 +3,7 @@
 
 2. FaceWorld (Ben Ohana, Hadar Pikali) | [presentation](http://prezi.com/h_htti6s9iqe/untitled-prezi/?kw=view-h_htti6s9iqe&rc=ref-34135507) [Paper] (https://github.com/Benoh/SE_Files/blob/master/FaceWorld-SOW.pdf?raw=true)
 
-3. ShifterMan (Vladimir Novikov, Daniel Shwarzman, Stanislav Kuzmin) | [Presentation](https://github.com/kakifish/ShifterMan/blob/master/Documents/shifterMan%20presentation.pptx) [Proposal](https://github.com/kakifish/ShifterMan/blob/master/Documents/shifterMan%20Proposal.docx)
+3. ShifterMan (Vladimir Novikov, Daniel Shwarcman, Stanislav Kuzmin) | [Presentation](https://github.com/kakifish/ShifterMan/blob/master/Documents/shifterMan%20presentation.pptx) [Proposal](https://github.com/kakifish/ShifterMan/blob/master/Documents/shifterMan%20Proposal.docx)
 
 4. CourseMates (Eliran Yehezkel, Ofir Zhitomirsky) | [presentation](https://github.com/eliranye/SE_Files/blob/master/CourseMates_Project.pptx?raw=true) [Paper] (https://github.com/eliranye/SE_Files/blob/master/SOW%20%D7%A4%D7%A8%D7%95%D7%99%D7%99%D7%A7%D7%98.docx?raw=true)
 
