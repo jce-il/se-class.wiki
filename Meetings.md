@@ -7,7 +7,7 @@
 
 4. CourseMates (Eliran Yehezkel, Ofir Zhitomirsky) | [presentation](https://github.com/eliranye/SE_Files/blob/master/CourseMates_Project.pptx?raw=true) [Paper] (https://github.com/eliranye/SE_Files/blob/master/SOW%20%D7%A4%D7%A8%D7%95%D7%99%D7%99%D7%A7%D7%98.docx?raw=true)
 
-5. amigos (avichay, hanan, ) | [presentation]() [Paper] ()
+5. amigos (avichay, hanan, ) | [presentation]() [Paper] (https://www.dropbox.com/s/avsmppnv9unwsqz/Amigos.docx)
 ***
 
 ## 28/10/12 Project Proposals Previous Semester
