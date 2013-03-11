@@ -1,6 +1,8 @@
 ## 11/3 Project Proposals (@lecture)
 1. Immedi-ate (Shimshon, Avi Turner) | [presentation](https://www.dropbox.com/s/xto6hr6vu4c56cl/%D7%94%D7%A6%D7%A2%D7%AA%20%D7%A4%D7%A8%D7%95%D7%99%D7%99%D7%A7%D7%98%20%D7%9E%D7%A6%D7%92%D7%AA.pptx) [Paper] (https://www.dropbox.com/s/vbsnisi7di78w4d/%D7%94%D7%A6%D7%A2%D7%AA%20%D7%A4%D7%A8%D7%95%D7%99%D7%99%D7%A7%D7%98%20%D7%9E%D7%A1%D7%9E%D7%9A.docx)
 
+2. FaceWorld (Ben Ohana, Hadar Pikali) | [presentation](http://prezi.com/h_htti6s9iqe/untitled-prezi/?kw=view-h_htti6s9iqe&rc=ref-34135507) [Paper] (https://github.com/Benoh/SE_Files/blob/master/FaceWorld-SOW.pdf?raw=true)
+
 ***
 
 ## 28/10/12 Project Proposals Previous Semester
