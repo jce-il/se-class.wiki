@@ -1,4 +1,5 @@
 ## 11/3 Project Proposals (@lecture)
+
 1. Immedi-ate (Shimshon, Avi Turner) | [presentation](https://www.dropbox.com/s/xto6hr6vu4c56cl/%D7%94%D7%A6%D7%A2%D7%AA%20%D7%A4%D7%A8%D7%95%D7%99%D7%99%D7%A7%D7%98%20%D7%9E%D7%A6%D7%92%D7%AA.pptx) [Paper] (https://www.dropbox.com/s/vbsnisi7di78w4d/%D7%94%D7%A6%D7%A2%D7%AA%20%D7%A4%D7%A8%D7%95%D7%99%D7%99%D7%A7%D7%98%20%D7%9E%D7%A1%D7%9E%D7%9A.docx)
 
 2. FaceWorld (Ben Ohana, Hadar Pikali) | [presentation](http://prezi.com/h_htti6s9iqe/untitled-prezi/?kw=view-h_htti6s9iqe&rc=ref-34135507) [Paper] (https://github.com/Benoh/SE_Files/blob/master/FaceWorld-SOW.pdf?raw=true)
@@ -15,8 +16,9 @@
 7.control room(matan, yaakov) | [presentation] (http://www.streamitup.com/TEMP/matantests/control%20room.pptx)
  [Paper] (http://www.streamitup.com/TEMP/matantests/example.docx)
 
-8. MedMinder (Amir Cohen, Sergey Korchagin) - [Presentation]
-(https://docs.google.com/viewer?a=v&pid=gmail&attid=0.1&thid=13d588ec7f310751&mt=application/vnd.openxmlformats-officedocument.presentationml.presentation&url=https://mail.google.com/mail/u/0/?ui%3D2%26ik%3De2426eecc5%26view%3Datt%26th%3D13d588ec7f310751%26attid%3D0.1%26disp%3Dsafe%26realattid%3Df_he5d9su30%26zw&sig=AHIEtbSD4z-z2D_p-jPBBJKKYK9aCC33dw)
+8.MedMinder(Amir Cohen, Sergey Korchagin) - [Presentation]
+(https://docs.google.com/viewer?a=v&pid=gmail&attid=0.1&thid=13d588ec7f310751&mt=application/vnd.openxmlformats-officedocument.presentationml.presentation&url=https://mail.google.com/mail/u/0/?ui%3D2%26ik%3De2426eecc5%26view%3Datt%26th%3D13d588ec7f310751%26attid%3D0.1%26disp%3Dsafe%26realattid%3Df_he5d9su30%26zw&sig=AHIEtbSD4z-z2D_p-jPBBJKKYK9aCC33dw) [Paper]
+(https://docs.google.com/viewer?a=v&pid=gmail&attid=0.2&thid=13d59101e36e1798&mt=application/vnd.openxmlformats-officedocument.wordprocessingml.document&url=https://mail.google.com/mail/u/0/?ui%3D2%26ik%3De2426eecc5%26view%3Datt%26th%3D13d59101e36e1798%26attid%3D0.2%26disp%3Dsafe%26realattid%3Df_he5ibpks1%26zw&sig=AHIEtbRFnyilAdUycE32guNkzGWuHQVLXQ)
 
 ***
 
