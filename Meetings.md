@@ -16,9 +16,10 @@
 7.control room(matan, yaakov) | [presentation] (http://www.streamitup.com/TEMP/matantests/control%20room.pptx)
  [Paper] (http://www.streamitup.com/TEMP/matantests/example.docx)
 
-8.MedMinder(Amir Cohen, Sergey Korchagin) - [Presentation]
-(https://www.dropbox.com/s/s65t65w8iygunjz/MedMinder%20SOW.docx) [Paper]
+8.MedMinder(Amir Cohen, Sergey Korchagin) | [Presentation]
 (https://www.dropbox.com/s/agzmmyo4nc4zbs3/MedMinderPres.pptx)
+[Paper] (https://www.dropbox.com/s/s65t65w8iygunjz/MedMinder%20SOW.docx)
+
 
 ***
 
