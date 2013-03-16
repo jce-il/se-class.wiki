@@ -1,7 +1,7 @@
 h1. 2013b
 
 table{border:1px solid black}.
-{background:#bbb}.|_. # |_. Site | Logo/Remarks | Notes |
+{background:#bbb}.|_. # |_. Site | Logo/Remarks | Notes | -|
 | 0| "Andro-Kosher (Dan Weill, Assaf Weinrib)":https://github.com/danwe/androkosher/wiki |!https://github.com/downloads/danwe/androkosher/AKLogo.png(Andro-Kosher Logo)!|
 | 1| "ShiftMan (Vladimir Novikov, Daniel Shwarzman, Stanislav Kuzmin, Koby Vurgaft)":https://github.com/kakifish/ShifterMan/wiki |<p style="image align: left"><img src="https://github.com/kakifish/ShifterMan/blob/master/Documents/shifterMan.jpg?raw=true"/></p>| -|
 | 2| "CourseMates (Ohana Ben, Yehezkel Eliran, Pikali Hadar,Zhitomirsky  Dima)":https://github.com/CourseMates/CourseMates/wiki |<p style="image align: left"><img src="https://github.com/CourseMates/CourseMates/blob/master/Images/CourseMate.gif?raw=true"/></p>| -|
