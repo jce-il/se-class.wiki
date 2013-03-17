@@ -5,6 +5,6 @@ table{border:1px solid black}.
 | 0| "Andro-Kosher (Dan Weill, Assaf Weinrib)":https://github.com/danwe/androkosher/wiki |!https://github.com/downloads/danwe/androkosher/AKLogo.png(Andro-Kosher Logo)!|-|
 | 1| "ShiftMan (Vladimir Novikov, Daniel Shwarzman, Stanislav Kuzmin, Koby Vurgaft)":https://github.com/kakifish/ShifterMan/wiki |<p style="image align: left"><img src="https://github.com/kakifish/ShifterMan/blob/master/Documents/shifterMan.jpg?raw=true"/></p>| -|
 | 2| "CourseMates (Ohana Ben, Yehezkel Eliran, Pikali Hadar,Zhitomirsky  Dima)":https://github.com/CourseMates/CourseMates/wiki |<p style="image align: left"><img src="https://github.com/CourseMates/CourseMates/blob/master/Images/CourseMate.gif?raw=true"/></p>| -|
-| 3| "MedMinder (Sergey Korchagin, Matan Zarifi, Amir Cohen,Aharon Weizman)":https://github.com/sergey-korchagin/MedMinder/wiki|<p style="image align: left"><img src="https://github.com/sergey-korchagin/MedMinder/blob/c2f7dd2021213f50ef29094c4f0654607663360a/logo.jpg"/></p>| -|
+| 3| "MedMinder (Sergey Korchagin, Matan Zarifi, Amir Cohen,Aharon Weizman)":https://github.com/sergey-korchagin/MedMinder/wiki|<p style="image align: left"><img src="https://github.com/sergey-korchagin/MedMinder/blob/c2f7dd2021213f50ef29094c4f0654607663360a/logo.jpg?raw=true"/></p>| -|
 
 "Link to past projects":PastProjects
