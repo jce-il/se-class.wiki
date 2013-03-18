@@ -6,5 +6,7 @@ table{border:0px solid black}.
 | 1| "ShifterMan (Vladimir Novikov, Daniel Shwarzman, Stanislav Kuzmin, Koby Vurgaft)":https://github.com/kakifish/ShifterMan/wiki |<p style="image align: left"><img src="https://github.com/kakifish/ShifterMan/blob/master/Documents/shifterMan.jpg?raw=true"/></p>| -|
 | 2| "CourseMates (Ohana Ben, Yehezkel Eliran, Pikali Hadar,Zhitomirsky  Dima)":https://github.com/CourseMates/CourseMates/wiki |<p style="image align: left"><img src="https://github.com/CourseMates/CourseMates/blob/master/Images/CourseMate.gif?raw=true"/></p>| -|
 | 3| "MedMinder (Sergey Korchagin, Matan Zarifi, Amir Cohen,Aharon Weizman)":https://github.com/sergey-korchagin/MedMinder/wiki |<p style="image align: left"><img src="https://github.com/sergey-korchagin/MedMinder/blob/c2f7dd2021213f50ef29094c4f0654607663360a/logo.jpg?raw=true"/></p>| -|
+| 4| "Control Room (Hanan Lipskin, Matan Rivlin, Yacov Levi,Avichay Hemed)":https://github.com/hananli/Control-Room/wiki |<p style="image align: left"><img src="https://a248.e.akamai.net/camo.github.com/5c2735e3d84db48d140be8ac3187d334de216e55/687474703a2f2f696d673638372e696d616765736861636b2e75732f696d673638372f313336352f636f6e74726f6c726f6f6d696d6167653235362e6a7067"/></p>| -|
+
 
 "Link to past projects":PastProjects
