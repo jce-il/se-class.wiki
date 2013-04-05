@@ -2,7 +2,7 @@
 ### Lecture
 1.
 
-2.
+2. Smart-Shop
 
 ### Targil
 1.
