@@ -1,8 +1,8 @@
 ## 8/4 SRS Review
 ### Lecture
-1.
+1. 
 
-2. Smart-Shop
+2.  Smart-Shop
 
 ### Targil
 1.
