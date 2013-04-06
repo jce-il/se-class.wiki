@@ -1,6 +1,6 @@
 ## 8/4 SRS Review
 ### Lecture
-1. 
+1. CourseMates 
 
 2.  Smart-Shop
 
