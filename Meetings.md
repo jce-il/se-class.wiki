@@ -28,7 +28,7 @@
 6. Customeroid (Matan Zarifi, Aharon Weizman) | [Presentation](https://www.dropbox.com/s/ikww9k6eahi2rfa/Customeroid.pptx)
  [Paper](https://www.dropbox.com/s/esdzuomuqdomb0v/Statement%20of%20work.docx)
 
-7.control room(matan, yaakov) | [presentation] (http://www.streamitup.com/TEMP/matantests/control%20room.pptx)
+7.control room(matan, yaakov) | [presentation] (http://www.streamitup.com/TEMP/matantests/presentation.pptx)
  [Paper] (http://www.streamitup.com/TEMP/matantests/project vision.docx)
 
 8.MedMinder(Amir Cohen, Sergey Korchagin) | [Presentation]
