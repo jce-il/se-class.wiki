@@ -9,7 +9,7 @@
 
 2.MedMinder
 
-3.ShifterMan
+3.[ShifterMan](https://github.com/kakifish/ShifterMan/wiki)
 
 4.
 
