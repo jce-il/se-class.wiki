@@ -29,7 +29,7 @@
  [Paper](https://www.dropbox.com/s/esdzuomuqdomb0v/Statement%20of%20work.docx)
 
 7.control room(matan, yaakov) | [presentation] (http://www.streamitup.com/TEMP/matantests/control%20room.pptx)
- [Paper] (http://www.streamitup.com/TEMP/matantests/example.docx)
+ [Paper] (http://www.streamitup.com/TEMP/matantests/project vision.docx)
 
 8.MedMinder(Amir Cohen, Sergey Korchagin) | [Presentation]
 (https://www.dropbox.com/s/agzmmyo4nc4zbs3/MedMinderPres.pptx)
