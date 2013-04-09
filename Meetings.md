@@ -4,10 +4,11 @@
 
 2.  Smart-Shop
 
+3. MedMinder
 ### Targil
 1.control room
 
-2.MedMinder
+2.
 
 3.[ShifterMan](https://github.com/kakifish/ShifterMan/wiki)
 
