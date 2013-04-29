@@ -14,7 +14,7 @@
 ### Targil
 1.control room
 
-2.
+2. Shop-Smart
 
 3.[ShifterMan](https://github.com/kakifish/ShifterMan/wiki)
 
