@@ -12,13 +12,14 @@
 
 
 ### Targil
-1.control room
+ 
+ 1.control room
 
-2. [Shop-Smart](https://github.com/turner11/ShopSmart)
+ 2. [Shop-Smart](https://github.com/turner11/ShopSmart)
 
-3.[ShifterMan](https://github.com/kakifish/ShifterMan/wiki)
+ 3.[ShifterMan](https://github.com/kakifish/ShifterMan/wiki)
 
-4.
+ 4.
 
 ## 11/3 Project Proposals (@lecture)
 
