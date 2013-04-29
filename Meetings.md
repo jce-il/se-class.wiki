@@ -4,11 +4,11 @@
 
 ## 8/4 SRS Review
 ### Lecture
-1. CourseMates 
+1.MedMinder
+2. CourseMate
+3.  Smart-Shop
 
-2.  Smart-Shop
 
-3. MedMinder
 ### Targil
 1.control room
 
