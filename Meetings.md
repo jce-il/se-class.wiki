@@ -1,8 +1,8 @@
 ## 13/5 Iteraion 1 Demo (+Iter.2 Planning)
 ### Lecture
-1. 
+1. [Shop-Smart](https://github.com/turner11/ShopSmart)
 
-2. [Shop-Smart](https://github.com/turner11/ShopSmart)
+2. 
 
 ### Targil
  
