@@ -4,7 +4,7 @@
 
 2. [ControlRoom] (https://github.com/hananli/Control-Room/wiki)
 
-3. MedMinder
+3. [MedMinder] ( https://github.com/sergey-korchagin/MedMinder/wiki/Iter1---MVP)
 ### Targil
  
 1. [ShifterMan](https://github.com/kakifish/ShifterMan/wiki)
