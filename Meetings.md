@@ -2,13 +2,13 @@
 ### Lecture
 1. [Shop-Smart](https://github.com/turner11/ShopSmart)
 
-2. 
+2. [ControlRoom] (https://github.com/hananli/Control-Room/wiki)
 
 ### Targil
  
 1. [ShifterMan](https://github.com/kakifish/ShifterMan/wiki)
 
-2.[ControlRoom] (https://github.com/hananli/Control-Room/wiki)
+2.
 
 3.
 
