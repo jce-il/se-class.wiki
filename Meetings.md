@@ -5,6 +5,8 @@
 2. [ControlRoom] (https://github.com/hananli/Control-Room/wiki)
 
 3. [MedMinder] ( https://github.com/sergey-korchagin/MedMinder/wiki/Iter1---MVP)
+
+4. [CourseMates](https://github.com/CourseMates/CourseMates/blob/master/Files/Iteration%201.pptx?raw=true)
 ### Targil
  
 1. [ShifterMan](https://github.com/kakifish/ShifterMan/wiki)
