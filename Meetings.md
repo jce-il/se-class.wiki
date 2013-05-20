@@ -3,7 +3,7 @@
 
 1. [ShopSmart](https://github.com/turner11/ShopSmart)
 
-2. 
+2. [CourseMates] (https://github.com/CourseMates/CourseMates/tree/master/Code/CourseMate/NUnitTest)
 
 ### Targil
  
