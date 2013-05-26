@@ -1,3 +1,17 @@
+## 27/5 Iteraion 2 Demo (+Iter.3 Planning)
+### Lecture
+1. 
+
+2. 
+
+### Targil
+ 
+1. 
+
+2.
+
+3.
+
 ## 20/5 Unit Test Review
 ### Lecture
 
