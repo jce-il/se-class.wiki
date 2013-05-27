@@ -1,6 +1,6 @@
 ## 27/5 Iteraion 2 Demo (+Iter.3 Planning)
 ### Lecture
-1. 
+1. [CourseMates](https://github.com/CourseMates/CourseMates/wiki/Iter2-TDD)
 
 2. 
 
