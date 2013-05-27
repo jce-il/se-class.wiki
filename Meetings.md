@@ -6,8 +6,7 @@
 
 ### Targil
  
-1. 
-
+1. [ShifterMan] (https://github.com/kakifish/ShifterMan/wiki)
 2.
 
 3.
