@@ -10,7 +10,7 @@
 
 2. [MedMinder](https://github.com/sergey-korchagin/MedMinder/wiki/Iter3---Refactoring)
 
-3.
+3. [ShifterMan] (https://github.com/kakifish/ShifterMan/wiki/Iteration-3---Refactoring)
 
 ## 27/5 Iteraion 2 Demo (+Iter.3 Planning)
 ### Lecture
