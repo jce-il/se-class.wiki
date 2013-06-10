@@ -1,3 +1,17 @@
+## 10/6 Iteraion 3 Demo
+### Lecture
+1. [CourseMates](https://github.com/CourseMates/CourseMates/wiki/Iter3-Refactoring)
+
+2. 
+
+### Targil
+ 
+1. 
+
+2.
+
+3.
+
 ## 27/5 Iteraion 2 Demo (+Iter.3 Planning)
 ### Lecture
 1. [CourseMates](https://github.com/CourseMates/CourseMates/wiki/Iter2-TDD)
