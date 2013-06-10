@@ -8,7 +8,7 @@
  
 1. control room
 
-2.
+2. [MedMinder](https://github.com/sergey-korchagin/MedMinder/wiki/Iter3---Refactoring)
 
 3.
 
