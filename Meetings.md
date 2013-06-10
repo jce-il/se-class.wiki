@@ -2,7 +2,7 @@
 ### Lecture
 1. [CourseMates](https://github.com/CourseMates/CourseMates/wiki/Iter3-Refactoring)
 
-2. 
+2. [Shop-Smart](https://github.com/turner11/ShopSmart)
 
 ### Targil
  
