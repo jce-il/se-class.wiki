@@ -1,21 +1,21 @@
 |_.**Number**|_.**Time**|_.**Team**|_.**Project Subject**|
-|1|test|Haviv Zada <br> Einat Schaefer <br> Hadas Shalom|קבלת מפתח סימטרי דרך הצפנה קוונטית|
-|2|test|test|test|
-|3|test|test|test|
-|4|test|test|test|
-|5|test|test|test|
-|6|test|test|test|
-|7|test|test|test|
-|8|test|test|test|
-|9|test|test|test|
-|10|test|test|test|
-|11|test|test|test|
-|12|test|test|test|
-|13|test|test|test|
-|14|test|test|test|
-|15|test|test|test|
-|16|test|test|test|
-|17|test|test|test|
-|18|test|test|test|
-|19|test|test|test|
-|20|test|test|test|
+|1|12:00-12:15|Haviv Zada <br> Einat Schaefer <br> Hadas Shalom|קבלת מפתח סימטרי דרך הצפנה קוונטית|
+|2|12:15-12:30| | |
+|3|12:30-12:45| | |
+|4|12:45-13:00| | |
+|5|13:00-13:15| | |
+|6|13:15-13:30| | |
+|7|13:30-14:00|הפסקה של המרצה| |
+|8|14:00-14:15| | |
+|9|14:15-14:30| | |
+|10|14:30-14:45| | |
+|11|14:45-15:00| | |
+|12|15:00-15:15| | |
+|13|15:15-15:30| | |
+|14|15:30-16:00|הפסקה של המרצה| |
+|15|16:00-16:15|test|test|
+|16|16:15-16:30|test|test|
+|17|16:30-16:45|test|test|
+|18|16:45-17:00|test|test|
+|19|17:00-17:15|test|test|
+|20|17:15-17:30|test|test|
