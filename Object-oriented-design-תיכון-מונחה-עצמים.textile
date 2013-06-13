@@ -10,7 +10,7 @@
 |8|12:15-12:30| | |
 |9|12:30-12:45|Nachum Shpigelman <br> Yogev Cohen <br> Itai Ezra | Automatic Transition StateChart |
 |10|12:45-13:00| | |
-|11|13:00-13:15| | |
+|11|13:00-13:15|<h1>Eli Levi <br>Yoav Fuchs <h1>|Design for android application |
 |12|13:15-13:30| Ahmad Ghit|Frozen Bubble הנדסה הפוכה |
 |-|13:30-14:00|הפסקה של המרצה|הפסקה של המרצה|
 |13|14:00-14:15| | |
