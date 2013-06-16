@@ -1,8 +1,8 @@
 20.6.13, יום חמישי במעבדת תוכנה.
 
 |_.**Number**|_.**Time**|_.**Team**|_.**Project Subject**|
-|1|10:00-10:15|Raz Cohen <br> Ilay Zeidman| HomeBudgiDesk|
-|2|10:15-10:30|Raz Cohen <br> Yogev Gershon <br> Ilay Zeidman | StateChart to code |
+|1|10:00-10:15|Raz Cohen <br> Yogev Gershon <br> Ilay Zeidman | StateChart to code |
+|2|10:15-10:30| | |
 |3|10:30-10:45| | |
 |4|10:45-11:00| | |
 |5|11:00-11:15|Avihad Man <br>Doron Azizi| HomeBudgiDesk|
