@@ -15,7 +15,7 @@
 |11|13:00-13:15|<h6>Eli Levi <br>Yoav Fuchs <h6>|Design for android application |
 |12|13:15-13:30| Ahmad Ghit|Frozen Bubble הנדסה הפוכה |
 |-|13:30-14:00|הפסקה של המרצה|הפסקה של המרצה|
-|13|14:00-14:15| | |
+|13|14:00-14:15| Natali Grinberg (Moshe) <br> Neta Shilo<br> Dvora Berko |Rhapsody StateChart -Microwave |
 |14|14:15-14:30| | |
-|15|14:30-14:45| Natali Grinberg (Moshe) <br> Neta Shilo <br> Dvora Berko| Rhapsody StateChart -ATM|
+|15|14:30-14:45| | |
 |16|14:45-15:00| | |
