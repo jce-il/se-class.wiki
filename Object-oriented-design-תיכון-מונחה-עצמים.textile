@@ -8,7 +8,7 @@
 |5|11:00-11:15|Avihad Man <br>Doron Azizi| HomeBudgiDesk|
 |6|11:15-11:30|Itay Cohen <br>Itay Pahima <br>Gilad Eshkoli| AspectJ|
 |-|11:30-12:00|הפסקה של המרצה|הפסקה של המרצה|
-|7|12:00-12:15| | |
+|7|12:00-12:15| Erez Nagar| Code to XML|
 |8|12:15-12:30| | |
 |9|12:30-12:45|Nachum Shpigelman <br> Yogev Cohen <br> Itai Ezra | Automatic Transition StateChart |
 |10|12:45-13:00| | |
