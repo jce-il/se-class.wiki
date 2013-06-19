@@ -10,7 +10,7 @@
 |-|14:30-15:00|הפסקה של המרצה|הפסקה של המרצה |
 |7|15:00-15:15|Yaron Yitzhak <br> Yoni Touitou <br> Niv Cohen | |
 |8|15:15-15:30|Itay Cohen <br> Itay Pahima <br> Gilad Eshkoli|Bully algorithm|
-|9|15:30-15:45| | |
+|9|15:30-15:45|Yogev Cohen <br> Itai Ezra <br> Nachum Shpigelman | פורום מבוסס הצפנת קרברוס |
 |10|15:45-16:00| | |
 |11|16:00-16:15| | |
 |12|16:15-16:30| | |
