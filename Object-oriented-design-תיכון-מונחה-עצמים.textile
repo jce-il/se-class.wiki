@@ -18,4 +18,4 @@
 |13|14:00-14:15| Natali Grinberg (Moshe) <br> Neta Shilo<br> Dvora Berko |Rhapsody StateChart -Microwave |
 |14|14:15-14:30| Ilan Ben Tal | XML to code|
 |15|14:30-14:45|Dima Movchan <br> Danil Iskusnov | Reverse Engineering|
-|16|14:45-15:00| | |
+|16|14:45-15:00|Vladimir Novikov <br> Tamar Litvak <br> Zvika Yamin <br>| Rhapsody StateChart + simulation code - Casio Watch From The 80's|
