@@ -4,12 +4,12 @@
 |1|10:00-10:15|Raz Cohen <br> Yogev Gershon <br> Ilay Zeidman | StateChart to code |
 |2|10:15-10:30|<h5>Noam Tzumie <br>Eran Naor <br>David Krantz </h5> |Rhapsody StateChart - Coffee Machine |
 |3|10:30-10:45|<h6>Eitan Nosraty <br>Yuval Zargari <h6>  |Rhapsody StateChart + simulation code - ATM Machine  |
-|4|10:45-11:00|||
+|4|10:45-11:00|Nir Levi <br> Eyal Ben David  |Rhapsody Statechart - cd player |
 |5|11:00-11:15|Avihad Man <br>Doron Azizi| HomeBudgiDesk|
 |6|11:15-11:30|Itay Cohen <br>Itay Pahima <br>Gilad Eshkoli| AspectJ|
 |-|11:30-12:00|הפסקה של המרצה|הפסקה של המרצה|
 |7|12:00-12:15| Erez Nagar| Code to XML|
-|8|12:15-12:30|Nir Levi <br> Eyal Ben David  |Rhapsody Statechart - cd player |
+|8|12:15-12:30|
 |9|12:30-12:45|Nachum Shpigelman <br> Yogev Cohen <br> Itai Ezra | Automatic Transition StateChart |
 |10|12:45-13:00| | |
 |11|13:00-13:15|<h6>Eli Levi <br>Yoav Fuchs <h6>|Design for android application |
