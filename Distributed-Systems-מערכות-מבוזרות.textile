@@ -16,6 +16,6 @@
 |12|16:15-16:30| | |
 |-|16:30-17:00|הפסקה של המרצה|הפסקה של המרצה |
 |13|17:00-17:15|Issam Sader | |
-|14|17:15-17:30|Oren Adler <br>Vladimir Novikov <br> Tamar Litvak | Dropbox:אחסון ושיתוף קבצים בענן, מהירות  מול אמינות|
+|14|17:15-17:30|Oren Adler <br>Vladimir Novikov <br> Tamar Litvak | Dropbox: אחסון ושיתוף קבצים בענן, מהירות  מול אמינות|
 |15|17:30-17:45| Natali Grinberg (Moshe) <br> Neta Shilo <br> Dvora Berko|Berkeley algorithm|
 |16|17:45-18:00|Koren Taboh <br> Zvika Yamin <br> Omri Amiel | |
