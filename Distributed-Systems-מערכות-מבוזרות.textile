@@ -12,7 +12,7 @@
 |8|15:15-15:30|Itay Cohen <br> Itay Pahima <br> Gilad Eshkoli|Bully algorithm|
 |9|15:30-15:45|Yogev Cohen <br> Itai Ezra <br> Nachum Shpigelman | פורום מבוסס הצפנת קרברוס |
 |10|15:45-16:00|erez ben david | |
-|11|16:00-16:15| | |
+|11|16:00-16:15|Nir Levi <br> Eyal Ben David |אלגוריתם בחירות בטבעת |
 |12|16:15-16:30| | |
 |-|16:30-17:00|הפסקה של המרצה|הפסקה של המרצה |
 |13|17:00-17:15|Issam Sader | |
