@@ -1,6 +1,6 @@
 ## 23/6 Iteraion 4 Demo + Project Retrospective (&personal questioning)
 ### Lecture
-1. 
+1. [Shop-Smart](https://github.com/turner11/ShopSmart)
 
 2.
 
