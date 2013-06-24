@@ -8,7 +8,7 @@
 
 4. [CourseMates](https://github.com/CourseMates/CourseMates/wiki/Iter3-Refactoring)
 
-5.control room
+5.[control room](https://github.com/hananli/Control-Room/wiki/Iteration-4-CodeReview)
 
 ## 10/6 Iteraion 3 Demo
 ### Lecture
