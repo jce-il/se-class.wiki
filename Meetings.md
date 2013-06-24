@@ -4,7 +4,7 @@
 
 2. [MedMinder](https://github.com/sergey-korchagin/MedMinder/wiki)
 
-3.
+3. [ShifterMan] (https://github.com/kakifish/ShifterMan/wiki)
 
 4.
 
