@@ -2,7 +2,7 @@
 ### Lecture
 1. [Shop-Smart](https://github.com/turner11/ShopSmart)
 
-2.[MedMinder](https://github.com/sergey-korchagin/MedMinder/wiki)
+2. [MedMinder](https://github.com/sergey-korchagin/MedMinder/wiki)
 
 3.
 
