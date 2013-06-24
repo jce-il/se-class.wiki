@@ -13,9 +13,9 @@
 |9|15:30-15:45|Yogev Cohen <br> Itai Ezra <br> Nachum Shpigelman | פורום מבוסס הצפנת קרברוס |
 |10|15:45-16:00|erez ben david | |
 |11|16:00-16:15|Nir Levi <br> Eyal Ben David |אלגוריתם בחירות בטבעת |
-|12|16:15-16:30| | |
+|12|16:15-16:30|Issam Sader | |
 |-|16:30-17:00|הפסקה של המרצה|הפסקה של המרצה |
-|13|17:00-17:15|Issam Sader | |
+|13|17:00-17:15| | |
 |14|17:15-17:30|Oren Adler <br>Vladimir Novikov <br> Tamar Litvak | Dropbox: אחסון ושיתוף קבצים בענן, מהירות  מול אמינות|
 |15|17:30-17:45| Natali Grinberg (Moshe) <br> Neta Shilo <br> Dvora Berko|Berkeley algorithm|
 |16|17:45-18:00|Koren Taboh <br> Zvika Yamin <br> Omri Amiel | |
