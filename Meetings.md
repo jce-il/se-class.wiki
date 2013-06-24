@@ -6,7 +6,7 @@
 
 3. [ShifterMan] (https://github.com/kakifish/ShifterMan/wiki)
 
-4.
+4. [CourseMates](https://github.com/CourseMates/CourseMates/wiki/Iter3-Refactoring)
 
 5.
 
