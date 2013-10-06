@@ -24,6 +24,10 @@ A free [Data store](https://developers.google.com/appengine/docs/java/datastore/
 The project should be consistent with specific paradigms (for example, the object oriented paradigm).
 The design, according to the chosen paradigms, should be documented and approved before it is implemented.
 
+### Testing
+All server logic should be unit tested (we will address this in the course). We recommend also automating 
+the front-end testing. Towards the course end(?) we will also add continuous integration support.
+
 ### Coding conventions
 Any [Naming convention](http://en.wikipedia.org/wiki/Naming_convention_(programming)) can be used, as long as it is consistent throughout the code.
 Note that different naming conventions can be used for different languages (i.e. one naming convention for javascript and another for Java)
