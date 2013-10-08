@@ -1,10 +1,10 @@
 *Attention*: Future plans are subject to change (usually till new files are uploaded)
 
-| W.Date   |  Submissions (00:00) | Lecture         | Targil (Tue.)|  
+| W.Date   |  Submissions (00:00) | Lecture (Sun.)         | Targil (Tue.)|  
 |----------|----------------------|-----------------|--------------|
 | 1. 13/10 | -                    |[Introduction](../tree/master/lecture/se13b-01-intro.pdf?raw=true), Project Demo,<br/> Project Idea | [Dev. Env.](Instructions#setting-your-environment) |
 | 2. 20/10 | [Project Idea](../tree/master/project/se13b-proj01-proposal.pdf?raw=true) <br/>[Course Registration Form]           |[Teams & SW Processes](../lecture/se14a-02-process.pdf?raw=true), Project Inception,<br/> Project Idea Review | Github Wiki |
-| 3. 27/10 | [Project Inception]  | [Requirements],<br/> Project SRS, Inception ReviewI | Prototype (front end) |
+| 3. 27/10 | [Project Inception]<br/>[Hello Html]  | [Requirements],<br/> Project SRS, Inception ReviewI | Prototype (front end) |
 | 4. 3/11  | [Project SRS]  | [Design], <br/>Project SDS, SRS Review | Google App Engine<br/>(server side back end) |
 | 5. 10/11 | [Project SDS]  | [Planning & Estimation], <br/>Project ZFR, SDS Review | Git |
 | 5. 17/11 | [Project ZFR]<br/>[Try git](http://try.github.com)  | [Version Control, Scrum], <br/>Project ZFR, SDS Review | Meetings |
