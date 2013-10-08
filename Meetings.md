@@ -1,0 +1,18 @@
+## 20/10 Project Ideas Presentations / Review
+
+| # | Idea | (Nick) Names | Links |
+|---|------|--------------|-------|
+| 0 | Demo | Avi. A, Itzik B. | [paper](https://github.com/Benoh/SE_Files/blob/master/FaceWorld-SOW.pdf?raw=true), [presentation](https://www.dropbox.com/s/xto6hr6vu4c56cl/%D7%94%D7%A6%D7%A2%D7%AA%20%D7%A4%D7%A8%D7%95%D7%99%D7%99%D7%A7%D7%98%20%D7%9E%D7%A6%D7%92%D7%AA.pptx) |
+| 1 |  | |[paper](), [presentation]() |
+| 2 |  | |[paper](), [presentation]() |
+| 3 |  | |[paper](), [presentation]() |
+| 4 |  | |[paper](), [presentation]() |
+| 5 |  | |[paper](), [presentation]() |
+| 6 |  | |[paper](), [presentation]() |
+| 7 |  | |[paper](), [presentation]() |
+| 8 |  | |[paper](), [presentation]() |
+| 9 |  | |[paper](), [presentation]() |
+| 10 |  | |[paper](), [presentation]() |
+| 11 |  | |[paper](), [presentation]() |
+| 12 |  | |[paper](), [presentation]() |
+| 13 |  | |[paper](), [presentation]() |
