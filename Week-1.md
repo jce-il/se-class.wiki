@@ -1,7 +1,7 @@
 ## Preparations for week 1
 If necessary, complete your registration for the course
 
-## Learn
+## Self study
 You can start going through tutorials about [Web basic programming](http://www.codecademy.com/tracks/web), and learn what is [GitHub](http://lifehacker.com/5983680/how-the-heck-do-i-use-github) 
 
 ## Prepare for next week
