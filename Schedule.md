@@ -2,7 +2,7 @@
 
 | W.Date   |  Submissions (00:00) | Lecture (Sun.)         | Targil (Tue.)|  
 |----------|----------------------|-----------------|--------------|
-| 1. 13/10 | -                    |[Introduction](../tree/master/lecture/se13b-01-intro.pdf?raw=true), <br/>Logistics, Project Demo, Project Idea | [Dev. Env.](Instructions#setting-your-environment) |
+| [1. 13/10](Week 1) | -                    |[Introduction](../tree/master/lecture/se13b-01-intro.pdf?raw=true), <br/>Logistics, Project Demo, Project Idea | [Dev. Env.](Instructions#setting-your-environment) |
 | 2. 20/10 | 1. [Project Idea](../tree/master/project/se13b-proj01-proposal.pdf?raw=true) <br/>[Course Registration Form]           |[Teams & SW Processes](../lecture/se14a-02-process.pdf?raw=true), Project Inception,<br/> Project Idea Review | Github & Wiki |
 | 3. 27/10 | 2. [Project Inception]<br/>[Hello Html]  | [Requirements],<br/> Project SRS, Inception ReviewI | Prototype (front end) |
 | 4. 3/11  | 3. [Project SRS]  | [Design], <br/>Project SDS, SRS Review | Google App Engine<br/>(server side back end) |
