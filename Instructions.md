@@ -1,6 +1,7 @@
 ## Documents
-TODO: complete this
-For more information see [[Documents]]
+During the course, each team/student will have to submit a few documents.
+Documents should always be submitted by email (can link to the document, and not attach it).
+A document can be either a doc, docx, pdf file, or a wiki page.
 
 ## Presentations
 TODO: complete this
