@@ -1,3 +1,11 @@
+## Reviews During Semester 
+(each project need to register to two reviews)
+
+| W | Review | Project | Remarks |
+|---|--------|---------|---------|
+| 4 | SRS1   |         |         |
+| 4 | SRS2   |         |         |
+
 ## 20/10 Project Ideas Presentations / Review
 
 | # | Idea | (Nick) Names | Links |
