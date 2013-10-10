@@ -39,6 +39,7 @@ Note that it is recommended to first do a google search in order to fix and erro
 * Solution : In the eclipse directory, open the file eclipse.ini (in notepad). Insert before -vmargs the two lines
     + -vm
     + &lt; your jdk location &gt;/bin/javaw.exe
+
 #### Debugging problems
 * Problem : The project won't run and complain that it is missing the google SDK
 * Solution : right click the project->properties->google->appengine. In the SDK combobox select the SDK. If you can't select anything, click Configure SDKs->add and choose the directory where you've got the google SDK.
