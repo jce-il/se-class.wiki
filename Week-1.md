@@ -23,3 +23,4 @@ You can start going through tutorials about [Web basic programming](http://www.c
 * Optional: complete the [HTML tutorial](http://www.codecademy.com/tracks/web)
 
 ## Other Resources and links
+* Coursera [startup engineering course](https://www.coursera.org/course/startup)
