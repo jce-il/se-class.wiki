@@ -10,7 +10,7 @@ The exercise hour will be devoted to setting up your development environment: Ec
 
 ## Tasks for this week
 * [Project 1](https://github.com/jce-il/se-class/tree/master/project/se14a-proj01-proposal.pdf?raw=true): Project Idea (Saturday Midnight) - [submit here](https://docs.google.com/forms/d/1m_6VHvH83p_UmpcFwmsl4ziU9urav2iYPzvMWeZwyl8/viewform) and also register your presentation [here](https://github.com/jce-il/se-class/wiki/Meetings#2010-project-ideas-presentations--review).
-* [Personal HW1](https://docs.google.com/forms/d/1D0Ty5NfdOh_xQrGTm_gf3jvxOjTX4fUEVIYxaiBEuC4/viewform): complete your registration for the course (Saturday Midnight)
+* [Personal HW1](https://docs.google.com/forms/d/1D0Ty5NfdOh_xQrGTm_gf3jvxOjTX4fUEVIYxaiBEuC4/viewform): complete your registration for the course (Saturday Midnight, but we need your github name ASAP)
 * course forum selection...
 
 ## Self study
