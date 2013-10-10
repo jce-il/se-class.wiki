@@ -4,7 +4,7 @@ The exercise hour will be devoted to explaining the course different procedures,
 
 ![http://blog.enspiral.com/2013/02/13/mythical-man-month-overpaying-your-developers-is-the-cheapest-thing-to-do/](http://blog.enspiral.com/wp-content/uploads/2013/02/dilbert.gif)
 
-* [Lecture Slides](https://github.com/jce-il/se-class/tree/master/lecture/se13b-01-intro.pdf?raw=true)
+* [Lecture Slides](https://github.com/jce-il/se-class/tree/master/lecture/se14a-01-intro.pdf?raw=true)
 * [Syllabus](https://github.com/jce-il/se-class/blob/master/downloads/se14a-syllabus.pdf?raw=true)
 * [Past Courses Project Ideas](PastMeetings#project-ideas-from-previous-semesters), [[PastProjects]]
 
