@@ -8,19 +8,14 @@ The exercise hour will be devoted to setting up your development environment: Ec
 * [Syllabus](https://github.com/jce-il/se-class/blob/master/downloads/se14a-syllabus.pdf?raw=true)
 * [Past Courses Project Ideas](PastMeetings#project-ideas-from-previous-semesters), [[PastProjects]]
 
-## Tasks for this week
-* [Project 1](https://github.com/jce-il/se-class/tree/master/project/se14a-proj01-proposal.pdf?raw=true): Project Idea (Saturday Midnight) - [submit here](https://docs.google.com/forms/d/1m_6VHvH83p_UmpcFwmsl4ziU9urav2iYPzvMWeZwyl8/viewform) and also register your presentation [here](https://github.com/jce-il/se-class/wiki/Meetings#2010-project-ideas-presentations--review).
-* [Personal HW1](https://docs.google.com/forms/d/1D0Ty5NfdOh_xQrGTm_gf3jvxOjTX4fUEVIYxaiBEuC4/viewform): complete your registration for the course (Saturday Midnight, but we need your github name ASAP)
+## Tasks
+* Read details of [Project 1 - Idea](https://github.com/jce-il/se-class/tree/master/project/se14a-proj01-proposal.pdf?raw=true) - submit by **mail** and also register your presentation [here](https://github.com/jce-il/se-class/wiki/Meetings#2010-project-ideas-presentations--review) (Till 19/10 Saturday Midnight).
+* Submit [Personal HW1 - course registration](https://docs.google.com/forms/d/1D0Ty5NfdOh_xQrGTm_gf3jvxOjTX4fUEVIYxaiBEuC4/viewform): (Saturday Midnight, but we need your github name ASAP)
+* Practice your presentation, you need to be able to present it in under 2 minutes
+* Set up your environment by following [the instructions](Instructions#setting-your-environment)
+* Optional: complete the [HTML tutorial](http://www.codecademy.com/tracks/web)
 * course forum selection...
 
-## Self study
-You can start going through tutorials about [Web basic programming](http://www.codecademy.com/tracks/web), and learn what is [GitHub](http://lifehacker.com/5983680/how-the-heck-do-i-use-github) 
-
-## Prepare for next week
-* Project proposal (Both document and presentation) and send them
-* Practice your presentation, you need to be able to present it in under 2 minutes
-* Set up your environment by following [the instructions](https://github.com/jce-il/se-class/wiki/Instructions#setting-your-environment)
-* Optional: complete the [HTML tutorial](http://www.codecademy.com/tracks/web)
-
 ## Other Resources and links
-* Coursera [startup engineering course](https://www.coursera.org/course/startup)
+* You can start going through tutorials about [Web basic programming](http://www.codecademy.com/tracks/web), and learn what is [GitHub](http://lifehacker.com/5983680/how-the-heck-do-i-use-github) 
+* Relevant course at Coursera [startup engineering](https://www.coursera.org/course/startup)
