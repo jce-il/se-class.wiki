@@ -17,6 +17,8 @@ After the installation, you will see a google icon on the bottom-right corner of
 ### Downloading the appropriate Java SDK
 Using GAE requires the [Java SE Development Kit 7](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html).
 Download the appropriate version and install it, before starting the eclipse.
+### Downloading the google SDK
+Download the google sdk for Java [here](https://developers.google.com/appengine/downloads#Google_App_Engine_SDK_for_Java).
 ### Creating a new google website
 Use the google icon in the upper bar to create a New Web Application Project
 After the project was created go to the project properties (by right clicking the project and choosing properties)->Google->Google App Engine and add the same id as the one in your [GAE console](https://appengine.google.com/)
