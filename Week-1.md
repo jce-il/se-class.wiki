@@ -1,15 +1,15 @@
 #  Introduction,  Logistics, Project Idea and Development Environment
-![http://blog.enspiral.com/2013/02/13/mythical-man-month-overpaying-your-developers-is-the-cheapest-thing-to-do/](http://blog.enspiral.com/wp-content/uploads/2013/02/dilbert.gif)
-
 In this week we will introduce the subject of software engineering, we will review the course logistics (syllabus), we will explain the rational of the team project and details the requirements for the first phase - project idea.
 The exercise hour will be devoted to setting up your development environment: Eclipse with Google App Engine.
+
+![http://blog.enspiral.com/2013/02/13/mythical-man-month-overpaying-your-developers-is-the-cheapest-thing-to-do/](http://blog.enspiral.com/wp-content/uploads/2013/02/dilbert.gif)
 
 * [Lecture Slides](https://github.com/jce-il/se-class/tree/master/lecture/se13b-01-intro.pdf?raw=true)
 * [Syllabus](https://github.com/jce-il/se-class/blob/master/downloads/se14a-syllabus.pdf?raw=true)
 
-
-## Preparations for week 1
-* If necessary, complete your registration for the course [form](https://docs.google.com/forms/d/1D0Ty5NfdOh_xQrGTm_gf3jvxOjTX4fUEVIYxaiBEuC4/viewform)
+## Tasks for this week
+* [Project 1](https://github.com/jce-il/se-class/tree/master/project/se14a-proj01-proposal.pdf?raw=true): Project Idea (Saturday Midnight) - [submit here](https://docs.google.com/forms/d/1m_6VHvH83p_UmpcFwmsl4ziU9urav2iYPzvMWeZwyl8/viewform) and also register your presentation [here](https://github.com/jce-il/se-class/wiki/Meetings#2010-project-ideas-presentations--review).
+* [Personal HW1](https://docs.google.com/forms/d/1D0Ty5NfdOh_xQrGTm_gf3jvxOjTX4fUEVIYxaiBEuC4/viewform): complete your registration for the course (Saturday Midnight)
 * course forum selection...
 
 ## Self study
