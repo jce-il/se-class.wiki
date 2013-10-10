@@ -9,8 +9,8 @@ The exercise hour will be devoted to setting up your development environment: Ec
 * [Past Courses Project Ideas](PastMeetings#project-ideas-from-previous-semesters), [[PastProjects]]
 
 ## Tasks
-* Register for the site github.com and send us by **mail** your username (for getting write access to the course site)
-* Read details of [Project 1 - Idea](https://github.com/jce-il/se-class/tree/master/project/se14a-proj01-proposal.pdf?raw=true) and prepare a paper and presentation - submit by **mail** and also register your presentation [here](https://github.com/jce-il/se-class/wiki/Meetings#2010-project-ideas-presentations--review) (Till 19/10 Saturday Midnight).
+* Register to [github.com](http://www.github.com) and send us by **mail** your username (for getting write access to the course site)
+* Read details of [Project 1 - Idea](https://github.com/jce-il/se-class/tree/master/project/se14a-proj01-idea.pdf?raw=true) and prepare a paper and presentation - submit by **mail** and also register your presentation [here](https://github.com/jce-il/se-class/wiki/Meetings#2010-project-ideas-presentations--review) (Till 19/10 Saturday Midnight).
 * Practice your presentation, you need to be able to present it in under 2 minutes
 * Set up your environment by following [the instructions](Instructions#setting-your-environment)
 * Optional: complete the [HTML tutorial](http://www.codecademy.com/tracks/web)
