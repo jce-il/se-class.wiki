@@ -1,10 +1,10 @@
 *Attention*: Future plans are subject to change (usually till new files are uploaded)
 
-| W.Date   |  Submissions (00:00) | Lecture (Sun.)         | Targil (Tue.)|  
+| W.Date   |  Submissions (Sat. 24:00) | Lecture (Sun.)         | Targil (Tue.)|  
 |----------|----------------------|-----------------|--------------|
 | [1. 13/10](Week 1) | -                    |Introduction, Logistics,<br/> Project Demo & Idea | [Dev. Env.](Instructions#setting-your-environment) & course procedures |
 | [2. 20/10](Week 2) | Github registration<br/> Project 1 Idea    |Teams & SW Processes, Project Inception,<br/> Project Idea Review | Github & Wiki |
-| 3. 27/10 | Personal 1 Hello HTML<br/>Project 2 Inception | Requirements,<br/> Project SRS, Inception ReviewI | Prototype (front end) |
+| [3. 27/10](Week 3) | Personal 1 Hello HTML<br/>Project 2 Inception | Requirements,<br/> Project SRS, Inception Review I | Prototype (front end) |
 | 4. 3/11  | Project 3 SRS  | Design, <br/>Project SDS, SRS Review | Google App Engine<br/>(server side back end) |
 | 5. 10/11 | Project 4 SDS  | Planning & Estimation, <br/>Project ZFR, SDS Review | Git |
 | 6. 17/11 | Project 5 ZFR<br/>Personal 2 [Try git](http://try.github.com)  | [Version Control, Scrum], <br/>Project ZFR, SDS Review | Meetings |
