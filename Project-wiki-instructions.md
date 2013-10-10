@@ -17,7 +17,7 @@ The description here is partial. during the course, you will need to add all add
     * Project name.
     * Project logo.
     * Project goal and main idea. you must note that this project is done as a part of the software engineering course, and link to the course repository.
-    * Link to the project proposal document and slides (should be hosted on your repository).
+    * Link to the project idea/proposal document and slides (should be hosted on your repository).
     * Link to the Team page (described below).
     * Description of the project's customer:
         * Customer can be a company, a community, or someone you invented.
@@ -31,7 +31,7 @@ The description here is partial. during the course, you will need to add all add
     * How does the team communicate
 * product description page:
 It should be noted that the context of this page will be changed as you will make progress with your project. you should write whatever you know at any given time.
-    * What are the main modules of the project (with a diagram, more specific then the one your presented in class).
+    * What are the main modules of the project (with a diagram, more specific then the one your presented in class for the first stage).
     * How will the project be built?
     * How will the project be deployed (not just to the GAE, but to the end customer as well)
     * Are there any assumptions about the availability of the modules?
