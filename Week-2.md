@@ -5,7 +5,17 @@ In the exercise hour, working with GitHub, and mainly the wiki, will be explaine
 * [Lecture Slides](https://github.com/jce-il/se-class/tree/master/lecture/se14a-02-team-process.pdf?raw=true)
 
 ## Tasks
-* Open a GitHub repository for your project. don't forget to give permissions to all of your team members and the course staff, and to send a link of your project to the course staff.
+
+This week's goal is to create the software development plan (usually a document named the SDP).
+Our software development plan will be hosted on a wiki page on GitHub.
+
+* Assemble your team : Your team should consist of 4 members (in special cases, ask permission from the course staff. Also note that you might need to add another member to your team). This team will work together on your project throughout the semester. by midnight of the 26.10, you need to send to the staff:
+     * Email subject : SE Project 2 Inception - ~your project name~
+     * The name of your project
+     * Link to your GitHub repository (With the wiki page completed, see below)
+     * The full name (and the nickname, if exists), i.d. and the email address of each team member. 
+* Open a [GitHub repository](Github-repository-instructions) for your project. don't forget to give permissions to all of your team members and the course staff, and to send a link of your project to the course staff.
 * [[Project wiki instructions]] for your GitHub project.
-* Deploy a single "Hello world" HTML page (See [how](Eclipse#deploying-the-project)). You don't need to make it your homepage yet, as long as it can be accessed directly (for example by opening the link -your project id here-.appspot.com/hello.html)
+
+* Also, by midnight of the 26.10, each student need to send a link to a deployed "Hello world" HTML page (See [how](Eclipse#deploying-the-project)). You don't need to make it your homepage yet, as long as it can be accessed directly (for example by opening the link ~your project id here~.appspot.com/hello.html)
 * Self study [HTML, CSS and javascript](http://www.codecademy.com/tracks/web)
