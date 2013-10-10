@@ -6,6 +6,7 @@ The exercise hour will be devoted to setting up your development environment: Ec
 
 * [Lecture Slides](https://github.com/jce-il/se-class/tree/master/lecture/se13b-01-intro.pdf?raw=true)
 * [Syllabus](https://github.com/jce-il/se-class/blob/master/downloads/se14a-syllabus.pdf?raw=true)
+* [Past Courses Project Ideas](PastMeetings#project-ideas-from-previous-semesters), [[PastProjects]]
 
 ## Tasks for this week
 * [Project 1](https://github.com/jce-il/se-class/tree/master/project/se14a-proj01-proposal.pdf?raw=true): Project Idea (Saturday Midnight) - [submit here](https://docs.google.com/forms/d/1m_6VHvH83p_UmpcFwmsl4ziU9urav2iYPzvMWeZwyl8/viewform) and also register your presentation [here](https://github.com/jce-il/se-class/wiki/Meetings#2010-project-ideas-presentations--review).
@@ -20,3 +21,5 @@ You can start going through tutorials about [Web basic programming](http://www.c
 * Practice your presentation, you need to be able to present it in under 2 minutes
 * Set up your environment by following [the instructions](https://github.com/jce-il/se-class/wiki/Instructions#setting-your-environment)
 * Optional: complete the [HTML tutorial](http://www.codecademy.com/tracks/web)
+
+## Other Resources and links
