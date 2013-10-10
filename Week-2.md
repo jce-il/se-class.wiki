@@ -2,12 +2,14 @@
 In this week we will learn some theory about software processes and how to manage software projects. Students will present their project ideas, they will form up their project teams, and will get their project approved.
 In the exercise hour, working with GitHub, and mainly the wiki, will be explained. In addition, students problem from the first week will be answered.
 
+![Dilbert Process](http://dilbert.com/dyn/str_strip/000000000/00000000/0000000/000000/00000/7000/100/7197/7197.strip.gif)
+
 * [Lecture Slides](https://github.com/jce-il/se-class/tree/master/lecture/se14a-02-team-process.pdf?raw=true)
 
 ## Tasks
 
 This week's goal is to create the software development plan (usually a document named the SDP).
-Our software development plan will be hosted on a wiki page on GitHub.
+Our software development plan will be hosted on our project's wiki on GitHub.
 
 * Assemble your team : Your team should consist of 4 members (in special cases, ask permission from the course staff. Also note that you might need to add another member to your team). This team will work together on your project throughout the semester. by midnight of the 26.10, you need to send to the staff:
      * Email subject : SE Project 2 Inception - ~your project name~
