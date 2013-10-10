@@ -9,6 +9,7 @@ In your GitHub repository, to the right, go to the wiki pages. from there use th
 It should be noted, however, that the wiki pages cannot be pulled from project to project, and therefore make sure that you:
 * Created a master repository for your project.
 * Everyone in your team can edit the wikipedia pages on the same repository.
+
 ## The content required
 The description here is partial. during the course, you will need to add all additional context, and documentation to your wiki pages (you can link to documents and presentations).
 * Main page :
@@ -43,4 +44,3 @@ It should be noted that the context of this page will be changed as you will mak
         * How will you share your code (hint: GitHub!)
         * Coding conventions
     * What "danger zones" might cause problems in developing that project. Add risk assessment, and how you can minimize that risk, for each problem.
-
