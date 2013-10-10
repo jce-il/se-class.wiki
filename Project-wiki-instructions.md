@@ -5,6 +5,7 @@ Specifically, GitHub wiki has a [special markdown](https://github.com/adam-p/mar
 If you never wrote anything with markdown before, leave the [cheat sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) open while you write things down.
 
 ## Starting to edit your wiki pages
+If you don't have a GitHub repository for your project, see [Opening GitHub repository](GitHub Repository Instructions).
 In your GitHub repository, to the right, go to the wiki pages. from there use the New Page to create pages, and remember to link between them.
 It should be noted, however, that the wiki pages cannot be pulled from project to project, and therefore make sure that you:
 * Created a master repository for your project.
