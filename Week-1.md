@@ -1,6 +1,6 @@
 #  Introduction,  Logistics, Project Idea and Development Environment
 In this week we will introduce the subject of software engineering, we will review the course logistics (syllabus), we will explain the rational of the team project and details the requirements for the first phase - project idea.
-The exercise hour will be devoted to setting up your development environment: Eclipse with Google App Engine.
+The exercise hour will be devoted to explaining the course different procedures, and will explain the week's tasks.
 
 ![http://blog.enspiral.com/2013/02/13/mythical-man-month-overpaying-your-developers-is-the-cheapest-thing-to-do/](http://blog.enspiral.com/wp-content/uploads/2013/02/dilbert.gif)
 
