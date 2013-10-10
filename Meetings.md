@@ -1,10 +1,12 @@
 ## Reviews During Semester 
 (each project need to register to two reviews)
 
-| W | Review | Project | Remarks |
-|---|--------|---------|---------|
-| 4 | SRS1   |         |         |
-| 4 | SRS2   |         |         |
+| W. Date  | Review      | Project   | Remarks |
+|----------|-------------|-----------|---------|
+| 3. 27/10 | Inception   |           |         |
+| 3. 27/10 | Inception   |           |         |
+| 4. 3/11  | SRS1        |           |         |
+| 4 3/11   | SRS2        |           |         |
 
 ## 20/10 Project Ideas Presentations / Review
 
