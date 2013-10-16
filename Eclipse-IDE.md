@@ -11,7 +11,7 @@ In order to download plugins, in the eclipse, go to help->Install new software
 Press the add button and write a name of your choice, and the website from where to download the plugin, and press OK
 A list with given plugins will appear in the search menu, pick the plugins you want.
 
-A nice plugin for eclipse, that makes the installion of other plugins easier, is the marketplace, which can be found at http://download.eclipse.org/mpc/kepler/
+A nice plugin for eclipse, that makes the installion of other plugins easier, is the marketplace, which can be installed by copying the link http://download.eclipse.org/mpc/kepler/ to the eclipse
 ## Installing and using the google plugin
 The google plugin can be found at http://dl.google.com/eclipse/plugin/4.3 (see instructions above)
 After the installation, you will see a google icon on the bottom-right corner of the eclipse. Use the icon to login with your google account.
