@@ -1,4 +1,4 @@
-[Eclipse](www.eclipse.org) is an open source, platform independent [IDE](http://en.wikipedia.org/wiki/Integrated_development_environment).
+[Eclipse](http://www.eclipse.org) is an open source, platform independent [IDE](http://en.wikipedia.org/wiki/Integrated_development_environment).
 
 ## Installing eclipse
 [Download eclipse](http://www.eclipse.org/downloads/) (Any version with Java, such as the standard or IDE for Java developers will do)
