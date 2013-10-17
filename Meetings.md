@@ -18,7 +18,7 @@
 | 3 | EasyWed | Niva L., Sarah G. |[paper](), [presentation]() |
 | 4 |  | |[paper](), [presentation]() |
 | 5 |  | |[paper](), [presentation]() |
-| 6 |  | |[paper](), [presentation]() |
+| 6 | Icam-Net | Itzik R., Harel Y. |[paper](), [presentation]() |
 | 7 |  | |[paper](), [presentation]() |
 | 8 |  | |[paper](), [presentation]() |
 | 9 |  | |[paper](), [presentation]() |
