@@ -6,7 +6,7 @@ The exercise hour will be devoted to explaining the course different procedures,
 
 * [Lecture Slides](https://github.com/jce-il/se-class/tree/master/lecture/se14a-01-intro.pdf?raw=true)
 * [Syllabus](https://github.com/jce-il/se-class/blob/master/downloads/se14a-syllabus.pdf?raw=true)
-* [Past Courses Project Ideas](PastMeetings#project-ideas-from-previous-semesters), [[PastProjects]]
+* [Past Courses Project Ideas](PastMeetings#project-ideas-from-previous-semesters), [[PastProjects]] (TODO: recommended)
 
 ## Tasks
 - [] Register to [github.com](http://www.github.com) and send us by **mail** (or in the forum) your username (for getting write access to the course site)
