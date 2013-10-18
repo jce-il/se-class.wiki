@@ -16,7 +16,7 @@
 | 1 | EasyWedding | Ohad Ben-Nun, Guy Shimoni |[paper](), [presentation]() |
 | 2 |  | |[paper](), [presentation]() |
 | 3 | EasyWed | Niva L., Sarah G. |[paper](), [presentation]() |
-| 4 |BestEvent  |Ran I. , Kobi N. , Yoni Y. |[paper](), [presentation]() |
+| 4 |BestEvent  |Ran I. , Kobi N. , Yoni Y. |[paper](https://www.dropbox.com/s/5kiau546bcm5pzl/BestEvent.pdf), [presentation](https://www.dropbox.com/s/u119kz0icpt8jwa/BESTeVent.pptx) |
 | 5 | JBTest | Ravit L., Margarita B. |[paper](), [presentation]() |
 | 6 | Icam-Net | Itzik R., Harel Y. |[paper](), [presentation]() |
 | 7 |  | |[paper](), [presentation]() |
