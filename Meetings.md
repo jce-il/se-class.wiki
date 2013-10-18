@@ -16,7 +16,7 @@
 | 1 | EasyWedding | Ohad Ben-Nun, Guy Shimoni |[paper](), [presentation]() |
 | 2 |  | |[paper](), [presentation]() |
 | 3 | EasyWed | Niva L., Sarah G. |[paper](), [presentation]() |
-| 4 |  | |[paper](), [presentation]() |
+| 4 |BestEvent  |Ran I. , Kobi N. , Yoni Y. |[paper](), [presentation]() |
 | 5 |  | |[paper](), [presentation]() |
 | 6 | Icam-Net | Itzik R., Harel Y. |[paper](), [presentation]() |
 | 7 |  | |[paper](), [presentation]() |
