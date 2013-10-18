@@ -15,7 +15,7 @@
 | 0 | Demo | Avi. A, Itzik B. | [paper](https://github.com/Benoh/SE_Files/blob/master/FaceWorld-SOW.pdf?raw=true), [presentation](https://www.dropbox.com/s/xto6hr6vu4c56cl/%D7%94%D7%A6%D7%A2%D7%AA%20%D7%A4%D7%A8%D7%95%D7%99%D7%99%D7%A7%D7%98%20%D7%9E%D7%A6%D7%92%D7%AA.pptx) |
 | 1 | EasyWedding | Ohad Ben-Nun, Guy Shimoni |[paper](), [presentation]() |
 | 2 |  | |[paper](), [presentation]() |
-| 3 | EasyWed | Niva L., Sarah G. |[paper](), [presentation]() |
+| 3 | EasyWed | Niva L., Sarah G. |[paper](https://mega.co.nz/#!nEgHlCRb!P6WPCRqHfhcqTIjGJXZtiDBCxK01BSrpO-M2w01mrrk), [presentation](https://mega.co.nz/#!HQBRAY5L!QJx0gET-f8U09DmTce6eTw0rTNBY8Ug8eLfmVjpyI0c) |
 | 4 |BestEvent  |Ran I. , Kobi N. , Yoni Y. |[paper](https://www.dropbox.com/s/5kiau546bcm5pzl/BestEvent.pdf), [presentation](https://www.dropbox.com/s/u119kz0icpt8jwa/BESTeVent.pptx) |
 | 5 | JBTest | Ravit L., Margarita B. |[paper](), [presentation]() |
 | 6 | Icam-Net | Itzik R., Harel Y. |[paper](), [presentation]() |
