@@ -21,7 +21,7 @@
 | 7 | BreakingCode | Philip katz , Shahaf zada | [paper](https://www.dropbox.com/s/em5soxoz4nq81vi/Breaking%20Code%20SOW.docx), [presentation](https://www.dropbox.com/s/p205t5rncuh4s9d/Breaking%20Code.pptx) |
 | 8 | A smart lecturer | Lior B.S Sharon O. Avshalom S.| [paper](https://www.dropbox.com/s/uu4svf4p6kxxcj3/%D7%A4%D7%A8%D7%95%D7%99%D7%99%D7%A7%D7%98.docx), [presentation](https://www.dropbox.com/s/83titc5jtmbcjro/%D7%9E%D7%A8%D7%A6%D7%94%20%D7%97%D7%9B%D7%9D.pptx) |
 | 9 | Student To Student | Dadi S. Moti M. | [paper](https://www.dropbox.com/s/gradl1q74x0fwpd/Sts.docx), [presentation](https://www.dropbox.com/s/sp4jccnpn4gfke1/StudentToStudent.pptx) |
-| 10 | PC-Recipes | Bracha F., Yael M., Lior Z. | [paper](), [presentation]() |
+| 10 | PC-Recipes | Bracha F., Yael M., Lior Z. | [paper](https://www.dropbox.com/s/7xo5wctbeurjm3g/%D7%94%D7%A6%D7%92%D7%AA%20%D7%94%D7%A4%D7%A8%D7%95%D7%99%D7%99%D7%A7%D7%98-%D7%9E%D7%A1%D7%9E%D7%9A.docx), [presentation](https://www.dropbox.com/s/pzpsqd1326djrph/pcr.pptx) |
 | 11 | AllText | Talia C., Samuel R. | [paper](https://www.dropbox.com/s/78w4vdw6v5w01lx/paper.docx), [presentation](https://www.dropbox.com/s/258m8gbmn10sepf/presantation.pptx) |
 | 12 | deadbook | Itzik Y., Oren G., Etay A. | [paper](https://www.dropbox.com/s/sk72gp1t9zdxra3/deadbook%20first%20document.docx), [presentation](https://www.dropbox.com/s/6wn8zel2w5fsmsa/deadbook%20presentation1.pptx) |
 | 13 | QuickmMedicine |Hannah Bellaiche, Antonina Menaker |[paper](), [presentation]() |
