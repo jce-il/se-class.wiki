@@ -11,7 +11,6 @@
 ## 20/10 Project Ideas Presentations / Review
 
 | # | Idea | (Nick) Names | Links |
-|-11-|-Open Study----|-Rawi S. , Moshe A.------------| [paper] (https://www.dropbox.com/s/p8vg5z7nzylk2i6/Open%20Study%20%28SOW%29.docx) [presentation] (https://www.dropbox.com/s/la7i8xs8b5n2m91/Presentation.pptx)-------|
 | 0 | Demo | Avi. A, Itzik B. | [paper](https://github.com/Benoh/SE_Files/blob/master/FaceWorld-SOW.pdf?raw=true), [presentation](https://www.dropbox.com/s/xto6hr6vu4c56cl/%D7%94%D7%A6%D7%A2%D7%AA%20%D7%A4%D7%A8%D7%95%D7%99%D7%99%D7%A7%D7%98%20%D7%9E%D7%A6%D7%92%D7%AA.pptx) |
 | 1 | EasyWedding | Ohad Ben-Nun, Guy Shimoni |[paper](https://www.dropbox.com/s/d3pq3nrnmynrmhb/EasyWedding.pdf), [presentation](https://www.dropbox.com/s/islekgcwnokiq41/Presentation2.pptx) |
 | 2 | MyMathSolver  | Aaron wolde, Daniel portnoy |[paper](https://www.dropbox.com/s/2nrh483wa3yz090/%D7%9E%D7%A1%D7%9E%D7%9A.docx), [presentation](https://www.dropbox.com/s/hr8j555n7dovqja/%D7%9E%D7%A6%D7%92%D7%AA.pptx) |
@@ -27,3 +26,4 @@
 | 12 | deadbook | Itzik Y., Oren G., Etay A. |[paper](https://www.dropbox.com/s/sk72gp1t9zdxra3/deadbook%20first%20document.docx), [presentation](https://www.dropbox.com/s/6wn8zel2w5fsmsa/deadbook%20presentation1.pptx) |
 | 13 | QuickmMedicine |Hannah Bellaiche, Antonina Menaker |[paper](), [presentation]() |
 | 14 | SmartDonation | Stella M., Yana G. |[paper](https://www.dropbox.com/s/6gc5kxttazqscaz/SmartDonation%20paper.pdf), [presentation](https://www.dropbox.com/lightbox/home/JCE/Smart%20Donation)|
+| 15 | Open Study | Rawi S. , Moshe A. | [paper](https://www.dropbox.com/s/p8vg5z7nzylk2i6/Open%20Study%20%28SOW%29.docx), [presentation](https://www.dropbox.com/s/la7i8xs8b5n2m91/Presentation.pptx)|
