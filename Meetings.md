@@ -13,7 +13,7 @@
 | # | Idea | (Nick) Names | Links |
 |---|------|--------------|-------|
 | 0 | Demo | Avi. A, Itzik B. | [paper](https://github.com/Benoh/SE_Files/blob/master/FaceWorld-SOW.pdf?raw=true), [presentation](https://www.dropbox.com/s/xto6hr6vu4c56cl/%D7%94%D7%A6%D7%A2%D7%AA%20%D7%A4%D7%A8%D7%95%D7%99%D7%99%D7%A7%D7%98%20%D7%9E%D7%A6%D7%92%D7%AA.pptx) |
-| 1 | EasyWedding | Ohad Ben-Nun, Guy Shimoni |[paper](https://www.dropbox.com/s/d3pq3nrnmynrmhb/EasyWedding.pdf), [presentation]() |
+| 1 | EasyWedding | Ohad Ben-Nun, Guy Shimoni |[paper](https://www.dropbox.com/s/d3pq3nrnmynrmhb/EasyWedding.pdf), [presentation](https://www.dropbox.com/s/islekgcwnokiq41/Presentation2.pptx) |
 | 2 | MyMathSolver  | Aaron wolde, Daniel portnoy |[paper](https://www.dropbox.com/s/2nrh483wa3yz090/%D7%9E%D7%A1%D7%9E%D7%9A.docx), [presentation](https://www.dropbox.com/s/hr8j555n7dovqja/%D7%9E%D7%A6%D7%92%D7%AA.pptx) |
 | 3 | EasyWed | Niva L., Sarah G. |[paper](https://mega.co.nz/#!nEgHlCRb!P6WPCRqHfhcqTIjGJXZtiDBCxK01BSrpO-M2w01mrrk), [presentation](https://mega.co.nz/#!HQBRAY5L!QJx0gET-f8U09DmTce6eTw0rTNBY8Ug8eLfmVjpyI0c) |
 | 4 |BestEvent  |Ran I. , Kobi N. , Yoni Y. |[paper](https://www.dropbox.com/s/nbc9ot2vltgbbvx/BestEvent.pdf), [presentation](https://www.dropbox.com/s/msz2c59qvhgoev2/BESTeVent.pptx) |
