@@ -25,4 +25,4 @@
 | 10 |  | |[paper](), [presentation]() |
 | 11 |  | |[paper](), [presentation]() |
 | 12 |  | |[paper](), [presentation]() |
-| 13 |quickmedicine  |Hannah Bellaiche, Antonina Menaker |[paper](), [presentation]() |
+| 13 |QuickmMedicine  |Hannah Bellaiche, Antonina Menaker |[paper](), [presentation]() |
