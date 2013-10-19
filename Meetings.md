@@ -25,5 +25,5 @@
 | 10 | PC-Recipes | Bracha F., Yael M., Lior Z. |[paper](), [presentation]() |
 | 11 | AllText | Talia C., Samuel R. |[paper](https://www.dropbox.com/s/78w4vdw6v5w01lx/paper.docx), [presentation](https://www.dropbox.com/s/258m8gbmn10sepf/presantation.pptx) |
 | 12 | deadbook | Itzik Y., Oren G., Etay A. |[paper](https://www.dropbox.com/s/sk72gp1t9zdxra3/deadbook%20first%20document.docx), [presentation](https://www.dropbox.com/s/6wn8zel2w5fsmsa/deadbook%20presentation1.pptx) |
-| 13 |QuickmMedicine  |Hannah Bellaiche, Antonina Menaker |[paper](), [presentation]() |
-| 14 | SmartDonation | Stella M., Yana G. |[paper] (https://www.dropbox.com/s/6gc5kxttazqscaz/SmartDonation%20paper.pdf), [presentation](https://www.dropbox.com/lightbox/home/JCE/Smart%20Donation)|
+| 13 | QuickmMedicine |Hannah Bellaiche, Antonina Menaker |[paper](), [presentation]() |
+| 14 | SmartDonation | Stella M., Yana G. |[paper] (https://www.dropbox.com/s/6gc5kxttazqscaz/SmartDonation%20paper.pdf), [presentation](https://www.dropbox.com/lightbox/home/JCE/Smart%20Donation) |
