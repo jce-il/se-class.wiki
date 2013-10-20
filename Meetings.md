@@ -24,7 +24,7 @@
 | 10 | PC-Recipes | Bracha F., Yael M., Lior Z. | [paper](https://www.dropbox.com/s/7xo5wctbeurjm3g/%D7%94%D7%A6%D7%92%D7%AA%20%D7%94%D7%A4%D7%A8%D7%95%D7%99%D7%99%D7%A7%D7%98-%D7%9E%D7%A1%D7%9E%D7%9A.docx), [presentation](https://www.dropbox.com/s/pzpsqd1326djrph/pcr.pptx) |
 | 11 | AllText | Talia C., Samuel R. | [paper](https://www.dropbox.com/s/78w4vdw6v5w01lx/paper.docx), [presentation](https://www.dropbox.com/s/258m8gbmn10sepf/presantation.pptx) |
 | 12 | deadbook | Itzik Y., Oren G., Etay A. | [paper](https://www.dropbox.com/s/sk72gp1t9zdxra3/deadbook%20first%20document.docx), [presentation](https://www.dropbox.com/s/6wn8zel2w5fsmsa/deadbook%20presentation1.pptx) |
-| 13 | QuickmMedicine |Hannah Bellaiche, Antonina Menaker |[paper](), [presentation]() |
+| 13 | QuickmMedicine |Hannah Bellaiche, Antonina Menaker |[paper](), [presentation](https://www.dropbox.com/s/ug6emrfxhtk8jt6/Project%20PresentationTemp.ppt) |
 | 14 | SmartDonation | Stella M., Yana G. | [paper](https://www.dropbox.com/s/6gc5kxttazqscaz/SmartDonation%20paper.pdf), [presentation](https://www.dropbox.com/s/i5p86ksh3nn0j1u/SmartDonation.mp4)|
 | 15 | Open Study | Rawi S. , Moshe A. | [paper](https://www.dropbox.com/s/p8vg5z7nzylk2i6/Open%20Study%20%28SOW%29.docx), [presentation](https://www.dropbox.com/s/la7i8xs8b5n2m91/Presentation.pptx)|
 | 16 | wsdl2html | Omri L. , Aviad F. | [paper](https://www.dropbox.com/s/aktf62y433mvjtc/%D7%94%D7%A6%D7%A2%D7%AA%20%D7%A4%D7%A8%D7%95%D7%99%D7%99%D7%A7%D7%98%20%D7%9C%D7%94%D7%A0%D7%93%D7%A1%D7%AA%20%D7%AA%D7%95%D7%9B%D7%A0%D7%94.docx), [presentation](https://www.dropbox.com/s/8gunh6tjr4z2xra/%D7%9E%D7%A6%D7%92%D7%AA%20%D7%A4%D7%A8%D7%95%D7%99%D7%99%D7%A7%D7%98%20%D7%94%D7%A0%D7%93%D7%A1%D7%AA%20%D7%AA%D7%95%D7%9B%D7%A0%D7%94.pptx) |
