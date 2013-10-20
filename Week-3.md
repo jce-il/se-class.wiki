@@ -6,4 +6,6 @@ In this week we will learn about the requirement phase and how to write a softwa
 * [Lecture Slides](https://github.com/jce-il/se-class/tree/master/lecture/se14a-03-requirements.pdf?raw=true)
 
 ## Tasks
-* Project 3 SRS
+By midnight of saturday the 2.11 you need to:
+* Send over the [[SRS]](see instructions [here](SRS)).
+* Deploy a prototype of your project (see instructions[here](Prototype)).
