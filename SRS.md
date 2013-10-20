@@ -26,7 +26,7 @@ The SRS should address the following issues:
  * Client side functionality (initiated by the user, by the server, or periodically)
  * Server side functionality (initiated by the client side)
  * Other components and functionality (external APIs, DBs, etc.)
-Note that some functionality requires alot of logic in both the client side and the server side (for example, transferring data back and forth). This kind of functionality should be described in the [Use cases](#Use Cases) section.
+Note that some functionality requires alot of logic in both the client side and the server side (for example, transferring data back and forth). This kind of functionality should be described in the Use cases section.
 * Some pictures of your [[prototype]], with explanations (This is usually done by designers, where they determine how the product will look like).
 * Unresolved or problematic requirements, left for the next iterations.
 
