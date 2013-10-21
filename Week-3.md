@@ -8,5 +8,4 @@ In this week we will learn about the requirement phase and how to write a softwa
 ## Tasks
 By midnight of saturday the 2.11 you need to:
 * Send over the [[SRS]](see instructions [here](SRS)).
-* Deploy a prototype of your project (see instructions [here](Prototype)).
-* Create "Hello world" [[servlet]], and deploy it.
+* Deploy a prototype of your project (see instructions[here](Prototype)).
