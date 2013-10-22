@@ -8,7 +8,9 @@ In this week we will learn about the requirement phase of a project and how to w
 ## Tasks
 By midnight of Saturday the 2/11 you need to:
 * Send over the SRS document by mail and also uploaded to the wiki, see [detailed instructions](SRS) and an [SRS Template](...) (TBD).
-* 2 teams should register for class review in the [Meetings] page. The rest will be reviewed offline.
+* 2 teams should register for class review in the [[Meetings]] page. The rest will be reviewed offline.
 * Deploy a prototype of your project's front end (see [instructions](Prototype)).
 
-By midnight of Tuesday the 5/11 you can submit and upload a revised SRS version.
+By midnight of Tuesday the 5/11:
+* SRS Review on wiki [TBD]
+* Optional: upload a revised SRS version.
