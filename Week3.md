@@ -17,3 +17,10 @@ By midnight of Saturday the 2/11 you need to:
 By midnight of Tuesday the 5/11:
 * SRS Review on wiki [TBD]
 * Optional: upload a revised SRS version.
+
+## Other Resources and links
+* Mike Cohn, [User Stories](http://www.mountaingoatsoftware.com/system/presentation/file/42/SDBP2006_UserStories.pdf?1267636376) (presentation)
+* Assaf Stove, [Why Should I INVEST in User Stories?](http://www.softwareandi.com/2012/03/why-should-i-invest-in-user-stories.html), Blog 2012
+* Wake, [INVEST in Good Stories, and SMART Tasks](http://xp123.com/articles/invest-in-good-stories-and-smart-tasks/), 2003
+* Steve Yegge, [Business Requirements are Bullshit](http://steve-yegge.blogspot.com/2008/08/business-requirements-are-bullshit.html)
+* Spolsky, [Painless Functional Specifications - Part 1: Why Bother?](http://www.joelonsoftware.com/articles/fog0000000036.html)
