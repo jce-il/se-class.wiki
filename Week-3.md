@@ -6,6 +6,9 @@ In this week we will learn about the requirement phase of a project and how to w
 * [Lecture Slides](https://github.com/jce-il/se-class/tree/master/lecture/se14a-03-requirements.pdf?raw=true)
 
 ## Tasks
+From last week, by Tuesday:
+* You can resubmit by mail your project inception for a second review
+
 By midnight of Saturday the 2/11 you need to:
 * Send over the SRS document by mail and also uploaded to the wiki, see [detailed instructions](SRS) and an [SRS Template](...) (TBD).
 * 2 teams should register for class review in the [[Meetings]] page. The rest will be reviewed offline.
