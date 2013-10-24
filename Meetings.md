@@ -4,7 +4,7 @@
 | W. Date  | Review      | Project Link  | Remarks |
 |----------|-------------|---------------|---------|
 | 4. 3/11  | SRS 1       |               |         |
-| 4 3/11   | SRS 2       |               |         |
+| 4 3/11   | SRS 2       | [EasyWed](https://github.com/yana-g/EasyWed) |         |
 | 3. 27/10 | Inception 1 | [BESTeVent](https://github.com/ranitz/BESTeVent) |         |
 | 3. 27/10 | Inception 2 | [Deadbook](https://github.com/orenger/Deadbook)|         |
 
