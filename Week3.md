@@ -15,7 +15,7 @@ By midnight of Saturday the 2/11 you need to:
 * Start working on a prototype of your project's front end (see [instructions](Prototype)). You should send deploy what you have done in the following weak for a review.
 
 By midnight of Tuesday the 5/11:
-* After receiving the review for your SRS, you should send a summary of that review, and your thought on the matter. instructing for the review summary can be found [here](SRS review summary).
+* After receiving the review for your SRS, you should add to your wiki (and send by mail) a report summary of that review (a document or wiki section) see [here](SRS review summary).
 * Optional: upload a revised SRS version.
 
 ## Other Resources and links
