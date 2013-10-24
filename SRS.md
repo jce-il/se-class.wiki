@@ -4,7 +4,11 @@ Once the SRS is approved, it is a type of a signed document between the client (
 
 Usually, the SRS is made out of hundreds or even thousands of pages. For this exercise, the SRS and the use cases together should consist of about 10 pages.
 
-Note that you need at least 1 use case.
+Note that you need at least 2 use cases.
+
+## SRS product
+The product of the SRS is either a bunch of wiki pages, or a doc.
+A template for the SRS document can be found [here](https://github.com/jce-il/se-class/blob/master/project/se14a-proj03-srs.docx)
 
 ## General requirements
 In addition to the requirements required by your project, there are some general requirements from your project:
