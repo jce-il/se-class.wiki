@@ -10,12 +10,12 @@ From last week, by Tuesday:
 * You can resubmit by mail your project inception for a second review
 
 By midnight of Saturday the 2/11 you need to:
-* Send over the SRS document by mail and also uploaded to the wiki, see [detailed instructions](SRS) and an [SRS Template](...) (TBD).
+* Send over the SRS document by mail and also uploaded to the wiki, see [detailed instructions](SRS).
 * 2 teams should register for class review in the [[Meetings]] page. The rest will be reviewed offline.
-* Deploy a prototype of your project's front end (see [instructions](Prototype)).
+* Start working on a prototype of your project's front end (see [instructions](Prototype)). You should send deploy what you have done in the following weak for a review.
 
 By midnight of Tuesday the 5/11:
-* SRS Review on wiki [TBD]
+* After receiving the review for your SRS, you should send a summary of that review, and your thought on the matter. instructing for the review summary can be found [here](SRS review summary).
 * Optional: upload a revised SRS version.
 
 ## Other Resources and links
