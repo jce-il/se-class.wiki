@@ -24,3 +24,7 @@ Our software development plan will be hosted on our project's wiki on GitHub.
 
 * Also, by midnight of the 26.10, each student need to send a link to a deployed "Hello world" HTML page (See [how](Eclipse#deploying-the-project)). You don't need to make it your homepage yet, as long as it can be accessed directly (for example by opening the link ~your project id here~.appspot.com/hello.html)
 * Self study [HTML, CSS and javascript](http://www.codecademy.com/tracks/web)
+
+##Other Resources and links
+- Markdown help: [GitHub Flavored Markdown](https://help.github.com/articles/github-flavored-markdown)
+- Tutorial: [Google App Engine Java Hello World Example Using Eclipse](http://www.mkyong.com/google-app-engine/google-app-engine-hello-world-example-using-eclipse/)
