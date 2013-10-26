@@ -12,6 +12,6 @@
 | 7 | [Deadbook] (https://github.com/orenger/Deadbook/wiki) | ![Deadbook] (http://s23.postimg.org/ubm3s0h8b/logo_Deadbook.gif) |
 | 8 | [Breaking Code](https://github.com/ShahafZada/DASP/wiki) | ![Project Logo](http://s18.postimg.org/lznbla02h/icon.png) |
 | 9 | [Ezhome](https://github.com/yinondv/EZHome/wiki) | ![Project Logo](http://www.up2me.co.il/images/18345493.png) |
-| 10 | [EasyWed] (http://i786.photobucket.com/albums/yy143/ygabelev/EasyWed_zps5ca01f19.png?t=1382546880 "EasyWed") |
+| 10 | [EasyWed] | ![Project Logo](http://i786.photobucket.com/albums/yy143/ygabelev/EasyWed_zps5ca01f19.png?t=1382546880) |
 
 Link to [[PastProjects]]
