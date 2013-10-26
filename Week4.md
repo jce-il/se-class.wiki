@@ -1,5 +1,5 @@
-#  Requirements, Project SRS, Inception Review
-In this week we will learn about the design phase of a project and how to write a software design specification document (SDS). We will also review the SRS of two projects. We will learn a little more back end development which will help you finish the product prototype.
+#  Design, Project SDS, Prototype
+In this week we will learn about the design phase of a project and how to write a software design specification (SDS). We will also review the SRS document of two projects. We will learn a little more back end development which will help you finish the product prototype.
 
 ![Dilbert Design](http://dilbert.com/dyn/str_strip/000000000/00000000/0000000/000000/00000/0000/000/40/40.strip.sunday.gif)
 
