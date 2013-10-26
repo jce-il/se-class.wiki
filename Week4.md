@@ -1,0 +1,23 @@
+#  Requirements, Project SRS, Inception Review
+In this week we will learn about the design phase of a project and how to write a software design specification document (SDS). We will also review the SRS of two projects. We will learn a little more back end development which will help you finish the product prototype.
+
+![Dilbert Design](http://dilbert.com/dyn/str_strip/000000000/00000000/0000000/000000/00000/0000/000/40/40.strip.sunday.gif)
+
+* [Lecture Slides](https://github.com/jce-il/se-class/tree/master/lecture/se14a-04-design.pdf?raw=true)
+
+## Tasks
+From last week, by Tuesday:
+* Submit link to SRS review report
+* Optional: You can resubmit by mail your project SRS for a second review
+
+By midnight of Saturday the 9/11 you need to:
+* Submit (link by mail) of your software design specification, see details [[SDS instructions]].
+* 2 teams should register for SDS class review in the [[Meetings]] page. The rest will be reviewed offline.
+* Finish the prototype of your project's front end (see [instructions](Prototype)). You should finish a basic prototype (mainly placing links and elements in the screen, without any functionality).
+
+By midnight of Tuesday the 12/11:
+* SDS Review
+* Optional: upload a revised SDS version.
+
+## Other Resources and links
+- Hiranabe, [Modeling in the Agile Age: What to Keep Next to Code to Scale Agile Teams](http://www.infoq.com/articles/kenji-modeling-agile)
