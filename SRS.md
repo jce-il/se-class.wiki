@@ -8,7 +8,7 @@ Note that you need at least 2 use cases.
 
 ## SRS product
 The product of the SRS is either a bunch of wiki pages, or a doc.
-A template for the SRS document can be found [here](https://github.com/jce-il/se-class/blob/master/project/se14a-proj03-srs.docx)
+A template for the SRS document can be found [here](https://github.com/jce-il/se-class/blob/master/project/se14a-proj03-srs.docx) (if windows refuses to open it, download it yourself form the [project folder](https://github.com/jce-il/se-class/blob/master/project) of this repository)
 
 ## General requirements
 In addition to the requirements given at previous stages, there are some general requirements from your project:
