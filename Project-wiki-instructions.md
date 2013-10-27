@@ -29,10 +29,10 @@ The description here is partial. during the course, you will need to add all add
     * Description of other people involved in your project (say you have sponsors, other supervisers, etc.)
     * Team values (the ones you decided on in the lecture).
     * How does the team communicate
-* product description page:
+* Product description page:
 It should be noted that the context of this page will be changed as you will make progress with your project. you should write whatever you know at any given time.
     * What are the main modules of the project (with a diagram, more specific then the one your presented in class for the first stage).
-    * How will the project be built?
+    * How will the project be built (i.e. compiled)?
     * How will the project be deployed (not just to the GAE, but to the end customer as well)
     * Are there any assumptions about the availability of the modules?
         * If any outside module is used, some link or explanation about the module is required here.
