@@ -9,7 +9,7 @@ The exercise hour will be devoted to explaining the course different procedures,
 * [Past Courses Project Ideas](PastMeetings#project-ideas-from-previous-semesters), [[PastProjects]] (TODO: recommended)
 
 ## Tasks
-- [] Register to [github.com](http://www.github.com) and send us by **mail** (or in the forum) your username (for getting write access to the course site)
+- [] Register to [github.com](http://www.github.com) and send us by **mail** (or in the forum, (TBD: registration form)) your username (for getting write access to the course site)
 - [] Read details of [Project 1 - Idea](https://github.com/jce-il/se-class/tree/master/project/se14a-proj01-idea.pdf?raw=true) and prepare a paper and presentation - submit by **mail** and also register your presentation [here](https://github.com/jce-il/se-class/wiki/Meetings#2010-project-ideas-presentations--review) (Till 19/10 Saturday Midnight).
 - [] Practice your presentation, you need to be able to present it in under 2 minutes
 - [] Set up your environment by following [the instructions](Instructions#setting-your-environment)
