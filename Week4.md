@@ -20,4 +20,5 @@ By midnight of Tuesday the 12/11:
 * Optional: upload a revised SDS version.
 
 ## Other Resources and links
+- Amber, [Introduction to Object-Orientation and the UML](http://www.agiledata.org/essays/objectOrientation101.html)
 - Hiranabe, [Modeling in the Agile Age: What to Keep Next to Code to Scale Agile Teams](http://www.infoq.com/articles/kenji-modeling-agile)
