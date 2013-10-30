@@ -8,7 +8,7 @@
 | 3. 3/11  | SRS   | [A-Smart-Lecturer](https://github.com/aglos/A-Smart-Lecturer) |
 | 3. 27/10 | Inception 1 | [BESTeVent](https://github.com/ranitz/BESTeVent) |         |
 | 3. 27/10 | Inception 2 | [Deadbook](https://github.com/orenger/Deadbook)|         |
-| 5. 10/11 | Inception   | [QuickMedicine](https://github.com/antoninarutme/quickmedicine/wiki)|         |
+| 5. 10/11 | SRS         | [QuickMedicine](https://github.com/antoninarutme/quickmedicine/wiki)|         |
 
 
 ## 20/10 Project Ideas Presentations / Review
