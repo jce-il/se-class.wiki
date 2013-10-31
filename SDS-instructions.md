@@ -24,7 +24,7 @@ The introduction should describe, in a few sentences, the main modules in the de
 
 ### Deployment diagrams
 Supply at list 1 diagram, that describe what is the ...
-**I think thats not needed. they are using GAE as it is...**
+**I think thats not needed. We are using GAE so they won't have to considered the deployment process... I think thats a good practice, using a deploy system when possible...**
 
 ### Class diagrams
 Supply at least 3 CRC, and explain the responsibility and connections between those classes.
@@ -49,11 +49,11 @@ For each feature and property tested, describe:
 Try to link the tests, as much as possible, to functionalities written in the SRS.
 
 #### Risk management
-2)	עדכון תכניות הפיתוח, טיפול בסיכונים והכנת תשתיות: נראה לי להפוך את זה לחלק מה-SDS כך שיש שם א) טבלת סיכונים יותר מפורטת ב) פסקה שמסבירה כיצד התיכון שהם מציעים מנמיך את הסיכון
-5% - פיתוח רשימת הסיכונים ממשימת אתחול הפרויקט, כך שתכיל טבלה ממוינת לפי חומרת הסיכון, כאשר לכל סיכון מופיעים הפרטים הבאים:
-•	הסיכון
-•	רמת השפעתו אם יתרחש (גבוה, בינוני, נמוך)
-•	רמת הסיכוי שיתרחש (גבוה, בינוני, נמוך)
-•	צעדים הנלקחים כדי להנמיך את הסיכון
-•	תכנית פעולה חליפית למקרה שיתרחש
-10% - לגבי הסיכון העיקרי דווחו על בדיקה מעמיקה יותר או או אב-טיפוס לתשתית שבניתם כדי לבדוק את יכולתכם להתמודד עם הסיכון ומה תוצאות הבדיקה כרגע (במשימה הבאה תתבקשו להעלות את הקוד לאתר הפרויקט) – יש לשים הפניה לדיווח מהעמוד הראשי בוויקי. יש לכלול גם קישור למדריך בסיסי שמצאתם ואתם מתרגלים לפיו את הסביבה המתוכננת – למשל זה.
+Add a table of the development and project risks, with the following data:
+* The risk
+* How likely will the risk happen (Very likely to not likely at all)?
+* How badly will it affect your project (Major affect to Minor affect)?
+* What precautions you took to lower the chance of the risk from happening?
+* What will you do if the risk will happen?
+* How is your design minimizing that risk?**Is that necessary? design doesn't really handle risks other then "not knowing what im doing risk"**
+Choose the worst risk, and describe how will you test your project in order to make sure that you can handle the chance. **I don't think they can describe the results at the moment**
