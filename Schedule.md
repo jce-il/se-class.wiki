@@ -11,7 +11,7 @@
 | 7. 24/11 | Project 6 Iter. 1 Planning  | Testing, <br/>Iter. 1 Planning Review | "" |
 | 8. 1/12  | Project Weekly Report<br/>Personal 3 TDD Kata  | Testing II | "" |
 | 9. 8/12  | Project Weekly Report  | Legacy Code<br/>Iteration Retro. & Planning | "" |
-| 10. 15/12| Project Weekly Report  | OO Design Principles <br/>Iteration Retro. & Planning | "" |
+| 10. 15/12| Project Weekly Report  | OO Design Principles <br/>Iteration Retro. & Planning <br/>[Hour of code](http://csedweek.org)| "" |
 | 11. 22/12| Project Weekly Report  | Design Patterns <br/>Iteration Retro. & Planning | "" |
 | 12. 29/12| Project Weekly Report  | Advance Tools/CI <br/>Iteration Retro. & Planning | "" |
 | 13. 5/1  | Project Weekly Report  | Guest Lecture <br/>Iteration Retro. & Planning | "" |
