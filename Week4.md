@@ -13,7 +13,7 @@ From last week, by Tuesday:
 By midnight of Saturday the 9/11 you need to:
 * Submit (link by mail) of your software design specification, see details [[SDS instructions]].
 * 2 teams should register for SDS class review in the [[Meetings]] page. The rest will be reviewed offline.
-* Finish the prototype of your project's front end (see [instructions](Prototype)). You should finish a basic prototype (mainly placing links and elements in the screen, without any functionality).
+* By this time you should have a basic prototype (without any functionality). Finish the prototype of your project's front end, by adding the functionality (see [instructions](Prototype)).
 
 By midnight of Tuesday the 12/11:
 * SDS Review
