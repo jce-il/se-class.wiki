@@ -1,4 +1,4 @@
-#  Teams & SW Processes, Project Inception, Project Idea Review
+#  Teams & SW Processes, Project Initiation/Inception, Project Idea Review
 In this week we will learn some theory about software processes and how to manage software projects. Students will present their project ideas, they will form up their project teams, and will get their project approved.
 In the exercise hour, working with GitHub, and mainly the wiki, will be explained. In addition, students problem from the first week will be answered.
 
