@@ -12,13 +12,13 @@ After finishing the SDS, you should be convinced that:
   * You are aware of dependencies with other systems and various constrains.
 * You have the required resources to build the project (you do!)
 
-## Document structure (each section should be in a different page)
+## Document structure
 
-The main tools we will use for this stage are UML diagrams and CRC cards. While UML defines many kinds of diagrams. We will use only 3 of them: deployment, class and sequence (in addition to the use-case diagram used in the SRS).
+Each section should be in a different page.
+
+The main tools we will use for this stage are UML diagrams and CRC cards. While UML defines many kinds of diagrams. We will use only 3 of them: deployment, class and sequence (in addition to the use-case diagram already used in the SRS).
 The diagrams should not be in strict UML form (see more at [Week 4 resources](Week4#other-resources-and-links)).
-You can use an online diagramming tool (e.g. www.draw.io), export the diagrams and embed in your pages or even just link to them (e.g. share through google drive in draw.io). You can also use your own tool (ppt, paint) and upload and link to the images.
-
-
+You can use an online diagramming tool (e.g. www.draw.io), export the diagrams and embed in your pages or even just link to them (e.g., in draw.io you can share through google drive). You can also use your own tool (ppt, paint, "fingers") and upload and link to the images.
 
 ### Introduction
 The introduction should describe the content of the SDS, give links to all the included and related pages, and describe the goals of the design (for example: preparation for implementation, efficiency check up, etc...)
