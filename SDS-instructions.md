@@ -31,14 +31,14 @@ What are the interfaces used between the various parts and also external systems
 Working on this diagram/s will enable you to explore issues with installing and deploying your system (hint: most taken care by GAE), explore the dependencies inside your system and outside components/systems. 
 
 ### CRC cards
-You should include an initial design for the main classes of your **code business logic**
+You should include an initial design (or just brainstorming) for the main classes of your **core business logic**.
 Supply at least 3 CRCs, and explain the responsibility and connections between those classes.
 You don't need to get into the fields and arguments level, but you do need to talk about the functionality of each class (which implies that the interface of the class should be described as well)
 Since most classes can be found on the server side, at least one class needs to have some none trivial logic.
 
 ### Class and Sequence diagrams
 Supply at least 2 class or sequence diagrams (at least one sequence) that show the modules and actions used in important sequences in your project (for example, from the user filling out a form to the user getting the result).
-Class diagrams are an elaboration of the analysis you did with the CRC cards. Sequence diagrams can further help investigate the dynamics of your system (you can use it several levels- system, modules or even at the method level).
+Class diagrams are an elaboration of the analysis you did with the CRC cards. Sequence diagrams can further help investigate the dynamics of your system (you can use it for various levels - system, modules or even at the method level).
 
 ### Persistence diagrams
 Describe which data your project will save.
