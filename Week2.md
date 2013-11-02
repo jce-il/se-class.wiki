@@ -5,7 +5,7 @@ In the exercise hour, working with GitHub, and mainly the wiki, will be explaine
 ![Dilbert Process](http://dilbert.com/dyn/str_strip/000000000/00000000/0000000/000000/00000/7000/100/7197/7197.strip.gif)
 
 * [Lecture Slides](https://github.com/jce-il/se-class/tree/master/lecture/se14a-02-team-process.pdf?raw=true)
-* [Lecture Summary Scans] (https://dl.dropboxusercontent.com/u/49247793/%D7%94%D7%A0%D7%93%D7%A1%D7%AA%20%D7%AA%D7%95%D7%9B%D7%A0%D7%94%20%D7%A1%D7%A8%D7%99%D7%A7%D7%95%D7%AA/%D7%94%D7%A0%D7%93%D7%A1%D7%AA%20%D7%AA%D7%95%D7%9B%D7%A0%D7%94%20-%2002%20-%20%D7%94%D7%A8%D7%A6%D7%90%D7%94.pdf)
+* [Lecture Summary Scan] (https://dl.dropboxusercontent.com/u/49247793/%D7%94%D7%A0%D7%93%D7%A1%D7%AA%20%D7%AA%D7%95%D7%9B%D7%A0%D7%94%20%D7%A1%D7%A8%D7%99%D7%A7%D7%95%D7%AA/%D7%94%D7%A0%D7%93%D7%A1%D7%AA%20%D7%AA%D7%95%D7%9B%D7%A0%D7%94%20-%2002%20-%20%D7%94%D7%A8%D7%A6%D7%90%D7%94.pdf)
 
 ## Tasks
 
