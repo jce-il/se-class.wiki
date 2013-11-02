@@ -6,6 +6,7 @@ In the exercise hour, working with GitHub, and mainly the wiki, will be explaine
 
 * [Lecture Slides](https://github.com/jce-il/se-class/tree/master/lecture/se14a-02-team-process.pdf?raw=true)
 * [Lecture Summary Scans] (https://dl.dropboxusercontent.com/u/49247793/%D7%94%D7%A0%D7%93%D7%A1%D7%AA%20%D7%AA%D7%95%D7%9B%D7%A0%D7%94%20%D7%A1%D7%A8%D7%99%D7%A7%D7%95%D7%AA/%D7%94%D7%A0%D7%93%D7%A1%D7%AA%20%D7%AA%D7%95%D7%9B%D7%A0%D7%94%20-%2002%20-%20%D7%94%D7%A8%D7%A6%D7%90%D7%94.pdf)
+
 ## Tasks
 
 This week's goal is to create the software development plan (usually a document named the SDP).
