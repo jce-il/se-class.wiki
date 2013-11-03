@@ -17,7 +17,8 @@ The exercise hour will be devoted to explaining the course different procedures,
 - [X] course forum selection...
 
 ## Other Resources and links
-* You can start going through tutorials about [Web basic programming](http://www.codecademy.com/tracks/web), and learn what is [GitHub](http://lifehacker.com/5983680/how-the-heck-do-i-use-github) 
+* You can start going through tutorials about [Web basic programming](http://www.codecademy.com/tracks/web), and learn what is [GitHub](http://lifehacker.com/5983680/how-the-heck-do-i-use-github)
+* TODO: presentation tips
 * Relevant course at Coursera [startup engineering](https://www.coursera.org/course/startup)
 * Amber, [The "Broken Iron Triangle" Software ](http://www.ambysoft.com/essays/brokenTriangle.html)
 * Pink, [Drive: The surprising truth about what motivates us](http://agilewarrior.wordpress.com/2010/10/02/drive-the-surprising-truth-about-what-motivates-us/)
