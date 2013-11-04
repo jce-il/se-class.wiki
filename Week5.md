@@ -15,9 +15,9 @@ By midnight of Saturday the 16/11 you need to:
 * Submit [TBD](form link) a link to your github issue board see details [[ZFR instructions]].
 * 2 teams should register for ZFR class review in the [[Meetings]] page. The rest will be reviewed offline and by us.
 * Submit a link to your back end system production (for next week it will need to reside in github)
+* Optional: install a git client, e.g. [Github for Windows](http://windows.github.com/) and start learning [git](http://git-scm.com/book/en/Getting-Started-Git-Basics).
 
 By midnight of Tuesday the 19/11:
 * Optional: upload a revised ZFR submission.
 
 ## Other Resources and links
-- github for windows
