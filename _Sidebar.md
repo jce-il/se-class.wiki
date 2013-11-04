@@ -3,6 +3,7 @@
 	* [[Week2]]
 	* [[Week3]]
 	* [[Week4]]
+        * [[Week5]]
 * [[Projects]] and teams
 * [[Instructions]]
 * [[Meetings]]
