@@ -9,7 +9,7 @@
 | 4. 3/11  | SRS 2  | [A-Smart-Lecturer](https://github.com/aglos/A-Smart-Lecturer) |
 | 5. 10/11 | SDS 1  | [QuickMedicine](https://github.com/antoninarutme/quickmedicine/wiki)|         |
 | 5. 10/11 | SDS 2  | [EasyWed](https://github.com/yana-g/EasyWed)|          |
-| 6. 17/11 | ZFR 1  | |         |
+| 6. 17/11 | ZFR 1  | [JBTest](https://github.com/ravitle/JBTest/wiki/Main-Page)         |
 | 6. 17/11 | ZFR 2  | |         |
 
 
