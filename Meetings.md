@@ -7,7 +7,7 @@
 | 3. 27/10 | Inception 2 | [Deadbook](https://github.com/orenger/Deadbook)|         |
 | 4. 3/11  | SRS 1       | [PC-Recipes](https://github.com/liorzaken/PC-Recipes)        |         |
 | 4. 3/11  | SRS 2  | [A-Smart-Lecturer](https://github.com/aglos/A-Smart-Lecturer) |
-| 5. 10/11 | SDS 1  | [EventManager](https://github.com/AlexCherniak/EventManager/wiki)|         |
+| 5. 10/11 | SDS 1  | |         |
 | 5. 10/11 | SDS 2  | [EasyWed](https://github.com/yana-g/EasyWed)|          |
 | 6. 17/11 | ZFR 1  | [JBTest](https://github.com/ravitle/JBTest/wiki/Main-Page)         |
 | 6. 17/11 | ZFR 2  | [Deadbook](https://github.com/orenger/Deadbook)|         |
