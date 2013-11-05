@@ -10,7 +10,7 @@
 | 5. 10/11 | SDS 1  | |         |
 | 5. 10/11 | SDS 2  | [EasyWed](https://github.com/yana-g/EasyWed)|          |
 | 6. 17/11 | ZFR 1  | [JBTest](https://github.com/ravitle/JBTest/wiki/Main-Page)         |
-| 6. 17/11 | ZFR 2  | |         |
+| 6. 17/11 | ZFR 2  | [Deadbook](https://github.com/orenger/Deadbook)|         |
 
 
 ## 20/10 Project Ideas Presentations / Review
