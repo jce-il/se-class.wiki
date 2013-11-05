@@ -1,5 +1,5 @@
-#  Planning, Estimation, Scrum, ZFR, Back-end Infrastructure
-In this week we will finish our preparations for the rest of the development, We we learn about planning and estimation. We will learn about the Scrum agile management practice. We will plan the rest of the development using the github issues system. We will also review the SDS document of two projects and prepare for the Zero Feature Release. We will learn about web back-end development which will help you have a solid infrastructure for the rest of the project.
+#  Project Management (Planning, Estimation 7 Scrum), ZFR, Back-end Infrastructure
+In this week we will finish our preparations for the rest of the development, We we learn basic project management, especially planning and estimation. We will learn about the Scrum agile management life cycle. We will plan the rest of the development using the github issues system. We will also review the SDS document of two projects and prepare for the Zero Feature Release. We will learn about web back-end development which will help you have a solid infrastructure for the rest of the project.
 
 ![Dilbert Estimation](http://dilbert.com/dyn/str_strip/000000000/00000000/0000000/000000/00000/1000/800/1804/1804.strip.sunday.gif
 )
@@ -12,7 +12,7 @@ From last week, by Tuesday:
 * Optional: You can resubmit by mail your project SDS for a second review
 
 By midnight of Saturday the 16/11 you need to:
-* Submit [TBD](form link) a link to your github issue board see details [[ZFR instructions]].
+* Submit [TBD](form link) links to your zpr page (and github issue board) see details [[ZFR instructions]].
 * 2 teams should register for ZFR class review in the [[Meetings]] page. The rest will be reviewed offline and by us.
 * Submit a link to your back end system production (for next week it will need to reside in github)
 * Optional: install a git client, e.g. [Github for Windows](http://windows.github.com/) and start learning [git](http://git-scm.com/book/en/Getting-Started-Git-Basics).
@@ -21,3 +21,4 @@ By midnight of Tuesday the 19/11:
 * Optional: upload a revised ZFR submission.
 
 ## Other Resources and links
+- Elad Sofer, [יאללה סקראם](http://blog.thescrumster.com/?p=25)
