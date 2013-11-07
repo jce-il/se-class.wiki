@@ -8,10 +8,6 @@ In this week we will finish our preparations for the rest of the development, We
 * [Scrum Slides](http://www.mountaingoatsoftware.com/uploads/presentations/Hebrew-Redistributable-Intro-Scrum.ppt)
 
 ## Tasks
-From last week, by Tuesday:
-* Submit link to SDS review report
-* Optional: You can resubmit by mail your project SDS for a second review
-
 By midnight of Saturday the 16/11 you need to:
 * Submit [TBD](form link) links to your zpr page (and github issue board) see details [[ZFR instructions]].
 * 2 teams should register for ZFR class review in the [[Meetings]] page. The rest will be reviewed offline and by us.
