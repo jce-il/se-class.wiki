@@ -4,7 +4,7 @@ In this week we will finish our preparations for the rest of the development, We
 ![Dilbert Estimation](http://dilbert.com/dyn/str_strip/000000000/00000000/0000000/000000/00000/1000/800/1804/1804.strip.sunday.gif
 )
 
-* [Lecture Slides](https://github.com/jce-il/se-class/tree/master/lecture/se14a-05-management.pdf?raw=true)
+* [Lecture Slides](https://github.com/jce-il/se-class/blob/master/project/se14a-proj05-iterations.pdf?raw=true)
 * [Scrum Slides](http://www.mountaingoatsoftware.com/uploads/presentations/Hebrew-Redistributable-Intro-Scrum.ppt)
 
 ## Tasks
