@@ -3,7 +3,7 @@ In this week we will learn about the design phase of a project and how to write 
 
 ![Dilbert Design](http://dilbert.com/dyn/str_strip/000000000/00000000/0000000/000000/00000/0000/000/40/40.strip.sunday.gif)
 
-* [Lecture Slides](https://github.com/jce-il/se-class/tree/master/lecture/se14a-04-design.pdf?raw=true)
+* [Lecture Slides](https://github.com/jce-il/se-class/blob/master/lecture/se14a-04-design.pdf?raw=true)
   * UML [class](http://www.cs.washington.edu/education/courses/cse403/11wi/lectures/20110124%20UML1.pdf) & [sequence](http://www.cs.washington.edu/education/courses/cse403/11wi/lectures/20110126%20UML2.pdf) diagram slides
 
 * [Lecture Summary Scan](https://dl.dropboxusercontent.com/u/49247793/%D7%94%D7%A0%D7%93%D7%A1%D7%AA%20%D7%AA%D7%95%D7%9B%D7%A0%D7%94%20%D7%A1%D7%A8%D7%99%D7%A7%D7%95%D7%AA/%D7%94%D7%A0%D7%93%D7%A1%D7%AA%20%D7%AA%D7%95%D7%9B%D7%A0%D7%94%20-%2004%20-%20%D7%94%D7%A8%D7%A6%D7%90%D7%94.pdf)
