@@ -4,17 +4,17 @@ The exercise hour will be devoted to explaining the course different procedures,
 
 ![http://blog.enspiral.com/2013/02/13/mythical-man-month-overpaying-your-developers-is-the-cheapest-thing-to-do/](http://blog.enspiral.com/wp-content/uploads/2013/02/dilbert.gif)
 
-* [Lecture Slides](https://github.com/jce-il/se-class/tree/master/lecture/se14a-01-intro.pdf?raw=true)
+* [Lecture Slides](https://github.com/jce-il/se-class/blob/master/lecture/se14a-01-intro.pdf?raw=true)
 * [Syllabus](https://github.com/jce-il/se-class/blob/master/downloads/se14a-syllabus.pdf?raw=true)
 * [Past Courses Project Ideas](PastMeetings#project-ideas-from-previous-semesters), [[PastProjects]] (TODO: recommended)
 
 ## Tasks
-- [] Register to [github.com](http://www.github.com) and send us by **mail** (or in the forum, (TBD: registration form)) your username (for getting write access to the course site)
-- [] Read details of [Project 1 - Idea](https://github.com/jce-il/se-class/tree/master/project/se14a-proj01-idea.pdf?raw=true) and prepare a paper and presentation - submit by **mail** and also register your presentation [here](https://github.com/jce-il/se-class/wiki/Meetings#2010-project-ideas-presentations--review) (Till 19/10 Saturday Midnight).
-- [] Practice your presentation, you need to be able to present it in under 2 minutes
-- [] Set up your environment by following [the instructions](Instructions#setting-your-environment)
-- [] Optional: complete the [HTML tutorial](http://www.codecademy.com/tracks/web)
-- [X] course forum selection...
+- Register to [github.com](http://www.github.com) and send us by **mail** (or in the forum, (TBD: registration form)) your username (for getting write access to the course site)
+- Read details of [Project 1 - Idea](https://github.com/jce-il/se-class/blob/master/project/se14a-proj01-idea.pdf?raw=true) and prepare a paper and presentation - submit by **mail** and also register your presentation [here](https://github.com/jce-il/se-class/wiki/Meetings#2010-project-ideas-presentations--review) (Till 19/10 Saturday Midnight).
+- Practice your presentation, you need to be able to present it in under 2 minutes
+- Set up your environment by following [the instructions](Instructions#setting-your-environment)
+- Optional: complete the [HTML tutorial](http://www.codecademy.com/tracks/web)
+- course forum selection...
 
 ## Other Resources and links
 * You can start going through tutorials about [Web basic programming](http://www.codecademy.com/tracks/web), and learn what is [GitHub](http://lifehacker.com/5983680/how-the-heck-do-i-use-github)
