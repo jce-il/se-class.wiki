@@ -4,12 +4,12 @@ In this week we will finish our preparations for the rest of the development, We
 ![Dilbert Estimation](http://dilbert.com/dyn/str_strip/000000000/00000000/0000000/000000/00000/1000/800/1804/1804.strip.sunday.gif
 )
 
-* [Lecture Slides](https://github.com/jce-il/se-class/blob/master/project/se14a-proj05-iterations.pdf?raw=true)
+* [Lecture Slides](https://github.com/jce-il/se-class/blob/master/lecture/se14a-05-management.pdf?raw=true)
 * [Scrum Slides](http://www.mountaingoatsoftware.com/uploads/presentations/Hebrew-Redistributable-Intro-Scrum.ppt)
 
 ## Tasks
 By midnight of Saturday the 16/11 you need to:
-* Submit [TBD](form link) your ZFR - see detailed [iterations](https://github.com/jce-il/se-class/tree/master/project/se14a-05-iterations.pdf?raw=true) instructions.
+* Submit [TBD](form link) your ZFR - see detailed [iterations](https://github.com/jce-il/se-class/blob/master/project/se14a-05-iterations.pdf?raw=true) instructions.
 * 2 teams should register for ZFR class review in the [[Meetings]] page. The rest will be reviewed offline.
 * Submit a link to your back end system production (by now the code need to reside in github)
 * Recommended: install a git client, e.g. egit for eclipse or [Github for Windows](http://windows.github.com/) and start learning [git](http://git-scm.com/book/en/Getting-Started-Git-Basics).
