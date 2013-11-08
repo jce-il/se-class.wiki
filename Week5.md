@@ -9,7 +9,7 @@ In this week we will finish our preparations for the rest of the development, We
 
 ## Tasks
 By midnight of Saturday the 16/11 you need to:
-* Submit [TBD](form link) your ZFR - see detailed [iterations](https://github.com/jce-il/se-class/blob/master/project/se14a-05-iterations.pdf?raw=true) instructions.
+* Submit [TBD](form link) your ZFR - see detailed [iterations](https://github.com/jce-il/se-class/blob/master/project/se14a-proj05-iterations.pdf?raw=true) instructions.
 * 2 teams should register for ZFR class review in the [[Meetings]] page. The rest will be reviewed offline.
 * Submit a link to your back end system production (by now the code need to reside in github)
 * Recommended: install a git client, e.g. egit for eclipse or [Github for Windows](http://windows.github.com/) and start learning [git](http://git-scm.com/book/en/Getting-Started-Git-Basics).
