@@ -24,10 +24,12 @@ pick the right repository, insert your user name and password, and download the 
 
 
 ## General working methodology
-You should, as a team, establish some ground rules. We suggest the following:
+You should, as a team, establish some ground rules. For example:
 * No one commits a code that doesn't compile \ run (bugs are OK, as long as they are documented)
 * Before starting to work, you always pull the entire project.
 * No one force pushes files, before uploading, you pull or merge and only then you commit and push the project.
+Or
+* Each one works on a different branch, only one team member is allowed to merge branches to the master.
 
 
  
