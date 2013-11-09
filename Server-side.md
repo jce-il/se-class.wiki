@@ -10,11 +10,13 @@ Handles a request from the client
 Handles data from the client
 
 ## Creating a new servlet
-In your project, right click the project, and in the add pick up servlet
+In your project, right click the project, New->Other and search for Servlet.
+The sources should be located somewhere under the src directory.
+The package is whatever you want it to be.
 
 The servlet will be created in the chosen location, under the src (sources) directory.
 
-Note: if you cannot add a servlet (i.e. there is no such option), download the plugin Web Tools Platform from http://download.eclipse.org/webtools/updates
+Note: if you cannot add a servlet (i.e. there is no such option), download (inside the eclipse!) from updates for eclipse (in http://download.eclipse.org/releases/kepler) everything in "Web, XML, Java EE Development and OSGi Enterprise Development".
 
 ## Calling the servlet
 We will discuss how to call a servlet later in this course. Some information regarding that subject can be found [here](https://github.com/jce-il/se-class/wiki/Setting-your-server-definitions#calling-a-servlet)
