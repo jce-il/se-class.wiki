@@ -29,4 +29,4 @@ The <code>HttpServletResponse response</code> will give the serlvet the ability 
 This is done in 3 simple steps:
 * Define the type of data to send, for example <code>response.setContentType("text/plain");</code> or <code>response.setContentType("text/html");</code>
 * Get a PrintWriter compononet, used to write the data: <code>PrintWriter printWriter  = response.getWriter();</code>
-* Write the data <code>printWriter.write("<h1>Hello world!</h1>");
+* Write the data <code>printWriter.write("\<h1>Hello world!\</h1>");
