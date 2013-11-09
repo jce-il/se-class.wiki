@@ -10,17 +10,14 @@ In eclipse, go to Windows->Preferences->Team->Git->Configuration
 Make sure that your name and email appears under User.
 
 ## Upload
-Right click your project->Team->Share project
-Create a local repository for your project.
-Next go to Team->Commit and commit the changes
-And lastly,Team->merge
-Insert a link to your repository (if its not working, use the **https** (note the s) protocol.
-pick source as Head, destination as master, and add Spec
+* Right click your project->Team->Share project. Create a local repository for your project.
+* Go to Team->Remote->Fetch from. fill in your github repository information (if you have problems with the address, insert it in https format). This will take a few minutes...
+* Next go to Team->Commit and commit the changes. This will also take a few minutes.
 
 
 ## Download
 File->Import->Git->URI
-pick the right repository, insert your user name and password, and download the files.
+pick the right repository, insert your user name and password, and download the files.  This will take a few minutes...
 
 
 ## General working methodology
@@ -29,7 +26,7 @@ You should, as a team, establish some ground rules. For example:
 * Before starting to work, you always pull the entire project.
 * No one force pushes files, before uploading, you pull or merge and only then you commit and push the project.
 Or
-* Each one works on a different branch, only one team member is allowed to merge branches to the master.
+* Each one works on a different branch, only one team member is allowed to merge branches to the master (usually this one is called the integrator).
 
 
  
