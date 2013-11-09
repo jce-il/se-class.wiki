@@ -9,10 +9,15 @@ In this week we will finish our preparations for the rest of the development, We
 
 ## Tasks
 By midnight of Saturday the 16/11 you need to:
-* Submit [TBD](form link) your ZFR - see detailed [iterations](https://github.com/jce-il/se-class/blob/master/project/se14a-proj05-iterations.pdf?raw=true) instructions.
+* Submit [this form](https://docs.google.com/forms/d/19Jo6sGuCQnKhdwc2BwoeEVuSt_QwSe_3bwdNPa0o6jw/viewform) with your ZFR - see detailed [iterations](https://github.com/jce-il/se-class/blob/master/project/se14a-proj05-iterations.pdf?raw=true) instructions.
 * 2 teams should register for ZFR class review in the [[Meetings]] page. The rest will be reviewed offline.
-* Submit a link to your back end system production (by now the code need to reside in github)
-* Recommended: install a git client, e.g. egit for eclipse or [Github for Windows](http://windows.github.com/) and start learning [git](http://git-scm.com/book/en/Getting-Started-Git-Basics).
+* Submit a link to your back end system production:
+  * Reminder: learn how to work with JSPs [here](JSP) and how to define the server to work with them [here](Setting-your-server-definitions).
+  * Change all your web pages to JSPs.
+  * Remove all your constant elements (i.e. Navigation, Header etc...) from your web pages, to a different JSP (called, for example, Navigation.jsp, Header.jsp).
+  * Use the <code><%@ include file="header.jsp" %></code> tags to insert your navigation to your window.
+  * Install the [github plugin for eclipse](GitHub for eclipse) or [Github for Windows](http://windows.github.com/), and upload your code.
+  * Submit [this form](https://docs.google.com/forms/d/19Jo6sGuCQnKhdwc2BwoeEVuSt_QwSe_3bwdNPa0o6jw/viewform).
 
 By midnight of Tuesday the 19/11:
 * Optional: submit a revised ZFR submission.
