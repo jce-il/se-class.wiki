@@ -6,7 +6,7 @@ The JSP does that for us, and give us the ability to write a sort of HTML page, 
 
 ## JSP structure
 JSP is written in the same was as an HTML page. Note that it can also be just a part of the HTML page, and not the entire page.
-Tags beginning and ending with <% ... %> will contain the Java code, for example <code><% System.out.print("testing..."); %> 
+Tags beginning and ending with <% ... %> will contain the Java code, for example <code><% System.out.print("testing..."); %></code>
 Tags can also contain some JSP specific functions. Those will always look like this <%@ ... %>
 For example, <code><%@ page import="java.util.List" %></code> used for importing other classes, or <code><%@ include file="header.jsp" %></code> used to include code from another JSP.
 
