@@ -1,5 +1,6 @@
 Our Server side, will be written in Java. Most instructions here, will stay the same for any type of Java server, such as the Apache Tomcat, and not just for the GAE[Google app engine].
 All the communication between the client side and the server side will be done with servlets.
+As always, there is a better tutorial, which can be found [here](http://www.vogella.com/articles/EclipseWTP/article.html)
 
 ## The class <code>HttpServlet</code>
 A servlet is any class extending <code>HttpServlet</code>. It has two major functions to overload:
@@ -16,7 +17,7 @@ The servlet will be created in the chosen location, under the src (sources) dire
 Note: if you cannot add a servlet (i.e. there is no such option), download the plugin Web Tools Platform from http://download.eclipse.org/webtools/updates
 
 ## Calling the servlet
-
+We will discuss how to call a servlet later in this course. Some information regarding that subject can be found [here](https://github.com/jce-il/se-class/wiki/Setting-your-server-definitions#calling-a-servlet)
 ## Programming the servlet
 Note that the servlet, as a Java class, can call any other class in the normal ways.
 The servlet's <code>doGet</code> method will be called when requested by the client, for example by just calling the servlet's services by name (see [calling the servlet](Server side#Calling the servlet)).
