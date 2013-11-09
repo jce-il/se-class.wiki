@@ -25,15 +25,16 @@ In order to define a new jsp (which is also a servlet, just easier to use)
 
 ### Calling the servlet
 There are two ways of calling the servlet. By url mapping, and by directly asking for it's functions (we will discuss the later one, later in this course).
-The servlet mapping is used with a url pattern, where the servlet will be called by calling thise pattern 
+The servlet mapping is used with a url pattern, where the servlet will be called by calling these pattern 
 <code>
 
 	<servlet-mapping>
 		<servlet-name>greetServlet</servlet-name>
-		<url-pattern>/googlefreelancerpage/greet</url-pattern>
+		<url-pattern>/greet</url-pattern>
 	</servlet-mapping>
 	<servlet>
 </code>
+The above example will be called in http://client-id.appspot.come/greet
 Note that the servlet name is the same as above.
 
 ## Welcome file
