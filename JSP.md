@@ -14,7 +14,7 @@ Note: remember to set your charset to UTF8 in the JSP as well (may appear twice,
 <code>		 <%@ page language="java" contentType="text/html; charset=UTF-8" pageEncoding="UTF-8"%>
 		<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /></code>
 ## Calling JSP
-
+Explanations about how to display JSPs can be found [here](https://github.com/jce-il/se-class/wiki/Setting-your-server-definitions#calling-a-servlet).
 ## Implementation: Having a navigation bar in every page with JSP
 Define a JSP, that will include your navigation bar, say "navigation.jsp".
 In each of your JSPs that should be presented, use <code><%@ include file="header.jsp" %></code> where you want the navigation to appear.
