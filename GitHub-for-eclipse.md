@@ -29,4 +29,4 @@ Or
 * Each one works on a different branch, only one team member is allowed to merge branches to the master (usually this one is called the integrator).
 
 
- 
+* Remarks: there are more advanced possible [workflows](https://www.atlassian.com/git/workflows), e.g. [gitflow](http://nvie.com/posts/a-successful-git-branching-model/)
