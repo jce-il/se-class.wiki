@@ -1,3 +1,4 @@
+* [[Home]]
 * [[Schedule]]
 	* [[Week1]]
 	* [[Week2]]
