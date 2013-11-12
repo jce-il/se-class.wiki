@@ -6,6 +6,7 @@
 	* [[Week4]]
 	* [[Week5]]
 	* [iterations](https://github.com/jce-il/se-class/blob/master/project/se14a-proj05-iterations.pdf?raw=true)
+	* [[Week6]]
 * [[Projects]] and teams
 * [[Meetings]]
 * Environment
