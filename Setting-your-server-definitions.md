@@ -11,16 +11,16 @@ The WEB-INF directory can only be accessed by the server, and gives you the chan
 ### Defining the servlet
 The servlet is defined under the <code><servlet></code> tag.
 In order to define a new servlet (which is not a jsp)
-<code>	<servlet>
-		<servlet-name>greetServlet</servlet-name>
-		<servlet-class>myPackage.server.GreetingServiceImpl</servlet-class>
-	</servlet></code>
+<code>	\<servlet>
+		\<servlet-name>greetServlet\</servlet-name>
+		\<servlet-class>myPackage.server.GreetingServiceImpl\</servlet-class>
+	\</servlet></code>
 In order to define a new jsp (which is also a servlet, just easier to use)
 <code>
-	<servlet>
-		<servlet-name>myJSP</servlet-name>
-		<jsp-file>/WEB-INF/myJSP.jsp</jsp-file>
-	</servlet>
+	\<servlet>
+		\<servlet-name>myJSP\</servlet-name>
+		\<jsp-file>/WEB-INF/myJSP.jsp\</jsp-file>
+	\</servlet>
 </code>
 
 ### Calling the servlet
