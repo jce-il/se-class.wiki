@@ -1,8 +1,7 @@
 #  Version Control with Git, ZFR Review, Start Iterations
-We will learn about version control systems and especially git. We will review your ZFR so we know you are prepared for the project iteration phase.
+We will learn about version control systems and especially git. We will review your ZFR so we know you are prepared for the project iteration phase. We will also complete the back end tutorial.
 
-![Dilbert Estimation](http://dilbert.com/dyn/str_strip/000000000/00000000/0000000/000000/00000/1000/800/1804/1804.strip.sunday.gif
-)
+![Lost octocat](http://cdn.shopify.com/s/files/1/0070/7032/files/octocat_dude_on_6th_street_in_austin_grande.jpg?114000)
 
 * [Lecture Slides](https://github.com/jce-il/se-class/blob/master/lecture/se14a-06-vcs.pdf?raw=true)
   * [Git Parable Slides](https://github.com/jherland/git_parable)
@@ -17,4 +16,7 @@ Go to http://try.github.io and go over the git tutorial. **Important** before yo
 When you finish the tutorial submit the link to your badge (example). You can find it later through the codeschool [account page](https://www.codeschool.com/account) -> My Report Card (-> Make Public) -> Earned Badges (click the badge to copy it's link).
 
 ## Other Resources and links
-- See many links in slides
+See many links in slides, some more:
+- http://www.softwarearchiblog.com/2013/09/understanding-git.html (בלוג בעברית)
+- Nice tutorial from Atlasian (bitbucket): https://www.atlassian.com/git/tutorial/git-basics
+- [githug](https://github.com/Gazler/githug) a git learning game
