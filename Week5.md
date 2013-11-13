@@ -22,5 +22,7 @@ By midnight of Saturday the 16/11 you need to:
 By midnight of Tuesday the 19/11:
 * Optional: submit a revised ZFR submission.
 
+Optional: work on the try git exercise of [next week](Week6) to get familiar with git
+
 ## Other Resources and links
 - Elad Sofer, [יאללה סקראם](http://blog.thescrumster.com/?p=25)
