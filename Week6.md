@@ -1,7 +1,7 @@
 #  Version Control with Git, ZFR Review, Start Iterations
 We will learn about version control systems and especially git. We will review your ZFR so we know you are prepared for the project iteration phase. We will also complete the back end tutorial.
 
-![Lost octocat](http://cdn.shopify.com/s/files/1/0070/7032/files/octocat_dude_on_6th_street_in_austin_grande.jpg?114000)
+![version control](http://smutch.github.io/VersionControlTutorial/_images/vc-xkcd.jpg)
 
 * [Lecture Slides](https://github.com/jce-il/se-class/blob/master/lecture/se14a-06-vcs.pdf?raw=true)
   * [Git Parable Slides](https://github.com/jherland/git_parable)
@@ -20,3 +20,4 @@ See many links in slides, some more:
 - http://www.softwarearchiblog.com/2013/09/understanding-git.html (בלוג בעברית)
 - Nice tutorial from Atlasian (bitbucket): https://www.atlassian.com/git/tutorial/git-basics
 - [githug](https://github.com/Gazler/githug) a git learning game
+- [learn git branching](http://pcottle.github.io/learnGitBranching/)
