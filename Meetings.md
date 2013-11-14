@@ -12,6 +12,10 @@
 | 6. 17/11 | ZFR 1  | [JBTest](https://github.com/ravitle/JBTest/wiki/Main-Page)         |
 | 6. 17/11 | ZFR 2  | [Deadbook](https://github.com/orenger/Deadbook)|         |
 
+## 19/11 ZFR Review (Targil)
+
+| Time | Project |
+|------|---------|
 
 ## 20/10 Project Ideas Presentations / Review
 
