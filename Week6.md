@@ -1,5 +1,5 @@
 #  Version Control with Git, ZFR Review, Start Iterations
-We will learn about version control systems and especially git. We will review your ZFR so we know you are prepared for the project iteration phase. We will also complete the back end tutorial.
+We will learn about version control systems and especially git. We will review your ZFR so we know you are prepared for the project iteration phase.
 
 ![version control](http://smutch.github.io/VersionControlTutorial/_images/vc-xkcd.jpg)
 
