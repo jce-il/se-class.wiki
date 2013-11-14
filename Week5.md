@@ -1,4 +1,5 @@
-#  Project Management (Planning, Estimation & Scrum), ZFR, Version Control with Git, Back-end Infrastructure
+#  Project Management (Planning, Estimation & Scrum), ZFR, Back-end Infrastructure
+
 In this week we will finish our preparations for the rest of the development, We we learn basic project management, especially planning and estimation. We will learn about the Scrum agile management life cycle. We will plan the rest of the development using the github issues system. We will also review the SDS document of two projects and prepare for the Zero Feature Release. We will learn about web back-end development which will help you have a solid infrastructure for the rest of the project. Finally, the code you write this week will be hosted on github.
 
 ![Dilbert Estimation](http://dilbert.com/dyn/str_strip/000000000/00000000/0000000/000000/00000/1000/800/1804/1804.strip.sunday.gif
@@ -10,7 +11,7 @@ In this week we will finish our preparations for the rest of the development, We
 ## Tasks
 By midnight of Saturday the 16/11 you need to:
 * Submit [this form](https://docs.google.com/forms/d/19Jo6sGuCQnKhdwc2BwoeEVuSt_QwSe_3bwdNPa0o6jw/viewform) with your ZFR - see detailed [iterations](https://github.com/jce-il/se-class/blob/master/project/se14a-proj05-iterations.pdf?raw=true) instructions.
-* 2 teams should register for ZFR class review in the [[Meetings]] page. The rest will be reviewed offline.
+* 2 teams should register for ZFR class review in the [[Meetings]] page. The rest will be reviewed at Targil ([registr](Meetings#1911-zfr-review-targil)).
 * Submit a link to your back end system production:
   * Reminder: learn how to work with JSPs [here](JSP) and how to define the server to work with them [here](Setting-your-server-definitions).
   * Change all your web pages to JSPs.
