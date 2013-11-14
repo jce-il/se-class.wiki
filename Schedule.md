@@ -7,9 +7,9 @@
 | [3. 27/10](Week3) | Personal 1 Hello HTML<br/>Project 2 Initiation | Requirements,<br/> Project SRS, Inception Review | Prototype (front end) & SRS |
 | [4. 3/11](Week4)  | Project 3 SRS + Prototype I  | Design, <br/>Project SDS, SRS Review | Prototype (front end) & SDS |
 | [5. 10/11](Week5) | Project 4 SDS + Prototype II  | Project Management & Scrum<br/>Project ZFR, SDS Review | Basic git & server side back end |
-| [6. 17/11](Week6) | Project 5 ZFR | Version Control<br/>ZFR Review | Advanced back end |
-| 7. 24/11 | Project Weekly Report<br/>Personal 2 [Try git](http://try.github.com) | Testing, <br/>Iter. 1 Planning Review | Progress and demo meetings |
-| 8. 1/12  | Project Weekly Report<br/>Personal 3 TDD Kata  | Testing II | "" |
+| [6. 17/11](Week6) | Project 5 ZFR | Version Control<br/>ZFR Review | ZFR Review |
+| 7. 24/11 | Project Weekly Report<br/>Personal 2 [Try git](http://try.github.com) | Testing, <br/>Iter. 1 Planning Review | Back end Storage |
+| 8. 1/12  | Project Weekly Report<br/>Personal 3 TDD Kata  | Testing II | Progress/demo meetings |
 | 9. 8/12  | Project Weekly Report  | Legacy Code<br/>Iteration Retro. & Planning | "" |
 | 10. 15/12| Project Weekly Report  | OO Design Principles <br/>Iteration Demo <br/>[Hour of code](http://csedweek.org)| "" |
 | 11. 22/12| Project Weekly Report  | Design Patterns <br/>Iteration Demo | "" |
