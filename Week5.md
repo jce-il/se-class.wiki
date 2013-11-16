@@ -7,7 +7,7 @@ In this week we will finish our preparations for the rest of the development, We
 
 * [Lecture Slides](https://github.com/jce-il/se-class/blob/master/lecture/se14a-05-management.pdf?raw=true)
 * [Scrum Slides](http://www.mountaingoatsoftware.com/uploads/presentations/Hebrew-Redistributable-Intro-Scrum.ppt)
-* [lecture](https://dl.dropboxusercontent.com/u/49247793/%D7%94%D7%A0%D7%93%D7%A1%D7%AA%20%D7%AA%D7%95%D7%9B%D7%A0%D7%94%20%D7%A1%D7%A8%D7%99%D7%A7%D7%95%D7%AA/%D7%94%D7%A0%D7%93%D7%A1%D7%AA%20%D7%AA%D7%95%D7%9B%D7%A0%D7%94%20-%2005%20-%20%D7%94%D7%A8%D7%A6%D7%90%D7%94.pdf)
+* [Lecture Summary Scan](https://dl.dropboxusercontent.com/u/49247793/%D7%94%D7%A0%D7%93%D7%A1%D7%AA%20%D7%AA%D7%95%D7%9B%D7%A0%D7%94%20%D7%A1%D7%A8%D7%99%D7%A7%D7%95%D7%AA/%D7%94%D7%A0%D7%93%D7%A1%D7%AA%20%D7%AA%D7%95%D7%9B%D7%A0%D7%94%20-%2005%20-%20%D7%94%D7%A8%D7%A6%D7%90%D7%94.pdf)
  
 
 ## Tasks
