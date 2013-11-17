@@ -2,7 +2,7 @@
 
 | # | Project Site        | Logo | Deployment | Task Board |
 |---|---------------------|------|------------|------------|
-| 1 |  [A-Smart-Lecturer](https://github.com/aglos/A-Smart-Lecturer/wiki)  |  ![aglos / A-Smart-Lecturer](http://img89.imageshack.us/img89/611/kk4.gif) |
+| 1 |  [A-Smart-Lecturer](https://github.com/aglos/A-Smart-Lecturer/wiki)  |  ![aglos / A-Smart-Lecturer](http://img89.imageshack.us/img89/611/kk4.gif) | | [Task Board] (https://trello.com/b/ACxo9YOn/aglos-a-smart-lecturer) |
 | 2 | [QuickMedicine](https://github.com/antoninarutme/quickmedicine/wiki#quickmedicine) | ![qm](https://mail.google.com/mail/u/1/?ui=2&ik=ef47f35f33&view=att&th=141e45b211cb65a5&attid=0.1&disp=thd&realattid=f_hn4a4yfa0&zw) |
 | 3 | [EventManager](https://github.com/AlexCherniak/EventManager/wiki) | ![EventManager](http://s14.postimg.org/nwiuvowq9/LOGO2.jpg) |
 | 4| [BESTeVent](https://github.com/ranitz/BESTeVent/wiki) | ![BESTeVent] (https://raw.github.com/ranitz/BESTeVent/master/Documents/best-event_ro_.jpg) |
