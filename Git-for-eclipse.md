@@ -17,7 +17,7 @@ Make sure that your name and email appears under User.
 
 ## Download
 File->Import->Git->URI
-pick the right repository, insert your user name and password, and download the files.  This will take a few minutes...
+pick the right repository (the uri should start with https:/.. and end with .git), insert your user name and password, and download the files.  This will take a few minutes...
 
 
 ## General working methodology
