@@ -7,6 +7,7 @@ We will learn about version control systems and especially git. We will review y
   * [Git Parable Slides](https://github.com/jherland/git_parable)
 
 ## Tasks
+* In the 19/11 you need to approve your ZFR. Set a meeting of 10 minutes [here](https://github.com/jce-il/se-class/wiki/Meetings#1911-zfr-review-targil). Whoever presented his ZFR in class does not need to register to that meeting.
 
 By midnight of Saturday the 23/11 you need to:
 * Submit a weekly status report OR iteration report through [this form](https://docs.google.com/forms/d/19Jo6sGuCQnKhdwc2BwoeEVuSt_QwSe_3bwdNPa0o6jw/viewform).
@@ -14,8 +15,6 @@ By midnight of Saturday the 23/11 you need to:
 * Personal HW 2 try git - use [this form](TBD) to submit a link to your earned try git badge:
 Go to http://try.github.io and go over the git tutorial. **Important**: before you start use the [link](https://www.codeschool.com/account/courses/try-git/add) that appears at the beginning of the instructions to log into code school (using your github credentials).<br/>
 When you finish the tutorial submit the link to your badge ([example](http://www.codeschool.com/users/149173/badges/121)). You can also find it later through the codeschool [account page](https://www.codeschool.com/account) -> My Report Card (-> Make Public) -> Earned Badges (click the badge to copy it's link).
-
-* In the 19/11 you need to approve your ZFR. Set a meeting of 10 minutes [here](https://github.com/jce-il/se-class/wiki/Meetings#1911-zfr-review-targil). Whoever presented his ZFR in class does not need to register to that meeting.
 
 ## Other Resources and links
 See many links in slides, some recommended tutorials:
