@@ -10,7 +10,7 @@
 | 5. 10/11 | SDS 1  | [EventManager](https://github.com/AlexCherniak/EventManager/wiki)|         |
 | 5. 10/11 | SDS 2  | [EasyWed](https://github.com/yana-g/EasyWed)|          |
 | 6. 17/11 | ZFR 1  | [JBTest](https://github.com/ravitle/JBTest/wiki/Main-Page)         |
-| 6. 17/11 | ZFR 2  | |         |
+| 6. 17/11 | ZFR 2  | [A-Smart-Lecturer](https://github.com/aglos/A-Smart-Lecturer)|         |
 
 ## 19/11 ZFR Review (Targil)
 
