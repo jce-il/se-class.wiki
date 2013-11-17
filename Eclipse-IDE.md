@@ -31,13 +31,15 @@ In order to debug your project, click the project, and then click debug->Debug a
 The console will display an address, for example:
 INFO: Module instance default is running at http://localhost:8888/
 run http://localhost:8888/ in any browser to see your website
+
 ### Deploying the project
 In order to deploy the project, right click the project->Google->Deploy to app engine
 Access the project at "Your project id".appspot.com
 
 ### Common issues
-Common issues will be added here during the course
+Common issues will be added here during the course. 
 Note that it is recommended to first do a google search in order to fix and error
+
 #### Deployment problems
 * Problem : When trying to deploy the project, Getting the error "Cannot get the System Java Compiler. Please use a JDK, not a JRE"
 * Solution : In the eclipse directory, open the file eclipse.ini (in notepad). Insert before -vmargs the two lines

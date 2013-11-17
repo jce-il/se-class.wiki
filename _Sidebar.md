@@ -15,7 +15,7 @@
 	* [[Git for eclipse]]
 * Programming
 	* General [[Instructions]]
-	* [Client side tutorial](http://www.codecademy.com/)
+	* [Client side tutorials](http://www.codecademy.com/) (external)
 	* [[Setting your server definitions]]
 	* [[Server side]]
 	* [[JSP]]
