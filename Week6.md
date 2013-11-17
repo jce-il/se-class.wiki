@@ -15,6 +15,8 @@ By midnight of Saturday the 23/11 you need to:
 Go to http://try.github.io and go over the git tutorial. **Important**: before you start use the [link](https://www.codeschool.com/account/courses/try-git/add) that appears at the beginning of the instructions to log into code school (using your github credentials).<br/>
 When you finish the tutorial submit the link to your badge ([example](http://www.codeschool.com/users/149173/badges/121)). You can also find it later through the codeschool [account page](https://www.codeschool.com/account) -> My Report Card (-> Make Public) -> Earned Badges (click the badge to copy it's link).
 
+* In the 19/11 you need to approve your ZFR. Set a meeting of 10 minutes [here](https://github.com/jce-il/se-class/wiki/Meetings#1911-zfr-review-targil). Whoever presented his ZFR in class does not need to register to that meeting.
+
 ## Other Resources and links
 See many links in slides, some recommended tutorials:
 - http://www.softwarearchiblog.com/2013/09/understanding-git.html (בלוג בעברית)
