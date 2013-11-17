@@ -19,7 +19,7 @@ By midnight of Saturday the 16/11 you need to:
   * Change all your web pages to JSPs.
   * Remove all your constant elements (i.e. Navigation, Header etc...) from your web pages, to a different JSP (called, for example, Navigation.jsp, Header.jsp).
   * Use the <code><%@ include file="header.jsp" %></code> tags to insert your navigation to your window.
-  * Install the [github plugin for eclipse](GitHub for eclipse) or [Github for Windows](http://windows.github.com/), and upload your code.
+  * Install the egit - [git plugin for eclipse](Git for eclipse) or [Github for Windows](http://windows.github.com/), and upload your code.
   * Submit [this form](https://docs.google.com/forms/d/19Jo6sGuCQnKhdwc2BwoeEVuSt_QwSe_3bwdNPa0o6jw/viewform).
 
 By midnight of Tuesday the 19/11:
