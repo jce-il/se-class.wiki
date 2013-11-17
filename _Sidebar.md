@@ -12,7 +12,7 @@
 * Environment
 	* [[Eclipse IDE]]
 	* [[Google app engine]]
-	* [[GitHub for eclipse]]
+	* [[Git for eclipse]]
 * Programming
 	* General [[Instructions]]
 	* [Client side tutorial](http://www.codecademy.com/)
