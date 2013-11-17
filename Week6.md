@@ -16,8 +16,9 @@ Go to http://try.github.io and go over the git tutorial. **Important**: before y
 When you finish the tutorial submit the link to your badge ([example](http://www.codeschool.com/users/149173/badges/121)). You can also find it later through the codeschool [account page](https://www.codeschool.com/account) -> My Report Card (-> Make Public) -> Earned Badges (click the badge to copy it's link).
 
 ## Other Resources and links
-See many links in slides, some more:
+See many links in slides, some recommended tutorials:
 - http://www.softwarearchiblog.com/2013/09/understanding-git.html (בלוג בעברית)
 - Nice tutorial from Atlasian (bitbucket): https://www.atlassian.com/git/tutorial/git-basics
 - [githug](https://github.com/Gazler/githug) a git learning game
 - [learn git branching](http://pcottle.github.io/learnGitBranching/)
+- http://gitimmersion.com/
