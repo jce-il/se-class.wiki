@@ -14,7 +14,7 @@
 	3. [[SRS]]
 	4. [[SDS]]
 	5. [Iterations](https://github.com/jce-il/se-class/blob/master/project/se14a-proj05-iterations.pdf?raw=true)
-* Prototype / Progrqmming
+* Prototype / Programming
 	* General [[Instructions]]
 	* [[Prototype]]
 	* [[Eclipse IDE]]
