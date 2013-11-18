@@ -1,4 +1,4 @@
-**strong Google App Engine**([GAE](https://developers.google.com/appengine/)) is a cloud computing platform for developing and hosting web applications.
+**Google App Engine**([GAE](https://developers.google.com/appengine/)) is a cloud computing platform for developing and hosting web applications.
 
 ## Creating applications
 Go to the [Google app engine](https://appengine.google.com/), log in if needed, and press Create Application
