@@ -1,20 +1,25 @@
 * [[Home]]
+* [[Projects]] and teams
+* [[Meetings]]
 * [[Schedule]]
 	* [[Week1]]
 	* [[Week2]]
 	* [[Week3]]
 	* [[Week4]]
 	* [[Week5]]
-	* [iterations](https://github.com/jce-il/se-class/blob/master/project/se14a-proj05-iterations.pdf?raw=true)
 	* [[Week6]]
-* [[Projects]] and teams
-* [[Meetings]]
-* Environment
+* Project Instructions
+	1. [Idea](https://github.com/jce-il/se-class/blob/master/project/se14a-proj01-idea.pdf?raw=true)
+	2. [Initiation](Project-wiki-instructions)
+	3. [[SRS]]
+	4. [[SDS]]
+	5. [Iterations](https://github.com/jce-il/se-class/blob/master/project/se14a-proj05-iterations.pdf?raw=true)
+* Prototype / Progrqmming
+	* General [[Instructions]]
+	* [[Prototype]]
 	* [[Eclipse IDE]]
 	* [[Google app engine]]
 	* [[Git for eclipse]]
-* Programming
-	* General [[Instructions]]
 	* [Client side tutorials](http://www.codecademy.com/) (external)
 	* [[Setting your server definitions]]
 	* [[Server side]]
