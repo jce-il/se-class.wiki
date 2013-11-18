@@ -14,7 +14,7 @@ From last week, by Tuesday:
 * Optional: You can resubmit by mail your project SRS for a second review
 
 By midnight of Saturday the 9/11 you need to:
-* Submit (link by mail) of your software design specification, see details [[SDS instructions]].
+* Submit (link by mail) of your software design specification, see detailed [[SDS]] instructions.
 * 2 teams should register for SDS class review in the [[Meetings]] page. The rest will be reviewed offline and by a technical client/stakeholder.
 * By this time you should have a basic prototype (without any functionality). Finish the prototype of your project's front end, by adding the functionality (see [[Prototype]] instructions).
 
