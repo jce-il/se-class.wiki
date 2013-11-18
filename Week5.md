@@ -29,3 +29,4 @@ Optional: work on the try git exercise of [next week](Week6) to get familiar wit
 
 ## Other Resources and links
 - Elad Sofer, [יאללה סקראם](http://blog.thescrumster.com/?p=25)
+- Google App Engine [Getting Started](https://developers.google.com/appengine/docs/java/gettingstarted/introduction) and [Tutorials](http://googcloudlabs.appspot.com/)
