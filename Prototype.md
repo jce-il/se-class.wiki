@@ -13,6 +13,6 @@ Note that the prototype, and it's code, should be presentable.
 
 ## Future use of prototype
 You are not required to use the prototype in the future in any way. However, since you are already doing a lot of work, it can be nice to keep that option open for you:
-* Seperate the CSS from the HTML file, so you will be able to use your future design.
+* Seperate the CSS from the HTML file, so you will be able to re-use your future design.
 * Seperate Navigation, Headers, Footers and so on with the Nav,Header,Footer tags.
 * Put the javascripts in different file from the HTML
