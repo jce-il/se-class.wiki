@@ -31,7 +31,7 @@
 |14:10 |[JBTest](https://github.com/ravitle/JBTest?source=c)||
 |14:20 |[Wed4u]||
 |14:30 |[PC-Recipes](https://github.com/liorzaken/PC-Recipes)||
-||||
+|14:40|[EventManager](https://github.com/AlexCherniak/EventManager/wiki)||
 ||||
 ||||
 ||||
