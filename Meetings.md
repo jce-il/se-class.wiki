@@ -33,7 +33,7 @@
 |14:30 |[PC-Recipes](https://github.com/liorzaken/PC-Recipes)||
 |14:40|[EventManager](https://github.com/AlexCherniak/EventManager/wiki)||
 |14:50|[BreakingCode](https://github.com/ShahafZada/DASP/wiki)||
-||||
+|15:00|[ezhome](https://github.com/yinondv/EZHome)||
 ||||
 
 ## 20/10 Project Ideas Presentations / Review
