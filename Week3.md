@@ -11,9 +11,9 @@ From last week, by Tuesday:
 * You can resubmit by mail your project inception for a second review
 
 By midnight of Saturday the 2/11 you need to:
-* Send over the SRS document by mail and also uploaded to the wiki, see [detailed instructions](SRS).
+* Send over the SRS document by mail and also uploaded to the wiki, see detailed [[SRS]] instructions.
 * 2 teams should register for class review in the [[Meetings]] page. The rest will be reviewed offline.
-* Start working on a prototype of your project's front end (see [instructions](Prototype)). You should finish a basic prototype (mainly placing links and elements in the screen, without any functionality). This week you only need to deploy your basic prototype and send a link to what you have done. The full prototype in due in 2 weeks.
+* Start working on a prototype of your project's front end (see [[Prototype] instruction)). You should finish a basic prototype (mainly placing links and elements in the screen, without any functionality). This week you only need to deploy your basic prototype and send a link to what you have done. The full prototype in due in 2 weeks.
 
 By midnight of Tuesday the 5/11:
 * After receiving the review for your SRS, you should add to your wiki (and send by mail) a report summary of that review (a document or wiki section) see [here](SRS review summary).
