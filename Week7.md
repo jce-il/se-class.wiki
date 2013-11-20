@@ -1,5 +1,5 @@
-#  Testing, Test Driven Development, Sprint Demo & Retrospective
-We will learn about testing version control systems and especially git. We will review your ZFR so we know you are prepared for the project iteration phase. In the targil you'll get final help with back end issues.
+#  Specification & Test Driven Development, Unit Testing with Junit,  Sprint Demo & Retrospective
+We will learn about specification/testing driven development. We will hold a lab for practicing TDD. In the "Targil" you'll get final help with server back-end issues.
 
 ![dilbert testing](http://dilbert.com/dyn/str_strip/000000000/00000000/0000000/000000/90000/8000/900/98952/98952.strip.gif)
 
