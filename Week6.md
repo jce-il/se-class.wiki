@@ -12,7 +12,7 @@ We will learn about version control systems and especially git. We will review y
 By midnight of Saturday the 23/11 you need to:
 * Submit a weekly status report OR iteration report through [this form](https://docs.google.com/forms/d/19Jo6sGuCQnKhdwc2BwoeEVuSt_QwSe_3bwdNPa0o6jw/viewform).
 * 2 teams that are finishing an iteration should register for a class iteration demo in the [[Meetings]] page (probably too early by now)
-* Personal HW 2 try git - use [this form](TBD) to submit a link to your earned try git badge:
+* Personal HW 2 try git - use [this form](https://docs.google.com/forms/d/19Jo6sGuCQnKhdwc2BwoeEVuSt_QwSe_3bwdNPa0o6jw/viewform) to submit a link to your earned try git badge:
 Go to http://try.github.io and go over the git tutorial. **Important**: before you start use the [link](https://www.codeschool.com/account/courses/try-git/add) that appears at the beginning of the instructions to log into code school (using your github credentials).<br/>
 When you finish the tutorial submit the link to your badge ([example](http://www.codeschool.com/users/149173/badges/121)). You can also find it later through the codeschool [account page](https://www.codeschool.com/account) -> My Report Card (-> Make Public) -> Earned Badges (click the badge to copy it's link).
 
