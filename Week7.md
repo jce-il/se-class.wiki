@@ -6,8 +6,8 @@ We will learn about specification/testing driven development. We will hold a lab
 * [Lecture Slides](https://github.com/jce-il/se-class/blob/master/lecture/se14a-07-testing-tdd.pdf?raw=true)
 
 ## Tasks
-- Every saturday night submit a project status report or iteration completion report.
-- In a week you have finished an iteration sign at the [[Meetings]] page for a demo.
+- Every Saturday night submit a project status report or iteration completion report.
+- In a week you have finished an iteration sign at the [[Meetings]] page for a demo and next iteration planning review (at class or Targil).
 
 By midnight of Saturday the 8/12 you need to:
 * Personal HW 3 [String Calculator TDD Kata](http://osherove.com/tdd-kata-1/). See instructions in lecture slides. use [this form](TBD) to submit a link to your repository
