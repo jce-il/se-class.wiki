@@ -8,7 +8,7 @@
 | [4.  3/11](Week4) | Design, <br/>Project SDS, SRS Review | Prototype (front end) & SDS | Project 4 SDS + Prototype II  | 
 | [5. 10/11](Week5) | Project Management & Scrum<br/>Project ZFR, SDS Review | Basic git & server side back end | Project 5 ZFR | 
 | [6. 17/11](Week6) | Version Control<br/>ZFR Review | ZFR Review |  Project Weekly Report<br/>Personal 2 Try Git | 
-| 7. 24/11 | Testing<br/>Testing Lab | Back end Storage | Project Weekly Report |
+| [7. 24/11](Week7) | Testing<br/>Testing Lab | Back end Storage | Project Weekly Report |
 | 8. 1/12  | (Hanuka - no class) | Progress/demo meetings | Project Weekly Report <br/><br/>Personal 3 TDD Kata |
 | 9. 8/12  | Testing II or Legacy Code<br/>Iteration Retro. & Planning | "" | Project Weekly Report  | 
 | 10. 15/12| OO Design Principles <br/>Iteration Demo <br/>[Hour of code](http://csedweek.org)| "" | Project Weekly Report  | 
