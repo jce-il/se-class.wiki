@@ -25,5 +25,6 @@
 	* [[Setting your server definitions]]
 	* [[Server side]]
 	* [[JSP]]
+* [Submission Form](https://docs.google.com/forms/d/19Jo6sGuCQnKhdwc2BwoeEVuSt_QwSe_3bwdNPa0o6jw/viewform)
 * [Course Forum - FB](https://www.facebook.com/groups/695027433843224/)
 * [Course Syllabus](https://github.com/jce-il/se-class/blob/master/downloads/se14a-syllabus.pdf?raw=true)

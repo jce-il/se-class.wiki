@@ -10,8 +10,9 @@ We will learn about specification/testing driven development. We will hold a lab
 - In a week you have finished an iteration sign at the [[Meetings]] page for a demo and next iteration planning review (at class or Targil).
 
 By midnight of Saturday the 8/12 you need to:
-* Personal HW 3 [String Calculator TDD Kata](http://osherove.com/tdd-kata-1/). See instructions in lecture slides. use [this form](TBD) to submit a link to your repository
+* Personal HW 3 [String Calculator TDD Kata](http://osherove.com/tdd-kata-1/). See instructions in lecture slides. use [this form](https://docs.google.com/forms/d/19Jo6sGuCQnKhdwc2BwoeEVuSt_QwSe_3bwdNPa0o6jw/viewform) to submit a link to your repository
 
 ## Other Resources and links
 - [JUnit 4 Cookbook](http://junit.sourceforge.net/doc/cookbook/cookbook.htm)
+- [JUnit Getting Started](https://github.com/junit-team/junit/wiki/Getting-started) wiki (work in progress)
 - [More TDD Katas](https://github.com/garora/TDD-Katas)
