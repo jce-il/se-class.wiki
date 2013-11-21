@@ -20,7 +20,7 @@ When you finish the tutorial submit the link to your badge ([example](http://www
 See many links in slides, some recommended tutorials:
 - http://www.softwarearchiblog.com/2013/09/understanding-git.html (בלוג בעברית)
 - Nice tutorial from Atlasian (bitbucket): https://www.atlassian.com/git/tutorial/git-basics
-- Main git concepts for the git-scm reference [book](http://git-scm.com/book): [Getting Started - Git Basics](http://git-scm.com/book/en/Getting-Started-Git-Basics)
+- Main git concepts from the git-scm reference [book](http://git-scm.com/book): [Getting Started - Git Basics](http://git-scm.com/book/en/Getting-Started-Git-Basics)
 - [githug](https://github.com/Gazler/githug) a git learning game
 - [learn git branching](http://pcottle.github.io/learnGitBranching/)
-- http://gitimmersion.com/
+- Open source git server: http://gitimmersion.com/
