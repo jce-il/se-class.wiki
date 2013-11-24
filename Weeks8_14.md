@@ -1,7 +1,7 @@
 #  Rest of the course
 In the rest of the course we will learn various processes, methods and tools needed for being a successful software engineer.
  
-![xkcd checklist](http://imgs.xkcd.com/comics/tech_support_cheat_sheet.png)
+![dilbert demo](http://dilbert.com/dyn/str_strip/000000000/00000000/0000000/000000/00000/6000/600/6693/6693.strip.gif)
 
 |Week | Lecture Slides | Lecture Notes |
 |-----|----------------|---------------|
