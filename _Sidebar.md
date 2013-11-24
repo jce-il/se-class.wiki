@@ -9,6 +9,7 @@
 	* [[Week5]]
 	* [[Week6]]
 	* [[Week7]]
+	* [[Weeks8_14]]
 * Project Instructions
 	1. [Idea](https://github.com/jce-il/se-class/blob/master/project/se14a-proj01-idea.pdf?raw=true)
 	2. [Initiation](Project-wiki-instructions)
