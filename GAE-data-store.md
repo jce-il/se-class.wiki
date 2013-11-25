@@ -28,6 +28,7 @@ Code example for the Persistence Manager:
 Classes should help the persistence manager with telling him which properties are important, and which aren't. In addition, in order to use search in the future, some property should be defined as the key.
 
 Example code:
+
     package dbManager;
 
     import javax.jdo.annotations.PersistenceCapable;
@@ -36,14 +37,17 @@ Example code:
     import javax.jdo.annotations.PrimaryKey;
 
 This line allows us to work with the Persistence Manager on that class
+
         @PersistenceCapable(identityType = IdentityType.APPLICATION)
         public class SomeKindOfDataClass
         {
 	
 This line tell the persistence that this field is the primary key of this class. This means that this key is unique in the database.
+
 	    @PrimaryKey
 	    public String someNameID;
 This line tell the persistence manager to save the next field
+
 	    @Persistent
 	    public String someField;
 	    
@@ -54,7 +58,32 @@ This line tell the persistence manager to save the next field
 	    }
 
     }
-Note that the 
+Note that the class is a regular class. it can have other fields, and methods as well.
 ## Preparing the connection to the DataStore
+Usually, we have one datastore, or one database. In that case it is recommended that your project will have a singleton class that can connect to your database.
+Example code for connection to the DataStore:
+
+    package dbManager;
+
+    import javax.jdo.PersistenceManager;
+
+    import com.google.appengine.api.datastore.DatastoreService;
+    import com.google.appengine.api.datastore.DatastoreServiceFactory;
+    public final class DataStoreDatabaseManager
+     {
+     	DatastoreService datastore = DatastoreServiceFactory.getDatastoreService();
+     	PersistenceManager pm = PMF.get().getPersistenceManager();
+     	private DataStoreDatabaseManager() {}
+     	private static DataStoreDatabaseManager instance = null;
+    	public static DataStoreDatabaseManager getInstance()
+     	{
+    		if (instance == null)
+	     		instance = new DataStoreDatabaseManager();
+     		return instance;
+    	}
+
+    }
 
 ## Using the DataStore 
+
+## Watching your data online
