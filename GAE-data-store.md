@@ -7,7 +7,8 @@ A DataStore stores objects, and not just lines. That means that the DataStore wi
 The Persistence Manager is a class responsible for the **structure** of your database.
 The Persistence Manager should be unique per Data Store used (since we use only 1 DataStore at the moment, it should be a singleton)
 Code example for the Persistence Manager:
-`package dbManager;
+<code>
+package dbManager;
 
 import javax.jdo.JDOHelper;
 import javax.jdo.PersistenceManagerFactory;
@@ -21,7 +22,8 @@ public final class PMF {
     public static PersistenceManagerFactory get() {
         return pmfInstance;
     }
-}`
+}
+</code>
 ## Preparing the classes
 
 ## Preparing the connection to the DataStore
