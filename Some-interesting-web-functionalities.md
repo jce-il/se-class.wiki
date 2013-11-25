@@ -1,0 +1,13 @@
+This will be a brief description of some Web functionalities available:
+
+## AJAX
+AJAX stands for Asynchronous JavaScript and XML.
+AJAX let us send and receive data from the serve, without refreshing the page (i.e. calling doGet or doPost while staying on the page).
+
+For a tutorial in AJAX look [here](http://www.quackit.com/ajax/tutorial/ajax_example.cfm).
+
+## Responsive web design
+Responsive web design means fitting your website to the client-site.
+The simplest way to do so is to define different CSS files for different devices (According to screen size).
+
+For a tutorial in Response web design look [here](http://webdesignerwall.com/tutorials/responsive-design-in-3-steps).
