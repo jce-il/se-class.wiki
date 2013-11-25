@@ -83,7 +83,32 @@ Example code for connection to the DataStore:
     	}
 
     }
+## Inserting data to the DataStore
+Simply enough, you can use the PMF to insert data into your DataStore:
 
-## Using the DataStore 
+    MyClass c = new MyClass();
+    c.key = "a";
+    c.TheField = "b";
+    PMF.get().getPersistenceManager().makePersistent(c);
 
-## Watching your data online
+However, that would be not object oriented. Do those actions inside the Database Manager, and thus you will be able to switch to other types of databases easily.
+
+## Getting data from the DataStore 
+The syntax for querying the datastore is not unique, and can be done in many ways. The following will give a short code example for querying all the classes of type "MyClass" with their field "TheField" equals "TheValue":
+
+    PersistenceManager pm = PMF.get().getPersistenceManager();
+    javax.jdo.Query query = pm.newQuery(MyClass.class);
+    query.setFilter("TheField== " + TheValue);
+    List<MyClass> list = (List<MyClass>) query.execute();
+
+And the <code>list</code> variable will contain all the classes fitting that condition
+
+Use the query inside the DataBase manager or some data manager, and not throughout your code.
+## Watching your data when debugging
+Usually when debugging, your server is deployed to http://localhost:8888.
+Once the server is deployed locally, you can watch your data in http://localhost:8888/_ah/admin by clicking the DataStore Viewer.
+
+
+## Common Issues
+### Not having JDO
+Instructions about where to get JDO can be found (here)[https://developers.google.com/appengine/docs/java/datastore/jdo/overview].
