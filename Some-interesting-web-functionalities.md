@@ -19,3 +19,9 @@ JSON is used to pass data between server and client as an xml form. The main abi
 GSON is simple to use, and is used a lot in many web-sites, and on mobile devices as well.
 For example code look [here](http://kylewbanks.com/post/show/Tutorial-Android-Parsing-JSON-with-GSON).
 
+## AngularJS
+Enhancement for JQuery, gives more functionality.
+For documentation look [here](http://docs.angularjs.org/api/angular.element).
+
+## Object Oriented Javascript
+Enough said. Look [here](http://www.scorchsoft.com/blog/how-to-write-object-oriented-javascript/) for example.
