@@ -25,3 +25,8 @@ For documentation look [here](http://docs.angularjs.org/api/angular.element).
 
 ## Object Oriented Javascript
 Enough said. Look [here](http://www.scorchsoft.com/blog/how-to-write-object-oriented-javascript/) for example.
+
+## CSS animation
+CSS gives us much more then simple design. We can actually create simple animations using CSS3 only.
+For example look [here](https://daneden.me/animate/).
+
