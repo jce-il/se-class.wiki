@@ -8,21 +8,22 @@ The Persistence Manager is a class responsible for the **structure** of your dat
 The Persistence Manager should be unique per Data Store used (since we use only 1 DataStore at the moment, it should be a singleton)
 Code example for the Persistence Manager:
 <code>
-package dbManager;
+  package dbManager;
 
-import javax.jdo.JDOHelper;
-import javax.jdo.PersistenceManagerFactory;
+  import javax.jdo.JDOHelper;
 
-public final class PMF {
-    private static final PersistenceManagerFactory pmfInstance =
-        JDOHelper.getPersistenceManagerFactory("transactions-optional");
+  import javax.jdo.PersistenceManagerFactory;
 
-    private PMF() {}
+  public final class PMF {
+      private static final PersistenceManagerFactory pmfInstance =
+          JDOHelper.getPersistenceManagerFactory("transactions-optional");
 
-    public static PersistenceManagerFactory get() {
-        return pmfInstance;
-    }
-}
+      private PMF() {}
+
+      public static PersistenceManagerFactory get() {
+          return pmfInstance;
+      }
+  }
 </code>
 ## Preparing the classes
 
