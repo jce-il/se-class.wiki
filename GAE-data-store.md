@@ -98,8 +98,9 @@ The syntax for querying the datastore is not unique, and can be done in many way
 
     PersistenceManager pm = PMF.get().getPersistenceManager();
     javax.jdo.Query query = pm.newQuery(MyClass.class);
-    query.setFilter("TheField== " + TheValue);
-    List<MyClass> list = (List<MyClass>) query.execute();
+    query.setFilter("TheField== valueParameter");
+    query.declareParameters("String valueParameter");
+    List<MyClass> list = (List<MyClass>) query.execute("theValue");
 
 And the <code>list</code> variable will contain all the classes fitting that condition
 
