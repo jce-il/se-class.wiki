@@ -66,4 +66,4 @@
 ## Targil meetings
 | W. Date  | Time | Group      | Subject  | Remarks |
 |----------|------|------------|---------------|---------|
-| 1. 1.1.14 | 14:00| Example project | General help | Need to learn Ajax        |
+| 1. 1.1.14 | 14:00| Example project | General help | We need help with Ajax and responsive        |
