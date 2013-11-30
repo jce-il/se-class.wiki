@@ -67,3 +67,4 @@
 | W. Date  | Time | Group      | Subject  | Remarks |
 |----------|------|------------|---------------|---------|
 | 1.1.14 | 14:00| [PC-Recipes](https://github.com/liorzaken/PC-Recipes) | General help | We need help with Ajax and responsive        |
+| 3.12.14 | 14:10| [A Smart Lecturer](https://github.com/aglos/A-Smart-Lecturer) | General help | We need help with Ajax and responsive        |
