@@ -63,7 +63,7 @@
 | 18 | EventManager | Alex C. , Rani B. | [paper](https://www.dropbox.com/s/vivy6gjzhxpoz4m/EventManager.docx), [presentation](https://www.dropbox.com/s/kant51uraawx059/EventManager.pptx) |
 | 19 | FixTable | Talia C., Noam S. | [paper](https://www.dropbox.com/s/5y5p3jl7le4g2p4/FixTable.docx), [presentation](https://www.dropbox.com/s/dpjz1e6osuwxwfx/FixTable.pptx) |
 
-
+## Targil meetings
 | W. Date  | Time | Group      | Subject  | Remarks |
-|----------|------|_-----------|---------------|---------|
+|----------|------|------------|---------------|---------|
 | 1. 1.1.14 | 14:00| Example project | General help | Need to learn Ajax        |
