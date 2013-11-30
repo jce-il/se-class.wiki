@@ -68,3 +68,4 @@
 |----------|------|------------|---------------|---------|
 | 3.12.13 | 14:00| [PC-Recipes](https://github.com/liorzaken/PC-Recipes) | General help | We will update later
 | 3.12.13 | 14:10| [A Smart Lecturer](https://github.com/aglos/A-Smart-Lecturer) | General help | Using get in server side        |
+| 3.12.13 | 14:20| [Event Manager](https://github.com/AlexCherniak/EventManager/wiki) | General help | later        |
