@@ -62,3 +62,8 @@
 | 17 | EZHome | Roi S. , Yinon D. | [paper](https://www.dropbox.com/s/0gar1hhmzehas1v/%D7%94%D7%A6%D7%A2%D7%AA%20%D7%A4%D7%A8%D7%95%D7%99%D7%99%D7%A7%D7%98.pdf), [presentation](https://www.dropbox.com/s/798hek1spebjnqr/%D7%9E%D7%A6%D7%92%D7%AA%20%D7%9C%D7%A4%D7%A8%D7%95%D7%99%D7%99%D7%A7%D7%98%20%D7%94%D7%A0%D7%93%D7%A1%D7%AA%20%D7%AA%D7%95%D7%9B%D7%A0%D7%94.pptx) |
 | 18 | EventManager | Alex C. , Rani B. | [paper](https://www.dropbox.com/s/vivy6gjzhxpoz4m/EventManager.docx), [presentation](https://www.dropbox.com/s/kant51uraawx059/EventManager.pptx) |
 | 19 | FixTable | Talia C., Noam S. | [paper](https://www.dropbox.com/s/5y5p3jl7le4g2p4/FixTable.docx), [presentation](https://www.dropbox.com/s/dpjz1e6osuwxwfx/FixTable.pptx) |
+
+
+| W. Date  | Time | Group      | Subject  | Remarks |
+|----------|------|_-----------|---------------|---------|
+| 1. 1.1.14 | 14:00| Example project | General help | Need to learn Ajax        |
