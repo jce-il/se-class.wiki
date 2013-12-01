@@ -23,6 +23,14 @@
 |13. 5/1   | Iteration Demo |  |  |
 |13. 5/1   | Iteration Demo |  |  |
 
+## Targil meetings
+| W. Date  | Time | Group      | Subject  | Remarks |
+|----------|------|------------|---------------|---------|
+| 3.12.13 | 14:00| [PC-Recipes](https://github.com/liorzaken/PC-Recipes) | General help | We will update later
+| 3.12.13 | 14:10| [A Smart Lecturer](https://github.com/aglos/A-Smart-Lecturer) | General help | Using get in server side        |
+| 3.12.13 | 14:20| [Event Manager](https://github.com/AlexCherniak/EventManager/wiki) | General help | later        |
+
+
 ## 19/11 ZFR Review (Targil)
 
 | Time | Project |
@@ -63,9 +71,3 @@
 | 18 | EventManager | Alex C. , Rani B. | [paper](https://www.dropbox.com/s/vivy6gjzhxpoz4m/EventManager.docx), [presentation](https://www.dropbox.com/s/kant51uraawx059/EventManager.pptx) |
 | 19 | FixTable | Talia C., Noam S. | [paper](https://www.dropbox.com/s/5y5p3jl7le4g2p4/FixTable.docx), [presentation](https://www.dropbox.com/s/dpjz1e6osuwxwfx/FixTable.pptx) |
 
-## Targil meetings
-| W. Date  | Time | Group      | Subject  | Remarks |
-|----------|------|------------|---------------|---------|
-| 3.12.13 | 14:00| [PC-Recipes](https://github.com/liorzaken/PC-Recipes) | General help | We will update later
-| 3.12.13 | 14:10| [A Smart Lecturer](https://github.com/aglos/A-Smart-Lecturer) | General help | Using get in server side        |
-| 3.12.13 | 14:20| [Event Manager](https://github.com/AlexCherniak/EventManager/wiki) | General help | later        |
