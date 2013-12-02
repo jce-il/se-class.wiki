@@ -1,6 +1,6 @@
 As always, a better tutorial can be found [here](http://www.vogella.com/articles/EclipseGit/article.html).
 
-In general, master is your main branch, HEAD is the snapshot that your current working directory contains.
+In general, master is (a link to) your main branch and HEAD is (a link to) the commit you're working on top of.
 
 ## Installing the plugin
 install the plugin from http://download.eclipse.org/egit/updates  (in eclipse).
