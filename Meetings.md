@@ -13,8 +13,8 @@
 | 6. 17/11 | ZFR 2  | [A-Smart-Lecturer](https://github.com/aglos/A-Smart-Lecturer)|         |
 | 7. 24/11 | (no reviews - TDD lab ) |
 | 9. 8/12  | Iteration Demo | [Breaking Code](https://github.com/ShahafZada/DASP/wiki) |  |
-| 9. 8/12  | Iteration Demo | [PC-Recipes](https://github.com/liorzaken/PC-Recipes) |  |
-|10. 15/12 | Iteration Demo |  |  |
+| 9. 8/12  | Iteration Demo |  |  |
+|10. 15/12 | Iteration Demo | [PC-Recipes](https://github.com/liorzaken/PC-Recipes) |  |
 |10. 15/12 | Iteration Demo |  |  |
 |11. 22/12 | Iteration Demo |  |  |
 |11. 22/12 | Iteration Demo |  |  |
@@ -73,4 +73,3 @@
 | 17 | EZHome | Roi S. , Yinon D. | [paper](https://www.dropbox.com/s/0gar1hhmzehas1v/%D7%94%D7%A6%D7%A2%D7%AA%20%D7%A4%D7%A8%D7%95%D7%99%D7%99%D7%A7%D7%98.pdf), [presentation](https://www.dropbox.com/s/798hek1spebjnqr/%D7%9E%D7%A6%D7%92%D7%AA%20%D7%9C%D7%A4%D7%A8%D7%95%D7%99%D7%99%D7%A7%D7%98%20%D7%94%D7%A0%D7%93%D7%A1%D7%AA%20%D7%AA%D7%95%D7%9B%D7%A0%D7%94.pptx) |
 | 18 | EventManager | Alex C. , Rani B. | [paper](https://www.dropbox.com/s/vivy6gjzhxpoz4m/EventManager.docx), [presentation](https://www.dropbox.com/s/kant51uraawx059/EventManager.pptx) |
 | 19 | FixTable | Talia C., Noam S. | [paper](https://www.dropbox.com/s/5y5p3jl7le4g2p4/FixTable.docx), [presentation](https://www.dropbox.com/s/dpjz1e6osuwxwfx/FixTable.pptx) |
-
