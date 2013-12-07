@@ -29,6 +29,6 @@
         * [[Servlets continued]]
         * [[GAE data store]]
         * [Web Techniques](Some interesting web functionalities)
-* [Submission Forms](Submission links)
+* [Submission Forms](wiki/Submission links)
 * [Course Forum - FB](https://www.facebook.com/groups/695027433843224/)
 * [Course Syllabus](https://github.com/jce-il/se-class/blob/master/downloads/se14a-syllabus.pdf?raw=true)
