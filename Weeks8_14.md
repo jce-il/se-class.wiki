@@ -5,8 +5,8 @@ In the rest of the course we will learn various processes, methods and tools nee
 
 |Week | Lecture Slides | Lecture Notes |
 |-----|----------------|---------------|
-| 9   | | |
-
+| 9   | TDD Example    | We went over the Red-Green-Refactor cycle with a detailed StringCalcualtor Demo |
+| 10  |                | |
 ## Tasks
 - Every Saturday night submit a project status report or iteration completion report.
 - In a week you have finished an iteration sign at the [[Meetings]] page for a demo and next iteration planning review (at class or Targil).
