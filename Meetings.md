@@ -27,7 +27,7 @@
 | W. Date  | Time | Group      | Subject  | Remarks |
 |----------|------|------------|---------------|---------|
 | 10.12.13 | 14:00| [Breaking Code](https://github.com/ShahafZada/DASP) | General help | 
-| 3.12.13 | 14:10| [A Smart Lecturer](https://github.com/aglos/A-Smart-Lecturer) | General help | Using get in server side        |
+| 10.12.13 | 14:10| [A Smart Lecturer](https://github.com/aglos/A-Smart-Lecturer) | General help | General help        |
 | 3.12.13 | 14:20| [Event Manager](https://github.com/AlexCherniak/EventManager/wiki) | General help | later        |
 | 3.12.13 | 14:30| [Deadbook](https://github.com/orenger/Deadbook) | General help | Update later        |
 |3.12.13|14:40| [QuickMedicine](https://github.com/antoninarutme/quickmedicine/wiki) | General help||
