@@ -33,7 +33,7 @@
 | 10.12.13| 14:40|[PC-Recipes](https://github.com/liorzaken/PC-Recipes/wiki)| help with dbManager| errors while tring to upload to datastore|
 | 10.12.13| 14:40|[PC-Recipes](https://github.com/orenger/deadbook/wiki)| help with deadbook| How to connect to data store|
 | 3.12.13 | 14:20| [Event Manager](https://github.com/AlexCherniak/EventManager/wiki) | General help | later        |
-| 3.12.13 | 14:30| [Deadbook](https://github.com/orenger/Deadbook) | General help | Update later        |
+| 3.12.13 | 14:50| [Deadbook](https://github.com/orenger/Deadbook) | General help | Update later        |
 |3.12.13|14:40| [QuickMedicine](https://github.com/antoninarutme/quickmedicine/wiki) | General help||
 |3.12.13|15:00| easywed| code help||
 
