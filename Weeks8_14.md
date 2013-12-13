@@ -5,8 +5,11 @@ In the rest of the course we will learn various processes, methods and tools nee
 
 |Week | Lecture Slides | Lecture Notes |
 |-----|----------------|---------------|
+| 8   |                | Hanuka        |
 | 9   | TDD Example    | We went over the Red-Green-Refactor cycle with a detailed StringCalcualtor Demo |
-| 10  |                | |
+| 10  | [Mocking](https://github.com/jce-il/se-class/blob/master/lecture/se14a-09-unittesting3-mocks.pdf?raw=true) |  |
+| 11  |   |  |
+
 ## Tasks
 - Every Saturday night submit a project status report or iteration completion report.
 - In a week you have finished an iteration sign at the [[Meetings]] page for a demo and next iteration planning review (at class or Targil).
