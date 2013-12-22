@@ -38,6 +38,7 @@
 |3.12.13|14:40| [QuickMedicine](https://github.com/antoninarutme/quickmedicine/wiki) | General help||
 |3.12.13|15:00| easywed| code help||
 |24.12.13|14:00| [JBTest](https://github.com/ravitle/JBTest?source=c)| SQL server help||
+|24.12.13|14:15| [Breaking Code](https://github.com/ShahafZada/DASP) | General help ||
 |24.12.13|14:30| [EasyWed](https://github.com/yana-g/EasyWed)| General help||
 
 
