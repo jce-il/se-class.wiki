@@ -37,7 +37,7 @@
 | 3.12.13 | 14:30| [Deadbook](https://github.com/orenger/Deadbook) | General help | Update later        |
 |3.12.13|14:40| [QuickMedicine](https://github.com/antoninarutme/quickmedicine/wiki) | General help||
 |3.12.13|15:00| easywed| code help||
-|24.12.13|14:00| [JBTest](https://github.com/ravitle/JBTest?source=c)| General help||
+|24.12.13|14:00| [JBTest](https://github.com/ravitle/JBTest?source=c)| SQL server help||
 
 ## 19/11 ZFR Review (Targil)
 
