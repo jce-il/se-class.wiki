@@ -11,10 +11,10 @@
 | [7. 24/11](Week7) | Testing<br/>Testing Lab | Back end Storage | Project Weekly Report |
 | [8. 1/12](Weeks8_14)  | (Hanuka - no class) | Progress/demo meetings | Project Weekly Report <br/><br/>Personal 3 TDD Kata |
 | 9. 8/12  | Testing II - TDD example<br/>Iteration Demo, Retrospective & Planning | "" | Project Weekly Report  | 
-| 10. 15/12| Testing III - Dependencies & Mocks<br/>Iteration Demo <br/>[Hour of code](http://csedweek.org)| "" | Project Weekly Report  | 
-| 11. 22/12| OO Design Principles  / Design Patterns <br/>Iteration Demo | "" |                                              Project Weekly Report  | 
-| 12. 29/12| Advance Tools/CI <br/>Iteration Demo | "" |                                             Project Weekly Report  | 
-| 13. 5/1  | Git II / Guest Lecture /or Legacy Code<br/>Iteration Demo | "" |                                       Project Weekly Report  | 
+| 10. 15/12| (Snow - no class)<br/>[Hour of code](http://csedweek.org)| "" | Project Weekly Report  | 
+| 11. 22/12| Testing III - Dependencies & Mocks<br/>Iteration Demo <br/> | "" |                                              Project Weekly Report  | 
+| 12. 29/12| Legacy Code / OO Design Principles  / Design Patterns <br/>Iteration Demo | "" |                                             Project Weekly Report  | 
+| 13. 5/1  | Advance Tools/CI /Git II / Guest Lecture<br/>Iteration Demo | "" |                                       Project Weekly Report  | 
 | 14. 12/1 | UX <br/>Iteration Demo | "" |                                                           Project Weekly Report  | 
 | 15. 19/1 | Summary, **Project** Demo | "" |                                                        Project Weekly Report  | 
 |          | Exam | | |
