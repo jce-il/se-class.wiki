@@ -7,6 +7,9 @@
 ## Design
 - [Oh, the Methods You'll Compose](http://www.youtube.com/watch?v=3QbheQitF74) - about code readability (Dr. Seuss inspired short video)
 
+## Testing
+- [Effective Unit testing](http://www.kenneth-truyers.net/series/unit-testing-2/), Blog Series, 2012 
+
 ## Legacy Code / Refactoring
 - Sandy Metz, [Go Ahead, Make a Mess](http://www.youtube.com/watch?v=f5I1iyso29U&t=1m40s) (Lecture at Rocky Mountain Ruby 2012) 
 - Code Smells and Refactoring Catalogs:
