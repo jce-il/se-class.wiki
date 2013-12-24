@@ -4,6 +4,13 @@
 ## Version Control & Git
 - A [comparison](https://code.google.com/p/support/wiki/DVCSAnalysis) between Git an Mercurial for googlecode
 
+## Legacy Code / Refactoring
+- Sandy Metz, [Go Ahead, Make a Mess](http://www.youtube.com/watch?v=f5I1iyso29U&t=1m40s) (Lecture at Rocky Mountain Ruby 2012) 
+- Code Smells and Refactoring Catalogs:
+ - http://www.soberit.hut.fi/mmantyla/BadCodeSmellsTaxonomy.htm
+ - http://www.codinghorror.com/blog/2006/05/code-smells.html
+ - http://users.csc.calpoly.edu/~jdalbey/305/Lectures/SmellsToRefactorings
+
 ## Culture
 - [How to Run a Successful Open Source Project](http://mikehadlow.blogspot.co.uk/2013/12/how-to-run-successful-open-source.html)
 - Pamela Fox (Khan Academy), [Engineering Culture](https://speakerdeck.com/pamelafox/engineering-culture) slides
