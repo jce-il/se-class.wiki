@@ -12,5 +12,6 @@
  - http://users.csc.calpoly.edu/~jdalbey/305/Lectures/SmellsToRefactorings
 
 ## Culture
+- Jeffries, [The Four Project Values](http://www.xprogramming.com/Practices/PracValues.html)
 - [How to Run a Successful Open Source Project](http://mikehadlow.blogspot.co.uk/2013/12/how-to-run-successful-open-source.html)
 - Pamela Fox (Khan Academy), [Engineering Culture](https://speakerdeck.com/pamelafox/engineering-culture) slides
