@@ -9,7 +9,7 @@ In the rest of the course we will learn various processes, methods and tools nee
 | 9   | TDD Example    | We went over the Red-Green-Refactor cycle with a detailed StringCalcualtor Demo |
 | 10  |                | Snow          |
 | 11  | [Mocking](https://github.com/jce-il/se-class/blob/master/lecture/se14a-09-unittesting3-mocks.pdf?raw=true) |  |
-| 12  |   |  |
+| 12  | [Legacy Code & Refactoring](ttps://github.com/jce-il/se-class/blob/master/lecture/se14a-10-legacy.pdf?raw=true) ([Berkeley](https://drive.google.com/#folders/0BxKnkWLvWBrTVG9tQUk2a1p2eFk)-08)  | HW4: [Guilded Rose Kata](https://github.com/wouterla/GildedRose) |
 
 ## Tasks
 - Every Saturday night submit a project status report or iteration completion report.
