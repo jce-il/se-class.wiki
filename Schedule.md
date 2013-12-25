@@ -16,5 +16,5 @@
 | 12. 29/12| Legacy Code / OO Design Principles  / Design Patterns <br/>Iteration Demo | "" |                                             Project Weekly Report  | 
 | 13. 5/1  | Advance Tools/CI /Git II / Guest Lecture<br/>Iteration Demo | "" |                                       Project Weekly Report  | 
 | 14. 12/1 | UX <br/>Iteration Demo | "" |                                                           Project Weekly Report  | 
-| 15. 19/1 | Summary, **Project** Demo | "" |                                                        Project Weekly Report  | 
+| 15. 19/1 | Summary, **Project** Demo | "" |                                                        Project Retrospective<br/>Persoanal 4(optional): Legacy + Course Survey| 
 |          | Exam | | |
