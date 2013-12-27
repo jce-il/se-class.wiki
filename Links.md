@@ -1,11 +1,12 @@
 ## Agile & Scrum
 - [Scrum Cartoons](http://www.implementingscrum.com/section/blog/cartoons/)
 
-## Version Control & Git
-- A [comparison](https://code.google.com/p/support/wiki/DVCSAnalysis) between Git an Mercurial for googlecode
-
-## Design
+## Design and Architecture
+- Kevlin Henney, [The Architecture of Uncertainty](http://www.infoq.com/presentations/Architecture-Uncertainty), 2013. Broad discussion about architecture and related famous quotes.
 - [Oh, the Methods You'll Compose](http://www.youtube.com/watch?v=3QbheQitF74) - about code readability (Dr. Seuss inspired short video)
+
+## Version Control & Git
+- A [comparison](https://code.google.com/p/support/wiki/DVCSAnalysis) between Git an Mercurial for googlecode, 2008.
 
 ## Testing
 - [Effective Unit testing](http://www.kenneth-truyers.net/series/unit-testing-2/), Blog Series, 2012 
