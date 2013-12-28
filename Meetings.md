@@ -20,8 +20,12 @@
 |11. 22/12 | Iteration Demo | [Deadbook](https://github.com/orenger/Deadbook) | [Website](http://deadbook1.appspot.com/) |
 |12. 29/12 | Iteration Demo | [QuickMedecine](https://github.com/antoninarutme/quickmedicine/wiki) | [website](http://1.quick4med.appspot.com/) |
 |12. 29/12 | Iteration Demo |  |  |
-|13. 5/1   | Iteration Demo |  |  |
-|13. 5/1   | Iteration Demo |  |  |
+|13. 12/1   | Iteration Demo |  |  |
+|14. 19/1   | Project Demo |  |  |
+|  | 1. |  |  |
+|  | 2. |  |  |
+|  | 3. |  |  |
+|  | 4. |  |  |
 
 ## Targil meetings
 | W. Date  | Time | Group      | Subject  | Remarks |
