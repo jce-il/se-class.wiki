@@ -6,7 +6,7 @@
 - [Oh, the Methods You'll Compose](http://www.youtube.com/watch?v=3QbheQitF74) - about code readability (Dr. Seuss inspired short video)
 
 ## Version Control & Git
-- A [comparison](https://code.google.com/p/support/wiki/DVCSAnalysis) between Git an Mercurial for googlecode, 2008.
+- A [comparison](https://code.google.com/p/support/wiki/DVCSAnalysis) between Git and Mercurial for distributing google-code, 2008.
 
 ## Testing
 - [Effective Unit testing](http://www.kenneth-truyers.net/series/unit-testing-2/), Blog Series, 2012 
