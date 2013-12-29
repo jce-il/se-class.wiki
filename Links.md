@@ -18,6 +18,9 @@
  - http://www.codinghorror.com/blog/2006/05/code-smells.html
  - http://users.csc.calpoly.edu/~jdalbey/305/Lectures/SmellsToRefactorings
 
+## User Experience
+- [Introduction to the Design of Everyday Things](https://www.udacity.com/course/design101), Udacity Course, 2013
+
 ## Culture
 - Jeffries, [The Four Project Values](http://www.xprogramming.com/Practices/PracValues.html)
 - [How to Run a Successful Open Source Project](http://mikehadlow.blogspot.co.uk/2013/12/how-to-run-successful-open-source.html)
