@@ -18,7 +18,7 @@
 |10. 15/12 | Iteration Demo |  |  |
 |11. 22/12 | Iteration Demo | [PC-Recipes](https://github.com/liorzaken/PC-Recipes)  |  |
 |11. 22/12 | Iteration Demo | [Deadbook](https://github.com/orenger/Deadbook) | [Website](http://deadbook1.appspot.com/) |
-|12. 29/12 | Iteration Demo | [QuickMedecine](https://github.com/antoninarutme/quickmedicine/wiki) | [website](http://1.quick4med.appspot.com/) [datastore](https://appengine.google.com/datastore/explorer?submitted=1&app_id=s~quick4med&show_options=no&version_id=1.372658086934406414&kind=OrderedDrug&query=SELECT+*+FROM+Drug)|
+|12. 29/12 | Iteration Demo | [QuickMedecine](https://github.com/antoninarutme/quickmedicine/wiki) | [website](http://1.quick4med.appspot.com/)|
 |12. 29/12 | Iteration Demo |  |  |
 |13. 12/1   | Iteration Demo |  |  |
 |14. 19/1   | Project Demo |  |  |
