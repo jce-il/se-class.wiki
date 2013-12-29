@@ -6,6 +6,7 @@
 - [Oh, the Methods You'll Compose](http://www.youtube.com/watch?v=3QbheQitF74) - about code readability (Dr. Seuss inspired short video)
 
 ## Version Control & Git
+- A graphical [Git Cheat-sheet](http://www.ndpsoftware.com/git-cheatsheet.html) - fast explanations for the effect of different commands
 - A [comparison](https://code.google.com/p/support/wiki/DVCSAnalysis) between Git and Mercurial for distributing google-code, 2008.
 
 ## Testing
