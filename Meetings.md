@@ -47,6 +47,7 @@
 |24.12.13|14:45||||
 |24.12.13|15:00| [BESTeVent](https://github.com/ranitz/BESTeVent/wiki)| General help||
 |24.12.13|15:15| [A Smart Lecturer](https://github.com/aglos/A-Smart-Lecturer)| General help||
+|31.12.13|15:00| [BESTeVent](https://github.com/ranitz/BESTeVent/wiki)| General help||
 ## 19/11 ZFR Review (Targil)
 
 | Time | Project |
