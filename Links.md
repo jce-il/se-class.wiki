@@ -1,3 +1,4 @@
+
 ## Agile & Scrum
 - [Scrum Cartoons](http://www.implementingscrum.com/section/blog/cartoons/)
 
@@ -26,3 +27,7 @@
 - Jeffries, [The Four Project Values](http://www.xprogramming.com/Practices/PracValues.html)
 - [How to Run a Successful Open Source Project](http://mikehadlow.blogspot.co.uk/2013/12/how-to-run-successful-open-source.html)
 - Pamela Fox (Khan Academy), [Engineering Culture](https://speakerdeck.com/pamelafox/engineering-culture) slides
+
+## Web Programming
+- http://playground.html5rocks.com/, hands-on tutorials of html, css, js
+- www.w3schools.com
