@@ -1,4 +1,3 @@
-
 ## Agile & Scrum
 - [Scrum Cartoons](http://www.implementingscrum.com/section/blog/cartoons/)
 
@@ -22,6 +21,9 @@
 
 ## User Experience
 - [Introduction to the Design of Everyday Things](https://www.udacity.com/course/design101), Udacity Course, 2013
+
+## About Relevant Tools
+- Hubspot blog, [How We Deploy 300 Times a Day](http://dev.hubspot.com/blog/how-we-deploy-300-times-a-day), 2013: "Every minute code lives in a branch, it is aging and dying."
 
 ## Culture
 - Jeffries, [The Four Project Values](http://www.xprogramming.com/Practices/PracValues.html)
