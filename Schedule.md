@@ -2,7 +2,7 @@
 
 | W.Date   | Lecture (Sun.)       | Targil (Tue.)   |  Submissions (Sat. 24:00) | 
 |----------|----------------------|-----------------|---------------------------|
-| [1. 13/10](Week1) | -                    |Introduction, Logistics,<br/> Project Demo & Idea | [Dev. Env.](Instructions#setting-your-environment) & course procedures | Github registration<br/> Project 1 Idea  |
+| [1. 13/10](Week1) | Introduction, Logistics,<br/> Project Demo & Idea | [Dev. Env.](Instructions#setting-your-environment) & course procedures | Github registration<br/> Project 1 Idea  |
 | [2. 20/10](Week2) | Teams & SW Processes, Project Inception,<br/> Project Idea Review | Github & Wiki, hello html | Personal 1 Hello HTML<br/>Project 2 Initiation | 
 | [3. 27/10](Week3) | Requirements,<br/> Project SRS, Inception Review | Prototype (front end) & SRS | Project 3 SRS + Prototype I  | 
 | [4.  3/11](Week4) | Design, <br/>Project SDS, SRS Review | Prototype (front end) & SDS | Project 4 SDS + Prototype II  | 
