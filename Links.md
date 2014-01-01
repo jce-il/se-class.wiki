@@ -1,5 +1,6 @@
-## Agile & Scrum
-- [Scrum Cartoons](http://www.implementingscrum.com/section/blog/cartoons/)
+## Process / Agile / Scrum
+- Henrik Kniberg, [What is Agile, And why does in matter?](http://www.youtube.com/watch?v=HV4MlL3Otrw) - at Student TechFest 2013, Video with nice illustrations about the agile way. "Agile is early delivery of business value" 
+- [Waterful/History maturity model](https://plus.google.com/app/basic/stream/z123zn0gzr3jtzixc04cez5a5uitjd4j4hw), 2012. Humorous look at the different angles of the phrase Waterfall.
 
 ## Design and Architecture
 - Kevlin Henney, [The Architecture of Uncertainty](http://www.infoq.com/presentations/Architecture-Uncertainty), 2013. Broad discussion about architecture and related famous quotes.
