@@ -56,9 +56,10 @@
 |31.12.13|14:30| [BESTeVent](https://github.com/ranitz/BESTeVent/wiki) | Code help | 
 |31.12.13|14:45| [PC-Recipes](https://github.com/liorzaken/PC-Recipes/wiki) | Code help/AJAX | 
 |31.12.13|15:00| [Breaking Code](https://github.com/ShahafZada/DASP)| General + Code help||
-|07.01.13|14:00| [EventManager](http://1.manager-event.appspot.com) | Appeal |
-|07.01.13|14:15| [QuickMedecine](http://1.quick4med.appspot.com/)|code help + review|
-|07.01.13|14:30| [Deadbook](https://github.com/orenger/Deadbook)|Code help (error 500) |
+|07.01.14|14:00| [EventManager](http://1.manager-event.appspot.com) | Appeal |
+|07.01.14|14:15| [QuickMedecine](http://1.quick4med.appspot.com/)|code help + review|
+|07.01.14|14:30| [Deadbook](https://github.com/orenger/Deadbook)|Code help (error 500) |
+|07.01.14|14:45| [EasyWed](https://github.com/yana-g/EasyWed) | general |
 ## 19/11 ZFR Review (Targil)
 
 
