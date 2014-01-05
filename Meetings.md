@@ -60,6 +60,7 @@
 |07.01.14|14:15| [QuickMedecine](http://1.quick4med.appspot.com/)|code help + review|
 |07.01.14|14:30| [Deadbook](https://github.com/orenger/Deadbook)|Code help (error 500) |
 |07.01.14|14:45| [EasyWed](https://github.com/yana-g/EasyWed) | general |
+|07.01.14|15:00| [A Smart Lecturer](https://github.com/aglos/A-Smart-Lecturer) | general |
 ## 19/11 ZFR Review (Targil)
 
 
