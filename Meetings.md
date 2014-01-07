@@ -24,7 +24,7 @@
 |13. 5/1   | Project Demo |  |  |
 |14. 12/1  | Project Demo | [Breaking Code](https://github.com/ShahafZada/DASP/wiki) |  |
 |14. 12/1   | Project Demo |  [JBTest] (https://github.com/ravitle/JBTest/wiki) |  |
-|15. 19/1   | Project Demo | [Wed4u](http://www.wed4u.co.il) |  |
+|15. 19/1   | Project Demo | [Wed4u](https://github.com/yana-g/EasyWed) |  |
 |15. 19/1   | Project Demo |  |  |
 |16. 19/1   | Project Demo |  |  |
 |  | 1. |  |  |
