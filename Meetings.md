@@ -27,7 +27,7 @@
 |14. 12/1   | Iteration Demo 3| [QuickMedecine](https://github.com/antoninarutme/quickmedicine/wiki)  | [website](http://1.quick4med.appspot.com/) |
 |15. 19/1   | Project Demo 1 | [Wed4u](https://github.com/yana-g/EasyWed) |  |
 |  | Project Demo 2 | [BESTeVent](https://github.com/ranitz/BESTeVent) |  |
-|  | Project Demo 3 |  |  |
+|  | Project Demo 3 | [EventManager](https://github.com/AlexCherniak/EventManager) |  |
 |  | Project Demo 4 |  |  |
 |  | Project Demo 5 |  |  |
 |  | Project Demo 6 |  |  |
