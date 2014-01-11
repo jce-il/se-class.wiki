@@ -11,6 +11,7 @@ In the rest of the course we will learn various processes, methods and tools nee
 | 11  | [Mocking](https://github.com/jce-il/se-class/blob/master/lecture/se14a-09-unittesting3-mocks.pdf?raw=true) |  |[TDD Doubles](https://dl.dropboxusercontent.com/u/49247793/%D7%94%D7%A0%D7%93%D7%A1%D7%AA%20%D7%AA%D7%95%D7%9B%D7%A0%D7%94%20%D7%A1%D7%A8%D7%99%D7%A7%D7%95%D7%AA/%D7%94%D7%A0%D7%93%D7%A1%D7%AA%20%D7%AA%D7%95%D7%9B%D7%A0%D7%94%20-%2011%20-%20%D7%94%D7%A8%D7%A6%D7%90%D7%94.pdf)|
 | 12  | [Legacy Code & Refactoring](https://github.com/jce-il/se-class/blob/master/lecture/se14a-10-legacy.pdf?raw=true) ([Berkeley](https://drive.google.com/#folders/0BxKnkWLvWBrTVG9tQUk2a1p2eFk)-08)  | HW4: [Guilded Rose Kata](https://github.com/wouterla/GildedRose) ||
 | 13   | [Intro to Design Patterns](https://github.com/jce-il/se-class/blob/master/lecture/se14a-11-dp.pdf?raw=true) | +Demo | |
+| 14   | [User Experience + Tools II](https://github.com/jce-il/se-class/blob/master/lecture/se14a-12-ux-tools2.pdf?raw=true) | | |
 
 ## Tasks
 - Every Saturday night submit a project status report or iteration completion report.
