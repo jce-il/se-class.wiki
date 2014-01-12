@@ -31,7 +31,7 @@
 |  | Project Demo 3 | [EventManager](https://github.com/AlexCherniak/EventManager) |  |
 |  | Project Demo 4 | [JBTest](https://github.com/ravitle/JBTest/wiki) |  |
 |  | Project Demo 5 | [Breaking Code](https://github.com/ShahafZada/DASP/wiki) |  |
-|  | Project Demo 6 | [PC-Recipes](https://github.com/liorzaken/PC-Recipes) |  |
+|  | Project Demo 6 | [PC-Recipes](https://github.com/liorzaken/PC-Recipes) | [website](http://pc-recipes.appspot.com) |
 |  | Project Demo 7 |  |  |
 |  | Project Demo 8 |  |  |
 |  | Project Demo 9 |  |  |
