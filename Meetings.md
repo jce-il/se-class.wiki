@@ -68,6 +68,7 @@
 |07.01.14|15:00| [A Smart Lecturer](https://github.com/aglos/A-Smart-Lecturer) | general |
 |07.01.14|15:15| [BESTeVent](https://github.com/ranitz/BESTeVent/wiki) | Code help deploy help |
 |014.01.14|14:00| [EasyWed](https://github.com/yana-g/EasyWed) | general | 
+|14.01.14|14:15| [BESTeVent](https://github.com/ranitz/BESTeVent/wiki) | Code help deploy help |
 ## 19/11 ZFR Review (Targil)
 
 
