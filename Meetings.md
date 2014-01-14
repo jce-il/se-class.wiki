@@ -70,6 +70,7 @@
 |014.01.14|14:00| [EasyWed](https://github.com/yana-g/EasyWed) | general | 
 |14.01.14|14:15| [BESTeVent](https://github.com/ranitz/BESTeVent/wiki) | Code help deploy help |
 |14.01.14|14:30| [Breaking Code](https://github.com/ShahafZada/DASP)| General help||
+|14.01.14|14:45| [Event Manager](https://github.com/AlexCherniak/EventManager/wiki)| General||
 ## 19/11 ZFR Review (Targil)
 
 
