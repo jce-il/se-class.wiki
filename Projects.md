@@ -10,7 +10,7 @@
 | 6 | [PC-Recipes] (https://github.com/liorzaken/PC-Recipes/wiki) | ![PC-Recipes] (https://raw.github.com/liorzaken/PC-Recipes/master/Images/PC-Recipes-B-small.jpg) | | [Task Board](https://huboard.com/liorzaken/PC-Recipes/backlog)|
 | 7 | [Deadbook] (https://github.com/orenger/Deadbook/wiki) | ![Deadbook] (http://s23.postimg.org/ubm3s0h8b/logo_Deadbook.gif) | | [Tasks Board](https://huboard.com/orenger/Deadbook)|
 | 8 | [Breaking Code](https://github.com/ShahafZada/DASP/wiki) | ![Project Logo](http://s18.postimg.org/lznbla02h/icon.png) | | [Tasks Board](https://huboard.com/ShahafZada/DASP)|
-| 9 | [Ezhome](https://github.com/yinondv/EZHome/wiki) | ![Project Logo](http://www.up2me.co.il/images/18345493.png) |
+| 9 | [Ezhome](https://github.com/yinondv/EZHome/wiki) | ![Project Logo](http://www.up2me.co.il/images/18345493.png) | | [Task Board](https://huboard.com/yinondv/EZHome)|
 | 10 | [Wed4u] (https://github.com/yana-g/EasyWed/wiki/Main-page) | ![Project Logo](http://i786.photobucket.com/albums/yy143/ygabelev/EasyWed_zps5ca01f19.png?t=1382546880) |
 
 Link to [[PastProjects]]
