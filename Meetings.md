@@ -28,11 +28,11 @@
 |14. 12/1   | Iteration Demo 3| [QuickMedecine](https://github.com/antoninarutme/quickmedicine/wiki)  | 
 |14. 12/1   | Iteration Demo 4| [Wed4u](https://github.com/yana-g/EasyWed)  | [website](www.wed4u.co.il) |
 |15. 19/1   | Project Demo 1 | [Wed4u](https://github.com/yana-g/EasyWed) |  |
-|  | Project Demo 2 | [EventManager](https://github.com/AlexCherniak/EventManager) |  |
-|  | Project Demo 3 | [JBTest](https://github.com/ravitle/JBTest/wiki) |  |
-|  | Project Demo 4 | [Breaking Code](https://github.com/ShahafZada/DASP/wiki) |  |
-|  | Project Demo 5 | [PC-Recipes](https://github.com/liorzaken/PC-Recipes) | [website](http://pc-recipes.appspot.com) |
-|  | Project Demo 6| [BESTeVent](https://github.com/ranitz/BESTeVent) |  |
+| 15. 19/1  | Project Demo 2 | [EventManager](https://github.com/AlexCherniak/EventManager) |  |
+|  15. 19/1 | Project Demo 3 | [JBTest](https://github.com/ravitle/JBTest/wiki) |  |
+| 15. 19/1  | Project Demo 4 | [Breaking Code](https://github.com/ShahafZada/DASP/wiki) |  |
+| 15. 19/1  | Project Demo 5 | [PC-Recipes](https://github.com/liorzaken/PC-Recipes) | [website](http://pc-recipes.appspot.com) |
+| 15. 19/1  | Project Demo 6| [BESTeVent](https://github.com/ranitz/BESTeVent) |  |
 |  | Project Demo 8 |  |  |
 |  | Project Demo 9 |  |  |
 |  | Project Demo 10 |  |  |
