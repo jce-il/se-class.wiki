@@ -34,7 +34,7 @@
 | 15. 19/1  | Project Demo 5 | [PC-Recipes](https://github.com/liorzaken/PC-Recipes) | [website](http://pc-recipes.appspot.com) |
 | 15. 19/1  | Project Demo 6| [BESTeVent](https://github.com/ranitz/BESTeVent) |  |
 | 15. 19/1  | Project Demo 7| [Deadbook](https://github.com/orenger/Deadbook.git)  |  |
-|  | Project Demo 8 |  |  |
+| 15. 19/1 | Project Demo 8 | [A-Smart-Lecturer](https://github.com/aglos/A-Smart-Lecturer) |  |
 |  | Project Demo 9 |  |  |
 |  | Project Demo 10 |  |  |
 
