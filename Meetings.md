@@ -35,7 +35,7 @@
 | 15. 19/1  | Project Demo 6| [BESTeVent](https://github.com/ranitz/BESTeVent) |  |
 | 15. 19/1  | Project Demo 7| [Deadbook](https://github.com/orenger/Deadbook.git)  |  |
 | 15. 19/1 | Project Demo 8 | [A-Smart-Lecturer](https://github.com/aglos/A-Smart-Lecturer) |  |
-|  | Project Demo 9 |  |  |
+|  | Project Demo 9 | [QuickMedecine](https://github.com/antoninarutme/quickmedicine/wiki) | [website](http://1.quick4med.appspot.com/) |
 |  | Project Demo 10 |  |  |
 
 ## Targil meetings
