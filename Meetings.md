@@ -1,5 +1,5 @@
 ## Reviews at class 
-(each project need to register for two reviews)
+(each project need to register for two reviews - not incl. ides and final)
 
 | W. Date  | Review      | Project Link  | Remarks |
 |----------|-------------|---------------|---------|
