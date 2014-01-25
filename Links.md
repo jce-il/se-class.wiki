@@ -15,6 +15,9 @@
 - [Effective Unit testing](http://www.kenneth-truyers.net/series/unit-testing-2/), Blog Series, 2012 
 - [TDD With Lego](http://www.infoq.com/presentations/tdd-lego), Video of a workshop, 2013 
 
+## Coding
+- [A Ranty and Dogmatic Troll Masquerading as Coding Guidelines](http://blog.rocketpoweredjetpants.com/2014/01/a-ranty-and-dogmatic-troll-masquerading.html?m=1), some general code/design guidelines, blog post, 2014
+
 ## Legacy Code / Refactoring
 - Sandy Metz, [Go Ahead, Make a Mess](http://www.youtube.com/watch?v=f5I1iyso29U&t=1m40s) (Lecture at Rocky Mountain Ruby 2012) 
 - Code Smells and Refactoring Catalogs:
