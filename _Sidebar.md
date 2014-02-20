@@ -1,4 +1,5 @@
 * [[Home]]
+* [Lecture Slides](https://github.com/jce-il/se-class/blob/master/lecture/)
 * [[Projects]] and teams
 * [[Meetings]]
 * [[Schedule]]
@@ -11,10 +12,10 @@
 	* [[Week7]]
 	* [[Weeks8_14]]
 * Project Instructions
-	1. [Idea](https://github.com/jce-il/se-class/blob/master/project/se14a-proj01-idea.pdf?raw=true)
-	2. [Initiation](Project-wiki-instructions)
-	3. [[SRS]]
-	4. [[SDS]]
+	1. [Idea](https://github.com/jce-il/se-class/blob/master/project/se14b-proj01-idea.pdf?raw=true)
+	2. [Initiation](https://github.com/jce-il/se-class/blob/master/project/se14b-proj02-inception.pdf?raw=true)
+	3. SRS
+	4. SDS
 	5. [Iterations](https://github.com/jce-il/se-class/blob/master/project/se14a-proj05-iterations.pdf?raw=true)
 * Prototype / Programming
 	* General [[Instructions]]
