@@ -7,8 +7,8 @@
 | 3. 9/3   | 3. Requirements,<br/> Project SRS, Inception Review                  | Prototype (front end) & SRS Review                | Project 2 Initiation | 
 | 4. 16/3  | 4. Design, <br/>Project SDS, SRS Review                              | (J-M Marathon)                                    | Personal 1b: Prototype front end<br/>Project 3 SRS  | 
 | 5. 23/3  | 5. Project Management & Scrum<br/>Project ZFR, SDS Review            | Prototype (back end)                              | Project 4 SDS | 
-| 6. 30/3  | 6. Version Control<br/>ZFR Review                                    | ZFR Review                                        | Personal 2 Git<br/>Project 5 ZFR | 
-| 7. 6/4   | 7. Testing<br/>Testing Lab                                           | (Pesach)                                          | Personal 3 SDS Review<br/>Project Weekly Report |
+| 6. 30/3  | 6. Version Control<br/>ZFR Review                                    | ZFR Review                                        | Personal 2 SDS Review<br/>Project 5 ZFR | 
+| 7. 6/4   | 7. Testing<br/>Testing Lab                                           | (Pesach)                                          | Personal 3 Git<br/>Project Weekly Report |
 | 8. 13/4  | (Pesach) | | |
 | 9. 20/4  | (Pesach)                                                             | Server Side - Storage                             | Personal 4 TDD Kata |
 | 10. 27/4 | 8. Testing II - TDD example<br/>Iteration Demo, Retrospective & Planning | Iteration Reviews<br/>Technical Help          | Project Weekly Report  | 
@@ -18,5 +18,5 @@
 | 14. 25/5 | 11. Advance Tools/CI /Git II / Guest Lecture<br/>Iteration Demo      | "" | "" |  
 | 15. 1/6  | (Shavuot) | | |
 | 16. 8/6  | 12. UX <br/>Iteration Demo                                           | "" | "" |  
-| 17. 15/6 | 13. Summary, **Project** Demo                                        | ""                                                | Persoanal 5(optional): Legacy + Course Survey<br/>Project Retrospective| 
+| 17. 15/6 | 13. Summary, **Project** Demo                                        | ""                                                | Personal 5(optional): Legacy + Course Survey<br/>Project Retrospective| 
 |          | Exam | | |
