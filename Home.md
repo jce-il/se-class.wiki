@@ -7,6 +7,11 @@ Welcome to the se-class wiki!
 * [Course Forum - FB](https://www.facebook.com/groups/695027433843224/)
 * [Course Syllabus](https://github.com/jce-il/se-class/blob/master/downloads/se14a-syllabus.pdf?raw=true)
 
+### Current Material
+* Last Presentation
+* [Next Presentation](https://github.com/jce-il/se-class/blob/master/lecture/se14b-01-intro.pdf?raw=truef)
+* [Current task](https://github.com/jce-il/se-class/blob/master/project/se14b-proj01-idea.pdf?raw=true)
+
 <!--- 
 - General [[Links]] 
 -->
