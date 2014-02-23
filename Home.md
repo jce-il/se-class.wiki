@@ -11,7 +11,7 @@ Welcome to the se-class wiki!
 * Last Presentation
 * [Next Presentation](https://github.com/jce-il/se-class/blob/master/lecture/se14b-01-intro.pdf?raw=truef)
 * [Current task](https://github.com/jce-il/se-class/blob/master/project/se14b-proj01-idea.pdf?raw=true)
-* [Grades](https://github.com/jce-il/se-class/blob/master/Tirgul/project%20grades.xlsx?raw=true)
+
 
 <!--- 
 - General [[Links]] 
