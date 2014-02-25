@@ -1,3 +1,6 @@
+* Current [[Projects]]
+* More recent [[PastProject2]]
+
 Links are provided so you can also learn from past projects.
 Remark: this page tables are built with texile (before ghf markdown had tables)
 
