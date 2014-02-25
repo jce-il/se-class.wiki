@@ -7,7 +7,7 @@
 | 3. 9/3   | 3. Requirements,<br/> Project SRS, Inception Review                  | Prototype (front end) & SRS Review                | Project 2 Initiation | 
 | 4. 16/3  | 4. Design, <br/>Project SDS, SRS Review                              | (J-M Marathon)                                    | Personal 1b: Prototype front end<br/>Project 3 SRS + Review  | 
 | 5. 23/3  | 5. Project Management & Scrum<br/>Project ZFR, SDS Review            | Prototype (back end)                              | Project 4 SDS  | 
-| 6. 30/3  | 6. Version Control<br/>ZFR Review                                    | ZFR Review                                        | Personal 2 SDS Review<br/>Project 5 ZFR | 
+| 6. 30/3  | 6. Version Control<br/>ZFR Review                                    | ZFR Review                                        | Personal 2 SDS Review<br/>Project 5 ZFR (incl. proto. back-end) | 
 | 7. 6/4   | 7. Testing<br/>Testing Lab                                           | (Pesach)                                          | Personal 3 Git<br/>Project Weekly Report |
 | 8. 13/4  | (Pesach) | | |
 | 9. 20/4  | (Pesach)                                                             | Server Side - Storage                             | Personal 4 TDD Kata |

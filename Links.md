@@ -40,4 +40,5 @@
 
 ## Web Programming
 - http://playground.html5rocks.com/, hands-on tutorials of html, css, js
+- Client side tutorials, http://www.codecademy.com/
 - www.w3schools.com
