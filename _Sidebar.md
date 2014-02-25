@@ -17,5 +17,5 @@
 	* [Client side tutorials](http://www.codecademy.com/) (external)
 * [Submission Forms](wiki/Submission links)
 * [Course Forum - G+](https://plus.google.com/communities/116346534442613449326)
-* [Course Syllabus](https://github.com/jce-il/se-class/blob/master/downloads/se14b-syllabus.pdf?raw=true)
+* [Course Syllabus](http://jce-il.github.io/se-class/downloads/se14b-syllabus.pdf)
 * [[Links]]
