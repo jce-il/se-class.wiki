@@ -9,8 +9,8 @@ Welcome to the se-class wiki!
 
 ### Current Material
 * Last Presentation
-* [Next Presentation](https://github.com/jce-il/se-class/blob/master/lecture/se14b-01-intro.pdf?raw=truef)
-* [Current task](https://github.com/jce-il/se-class/blob/master/project/se14b-proj01-idea.pdf?raw=true)
+* [Next Presentation](http://jce-il.github.io/se-class/lecture/se14b-01-intro.pdf?raw=truef)
+* [Current task](http://jce-il.github.io/se-class/project/se14b-proj01-idea.pdf?raw=true)
 
 
 <!--- 
