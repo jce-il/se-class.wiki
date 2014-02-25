@@ -23,6 +23,6 @@
         * [[GAE data store]]
         * [Web Techniques](Some interesting web functionalities)
 * [Submission Forms](wiki/Submission links)
-* [Course Forum - FB]()
+* [Course Forum - G+](https://plus.google.com/communities/116346534442613449326)
 * [Course Syllabus](https://github.com/jce-il/se-class/blob/master/downloads/se14b-syllabus.pdf?raw=true)
 * [[Links]]

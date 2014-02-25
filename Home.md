@@ -4,8 +4,8 @@ Welcome to the se-class wiki!
 * [[Projects]] and teams
 * [[Instructions]]
 * [[Meetings]]
-* [Course Forum - FB](https://www.facebook.com/groups/695027433843224/)
-* [Course Syllabus](https://github.com/jce-il/se-class/blob/master/downloads/se14a-syllabus.pdf?raw=true)
+* [Course Forum - G+](https://www.facebook.com/groups/695027433843224/)
+* [Course Syllabus](https://github.com/jce-il/se-class/blob/master/downloads/se14b-syllabus.pdf?raw=true)
 
 ### Current Material
 * Last Presentation
