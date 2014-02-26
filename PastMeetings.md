@@ -1,102 +1,29 @@
-## 23/6 Iteraion 4 Demo + Project Retrospective (&personal questioning)
-### Lecture
-1. [Shop-Smart](https://github.com/turner11/ShopSmart)
-
-2. [MedMinder](https://github.com/sergey-korchagin/MedMinder/wiki)
-
-3. [ShifterMan] (https://github.com/kakifish/ShifterMan/wiki)
-
-4. [CourseMates](https://github.com/CourseMates/CourseMates/wiki/Iter3-Refactoring)
-
-5.[control room](https://github.com/hananli/Control-Room/wiki/Iteration-4-CodeReview)
-
-## 10/6 Iteraion 3 Demo
-### Lecture
-1. [CourseMates](https://github.com/CourseMates/CourseMates/wiki/Iter3-Refactoring)
-
-2. [Shop-Smart](https://github.com/turner11/ShopSmart)
-
-### Targil
- 
-1. control room
-
-2. [MedMinder](https://github.com/sergey-korchagin/MedMinder/wiki/Iter3---Refactoring)
-
-3. [ShifterMan] (https://github.com/kakifish/ShifterMan/wiki/Iteration-3---Refactoring)
-
-## 27/5 Iteraion 2 Demo (+Iter.3 Planning)
-### Lecture
-1. [CourseMates](https://github.com/CourseMates/CourseMates/wiki/Iter2-TDD)
-
-2. [Shop-Smart](https://github.com/turner11/ShopSmart)
-
-### Targil
- 
-1. [ShifterMan] (https://github.com/kakifish/ShifterMan/wiki)
-
-2.[control room] (https://github.com/hananli/Control-Room/wiki/Iter2-TDD)
-
-3.
-
-## 20/5 Unit Test Review
-### Lecture
-
-1. [ShopSmart](https://github.com/turner11/ShopSmart)
-
-2. [CourseMates] (https://github.com/CourseMates/CourseMates/tree/master/Code/CourseMate/NUnitTest)
-
-### Targil
- 
-1. [ShifterMan] (https://github.com/kakifish/ShifterMan/wiki)
-
-2.
-
-3.
-
-## 13/5 Iteraion 1 Demo (+Iter.2 Planning)
-### Lecture
-1. [Shop-Smart](https://github.com/turner11/ShopSmart)
-
-2. [ControlRoom] (https://github.com/hananli/Control-Room/wiki)
-
-3. [MedMinder] ( https://github.com/sergey-korchagin/MedMinder/wiki/Iter1---MVP)
-
-4. [CourseMates](https://github.com/CourseMates/CourseMates/blob/master/Files/Iteration%201.pptx?raw=true)
-### Targil
- 
-1. [ShifterMan](https://github.com/kakifish/ShifterMan/wiki)
-
-2.
-
-3.
-
-
-## 29/4 ZFR Review 
-1.CourseMates
-
-2.ShifterMan
-
-3.MedMinder
-
-
-## 8/4 SRS Review
-### Lecture
-1.MedMinder
-2. CourseMate
-3.  Smart-Shop
-
-
-### Targil
- 
-1.control room 
-
-2.[Shop-Smart](https://github.com/turner11/ShopSmart) 
-
-3.[ShifterMan](https://github.com/kakifish/ShifterMan/wiki) 
- 
-4. 
 
 #Project Ideas from Previous Semesters
+
+## 20/10/13 Project Ideas Presentations / Review
+
+| # | Idea | (Nick) Names | Links |
+|---|------|--------------|-------|
+| 1 | EasyWedding | Ohad Ben-Nun, Guy Shimoni | [paper](https://www.dropbox.com/s/d3pq3nrnmynrmhb/EasyWedding.pdf), [presentation](https://www.dropbox.com/s/islekgcwnokiq41/Presentation2.pptx) |
+| 2 | MyMathSolver  | Aaron wolde, Daniel portnoy | [paper](https://www.dropbox.com/s/2nrh483wa3yz090/%D7%9E%D7%A1%D7%9E%D7%9A.docx), [presentation](https://www.dropbox.com/s/hr8j555n7dovqja/%D7%9E%D7%A6%D7%92%D7%AA.pptx) |
+| 3 | EasyWed | Niva L., Sarah G. |[paper](https://mega.co.nz/#!nEgHlCRb!P6WPCRqHfhcqTIjGJXZtiDBCxK01BSrpO-M2w01mrrk), [presentation](https://mega.co.nz/#!HQBRAY5L!QJx0gET-f8U09DmTce6eTw0rTNBY8Ug8eLfmVjpyI0c) |
+| 4 |BestEvent  |Ran I. , Kobi N. , Yoni Y. | [paper](https://www.dropbox.com/s/nbc9ot2vltgbbvx/BestEvent.pdf), [presentation](https://www.dropbox.com/s/msz2c59qvhgoev2/BESTeVent.pptx) |
+| 5 | JBTest | Ravit L., Margarita B. | [paper](https://www.dropbox.com/s/bz8l9k64rnt693c/%D7%9E%D7%A9%D7%99%D7%9E%D7%94%201%20-%20%D7%94%D7%A6%D7%A2%D7%AA%20%D7%A4%D7%A8%D7%95%D7%99%D7%A7%D7%98.pdf), [presentation](https://www.dropbox.com/s/4ccx5kcwr1ixdx4/%D7%9E%D7%A9%D7%99%D7%9E%D7%94%201%20-%20%D7%94%D7%A6%D7%A2%D7%AA%20%D7%A4%D7%A8%D7%95%D7%99%D7%A7%D7%98%20-%20%D7%9E%D7%A6%D7%92%D7%AA.pdf) |
+| 6* | Icam-Net | Itzik R., Harel Y. | [paper](https://www.dropbox.com/s/krs973auwbu4v29/paper.docx), [presentation](https://www.dropbox.com/s/pctqqu3ilyjzy34/presentation.pptx) |
+| 7 | BreakingCode | Philip katz , Shahaf zada | [paper](https://www.dropbox.com/s/em5soxoz4nq81vi/Breaking%20Code%20SOW.docx), [presentation](https://www.dropbox.com/s/p205t5rncuh4s9d/Breaking%20Code.pptx) |
+| 8 | A smart lecturer | Lior B.S Sharon O. Avshalom S.| [paper](https://www.dropbox.com/s/kzngmd6qm3vvogz/A%20smart%20lecturer.docx), [presentation](https://www.dropbox.com/s/yp8wny6efj4df0i/A%20smart%20lecturer.pptx) |
+| 9 | Student To Student | Dadi S. Moti M. | [paper](https://www.dropbox.com/s/gradl1q74x0fwpd/Sts.docx), [presentation](https://www.dropbox.com/s/sp4jccnpn4gfke1/StudentToStudent.pptx) |
+| 10 | PC-Recipes | Bracha F., Yael M., Lior Z. | [paper](https://www.dropbox.com/s/7xo5wctbeurjm3g/%D7%94%D7%A6%D7%92%D7%AA%20%D7%94%D7%A4%D7%A8%D7%95%D7%99%D7%99%D7%A7%D7%98-%D7%9E%D7%A1%D7%9E%D7%9A.docx), [presentation](https://www.dropbox.com/s/pzpsqd1326djrph/pcr.pptx) |
+| 11* | AllText | Haim G., Samuel R. | [paper](https://www.dropbox.com/s/78w4vdw6v5w01lx/paper.docx), [presentation](https://www.dropbox.com/s/258m8gbmn10sepf/presantation.pptx) |
+| 12 | deadbook | Itzik Y., Oren G., Etay A. | [paper](https://www.dropbox.com/s/sk72gp1t9zdxra3/deadbook%20first%20document.docx), [presentation](https://www.dropbox.com/s/6wn8zel2w5fsmsa/deadbook%20presentation1.pptx) |
+| 13 | QuickmMedicine |Hannah Bellaiche, Antonina Menaker |[paper](https://www.dropbox.com/s/lxsl2riovkvb5gr/quickmedicine.doc), [presentation](https://www.dropbox.com/s/ug6emrfxhtk8jt6/Project%20PresentationTemp.ppt) |
+| 14 | SmartDonation | Stella M., Yana G. | [paper](https://www.dropbox.com/s/6gc5kxttazqscaz/SmartDonation%20paper.pdf), [presentation](https://www.dropbox.com/s/i5p86ksh3nn0j1u/SmartDonation.mp4)|
+| 15 | Open Study | Rawi S. , Moshe A. | [paper](https://www.dropbox.com/s/p8vg5z7nzylk2i6/Open%20Study%20%28SOW%29.docx), [presentation](https://www.dropbox.com/s/la7i8xs8b5n2m91/Presentation.pptx)|
+| 16 | wsdl2html | Omri L. , Aviad F. | [paper](https://www.dropbox.com/s/aktf62y433mvjtc/%D7%94%D7%A6%D7%A2%D7%AA%20%D7%A4%D7%A8%D7%95%D7%99%D7%99%D7%A7%D7%98%20%D7%9C%D7%94%D7%A0%D7%93%D7%A1%D7%AA%20%D7%AA%D7%95%D7%9B%D7%A0%D7%94.docx), [presentation](https://www.dropbox.com/s/8gunh6tjr4z2xra/%D7%9E%D7%A6%D7%92%D7%AA%20%D7%A4%D7%A8%D7%95%D7%99%D7%99%D7%A7%D7%98%20%D7%94%D7%A0%D7%93%D7%A1%D7%AA%20%D7%AA%D7%95%D7%9B%D7%A0%D7%94.pptx) |
+| 17 | EZHome | Roi S. , Yinon D. | [paper](https://www.dropbox.com/s/0gar1hhmzehas1v/%D7%94%D7%A6%D7%A2%D7%AA%20%D7%A4%D7%A8%D7%95%D7%99%D7%99%D7%A7%D7%98.pdf), [presentation](https://www.dropbox.com/s/798hek1spebjnqr/%D7%9E%D7%A6%D7%92%D7%AA%20%D7%9C%D7%A4%D7%A8%D7%95%D7%99%D7%99%D7%A7%D7%98%20%D7%94%D7%A0%D7%93%D7%A1%D7%AA%20%D7%AA%D7%95%D7%9B%D7%A0%D7%94.pptx) |
+| 18 | EventManager | Alex C. , Rani B. | [paper](https://www.dropbox.com/s/vivy6gjzhxpoz4m/EventManager.docx), [presentation](https://www.dropbox.com/s/kant51uraawx059/EventManager.pptx) |
+| 19 | FixTable | Talia C., Noam S. | [paper](https://www.dropbox.com/s/5y5p3jl7le4g2p4/FixTable.docx), [presentation](https://www.dropbox.com/s/dpjz1e6osuwxwfx/FixTable.pptx) |
 
 ## 11/3/13 Project Proposals (@lecture)
 
