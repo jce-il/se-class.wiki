@@ -8,8 +8,8 @@ Welcome to the se-class wiki!
 * [Course Syllabus](https://github.com/jce-il/se-class/blob/master/downloads/se14b-syllabus.pdf?raw=true)
 
 ### Current Material
-* Last Presentation
-* [Next Presentation](http://jce-il.github.io/se-class/lecture/se14b-01-intro.pdf)
+* [Last Presentation](http://jce-il.github.io/se-class/lecture/se14b-01-intro.pdf)
+* Next Presentation]
 * [Current task](http://jce-il.github.io/se-class/project/se14b-proj01-idea.pdf)
 
 
