@@ -42,3 +42,7 @@
 - http://playground.html5rocks.com/, hands-on tutorials of html, css, js
 - Client side tutorials, http://www.codecademy.com/
 - www.w3schools.com
+
+## Play Framwork
+- [Play for Java developers](http://www.playframework.com/documentation/2.2.x/JavaHome)
+- [Starting a project in Play](http://www.playframework.com/documentation/2.2.x/JavaGuide1)
