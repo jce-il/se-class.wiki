@@ -10,7 +10,7 @@ Welcome to the se-class wiki!
 ### Current Material
 * [Last Presentation](http://jce-il.github.io/se-class/lecture/se14b-01-intro.pdf)
 * Next Presentation
-* [Current task](http://jce-il.github.io/se-class/project/se14b-proj01-idea.pdf)
+* [Current task](http://jce-il.github.io/se-class/project/prototype/0-prototype.pdf)
 
 
 <!--- 
