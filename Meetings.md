@@ -1,10 +1,10 @@
 ## 4/3 Project Ideas Presentations / Review
 
-Please insert your 4 slides also here: http://1drv.ms/1hWcxQG
+Please register yourself in the table below and also insert your 4 slides into this shared presentation: http://1drv.ms/1hWcxQG
 
 | # | Idea | (Nick) Names | Links |
 |---|------|--------------|-------|
-| 0 | EasyWedding (exxmpale) | Ohad Ben-Nun, Guy Shimoni | [paper](https://www.dropbox.com/s/d3pq3nrnmynrmhb/EasyWedding.pdf), [presentation](https://www.dropbox.com/s/islekgcwnokiq41/Presentation2.pptx) |
+| 0 | EasyWedding<br/>(example from prev. course) | Ohad Ben-Nun, Guy Shimoni | [paper](https://www.dropbox.com/s/d3pq3nrnmynrmhb/EasyWedding.pdf), [presentation](https://www.dropbox.com/s/islekgcwnokiq41/Presentation2.pptx) |
 
 
 ## Reviews at class 
