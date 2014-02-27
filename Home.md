@@ -10,8 +10,9 @@ Welcome to the se-class wiki!
 ### Current Material
 * [Last Presentation](http://jce-il.github.io/se-class/lecture/se14b-01-intro.pdf)
 * Next Presentation
-* [Current task](http://jce-il.github.io/se-class/project/se14b-proj01-idea.pdf)
-* [Next Tirgul](http://jce-il.github.io/se-class/project/prototype/0-prototype.pdf): 
+* Current tasks:
+   * [Idea](http://jce-il.github.io/se-class/project/se14b-proj01-idea.pdf) for next lecture 4/6.
+   * Prototype 1a for [Next Tirgul](http://jce-il.github.io/se-class/project/prototype/0-prototype.pdf) 7/3: 
   Please note that the product for submission is specified at the end of the document.
 
 

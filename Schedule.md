@@ -1,6 +1,6 @@
 *Attention*: Future plans are subject to change.
 
-| W.Date   | Lecture (Tue.)       | Targil (Fri.)   |  Submissions              | 
+| W.Date   | Lecture (Tue.)       | Targil (Fri.)   |  Submissions<br/>(Project till lecture, Personal till Targil)              | 
 |----------|----------------------|-----------------|---------------------------|
 | 1. 23/2  | 1. Introduction, Logistics,<br/> Project Demo & Idea                 | Course Registraion / Devlopment Environment       | Course registration |
 | 2. 2/3   | 2. Teams & SW Processes, Project Inception,<br/> Project Idea Review | Github & Wiki, SSH                                | Personal 1 Hello HTML deployment<br/>Project 1 Idea | 
