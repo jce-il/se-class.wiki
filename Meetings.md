@@ -6,6 +6,7 @@ Please register yourself in the table below and also insert your 4 slides into t
 |---|------|--------------|-------|
 | 0 | EasyWedding<br/>(example from prev. course) | Ohad Ben-Nun, Guy Shimoni | [paper](https://www.dropbox.com/s/d3pq3nrnmynrmhb/EasyWedding.pdf), [presentation](https://www.dropbox.com/s/islekgcwnokiq41/Presentation2.pptx) |
 | 1 | SociAll | Ros Haitovich,<br/> Anton Troskunov | [paper], [presentation] |
+| 2 | BookBooking| Shai Fisher,<br/> Mor Hasson | [paper], [presentation] |
 
 ## Reviews at class 
 (each project need to register for two reviews - not incl. ides and final)
