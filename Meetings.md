@@ -12,6 +12,7 @@ Please register yourself in the table below and also insert your 4 slides into t
 | 5 | Fastop | EladYona,<br/>Rotem Binyamin | [paper](https://www.dropbox.com/s/n9ac1m9f2un95fx/paper.docx), [presentation] (https://www.dropbox.com/s/2krn5zxxw0wg7n8/presentation.pptx) |
 | 6 | Groupy | Haim Shushan,<br/>Elad Afif | [paper](http://1drv.ms/1i9GzRh), [presentation] (http://1drv.ms/1i9Gwou) |
 | 7 | MyHealthySpot | Aliza Koresh,<br/>Sima Belkar| [paper](https://drive.google.com/file/d/0B2V4THnMd8luLTdJS0tHX3NwWFU/edit?usp=sharing), [presentation] (https://drive.google.com/file/d/0B2V4THnMd8lucTJqLWE1ZDJ5U0k/edit?usp=sharing) |
+| 8 | Teacher Finder | Ahuva Bloy,<br/>Kobi Eliasi| [paper](https://drive.google.com/file/d/0B84CH8GKTqEEY0JLbEJWMWM3ZnM/edit?usp=sharing), [presentation] (https://drive.google.com/file/d/0B84CH8GKTqEEZmdWcU9IUDJkbVE/edit?usp=sharing) |
 
 template for new row, copy to table above and insert your details:<br/>
 | # | <idea> | Name1,<br/>Name2 | [paper](<link>),<br/>[presentation] (<link>s) |
