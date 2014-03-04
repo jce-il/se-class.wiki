@@ -16,6 +16,8 @@ Please register yourself in the table below and also insert your 4 slides into t
 | 9 | i invite | Israel Flint,<br/>Raphael Boukobza | [paper](https://drive.google.com/file/d/0B56gWoMmqbviTFlBLXYzZGdaSzQ/edit?usp=sharing),<br/>[presentation] (https://drive.google.com/file/d/0B56gWoMmqbvidnU1TXA4QlFWMms/edit?usp=sharing) |
 | 10 | problem manager court | Israel Rania,<br/>Shimon Davino| [paper](https://drive.google.com/file/d/0B9zI0k2jpOv3eENhVGhyRGFaNDFxMVREbVZNVGtIMUlQYmtr/edit?usp=sharing), [presentation] (https://drive.google.com/file/d/0B9zI0k2jpOv3NVZwRnZncjVSU3RmSWVKZVlUeXRFRGhnR3d3/edit?usp=sharing) |
 | 11 | Ouction it! | Shiran mor-yosef,<br/>Moran Shalom| [paper](https://drive.google.com/file/d/0B4Sku1cXajkfa2tlUUhvWDNEZFk/edit?usp=sharing), [presentation] (https://drive.google.com/file/d/0B4Sku1cXajkfYnhoN0FmalNDZzQ/edit?usp=sharing) |
+| 12 | MY SPECIAL DAY | lea cohen sabbn,<br/>assaf biton | [paper](<https://www.dropbox.com/s/n6w0uayq5dlcipf/paper%20-%20MY%20SPECIAL%20DAY.docx>),<br/>[presentation] (<https://www.dropbox.com/s/17v5a1hov1n2pcd/presentation%20-%20MY%20SPECIAL%20DAY.pptx>s) |
+
 template for new row, copy to table above and insert your details:<br/>
 | # | <idea> | Name1,<br/>Name2 | [paper](<link>),<br/>[presentation] (<link>s) |
 
