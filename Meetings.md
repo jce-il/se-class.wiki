@@ -8,12 +8,19 @@ Please register yourself in the table below and also insert your 4 slides into t
 | 1 | SociAll | Ros Haitovich,<br/> Anton Troskunov | [paper] (http://1drv.ms/NogOyC), [presentation] (http://1drv.ms/Noh28Z) |
 | 2 | BookBooking| Shai Fisher,<br/> Mor Hasson | [paper], [presentation] |
 | 3 | HaKita| Adi Mizrahi,<br/> Itai Shmida | [paper] (https://drive.google.com/file/d/0B0TbeYBF2R8dTzZrQnBmWHExNTQ/edit?usp=sharing), [presentation] (https://drive.google.com/file/d/0B0TbeYBF2R8dU1RueTdCZXh4UWc/edit?usp=sharing) |
+| 4 | Class App| Ibrahim Ranim | [paper] (https://dl.dropboxusercontent.com/u/192319/temp/ClassApp.docx), [presentation] (https://dl.dropboxusercontent.com/u/192319/temp/ClassApp.pptx) |
+
+
 ## Reviews at class 
-(each project need to register for two reviews - not incl. ides and final)
+(each project need to register for at least two reviews - not incl. ides and final)
 
 | W. Date  | Review      | Project Link  | Remarks |
 |----------|-------------|---------------|---------|
-|          | Inception 1 |               |         |
+| 3. 11/3  | Inception 1 |               |         |
+| 3. 11/3  | Inception 2 |               |         |
+| 4. 18/3  | SRS 1       |               |         |
+| 4. 18/3  | SRS 2       |               |         |
+
 
 ## Targil meetings
 | W. Date  | Time | Group      | Subject  | Remarks |
