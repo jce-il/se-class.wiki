@@ -5,7 +5,7 @@ Please register yourself in the table below and also insert your 4 slides into t
 | # | Idea | (Nick) Names | Links |
 |---|------|--------------|-------|
 | 0 | EasyWedding<br/>(example from prev. course) | Ohad Ben-Nun, Guy Shimoni | [paper](https://www.dropbox.com/s/d3pq3nrnmynrmhb/EasyWedding.pdf), [presentation](https://www.dropbox.com/s/islekgcwnokiq41/Presentation2.pptx) |
-| 1 | SociAll | Ros Haitovich,<br/> Anton Troskunov | [paper] (http://1drv.ms/NogOyC), [presentation] (http://1drv.ms/Noh28Z) |
+| 1 | SociAll | Ros Haitovich,<br/> Anton Troskunov | [paper] (http://1drv.ms/1dX3nMv), [presentation] (http://1drv.ms/Noh28Z) |
 | 2 | BookBooking| Shai Fisher,<br/> Mor Hasson | [paper] (https://drive.google.com/file/d/0Bz6CI2Vgb7g7bDhSYWNFeU5SR0k/edit?usp=sharing), [presentation] (https://drive.google.com/file/d/0Bz6CI2Vgb7g7b3UxeTZDTkJVWlE/edit?usp=sharing) |
 | 3 | HaKita| Adi Mizrahi,<br/> Itai Shmida | [paper] (https://drive.google.com/file/d/0B0TbeYBF2R8dMkhCOVpheVRIOWc/edit?usp=sharing), [presentation] (https://drive.google.com/file/d/0B0TbeYBF2R8dTzZrQnBmWHExNTQ/edit?usp=sharing) |
 | 4 | Class App| Ibrahim Ranim | [paper] (https://dl.dropboxusercontent.com/u/192319/temp/ClassApp.docx), [presentation] (https://dl.dropboxusercontent.com/u/192319/temp/ClassApp.pptx) |
