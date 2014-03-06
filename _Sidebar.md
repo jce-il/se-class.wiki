@@ -9,11 +9,9 @@
 	3. [SRS](http://jce-il.github.io/se-class/project/se14b-proj03-srs.pdf)
 	4. [SDS](http://jce-il.github.io/se-class/project/se14b-proj04-sds.pdf)
 	5. [Iterations](http://jce-il.github.io/se-class/project/se14b-proj05-iterations.pdf)
-* [Prototype](http://jce-il.github.io/se-class/project/prototype/0-prototype.pdf) (Personal 0,1)
-	1. [Git](http://jce-il.github.io/se-class/project/prototype/1-git-install.pdf)
-	2. [Play](http://jce-il.github.io/se-class/project/prototype/2-play.pdf)
-	4. [Github](http://jce-il.github.io/se-class/project/prototype/3-github.pdf)
-	3. [Heroku](http://jce-il.github.io/se-class/project/prototype/4-heroku.pdf)
+* Prototype
+	1. [Setup and Deploy](http://jce-il.github.io/se-class/project/prototype/prototype.pdf)
+	2. [Client Side](TBD)
 * [Course Forum - G+](https://plus.google.com/communities/116346534442613449326)
 * [Course Syllabus](http://jce-il.github.io/se-class/downloads/se14b-syllabus.pdf)
 * [[Links]]
