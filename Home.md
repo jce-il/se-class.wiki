@@ -10,7 +10,7 @@ Welcome to the se-class wiki!
 * [Last Presentation](http://jce-il.github.io/se-class/lecture/se14b-01-intro.pdf)
 * [Next Presentation](http://jce-il.github.io/se-class/lecture/se14b-02-team-process.pdf)
 * Current tasks:
-   * [Idea](http://jce-il.github.io/se-class/project/se14b-proj01-idea.pdf) for next lecture 4/3.
+   * [Initiation](http://jce-il.github.io/se-class/project/se14b-proj02-inception.pdf) for next lecture 11/3.
    * Prototype 2 for Next 14/3:   
     Enhance your web page to include few web pages (at least 3) with links between them + style sheets (css).    
      We recommend you to use this as a model of your four idea's future GUI (this will help you on the [SRS assignment](http://jce-il.github.io/se-class/project/se14b-proj03-srs.pdf)).  
