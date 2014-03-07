@@ -37,3 +37,5 @@ Welcome to the se-class wiki!
 * Main [Repository Page](https://github.com/jce-il/se-class) (readme)
 * Wiki [[Home]] (this page)
 * [[PastProjects]]
+
+[Display text](Installation)
