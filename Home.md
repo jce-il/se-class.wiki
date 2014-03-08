@@ -15,8 +15,8 @@ Welcome to the se-class wiki!
        - Please note that the product for submission is specified at the end of the document.   
    
    * [Initiation/Inception](http://jce-il.github.io/se-class/project/se14b-proj02-inception.pdf) for next lecture 11/3 + review in class for 2 groups
-   * Prototype 1b for Next Tirgul 14/3:   
-    Enhance your web page to include few web pages (at least 3) with links between them + style sheets (css).    
+   * Prototype 1b for Tirgul at 21/3:  
+    Enhance your web page to include few web pages (at least 3) with links between them + style sheets (css + bootstrap which will be taught at 14/3 Tirgul).    
      We recommend you to use this as a model of your four idea's future GUI (this will help you on the [SRS assignment](http://jce-il.github.io/se-class/project/se14b-proj03-srs.pdf)).  
      
      - You can use some tutorials from our [web programming section](https://github.com/jce-il/se-class/wiki/Links#wiki-web-programming)
