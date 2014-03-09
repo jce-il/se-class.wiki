@@ -1,3 +1,21 @@
+## Reviews at class 
+(each project need to register for at least two reviews - not incl. ides and final)
+
+| W. Date  | Review      | Project Link  | Remarks |
+|----------|-------------|---------------|---------|
+| 3. 11/3  | Inception 1 |               |         |
+| 3. 11/3  | Inception 2 |               |         |
+| 4. 18/3  | SRS 1       |               |         |
+| 4. 18/3  | SRS 2       |               |         |
+
+
+## Targil meetings
+| W. Date  | Time | Group      | Subject  | Remarks |
+|----------|------|------------|---------------|---------|
+|          |      |            |               |         |
+
+
+
 ## 4/3 Project Ideas Presentations / Review
 
 Please register yourself in the table below and also insert your 4 slides into this shared presentation: http://1drv.ms/1hWcxQG
@@ -21,20 +39,4 @@ Please register yourself in the table below and also insert your 4 slides into t
 template for new row, copy to table above and insert your details:<br/>
 | # | <idea> | Name1,<br/>Name2 | [paper](<link>),<br/>[presentation] (<link>s) |
 
-
-## Reviews at class 
-(each project need to register for at least two reviews - not incl. ides and final)
-
-| W. Date  | Review      | Project Link  | Remarks |
-|----------|-------------|---------------|---------|
-| 3. 11/3  | Inception 1 |               |         |
-| 3. 11/3  | Inception 2 |               |         |
-| 4. 18/3  | SRS 1       |               |         |
-| 4. 18/3  | SRS 2       |               |         |
-
-
-## Targil meetings
-| W. Date  | Time | Group      | Subject  | Remarks |
-|----------|------|------------|---------------|---------|
-|          |      |            |               |         |
 
