@@ -1,11 +1,5 @@
 Welcome to the se-class wiki!
 
-* [[Schedule]]
-* [[Projects]] and teams
-* [[Meetings]]
-* [Course Forum - G+](https://plus.google.com/u/0/communities/116346534442613449326?cfem=1)
-* [Course Syllabus](http://jce-il.github.io/se-class/downloads/se14b-syllabus.pdf)
-
 ### Current tasks
    * [Initiation/Inception](http://jce-il.github.io/se-class/project/se14b-proj02-inception.pdf) for next lecture 11/3 + review in class for 2 groups
    * Prototype 1b for Tirgul at 21/3:  
