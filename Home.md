@@ -12,6 +12,8 @@ Welcome to the se-class wiki!
 
 * Next Lecture [Requirements & SRS ](http://jce-il.github.io/se-class/lecture/se14b-03-requirements.pdf)
 
+***
+
 ### Previous Tasks
   * Project [Idea](http://jce-il.github.io/se-class/project/se14b-proj01-idea.pdf) for next lecture 4/3.
   * Personal Prototype 1a for [Next Tirgul](http://jce-il.github.io/se-class/project/prototype/0-prototype.pdf) 7/3:
