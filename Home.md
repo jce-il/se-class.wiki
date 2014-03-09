@@ -19,6 +19,7 @@ Welcome to the se-class wiki!
 
   * Week 2 Presentation [Teams and Software Development Processes](http://jce-il.github.io/se-class/lecture/se14b-02-team-process.pdf)
 
+  * Week 1 Presentation [Intro](http://jce-il.github.io/se-class/lecture/se14b-01-intro.pdf)
 
 <!--- 
 
