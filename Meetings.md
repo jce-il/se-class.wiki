@@ -3,7 +3,7 @@
 
 | W. Date  | Review      | Project Link  | Remarks |
 |----------|-------------|---------------|---------|
-| 3. 11/3  | Inception 1 |[fastop](https://github.com/EladYona/Fastop)        |         |
+| 3. 11/3  | Inception 1 |[fastop](https://github.com/EladYona/Fastop/wiki)        |         |
 | 3. 11/3  | Inception 2 |               |         |
 | 4. 18/3  | SRS 1       |               |         |
 | 4. 18/3  | SRS 2       |               |         |
