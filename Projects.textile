@@ -3,5 +3,6 @@
 | # | Project Site        | Logo | Deployment | Task Board |
 |---|---------------------|------|------------|------------|
 | 1 | ["BookAchoy":https://github.com/itaishmida/BookAchoy]   |      |            |            |
+| 2 | ["MySpecialDay":https://github.com/ShimonDavino/MySpecialDay/wiki]   |      |            |            |
 
 Link to [[PastProjects2]]
