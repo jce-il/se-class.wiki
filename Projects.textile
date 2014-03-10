@@ -4,5 +4,5 @@
 |---|---------------------|------|------------|------------|
 | 1 | ["BookAchoy":https://github.com/itaishmida/BookAchoy]   |      |            |            |
 | 2 | ["MySpecialDay":https://github.com/ShimonDavino/MySpecialDay/wiki]   |      |            |            |
-| 2 | ["TeachMe":https://github.com/matrostik/teachme.mvc.net/wiki]   |      |    ["TeachMe":http://teachme-1.apphb.com/]        |            |
+| 2 | ["TeachMe":https://github.com/matrostik/teachme.mvc.net/wiki]   |   !http://s29.postimg.org/qmsi1hsj7/devninjas_avatar_3236291900_0.png(dev ninjas)! |    ["TeachMe":http://teachme-1.apphb.com/]        |            |
 Link to [[PastProjects2]]
