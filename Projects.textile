@@ -7,5 +7,5 @@
 | 2 | ["MySpecialDay":https://github.com/ShimonDavino/MySpecialDay/wiki]   |      |            |            |
 | 3 | ["TeachMe":https://github.com/matrostik/teachme.mvc.net/wiki]   |   !http://s29.postimg.org/qmsi1hsj7/devninjas_avatar_3236291900_0.png(dev ninjas)! |    ["AppHarbor":http://teachme-1.apphb.com/]        |    ["Trello":https://trello.com/b/oIwBWEKJ/teachme]   |
 | 4 | ["Fastop":https://github.com/EladYona/Fastop]|!http://raw.github.com/EladYona/fastop/master/public/images/fastop_logo.png!|"Fastop":fastop.herokuapp.com|
-Link to [[PastProjects2]]
+Link to [[PastProjects2]] |
 
