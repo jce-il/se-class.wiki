@@ -43,6 +43,8 @@
 - [HTML And play](https://github.com/jce-il/se-class/blob/master/Tirgul/Ex2%20-%20HTML/Play%20to%20HTML.pptx?raw=true)
 - http://playground.html5rocks.com/, hands-on tutorials of html, css, js
 - Client side tutorials, http://www.codecademy.com/
+- [Bootstrap - getting started](http://getbootstrap.com/2.3.2/getting-started.html)
+- [Bootstrap - Components](http://getbootstrap.com/components/)
 - www.w3schools.com
 
 ## Play Framwork
