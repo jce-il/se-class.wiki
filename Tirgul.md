@@ -16,6 +16,7 @@
 
   [Bootstrap](http://getbootstrap.com/) framework for building responsive GUI for web applications.
   If we will have time we will go over Javascript as well.  
+    * Bootstrap [Presentation](https://github.com/jce-il/se-class/blob/master/Tirgul/Ex3%20-%20Bootstrap/Bootstrap%203.pptx?raw=true)
     * [Bootstrap example](https://github.com/turner11/HTML-Demo/tree/master/bootstrap)
 
 
