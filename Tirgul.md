@@ -8,7 +8,7 @@
 
   HTML, CSS and HTML rendering in PLAY Framework.  
     * [HTML introduction](https://github.com/jce-il/se-class/blob/master/Tirgul/Ex2%20-%20HTML/1%20HTML.PPT?raw=true) (Courtesy of Shay Tavor).
-    * [HTML and play](https://github.com/jce-il/se-class/blob/master/Tirgul/Ex2%20-%20HTML/Play%20to%20HTML.pptx).
+    * [HTML and play](https://github.com/jce-il/se-class/blob/master/Tirgul/Ex2%20-%20HTML/Play%20to%20HTML.pptx?raw=true).
     * [HTML and CSS example](https://github.com/turner11/HTML-Demo/tree/master/Flags)
 
 
