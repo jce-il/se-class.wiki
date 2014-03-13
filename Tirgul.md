@@ -1,0 +1,27 @@
+* **Tirgul 1** 28/2:  
+
+  Basic steps for building a play application and deploying it to the web using heroku.  
+    * [Prototype document](http://jce-il.github.io/se-class/project/prototype/prototype.pdf)
+
+
+* **Tirgul 2** 7/3:
+
+  HTML, CSS and HTML rendering in PLAY Framework.  
+    * [HTML introduction](https://github.com/jce-il/se-class/blob/master/Tirgul/Ex2%20-%20HTML/1%20HTML.PPT?raw=true) (Courtesy of Shay Tavor).
+    * [HTML and play].
+    * [HTML and CSS example](https://github.com/turner11/HTML-Demo/tree/master/Flags)
+
+
+* **Tirgul 3** 14/3: 
+
+  [Bootstrap](http://getbootstrap.com/) framework for building responsive GUI for web applications.
+  If we will have time we will go over Javascript as well.  
+    * [Bootstrap example](https://github.com/turner11/HTML-Demo/tree/master/bootstrap)
+
+
+***
+
+* [Link to the prototype](https://github.com/jce-il/Play-Todo_list) example that we will work on during this semester.
+  
+
+   
