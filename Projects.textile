@@ -7,5 +7,6 @@
 | 3 | ["TeachMe":https://github.com/matrostik/teachme.mvc.net/wiki]   |   !http://s29.postimg.org/qmsi1hsj7/devninjas_avatar_3236291900_0.png(dev ninjas)! |    ["AppHarbor":http://teachme-1.apphb.com/]        |    ["Trello":https://trello.com/b/oIwBWEKJ/teachme]   |
 | 4 | ["FoodChain":https://github.com/EladYona/FoodChain/wiki]| !https://raw.github.com/EladYona/FoodChain/master/public/images/foodchain_site_logo.jpg(foodchain)! |"FoodChain":http://foodchain.herokuapp.com/| --- |
 | 5 | ["Groupy":https://github.com/HaimShushan/Groupy/wiki]   | !https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQqLEJWvl5nogD57aaTunL4wthENvL8BFqSQ_M1AQhNXTO0PzSQ(Groupy)! | "Groupy":http://groupy1.herokuapp.com/ | --- |
-
+| 6 | ["MyHealthSpot":https://github.com/simabelkar/MyHealthSpot/wiki] |
+ 
 Link to "PastProjects2":https://github.com/jce-il/se-class/wiki/PastProjects2
