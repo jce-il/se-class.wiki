@@ -6,8 +6,7 @@
 | 3. 11/3  | Inception 1 |[fastop](https://github.com/EladYona/Fastop/wiki)        |         |
 | 3. 11/3  | Inception 2 |[TeachMe](https://github.com/matrostik/teachme.mvc.net/wiki)               |         |
 | 4. 18/3  | SRS 1       | [Bookachoy](https://github.com/itaishmida/BookAchoy)              |         |
-| 4. 18/3  | SRS 2       |               |         |
-
+| 4. 18/3  | SRS 2       | [Groupy](https://github.com/HaimShushan/Groupy/wiki)              |         |
 
 ## Targil meetings
 | W. Date  | Time | Group      | Subject  | Remarks |
@@ -43,4 +42,3 @@ Please register yourself in the table below and also insert your 4 slides into t
 
 template for new row, copy to table above and insert your details:<br/>
 | # | <idea> | Name1,<br/>Name2 | [paper](<link>),<br/>[presentation] (<link>s) |
-
