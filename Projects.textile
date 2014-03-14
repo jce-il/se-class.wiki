@@ -3,7 +3,7 @@
 | # | Project Site        | Logo | Deployment | Task Board |
 |---|---------------------|------|------------|------------|
 | 1 | ["BookAchoy":https://github.com/itaishmida/BookAchoy]   | !http://icons.iconarchive.com/icons/robinweatherall/library/128/books-icon.png(BookAchoy)! | "BookAchoy":http://aditrades.99k.org/ | ["Trello":https://trello.com/b/h3NnNaJx/bookachoy]|
-| 2 | ["MySpecialDay":https://github.com/ShimonDavino/MySpecialDay/wiki]   |  [http://i1374.photobucket.com/albums/ag414/assafbt/MYSPECIALDAYlogo_zps89b017f7.jpg]    |  ["MySpecialDay":http://lit-taiga-3485.herokuapp.com/]   |            |
+| 2 | ["MySpecialDay":https://github.com/ShimonDavino/MySpecialDay/wiki]   |  !http://i1374.photobucket.com/albums/ag414/assafbt/MYSPECIALDAYlogo_zps89b017f7.jpg!    |  ["MySpecialDay":http://lit-taiga-3485.herokuapp.com/]   |            |
 | 3 | ["TeachMe":https://github.com/matrostik/teachme.mvc.net/wiki]   |   !http://s29.postimg.org/qmsi1hsj7/devninjas_avatar_3236291900_0.png(dev ninjas)! |    ["AppHarbor":http://teachme-1.apphb.com/]        |    ["Trello":https://trello.com/b/oIwBWEKJ/teachme]   |
 | 4 | ["FoodChain":https://github.com/EladYona/FoodChain/wiki]| !https://raw.github.com/EladYona/FoodChain/master/public/images/foodchain_site_logo.jpg(foodchain)! |"FoodChain":http://foodchain.herokuapp.com/| --- |
 | 5 | ["Groupy":https://github.com/HaimShushan/Groupy/wiki]   | !https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQqLEJWvl5nogD57aaTunL4wthENvL8BFqSQ_M1AQhNXTO0PzSQ(Groupy)! | "Groupy":http://groupy1.herokuapp.com/ | --- |
