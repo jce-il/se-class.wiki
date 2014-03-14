@@ -8,6 +8,6 @@
 | 4 | ["FoodChain":https://github.com/EladYona/FoodChain/wiki]| !https://raw.github.com/EladYona/FoodChain/master/public/images/foodchain_site_logo.jpg(foodchain)! |"FoodChain":http://foodchain.herokuapp.com/| --- |
 | 5 | ["Groupy":https://github.com/HaimShushan/Groupy/wiki]   | !https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQqLEJWvl5nogD57aaTunL4wthENvL8BFqSQ_M1AQhNXTO0PzSQ(Groupy)! | "Groupy":http://groupy1.herokuapp.com/ | --- |
 | 6 | ["MyHealthSpot":https://github.com/simabelkar/MyHealthSpot/wiki] | !
-https://raw.github.com/simabelkar/MyHealthSpot/master/Logo.gif  ! |
+https://github.com/simabelkar/MyHealthSpot/raw/master/Logo.gif  ! |
  
 Link to "PastProjects2":https://github.com/jce-il/se-class/wiki/PastProjects2
