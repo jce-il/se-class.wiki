@@ -2,6 +2,9 @@
 - Henrik Kniberg, [What is Agile, And why does in matter?](http://www.youtube.com/watch?v=HV4MlL3Otrw) - at Student TechFest 2013, Video with nice illustrations about the agile way. "Agile is early delivery of business value" 
 - [Waterful/History maturity model](https://plus.google.com/app/basic/stream/z123zn0gzr3jtzixc04cez5a5uitjd4j4hw), 2012. Humorous look at the different angles of the phrase Waterfall.
 
+## Requirement / Client Development
+- Online course by edX: [MITx: 15.390x: Entrepreneurship 101: Who is your customer?](https://www.edx.org/course/mitx/mitx-15-390x-entrepreneurship-101-who-1312)
+
 ## Design and Architecture
 - Kevlin Henney, [The Architecture of Uncertainty](http://www.infoq.com/presentations/Architecture-Uncertainty), 2013. Broad discussion about architecture and related famous quotes.
 - [Oh, the Methods You'll Compose](http://www.youtube.com/watch?v=3QbheQitF74) - about code readability (Dr. Seuss inspired short video)
