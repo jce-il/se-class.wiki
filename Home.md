@@ -1,7 +1,7 @@
 Welcome to the se-class wiki!
 
 ### Current tasks
-  * Project [SRS](http://jce-il.github.io/se-class/project/se14b-proj03-srs.pdf) for next lecture 18/3 + [reviews](Meetings#wiki-reviews-at-class) in class for 2 groups and other groups offline
+  * Project [SRS](http://jce-il.github.io/se-class/project/se14b-proj03-srs.pdf) for next lecture 18/3 + [reviews](Meetings#wiki-reviews-at-class) in class for 2 groups and other groups offline + SRS report and corrections 2 days after review
 
 * [[Prototypes]] 1b for Tirgul at 21/3:  
     Enhance your web page to include few web pages (at least 3) with links between them + style sheets (css + [bootstrap](http://getbootstrap.com/) which will be taught at 14/3 Tirgul).    
@@ -14,6 +14,7 @@ Welcome to the se-class wiki!
 * Week 4 Lecture [Design & SDS ](http://jce-il.github.io/se-class/lecture/se14b-04-design.pdf)
 
 * Project 4 SDS - 25/3
+    - see links for CRC & UML in links
 * Personal 2 SDS Review (see SDS definition) - 27/3
 * SDS Improvements/Corrections - 29/3
 
