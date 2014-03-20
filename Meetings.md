@@ -8,6 +8,9 @@
 | 4. 18/3  | SRS 1       | [Bookachoy](https://github.com/itaishmida/BookAchoy)              |         |
 | 4. 18/3  | SRS 2       | [Groupy](https://github.com/HaimShushan/Groupy/wiki)              |         |
 | 4. 19/3  | SRS 3       |        | [hangout](https://plus.google.com/u/0/events/ctru7u9nq3a2vvjbfgmvembop7o)        |
+| 4. 22/3  | SRS 4       | [My Special Day](https://github.com/ShimonDavino/MySpecialDay/wiki)              |     [hangout](https://plus.google.com/u/0/events/cmeq3nj8ipntddjvqcsen92nch0?authkey=CM-BgprhpPPO9wE&cfem=1)    |
+
+
 
 ## Targil meetings
 | W. Date  | Time | Group      | Subject  | Remarks |
