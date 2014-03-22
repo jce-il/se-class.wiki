@@ -4,9 +4,16 @@ The SRS review summary should contain the following:
 
 | # | Issue |
 |---|-------|
-| 1 | ...   |
+| 1 | Decide documentation language   |
 | 2 |       |
-
+| 3 |       |
+| 4 |       |
+| 5 |       |
+| 6 |       |
+| 7 |       |
+| 8 |       |
+| 9 |       |
+| 10 |       |
 Tasks following the SRS review
 (alternatively you can open issues at github and label them with SRS, we will soon learn about that)
 
