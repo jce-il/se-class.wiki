@@ -1,6 +1,4 @@
-The SRS review summary should contain the following:
-* Project name.
-* Problems that came up with the SRS itself
+### Problems that came up with the SRS itself:
 
 | # | Issue |
 |---|-------|
@@ -11,11 +9,9 @@ The SRS review summary should contain the following:
 | 5 | Create a general actor role of a "Reader", other actors would inherit from him      |
 | 6 | Rethink login process - get all Facebook friends is not a "normal" login process     |
 | 7 | Think about when to synchronize Facebook friend list      |
-| 8 |       |
-| 9 |       |
-| 10 |       |
-Tasks following the SRS review
-(alternatively you can open issues at github and label them with SRS, we will soon learn about that)
+| 8 | Rethink about browsing friend's friend books (which we decided in the past not to support)      |
+
+### Tasks following the SRS review:
 
 | # | Task | Assigned to | Status |
 |---|------|-------------|--------|
