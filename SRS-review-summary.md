@@ -4,8 +4,8 @@ The SRS review summary should contain the following:
 
 | # | Issue |
 |---|-------|
-| 1 | Decide documentation language   |
-| 2 |       |
+| 1 | We need to decide documentation language   |
+| 2 | Need to change use case column name to "Stake Holder"      |
 | 3 |       |
 | 4 |       |
 | 5 |       |
