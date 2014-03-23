@@ -9,7 +9,7 @@
 | 4. 18/3  | SRS 2       | [Groupy](https://github.com/HaimShushan/Groupy/wiki)              |         |
 | 4. 22/3  | SRS 3       | [My Health Spot](https://github.com/simabelkar/MyHealthSpot/wiki) | [hangout](https://plus.google.com/u/0/events/c1mf13aqelnakmj5huhf6po4s8k?authkey=CLqU5omUzsbbkAE)        |
 | 4. 22/3  | SRS 4       | [My Special Day](https://github.com/ShimonDavino/MySpecialDay/wiki)              |     [hangout](https://plus.google.com/u/0/events/cmeq3nj8ipntddjvqcsen92nch0?authkey=CM-BgprhpPPO9wE&cfem=1)    |
-| 4. 24/3  | SRS 5       | [Foodchain](https://github.com/EladYona/FoodChain/wiki)              |         |
+| 4. 24/3  | SRS 5       | [Foodchain](https://github.com/EladYona/FoodChain/wiki)              |   [hangout](https://plus.google.com/hangouts/_/event/clqd7tqskdkl8lvnmmla96iqlfo?authuser=0&hl=en)      |
 
 
 ## Targil meetings
