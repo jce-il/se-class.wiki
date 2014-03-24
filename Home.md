@@ -1,9 +1,11 @@
 Welcome to the se-class wiki!
 
 ### Current tasks
-  * Project [SRS](http://jce-il.github.io/se-class/project/se14b-proj03-srs.pdf) for next lecture 18/3 + [reviews](Meetings#wiki-reviews-at-class) in class for 2 groups and other groups offline + SRS report and corrections 2 days after review
+* Week 5 Lecture [Project Management](http://jce-il.github.io/se-class/lecture/se14b-05-management.pdf)
 
-* [[Prototypes]] 1b for Tirgul at 21/3:  
+* Coming: Personal 3 git
+
+* [[Prototypes]] 1b for Tirgul at 21/3 - correction: 28/3:  
     Enhance your web page to include few web pages (at least 3) with links between them + style sheets (css + [bootstrap](http://getbootstrap.com/) which will be taught at 14/3 Tirgul).    
      We recommend you to use this as a model of your idea's future GUI (this will help you on the [SRS assignment](http://jce-il.github.io/se-class/project/se14b-proj03-srs.pdf)).  
      
@@ -11,7 +13,6 @@ Welcome to the se-class wiki!
  
      - For those of you that did not complete the submission of previous task, the document is still available [here](http://jce-il.github.io/se-class/project/prototype/prototype.pdf)
 
-* Week 4 Lecture [Design & SDS ](http://jce-il.github.io/se-class/lecture/se14b-04-design.pdf)
 
 * Project 4 SDS - 25/3
     - see links for CRC & UML in links
@@ -21,6 +22,11 @@ Welcome to the se-class wiki!
 ***
 
 ### Previous Tasks
+
+* Week 4 Lecture [Design & SDS ](http://jce-il.github.io/se-class/lecture/se14b-04-design.pdf)
+
+* Project [SRS](http://jce-il.github.io/se-class/project/se14b-proj03-srs.pdf) for next lecture 18/3 + [reviews](Meetings#wiki-reviews-at-class) in class for 2 groups and other groups offline + SRS report and corrections 2 days after review
+
   * Project [Initiation/Inception](http://jce-il.github.io/se-class/project/se14b-proj02-inception.pdf) for next lecture 11/3 + [reviews](Meetings#wiki-reviews-at-class) in class for 2 groups
   * Week 3 Presentation [Requirements & SRS ](http://jce-il.github.io/se-class/lecture/se14b-03-requirements.pdf)
 
