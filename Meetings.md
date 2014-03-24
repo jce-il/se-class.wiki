@@ -19,9 +19,9 @@
 
 
 ## SDS Rreviews
-| Reviewed Project | Reviewers |
+| Reviewed Project | Reviewers (up to 5 per project) |
 |------------------|-----------|
-| <Project>        | [Name1](review link) (from project1)<br/>[Name1](review link) (from project1) |
+| [Project1](link) | [Name1](review link) (from project2)<br/>[Name1](review link) (from project3) |
 | | |
 
 ## 4/3 Project Ideas Presentations / Review
