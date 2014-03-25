@@ -2,11 +2,11 @@
 
 | W.Date   | Lecture (Tue.)       | Targil (Fri.)   |  Submissions<br/>(Project till lecture, Personal till Targil)              | 
 |----------|----------------------|-----------------|---------------------------|
-| 1. 23/2  | 1. Introduction, Logistics,<br/> Project Demo & Idea                 | Course Registraion / Devlopment Environment       | Course registration |
-| 2. 2/3   | 2. Teams & SW Processes, Project Inception,<br/> Project Idea Review | Github & Wiki, SSH / HTML                                | Personal 1 Hello HTML deployment<br/>Project 1 Idea | 
-| 3. 9/3   | 3. Requirements,<br/> Project SRS, Inception Review                  | Prototype (front end - bootstrap)                 | Project 2 Initiation | 
-| 4. 16/3  | 4. Design, <br/>Project SDS, SRS Review                              | (J-M Marathon)                                    | Personal 1b: Prototype front end<br/>Project 3 SRS + Review  | 
-| 5. 23/3  | 5. Project Management & Scrum<br/>Project ZFR, SDS Review            | Prototype (back end)                              | Project 4 SDS  | 
+| 1. 23/2  | 1. [Introduction](http://jce-il.github.io/se-class/lecture/se14b-01-intro.pdf), Logistics,<br/> Project Demo & Idea                 | Course Registraion / Devlopment Environment       | Course registration |
+| 2. 2/3   | 2. [Teams & SW Processes](http://jce-il.github.io/se-class/lecture/se14b-02-team-process.pdf), Project Inception,<br/> Project Idea Review | Github & Wiki, SSH / HTML                                | Personal 1 Hello HTML deployment<br/>Project 1 Idea | 
+| 3. 9/3   | 3. [Requirements](http://jce-il.github.io/se-class/lecture/se14b-03-requirements.pdf),<br/> Project SRS, Inception Review                  | Prototype (front end - bootstrap)                 | Project 2 Initiation | 
+| 4. 16/3  | 4. [Design](http://jce-il.github.io/se-class/lecture/se14b-04-design.pdf), <br/>Project SDS, SRS Review                              | (J-M Marathon)                                    | Personal 1b: Prototype front end<br/>Project 3 SRS + Review  | 
+| 5. 23/3  | 5. [Project Management](http://jce-il.github.io/se-class/lecture/se14b-05-management.pdf) & Scrum<br/>Project ZFR, SDS Review            | Prototype (back end)                              | Project 4 SDS  | 
 | 6. 30/3  | 6. Version Control<br/>ZFR Review                                    | ZFR Review                                        | Personal 2 SDS Review<br/>Project 5 ZFR (incl. proto. back-end) | 
 | 7. 6/4   | 7. Testing<br/>Testing Lab                                           | (Pesach)                                          | Personal 3 Git<br/>Project Weekly Report |
 | 8. 13/4  | (Pesach) | | |

@@ -2,7 +2,7 @@ Welcome to the se-class wiki!
 
 ### Current tasks
 * Week 5 Lecture [Project Management](http://jce-il.github.io/se-class/lecture/se14b-05-management.pdf)
-
+	* [Scrum](http://www.mountaingoatsoftware.com/uploads/presentations/Hebrew-Redistributable-Intro-Scrum.ppt) - Hebrew
 * Coming: Personal 3 git
 
 * [[Prototypes]] 1b for Tirgul at 21/3 - correction: 28/3:  
