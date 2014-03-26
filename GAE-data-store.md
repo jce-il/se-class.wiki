@@ -94,7 +94,7 @@ Simply enough, you can use the PMF to insert data into your DataStore:
 However, that would be not object oriented. Do those actions inside the Database Manager, and thus you will be able to switch to other types of databases easily.
 
 ## Getting data from the DataStore 
-The syntax for querying the datastore is not unique, and can be done in many ways. The following will give a short code example for querying all the classes of type "MyClass" with their field "TheField" equals "TheValue":
+The syntax for querying the datastore is not unique, and can be done in many ways. The following will give a short code example for querying all the classes of type "MyClass" with their field "TheField" equals "TheValue](
 
     PersistenceManager pm = PMF.get().getPersistenceManager();
     javax.jdo.Query query = pm.newQuery(MyClass.class);
