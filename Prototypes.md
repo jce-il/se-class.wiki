@@ -9,5 +9,5 @@ Please share your prototypes here:
 | 4 | EladYona | [github] (https://github.com/RotemBenjamin/FoodChain) | [Heroku] (http://foodchain.herokuapp.com/)|
 | 5 | RotemBenjamin | [github] (https://github.com/RotemBenjamin/FoodChain) | [Heroku] (http://foodchain.herokuapp.com/)|
 | 6 | raneemib | [github] (https://github.com/RotemBenjamin/FoodChain) | [Heroku] (http://foodchain.herokuapp.com/)|
-| 7 | Alex Port | [github] (https://github.com/RotemBenjamin/FoodChain) | [Heroku] (http://foodchain.herokuapp.com/)|
+| 7 | Alex Portnoi | [github] (https://github.com/RotemBenjamin/FoodChain) | [Heroku] (http://foodchain.herokuapp.com/)|
 | 8 | MKonstantin | [github] (https://github.com/RotemBenjamin/FoodChain) | [Heroku] (http://foodchain.herokuapp.com/)|
