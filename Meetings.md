@@ -27,7 +27,7 @@
 | [Project1](link) | [Name1](review link) (from project2)<br/>[Name1](review link) (from project3) |
 | [Bookachoy](https://github.com/itaishmida/BookAchoy/wiki/Software-Design-Specification-(SDS)) |  |
 | [Groupy](https://github.com/HaimShushan/Groupy/wiki/Software-Design-Specification) |  |
-| [My Special Day](https://github.com/ShimonDavino/MySpecialDay/wiki) |  |
+| [My Special Day](https://github.com/ShimonDavino/MySpecialDay/wiki) | Shai Fisher |
 | [Foodchain](https://github.com/EladYona/FoodChain/wiki/SDS) |  |
 ## 4/3 Project Ideas Presentations / Review
 
