@@ -28,7 +28,7 @@
 | [Bookachoy](https://github.com/itaishmida/BookAchoy/wiki/Software-Design-Specification-(SDS)) | Ros Haitovich (TeachMe) |
 | [Groupy](https://github.com/HaimShushan/Groupy/wiki/Software-Design-Specification) |  |
 | [My Special Day](https://github.com/ShimonDavino/MySpecialDay/wiki) | Shai Fisher (Bookachoy)|
-| [Foodchain](https://github.com/EladYona/FoodChain/wiki/SDS) | Itai Shmida (BookAchoy) |
+| [Foodchain](https://github.com/EladYona/FoodChain/wiki/SDS) | [Itai Shmida (BookAchoy)](https://drive.google.com/file/d/0B0TbeYBF2R8dVGpaSWtfbGcxVWM/edit?usp=sharing) |
 | [TeachMe](https://github.com/matrostik/teachme.mvc.net/wiki/SDS) |  |
 ## 4/3 Project Ideas Presentations / Review
 
