@@ -28,7 +28,7 @@
 | [Bookachoy](https://github.com/itaishmida/BookAchoy/wiki/Software-Design-Specification-(SDS)) | Ros Haitovich (TeachMe) |
 | [Groupy](https://github.com/HaimShushan/Groupy/wiki/Software-Design-Specification) | [Elad Yona (Foodchain)](https://www.dropbox.com/s/j5s2p2atz216nf4/SDS_personal_review.pdf) |
 | [My Special Day](https://github.com/ShimonDavino/MySpecialDay/wiki) | Shai Fisher (Bookachoy)|
-| [My Special Day](https://github.com/ShimonDavino/MySpecialDay/wiki) |[Ahuva Bloy(TeachMe)](https://onedrive.live.com/view.aspx?cid=F3D90AC98A0C387B&resid=F3D90AC98A0C387B%21445&app=Word&wdo=1)|
+| [My Special Day](https://github.com/ShimonDavino/MySpecialDay/wiki) |[Ahuva Bloy(TeachMe)](https://onedrive.live.com/redir?resid=F3D90AC98A0C387B!445&authkey=!AK1IPP4OZRaS2wA&ithint=file%2c.docx)|
 | [Foodchain](https://github.com/EladYona/FoodChain/wiki/SDS) | [Itai Shmida (BookAchoy)]
 [Foodchain](https://github.com/EladYona/FoodChain/wiki/SDS) | Lea Cohen Sabban (My Special Day) | 
 | [TeachMe](https://github.com/matrostik/teachme.mvc.net/wiki/SDS) | [Israel Flint (Groupy)](https://onedrive.live.com/view.aspx?cid=06328184A10C10B8&resid=6328184A10C10B8%21126&app=Word&wdo=1)  , assaf biton(My Special Day)|
