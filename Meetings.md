@@ -28,7 +28,7 @@
 | [Bookachoy](https://github.com/itaishmida/BookAchoy/wiki/Software-Design-Specification-(SDS)) | Ros Haitovich (TeachMe) |
 | [Groupy](https://github.com/HaimShushan/Groupy/wiki/Software-Design-Specification) | [Elad Yona (Foodchain)](https://www.dropbox.com/s/j5s2p2atz216nf4/SDS_personal_review.pdf) |
 | [My Special Day](https://github.com/ShimonDavino/MySpecialDay/wiki) | Shai Fisher (Bookachoy)|
-| [My Special Day](https://github.com/ShimonDavino/MySpecialDay/wiki) |[Ahuva Bloy(TeachMe)]
+| [My Special Day](https://github.com/ShimonDavino/MySpecialDay/wiki) | [Ahuva Bloy(TeachMe)]
 (https://onedrive.live.com/redir?resid=F3D90AC98A0C387B!445&authkey=!AK1IPP4OZRaS2wA&ithint=file%2c.docx)|
 | [Foodchain](https://github.com/EladYona/FoodChain/wiki/SDS) | [Itai Shmida (BookAchoy)]
 [Foodchain](https://github.com/EladYona/FoodChain/wiki/SDS) | Lea Cohen Sabban (My Special Day) | 
