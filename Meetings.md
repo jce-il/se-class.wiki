@@ -24,7 +24,6 @@
 ## SDS Rreviews
 | Reviewed Project | Reviewers (up to 5 per project) |
 |------------------|-----------|
-| [Project1](link) | [Name1](review link) (from project2)<br/>[Name1](review link) (from project3) |
 | [Bookachoy](https://github.com/itaishmida/BookAchoy/wiki/Software-Design-Specification-(SDS)) | Ros Haitovich (TeachMe) |
 | [Groupy](https://github.com/HaimShushan/Groupy/wiki/Software-Design-Specification) | [Elad Yona (Foodchain)](https://www.dropbox.com/s/j5s2p2atz216nf4/SDS_personal_review.pdf) |
 | [My Special Day](https://github.com/ShimonDavino/MySpecialDay/wiki) | [Shai Fisher (Bookachoy)] (https://docs.google.com/document/d/1UFqOCWml7uaI9MFDNIUSIpoTzSIPYVZfG3985USIAfE/edit?userstoinvite=shimondv2@gmail.com#)<BR>[Ahuva Bloy(TeachMe)](https://onedrive.live.com/redir?resid=F3D90AC98A0C387B!445&authkey=!AK1IPP4OZRaS2wA&ithint=file%2c.docx)<BR> [Elad Afif(Groupy)](http://1drv.ms/1e1lL7v)<BR>[Rotem Benjamin (Foodchain)] (https://www.dropbox.com/s/emvq4vzc5adbbu1/my%20special%20day%20review.docx) |
