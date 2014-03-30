@@ -36,7 +36,7 @@
 | [TeachMe](https://github.com/matrostik/teachme.mvc.net/wiki/SDS) | assaf biton(My Special Day)|
 | [My Special Day](https://github.com/ShimonDavino/MySpecialDay/wiki) | Rotem Benjamin (Foodchain)|
 | [TeachMe](https://github.com/matrostik/teachme.mvc.net/wiki/SDS) | raneemib (Foodchain)|
-| [My Health Spot](https://github.com/simabelkar/MyHealthSpot/wiki) | israelrania (My Special Da)|
+| [My Health Spot](https://github.com/simabelkar/MyHealthSpot/wiki) | [israelrania](https://drive.google.com/file/d/0B9zI0k2jpOv3LTY4YUxOdXVRSEE/edit?usp=sharing)|
 | [FoodChain](https://github.com/EladYona/FoodChain/wiki/SDS) | [Haim Shushan(Groupy)](http://1drv.ms/1e1rvxY)|
 ## 4/3 Project Ideas Presentations / Review
 
