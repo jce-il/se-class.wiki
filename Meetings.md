@@ -18,9 +18,11 @@
 ## Targil meetings
 | W. Date  | Time | Group      | Subject  | Remarks |
 |----------|------|------------|---------------|---------|
-| 5. 4/4   |12:00 |            | ZFR Review    |         |
-| 5. 4/4   |12:10 |            | ZFR Review    |         |
-| 5. 4/4   |12:20 |            | ZFR Review    |         |
+| 6. 4/4   |12:00 |            | ZFR Review  1 |         |
+| 6. 4/4   |12:10 |            | ZFR Review  2 |         |
+| 6. 4/4   |12:20 |            | ZFR Review  3 |         |
+| 6. 4/4   |12:30 |            | ZFR Review  4 |         |
+| 6. 4/4   |12:40 |            | ZFR Review  5 |         |
 
 ## SDS Rreviews
 | Reviewed Project | Reviewers (up to 5 per project) |
