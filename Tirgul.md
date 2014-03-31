@@ -20,6 +20,10 @@
     * [Bootstrap example](https://github.com/turner11/HTML-Demo/tree/master/bootstrap)
     * [Bootstrap Components](http://getbootstrap.com/components/)
 
+* **Tirgul 4** 28/3:
+ We went into more details regarding Play framework and scala templates.
+
+
 
 ***
 
