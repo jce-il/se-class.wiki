@@ -1,13 +1,17 @@
 Welcome to the se-class wiki!
 
 ### Current tasks
-* Week 5 Lecture [Project Management](http://jce-il.github.io/se-class/lecture/se14b-05-management.pdf)
-	* [Scrum](http://www.mountaingoatsoftware.com/uploads/presentations/Hebrew-Redistributable-Intro-Scrum.ppt) - Hebrew
-* Coming: Personal 3 git
+* Week 6 Lecture [Version Control & Git](http://jce-il.github.io/se-class/lecture/se14b-06-vcs.pdf)
+
+* ZFR Review: lecture + Targil
+* Personal 3 git (see last lecture slide)
 
 ***
 
 ### Previous Tasks
+
+* Week 5 Lecture [Project Management](http://jce-il.github.io/se-class/lecture/se14b-05-management.pdf)
+	* [Scrum](http://www.mountaingoatsoftware.com/uploads/presentations/Hebrew-Redistributable-Intro-Scrum.ppt) - Hebrew
 
 * [[Prototypes]] 1b for Tirgul at 21/3 - correction: 28/3:  
     Enhance your web page to include few web pages (at least 3) with links between them + style sheets (css + [bootstrap](http://getbootstrap.com/) which will be taught at 14/3 Tirgul).    
