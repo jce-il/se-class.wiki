@@ -18,7 +18,7 @@
 ## Targil meetings
 | W. Date  | Time | Group      | Subject  | Remarks |
 |----------|------|------------|---------------|---------|
-| 6. 4/4   |12:45 |            | ZFR Review  1 |         |
+| 6. 4/4   |12:45 |  [Foodchain] (https://github.com/EladYona/FoodChain/wiki)          | ZFR Review  1 |         |
 | 6. 4/4   |12:55 |            | ZFR Review  2 |         |
 | 6. 4/4   |13:05 |            | ZFR Review  3 |         |
 | 6. 4/4   |13:15 |            | ZFR Review  4 |         |
