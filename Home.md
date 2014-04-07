@@ -1,14 +1,21 @@
 Welcome to the se-class wiki!
 
 ### Current tasks
-* Week 6 Lecture [Version Control & Git](http://jce-il.github.io/se-class/lecture/se14b-06-vcs.pdf)
+* Week 7 Lecture [Testing I](http://jce-il.github.io/se-class/lecture/se14b-07-testing-tdd.pdf)
 
-* ZFR Review: lecture + Targil
-* Personal 3 git (see last lecture slide)
+* Personal 4 TDD (See end of slides, submit till next lecture)
+
+* Project : Iterations
 
 ***
 
 ### Previous Tasks
+
+* Week 6 Lecture [Version Control & Git](http://jce-il.github.io/se-class/lecture/se14b-06-vcs.pdf)
+
+* ZFR Review: lecture + Targil
+
+* Personal 3 git (see last lecture slide)
 
 * Week 5 Lecture [Project Management](http://jce-il.github.io/se-class/lecture/se14b-05-management.pdf)
 	* [Scrum](http://www.mountaingoatsoftware.com/uploads/presentations/Hebrew-Redistributable-Intro-Scrum.ppt) - Hebrew

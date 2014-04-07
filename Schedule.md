@@ -8,7 +8,7 @@
 | 4. 16/3  | 4. [Design](http://jce-il.github.io/se-class/lecture/se14b-04-design.pdf), <br/>Project SDS, SRS Review                              | (J-M Marathon)                                    | Personal 1b: Prototype front end<br/>Project 3 SRS + Review  | 
 | 5. 23/3  | 5. [Project Management](http://jce-il.github.io/se-class/lecture/se14b-05-management.pdf) & Scrum<br/>Project ZFR, SDS Review            | Prototype (back end)                              | Project 4 SDS  | 
 | 6. 30/3  | 6. [Version Control](http://jce-il.github.io/se-class/lecture/se14b-06-vcs.pdf)<br/>ZFR Review                                    | ZFR Review                                        | Personal 2 SDS Review<br/>Project 5 ZFR (~~incl. proto. back-end~~) | 
-| 7. 6/4   | 7. Testing<br/>Testing Lab                                           | (Pesach)                                          | Personal 3 Git<br/>Project Weekly Report |
+| 7. 6/4   | 7. [Testing I](http://jce-il.github.io/se-class/lecture/se14b-07-testing-tdd.pdf)<br/>Testing Lab                                           | (Pesach)                                          | Personal 3 Git<br/>Project Weekly Report |
 | 8. 13/4  | (Pesach) | | |
 | 9. 20/4  | (Pesach)                                                             | Server Side - Storage                             | Personal 4 TDD Kata |
 | 10. 27/4 | 8. Testing II - TDD example<br/>Iteration Demo, Retrospective & Planning | Iteration Reviews<br/>Technical Help          | Project Weekly Report  | 
