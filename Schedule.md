@@ -10,13 +10,13 @@
 | 6. 30/3  | 6. [Version Control](http://jce-il.github.io/se-class/lecture/se14b-06-vcs.pdf)<br/>ZFR Review                                    | ZFR Review                                        | Personal 2 SDS Review<br/>Project 5 ZFR (~~incl. proto. back-end~~) | 
 | 7. 6/4   | 7. [Testing I](http://jce-il.github.io/se-class/lecture/se14b-07-testing-tdd.pdf)<br/>Testing Lab                                           | (Pesach)                                          | Personal 3 Git<br/>Project Weekly Report |
 | 8. 13/4  | (Pesach) | | |
-| 9. 20/4  | (Pesach)                                                             | Server Side - Storage                             | Personal 4 TDD Kata |
-| 10. 27/4 | 8. Testing II - TDD example<br/>Iteration Demo, Retrospective & Planning | Iteration Reviews<br/>Technical Help          | Project Weekly Report  | 
+| 9. 20/4  | 8. [Testing II]((http://jce-il.github.io/se-class/lecture/se14b-08-testing2.pdf) - TDD example<br/>Iteration Demo, Retrospective & Planning              | ~~Server Side - Storage~~<br/>Iteration Reviews & Demos<br/>Technical Help  | Personal 4 TDD Kata |
+| 10. 27/4 | 9. Testing III - Dependencies & Mocks<br/>Iteration Demo | ""  | Project Weekly Report  | 
 | 11. 4/5  | (Independence Day)                                                   | "" | "" | 
-| 12. 11/5 | 9. Testing III - Dependencies & Mocks<br/>Iteration Demo <br/>       | "" | "" |  
-| 13. 18/5 | 10. Legacy Code / OO Design Principles & Patterns <br/>Iteration Demo| "" | "" |  
-| 14. 25/5 | 11. Advance Tools/CI /Git II / Guest Lecture<br/>Iteration Demo      | "" | "" |  
+| 12. 11/5 | 10. Implementation P&P / Guest <br/>Iteration Demo       | "" | "" |  
+| 13. 18/5 | 11. Legacy Code / OO Design Principles & Patterns <br/>Iteration Demo| "" | "" |  
+| 14. 25/5 | 12. Advance Tools/CI /Git II / Guest Lecture<br/>Iteration Demo      | "" | "" |  
 | 15. 1/6  | (Shavuot) | | |
-| 16. 8/6  | 12. UX <br/>Iteration Demo                                           | "" | "" |  
-| 17. 15/6 | 13. Summary, **Project** Demo                                        | ""                                                | Personal 5(optional): Legacy + Course Survey<br/>Project Retrospective| 
+| 16. 8/6  | 13. UX <br/>Iteration Demo                                           | "" | "" |  
+| 17. 15/6 | 14. Summary, **Project** Demo                                        | ""                                                | Personal 5(optional): Legacy + Course Survey<br/>Project Retrospective| 
 |          | Exam | | |
