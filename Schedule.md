@@ -10,7 +10,7 @@
 | 6. 30/3  | 6. [Version Control](http://jce-il.github.io/se-class/lecture/se14b-06-vcs.pdf)<br/>ZFR Review                                    | ZFR Review                                        | Personal 2 SDS Review<br/>Project 5 ZFR (~~incl. proto. back-end~~) | 
 | 7. 6/4   | 7. [Testing I](http://jce-il.github.io/se-class/lecture/se14b-07-testing-tdd.pdf)<br/>Testing Lab                                           | (Pesach)                                          | Personal 3 Git<br/>Project Weekly Report |
 | 8. 13/4  | (Pesach) | | |
-| 9. 20/4  | 8. [Testing II]((http://jce-il.github.io/se-class/lecture/se14b-08-testing2.pdf) - TDD example<br/>Iteration Demo, Retrospective & Planning              | ~~Server Side - Storage~~<br/>Iteration Reviews & Demos<br/>Technical Help  | Personal 4 TDD Kata |
+| 9. 20/4  | 8. [Testing II](http://jce-il.github.io/se-class/lecture/se14b-08-testing2.pdf) - TDD example<br/>Iteration Demo, Retrospective & Planning              | ~~Server Side - Storage~~<br/>Iteration Reviews & Demos<br/>Technical Help  | Personal 4 TDD Kata |
 | 10. 27/4 | 9. Testing III - Dependencies & Mocks<br/>Iteration Demo | ""  | Project Weekly Report  | 
 | 11. 4/5  | (Independence Day)                                                   | "" | "" | 
 | 12. 11/5 | 10. Implementation P&P / Guest <br/>Iteration Demo       | "" | "" |  
