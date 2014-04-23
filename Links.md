@@ -44,14 +44,12 @@
 - Pamela Fox (Khan Academy), [Engineering Culture](https://speakerdeck.com/pamelafox/engineering-culture) slides
 
 ## Web Programming
-- Courtesy of Shay Tavor [HTML Introduction](https://github.com/jce-il/se-class/blob/master/Tirgul/Ex2%20-%20HTML/1%20HTML.PPT?raw=true)
-- [HTML And play](https://github.com/jce-il/se-class/blob/master/Tirgul/Ex2%20-%20HTML/Play%20to%20HTML.pptx?raw=true)
 - http://playground.html5rocks.com/, hands-on tutorials of html, css, js
 - Client side tutorials, http://www.codecademy.com/
 - [Bootstrap - getting started](http://getbootstrap.com/2.3.2/getting-started.html)
 - [Bootstrap - Components](http://getbootstrap.com/components/)
 - www.w3schools.com
 
-## Play Framwork
+### Play Framework
 - [Play for Java developers](http://www.playframework.com/documentation/2.2.x/JavaHome)
 - [Starting a project in Play](http://www.playframework.com/documentation/2.2.x/JavaGuide1)
