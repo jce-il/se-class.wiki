@@ -1,15 +1,16 @@
 Welcome to the se-class wiki!
 
 ### Current tasks
-* Week 7 Lecture [Testing I](http://jce-il.github.io/se-class/lecture/se14b-07-testing-tdd.pdf)
-
-* Personal 4 TDD (See end of slides, submit till next lecture)
 
 * Project : Iterations
 
 ***
 
 ### Previous Tasks
+
+* Week 7 Lecture [Testing I](http://jce-il.github.io/se-class/lecture/se14b-07-testing-tdd.pdf)
+
+* Personal 4 TDD (See end of slides, submit till next lecture)
 
 * Week 6 Lecture [Version Control & Git](http://jce-il.github.io/se-class/lecture/se14b-06-vcs.pdf)
 
