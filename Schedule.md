@@ -13,8 +13,8 @@
 | 9. 20/4  | 8. [Testing II](http://jce-il.github.io/se-class/lecture/se14b-08-testing2.pdf) - TDD example<br/>Iteration Demo, Retrospective & Planning              | ~~Server Side - Storage~~<br/>Iteration Reviews & Demos<br/>Technical Help  | Personal 4 TDD Kata |
 | 10. 27/4 | 9. [Testing III](http://jce-il.github.io/se-class/lecture/se14b-09-testing3-mocks.pdf) - Dependencies & Mocks<br/>Iteration Demo | ""  | Project Weekly Report  | 
 | 11. 4/5  | (Independence Day)                                                   | "" | "" | 
-| 12. 11/5 | 10. Implementation P&P / Guest <br/>Iteration Demo       | "" | "" |  
-| 13. 18/5 | 11. Legacy Code / OO Design Principles & Patterns <br/>Iteration Demo| "" | "" |  
+| 12. 11/5 | 10. [Legacy Code](http://jce-il.github.io/se-class/lecture/se14b-10-legacy.pdf) <br/>Iteration Demo       | "" | "" |  
+| 13. 18/5 | 11. Implementation P&P / Guest / OO Design Principles & Patterns <br/>Iteration Demo| "" | "" |  
 | 14. 25/5 | 12. Advance Tools/CI /Git II / Guest Lecture<br/>Iteration Demo      | "" | "" |  
 | 15. 1/6  | (Shavuot) | | |
 | 16. 8/6  | 13. UX <br/>Iteration Demo                                           | "" | "" |  
