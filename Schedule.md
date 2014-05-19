@@ -14,9 +14,9 @@
 | 10. 27/4 | 9. [Testing III](http://jce-il.github.io/se-class/lecture/se14b-09-testing3-mocks.pdf) - Dependencies & Mocks<br/>Iteration Demo | ""  | Project Weekly Report  | 
 | 11. 4/5  | (Independence Day)                                                   | "" | "" | 
 | 12. 11/5 | 10. [Legacy Code](http://jce-il.github.io/se-class/lecture/se14b-10-legacy.pdf) <br/>Iteration Demo       | "" | "" |  
-| 13. 18/5 | 11. Implementation P&P / Guest / OO Design Principles & Patterns <br/>Iteration Demo| "" | "" |  
-| 14. 25/5 | 12. Advance Tools/CI /Git II / Guest Lecture<br/>Iteration Demo      | "" | "" |  
+| 13. 18/5 | 11. [Design Patterns](http://jce-il.github.io/se-class/lecture/se14b-11-patterns.pdf)<br/>Iteration Demo| "" | "" |  
+| 14. 25/5 | 12.  OO Design Principles<br/>Iteration Demo      | "" | "" |  
 | 15. 1/6  | (Shavuot) | | |
-| 16. 8/6  | 13. UX <br/>Iteration Demo                                           | "" | "" |  
+| 16. 8/6  | 13. Advance Tools: CI, Git II / UX /Guest Lecture <br/>Iteration Demo                                           | "" | "" |  
 | 17. 15/6 | 14. Summary, **Project** Demo                                        | ""                                                | Personal 5(optional): Legacy + Course Survey<br/>Project Retrospective| 
 |          | Exam | | |
