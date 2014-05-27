@@ -14,7 +14,7 @@
 | 9. 22/4 | Iteraion 1 Review | [TeachMe](https://github.com/matrostik/teachme.mvc.net/wiki)  |
 | 10. 29/4 | Iteraion 1 Review | [my special day](https://github.com/ShimonDavino/MySpecialDay/wiki) | [site](http://my-specail-day.apphb.com/main) |
 | 10. 03/05 | Iteraion 1 Review | [BookAchoy](https://github.com/itaishmida/BookAchoy) | [site](http://bookachoy.com) |
-| 11. 27/5  | Iteration 2 | [Bookachoy](https://github.com/itaishmida/BookAchoy/wiki)  |
+| 11. 27/5  | Iteration 2 - Test Review Only| [Bookachoy](https://github.com/itaishmida/BookAchoy/wiki)  |
 | 11. 27/5  | Iteration 3 - Refactoring  | [foodchain](https://github.com/EladYona/FoodChain/wiki)  |
 | 11. 30/5  | Iteration X   | [My Health Spot](https://github.com/simabelkar/MyHealthSpot/wiki) |
 | W.D  | Iteration X | |
