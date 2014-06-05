@@ -17,6 +17,6 @@
 | 13. 18/5 | 11. [Design Patterns](http://jce-il.github.io/se-class/lecture/se14b-11-patterns.pdf)<br/>Iteration Demo| "" | "" |  
 | 14. 25/5 | 12. [OO Design Principles](http://jce-il.github.io/se-class/lecture/se14b-12-oodp.pdf)<br/>Iteration Demo      | "" | "" |  
 | 15. 1/6  | (Shavuot) | | |
-| 16. 8/6  | 13. Advance Tools: CI, Git II / UX /Guest Lecture <br/>Iteration Demo                                           | "" | "" |  
+| 16. 8/6  | 13. [UX,  Advanced Tools](http://jce-il.github.io/se-class/lecture/se14b-13-ux-toolsII.pdf)<br/>~~Guest Lecture~~<br/>Iteration Demo                                           | "" | "" |  
 | 17. 15/6 | 14. Summary, **Project** Demo                                        | ""                                                | Personal 5(optional): Legacy + Course Survey<br/>Project Retrospective| 
 |          | Exam | | |
