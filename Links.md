@@ -16,6 +16,7 @@
 - A [comparison](https://code.google.com/p/support/wiki/DVCSAnalysis) between Git and Mercurial for distributing google-code, 2008.
 
 ## Testing
+- Arialdo Martini, [You won’t believe how old TDD is](http://arialdomartini.wordpress.com/2012/07/20/you-wont-believe-how-old-tdd-is/), Blog, 2012
 - Mike Bland, ["Goto Fail, Heartbleed, and Unit Testing Culture"](http://martinfowler.com/articles/testing-culture.html), 2014, excellent long post about TDD, unit testing and connections to other tools and practices.
 - Reversim Summit 2014: [Proper Unit Tests / Omer Lachish](http://www.reversim.com/2014/04/summit-2014-proper-unit-tests-omer.html), excellent Hebrew talk, 2014.
 - [Effective Unit testing](http://www.kenneth-truyers.net/series/unit-testing-2/), Blog Series, 2012 
