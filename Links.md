@@ -39,6 +39,7 @@
 - Hubspot blog, [How We Deploy 300 Times a Day](http://dev.hubspot.com/blog/how-we-deploy-300-times-a-day), 2013: "Every minute code lives in a branch, it is aging and dying."
 
 ## Culture
+- [Coding Principles Every Engineer Should Know](https://medium.com/on-coding/coding-principles-every-engineer-should-know-b946b48cc946)
 - IDEO, values small [videos](http://vimeopro.com/ideo/value-videos) series
 - Anders Janmyr, [A Responsible Programmer](http://anders.janmyr.com/2013/04/a-responsible-programmer.html), Blog 2103, also a [video lecture](http://oredev.org/2013/wed-fri-conference/habits-of-a-responsible-programmer)
 - Jeffries, [The Four Project Values](http://www.xprogramming.com/Practices/PracValues.html)
