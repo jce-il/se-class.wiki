@@ -17,7 +17,8 @@
 | 11. 27/5  | Iteration 2 - Test Review Only| [Bookachoy](https://github.com/itaishmida/BookAchoy/wiki)  |
 | 11. 27/5  | Iteration 3 - Refactoring  | [foodchain](https://github.com/EladYona/FoodChain/wiki)  |
 | 11. 30/5  | Iteration 2 - Testing Review| [Bookachoy](https://github.com/itaishmida/BookAchoy/wiki)  |
-| 16. 10/6  | Iteration X | |
+| 16. 10/6  | No meetings this week | |
+| 17. 17/6  | Final Presentations | All teams |
 | W.D  | Iteration X | |
 
 
