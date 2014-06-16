@@ -1,3 +1,14 @@
+## 17/6 Final Presentations
+
+| # | Project Link | Remarks |
+|---|--------------|---------|
+| 1 |  | |
+| 2 |  | |
+| 3 |  | |
+| 4 |  | |
+| 5 |  | |
+| 6 |  | |
+
 ## Reviews at class 
 (each project need to register for at least two reviews - not incl. ides and final)
 
