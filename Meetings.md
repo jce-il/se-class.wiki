@@ -7,7 +7,7 @@
 | 3 |  | |
 | 4 |  | |
 | 5 |  | |
-| 6 |  | |
+| 6 | [My Special Day](http://my-specail-day.apphb.com/main) | last but not least |
 
 ## Reviews at class 
 (each project need to register for at least two reviews - not incl. ides and final)
