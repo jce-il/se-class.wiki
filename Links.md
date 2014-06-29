@@ -1,3 +1,6 @@
+## Team
+- Atwood, [Cultivate Teams, Not Ideas](http://blog.codinghorror.com/cultivate-teams-not-ideas), Coding Horror Blog, 2010
+
 ## Process / Agile / Scrum
 - Henrik Kniberg, [What is Agile, And why does in matter?](http://www.youtube.com/watch?v=HV4MlL3Otrw) - at Student TechFest 2013, Video with nice illustrations about the agile way. "Agile is early delivery of business value" 
 - [Waterful/History maturity model](https://plus.google.com/app/basic/stream/z123zn0gzr3jtzixc04cez5a5uitjd4j4hw), 2012. Humorous look at the different angles of the phrase Waterfall.
@@ -38,7 +41,7 @@
 ## About Tools
 - Hubspot blog, [How We Deploy 300 Times a Day](http://dev.hubspot.com/blog/how-we-deploy-300-times-a-day), 2013: "Every minute code lives in a branch, it is aging and dying."
 
-## Culture
+## Culture, Self-Improvements, etc.,
 - [Thoughtbot Playbook](http://playbook.thoughtbot.com/), software consulting company book for new worker 
 - [Coding Principles Every Engineer Should Know](https://medium.com/on-coding/coding-principles-every-engineer-should-know-b946b48cc946)
 - IDEO, values small [videos](http://vimeopro.com/ideo/value-videos) series
