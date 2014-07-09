@@ -51,6 +51,7 @@
 - Pamela Fox (Khan Academy), [Engineering Culture](https://speakerdeck.com/pamelafox/engineering-culture) slides
 
 ## Web Programming
+- Hebrew Screencasts - [Intro. to Web Programming](http://the-openclass.org/core/topic/6/), Openclass
 - [Modern Web Essentials Using JavaScript and HTML5](http://www.infoq.com/minibooks/javascript-html5-essentials), infoq minibook (incl. a chapter on responsive design)
 - http://playground.html5rocks.com/, hands-on tutorials of html, css, js
 - Client side tutorials, http://www.codecademy.com/
