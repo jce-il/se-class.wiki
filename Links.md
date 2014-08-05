@@ -42,7 +42,8 @@
 ## About Tools
 - Hubspot blog, [How We Deploy 300 Times a Day](http://dev.hubspot.com/blog/how-we-deploy-300-times-a-day), 2013: "Every minute code lives in a branch, it is aging and dying."
 
-## Culture, Self-Improvements, etc.,
+## Culture, Self-Improvements, Professionalism, etc.,
+- Julia Grace, [Tips for Finding Software Engineering Job](https://docs.google.com/document/d/1aFOWFfIjQkBLlEsfmwttqmG-vB-FmWn39I1y6Kz9whM/edit), especially for women, 2014
 - [Thoughtbot Playbook](http://playbook.thoughtbot.com/), software consulting company book for new worker 
 - [Coding Principles Every Engineer Should Know](https://medium.com/on-coding/coding-principles-every-engineer-should-know-b946b48cc946)
 - IDEO, values small [videos](http://vimeopro.com/ideo/value-videos) series
