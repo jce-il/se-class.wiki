@@ -43,6 +43,7 @@
 - Hubspot blog, [How We Deploy 300 Times a Day](http://dev.hubspot.com/blog/how-we-deploy-300-times-a-day), 2013: "Every minute code lives in a branch, it is aging and dying."
 
 ## Culture, Self-Improvements, Professionalism, etc.,
+- Arthur Johnston, [Three books developers should read when they graduate](https://medium.com/@the_ajohnston/three-books-developers-should-read-when-they-graduate-5ee228251dd2), 2014
 - Manuel Ebert, [9 Things I Learned as a Software Engineer… that I wish I had known when I started grad school](https://medium.com/@maebert/9-things-i-learned-as-a-software-engineer-c2c9f76c9266), 2014
 - Julia Grace, [Tips for Finding Software Engineering Job](https://docs.google.com/document/d/1aFOWFfIjQkBLlEsfmwttqmG-vB-FmWn39I1y6Kz9whM/edit), especially for women, 2014
 - [Thoughtbot Playbook](http://playbook.thoughtbot.com/), software consulting company book for new worker 
