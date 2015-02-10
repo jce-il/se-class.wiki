@@ -4,6 +4,7 @@ See right sidebar for course content!
 
 [![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/jce-il/se-class)
 
+Weekly Typing Toutor
 
 Annaouncments:
 
