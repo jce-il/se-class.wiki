@@ -2,9 +2,9 @@
 - [Gitter.Apps](https://gitter.im/apps) (Desktop/mobile/web)
 - Course Channels:
     - [Genaral](https://gitter.im/jce-il/se-class) for course announcents and news
-    - [Lecture](https://gitter.im/jce-il/Lecture) Discuss lectire topics
-    - [Project](https://gitter.im/jce-il/se-class/project) project related issues
-    - [Homework](https://gitter.im/jce-il/se-class/hw) HW + Lab and Targil questions
+    - [Lecture](https://gitter.im/jce-il/Lecture) Discuss lecture / theoretic topics
+    - [Project](https://gitter.im/jce-il/se-class/project) project related issues and questions
+    - [Homework](https://gitter.im/jce-il/se-class/hw) HW + Lab/Targil questions
     - [Random](https://gitter.im/jce-il/se-class/random) All other nteresting stuff
     
 # Python, Web & GAE
