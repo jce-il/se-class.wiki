@@ -4,9 +4,19 @@ See right sidebar for course content!
 
 [![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/jce-il/se-class)
 
-Weekly Typing Toutor
+Future: Weekly Typing Toutor
 
 Annaouncments:
 
-HW0: Course Registration
-HW1: [Hello GAE](https://docs.google.com/document/d/18IjVacgT-TkaMxrGKnF5-l6ZHpfc3_jflW7znLJUrPQ/edit)
+Before the course starts we suggest that you look at the following resources:
+
+- Suggestions for Python & web coourses are at [[TechnicalLinks#online-courses]]
+
+- Project1: Idea
+
+- Draft of Syllabus
+
+- HW0: Course Registration
+
+- HW1: Hello GAE
+

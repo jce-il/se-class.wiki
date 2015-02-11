@@ -27,15 +27,19 @@
 ## Testing
 
 ## VCS/Git
-### Clients
+### Github
+
+### Git Clients
 - Github for Windwos
 - GitExtenstions
 
-### Github
-
 ### Tutorials
 
-## Project Management
+## Deployment
+## Google App Engine
+
+## Proje
+ct Management
 - Github Wiki + Issues
 - huboard.com
 
