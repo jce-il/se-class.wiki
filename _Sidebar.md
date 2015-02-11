@@ -7,7 +7,7 @@
 	* [[Tirgul]]
 * Instructions
 	* Homework
-        * 0-[Registration](http://jce-il.github.io/se-class/project/se14b-hw0-registration.pdf)      
+        * 0-[Registration](http://jce-il.github.io/se-class/project/se15b-hw0-registration.pdf)      
         * 1-[HelloGAE](https://docs.google.com/document/d/18IjVacgT-TkaMxrGKnF5-l6ZHpfc3_jflW7znLJUrPQ)
         * 2-SDS Review
         * 3-Git
