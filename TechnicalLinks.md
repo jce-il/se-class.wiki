@@ -1,7 +1,7 @@
 # Chat/IM @gitter
 - [Gitter.Apps](https://gitter.im/apps) (Desktop/mobile/web)
 - Course Channels:
-    - [Genaral](https://gitter.im/jce-il/se-class) for course announcents and news
+    - [Genaral](https://gitter.im/jce-il/se-class/General) for course announcents and news
     - [Lecture](https://gitter.im/jce-il/Lecture) Discuss lecture / theoretic topics
     - [Project](https://gitter.im/jce-il/se-class/project) project related issues and questions
     - [Homework](https://gitter.im/jce-il/se-class/hw) HW + Lab/Targil questions
@@ -18,16 +18,18 @@
 - [Udacity:OOP with Python](https://www.udacity.com/course/ud036)
 - [Udacity:Intro to CS with Python](https://www.udacity.com/course/cs101)
 - [Udacity: Programming Principles with Python by P. Norvig](https://www.udacity.com/course/cs212)
+- [MITx: 6.00.1x Introduction to Computer Science and Programming Using Python](https://courses.edx.org/courses/MITx/6.00.1x_5/1T2015/info)
 - [Udacity:WebDevelopment](https://www.udacity.com/course/cs253) (Python & GAE ([installations](https://www.youtube.com/watch?v=euox_iFW2eM)))
 
-
 # Develppment Tools
+## Python
+
+## Web
+
 ## IDEs
 - PyCharm (license on targil chat)
 - Eclipse
 - Bracket
-
-## Testing
 
 ## VCS/Git
 ### Github
@@ -35,14 +37,18 @@
 ### Git Clients
 - Github for Windwos
 - GitExtenstions
+- TortoiseGit
 
 ### Tutorials
 
 ## Deployment
 ## Google App Engine
+- GAE Launcher  
 
 ## Project Management
 - Github Wiki + Issues
 - huboard.com
 
 ## Modeling
+
+## Testing

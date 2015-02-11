@@ -20,12 +20,11 @@
 	3. [SRS](http://jce-il.github.io/se-class/project/se14b-proj03-srs.pdf)
 	4. [SDS](http://jce-il.github.io/se-class/project/se14b-proj04-sds.pdf)
 	5. [Iterations](http://jce-il.github.io/se-class/project/se14b-proj05-iterations.pdf)	
-* [Course Forum - general](https://gitter.im/jce-il/se-class)
+* [Course Forum - general](https://gitter.im/jce-il/se-class/General)
     - [Lecture](https://gitter.im/jce-il/se-class/Lecture)
     - [Project](https://gitter.im/jce-il/se-class/project)
     - [Homework](https://gitter.im/jce-il/se-class/hw)
     - [Random](https://gitter.im/jce-il/se-class/random)
-    
 * [Course Syllabus](http://jce-il.github.io/se-class/downloads/se15b-syllabus.pdf)
 * [[TechnicalLinks]]
 * [[Links]]
