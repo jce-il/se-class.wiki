@@ -1,21 +1,24 @@
 # Chat/IM @gitter
-- [Gitter.Apps](https://gitter.im/apps) (Desktop/mobile/etc.)
+- [Gitter.Apps](https://gitter.im/apps) (Desktop/mobile/web)
 - Course Channels:
-    - [Genaral]() for course announcents and news
-    - [Lecture]() Discuss lectire topics
-    - [Targil]() HW + Lab and Targil questions
-    - [Project]() project related issues
+    - [Genaral](https://gitter.im/jce-il/se-class) for course announcents and news
+    - [Lecture](https://gitter.im/jce-il/Lecture) Discuss lectire topics
+    - [Project](https://gitter.im/jce-il/se-class/project) project related issues
+    - [Homework](https://gitter.im/jce-il/se-class/hw) HW + Lab and Targil questions
+    - [Random](https://gitter.im/jce-il/se-class/random) All other nteresting stuff
     
 # Python, Web & GAE
 
 ## Books & Tutorials
 
 ## Online courses
-- http://www.codecademy.com/en/tracks/python
-- https://www.udacity.com/course/ud036
+- [CodeCademy: Python](http://www.codecademy.com/en/tracks/python)
+- [TryPython](http://www.trypython.org/) (Interactive Tutirial)
 
-- https://www.udacity.com/course/cs101
-- https://www.udacity.com/course/cs212
+- [Udacity:OOP with Python](https://www.udacity.com/course/ud036)
+- [Udacity:Intro to CS with Python](https://www.udacity.com/course/cs101)
+- [Udacity: Programming Principles with Python by P. Norvig](https://www.udacity.com/course/cs212)
+- [Udacity:WebDevelopment](https://www.udacity.com/course/cs253) (Python & GAE ([installations](https://www.youtube.com/watch?v=euox_iFW2eM)))
 
 
 # Develppment Tools
@@ -38,8 +41,7 @@
 ## Deployment
 ## Google App Engine
 
-## Proje
-ct Management
+## Project Management
 - Github Wiki + Issues
 - huboard.com
 
