@@ -7,14 +7,14 @@
 	* [[Tirgul]]
 * Instructions
 	* Homework
-        - [Registration]        
-        0. [HelloGAE](https://docs.google.com/document/d/18IjVacgT-TkaMxrGKnF5-l6ZHpfc3_jflW7znLJUrPQ)
-        0. SDS Review
-        0. Git
-        0. TDD
-        0. Legacy Code
-        0. Typing
-        0. Final Presentations
+        * 0-[Registration](http://jce-il.github.io/se-class/project/se14b-hw0-registration.pdf)      
+        * 1-[HelloGAE](https://docs.google.com/document/d/18IjVacgT-TkaMxrGKnF5-l6ZHpfc3_jflW7znLJUrPQ)
+        * 2-SDS Review
+        * 3-Git
+        * 4-TDD
+        * 5-Legacy Code
+        * 6-Typing
+        * 7-Final Presentations
 	* Project Instructions
 		1. [Idea](http://jce-il.github.io/se-class/project/se15b-proj01-idea.pdf)
 		2. [Initiation](http://jce-il.github.io/se-class/project/se14b-proj02-inception.pdf)
