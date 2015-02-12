@@ -1,13 +1,13 @@
 ## Welcome to the se-class wiki!
+[![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/jce-il/se-class/General)
 
 See right sidebar for course content!
-
-### Chat: [![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/jce-il/se-class)
 
 ### Weekly Typing Contest: [![Weekly Typing Contest](http://www.typing.com/tutor/images/trophies/324.png)](http://www.typing.com/tutor/scoreboard/)
 
 ### Announcements
 
+#### 11/2 pre-course
 Before the course starts we suggest that you look at the following resources:
 
 - Suggestions for Python & web coourses are at [[TechnicalLinks#online-courses]]
