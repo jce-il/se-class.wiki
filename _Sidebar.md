@@ -13,7 +13,7 @@
     * 4-TDD
     * 5-Legacy Code
     * 6-Typing
-    * 7-Final Presentations
+    * 7-Summary
 * Project Instructions
 	1. [Idea](http://jce-il.github.io/se-class/project/se15b-proj01-idea.pdf)
 	2. [Initiation](http://jce-il.github.io/se-class/project/se14b-proj02-inception.pdf)
