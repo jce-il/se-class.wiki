@@ -3,8 +3,8 @@
 | W.Date   | Lecture (Tue.)       | Lab (Tue.) | Targil (Wed.)   |  Submissions<br/>(PRJ till lecture, Personal HW till Targil)             | 
 |----------|----------|------------|-----------------|---------------------------|
 | 1. 8/3  | 1. [Introduction](http://jce-il.github.io/se-class/lecture/se15b-01-intro.pdf), Logistics,<br/> Project Demo | [HW0: Course Registration](http://jce-il.github.io/se-class/project/se15b-hw0-registration.pdf), [PRJ1: Idea](http://jce-il.github.io/se-class/project/se14b-proj01-idea.pdf)   | [HW1:HelloGAE, Development/Deplyment Environment](https://docs.google.com/document/d/18IjVacgT-TkaMxrGKnF5-l6ZHpfc3_jflW7znLJUrPQ)  | HW0 |
-| 2. 15/3 | 2. [Teams & SW Processes](http://jce-il.github.io/se-class/lecture/se14b-hw0-team-process.pdf), Project Inception,<br/> Project Idea Review | PRJ2:Inception, Github & Wiki | SSH / HTML                                | PRJ1, HW1 | 
-| 3. 22/3   | 3. [Requirements](http://jce-il.github.io/se-class/lecture/se14b-03-requirements.pdf),<br/>, Inception Review | PRJ3:SRS  | PRJ4:Prototype (front end - bootstrap?)                 | PRJ2, HW1 | 
+| 2. 15/3 | 2. [Teams & SW Processes](http://jce-il.github.io/se-class/lecture/se14b-hw0-team-process.pdf), Project Inception,<br/> Project Idea Review | PRJ2:Inception, Github & Wiki | [app.yaml/handlers](https://cloud.google.com/appengine/docs/python/config/appconfig) + templates                                | PRJ1, HW1 | 
+| 3. 22/3   | 3. [Requirements](http://jce-il.github.io/se-class/lecture/se14b-03-requirements.pdf),<br/>, Inception Review | PRJ3:SRS  | [Datastore](https://cloud.google.com/appengine/docs/python/ndb/)                 | PRJ2, HW1 | 
 | 4. 29/3  | (Pesach) | | | |
 | 5. 5/4  | (Pesach) | | | |
 | 6. 12/4  | 4. [Design](http://jce-il.github.io/se-class/lecture/se14b-04-design.pdf), <br/>SRS Review                              |   PRJ5:SDS |                               | PRJ3 + Review  | 
