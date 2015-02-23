@@ -10,6 +10,12 @@
 # Python, Web & GAE
 
 ## Books & Tutorials
+- Safary books from our library (needs JCE credentials, Max 2 users so please logout when not reading):
+    - [Python for Google App Engine](https://safaribooksonline.jce.ac.il/book/web-development/9781784398194)
+    - Lutz, [Learning Python, 5th Edition](https://safaribooksonline.jce.ac.il/book/programming/python/9781449355722)
+    - Lutz, [Python Pocket Reference, 5th Edition](http://explore.safaribooksonline.com/book/programming/python/9781449357009) (currently [3rd edition](https://safaribooksonline.jce.ac.il/book/programming/python/9780596802042) on site)
+    - [Python Testing Cookbook](https://safaribooksonline.jce.ac.il/book/programming/python/9781849514668)
+
 
 ## Online courses
 - [CodeCademy: Python](http://www.codecademy.com/en/tracks/python)
