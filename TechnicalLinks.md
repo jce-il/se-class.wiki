@@ -1,13 +1,12 @@
 # Chat/IM @gitter
-- [Gitter.Apps](https://gitter.im/apps) (Desktop/mobile/web)
-- Course Channels:
+- [Gitter.Apps](https://gitter.im/apps) (Desktop/mobile/web), course channels:
     - [Genaral](https://gitter.im/jce-il/se-class/General) for course announcents and news
     - [Lecture](https://gitter.im/jce-il/Lecture) Discuss lecture / theoretic topics
     - [Project](https://gitter.im/jce-il/se-class/project) project related issues and questions
     - [Homework](https://gitter.im/jce-il/se-class/hw) HW + Lab/Targil questions
     - [Random](https://gitter.im/jce-il/se-class/random) All other nteresting stuff
     
-# Python, Web & GAE
+# [Python](https://www.python.org/), [Web](http://www.w3schools.com/) & [GAE](https://cloud.google.com/appengine/docs/python/)
 
 ## Books & Tutorials
 - Safary books from our library (needs JCE credentials, Max 2 users so please logout when not reading):
@@ -15,7 +14,6 @@
     - Lutz, [Learning Python, 5th Edition](https://safaribooksonline.jce.ac.il/book/programming/python/9781449355722)
     - Lutz, [Python Pocket Reference, 5th Edition](http://explore.safaribooksonline.com/book/programming/python/9781449357009) (currently [3rd edition](https://safaribooksonline.jce.ac.il/book/programming/python/9780596802042) on site)
     - [Python Testing Cookbook](https://safaribooksonline.jce.ac.il/book/programming/python/9781849514668)
-
 
 ## Online courses
 - [CodeCademy: Python](http://www.codecademy.com/en/tracks/python)
@@ -26,6 +24,9 @@
 - [Udacity: Programming Principles with Python by P. Norvig](https://www.udacity.com/course/cs212)
 - [MITx: 6.00.1x Introduction to Computer Science and Programming Using Python](https://courses.edx.org/courses/MITx/6.00.1x_5/1T2015/info)
 - [Udacity:WebDevelopment](https://www.udacity.com/course/cs253) (Python & GAE ([installations](https://www.youtube.com/watch?v=euox_iFW2eM)))
+
+## Comunity
+- http://www.python.org.il/
 
 # Develppment Tools
 ## Python
