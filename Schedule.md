@@ -13,10 +13,10 @@
 | 9. 3/5   | 7. [Testing I](http://jce-il.github.io/se-class/lecture/se14b-07-testing-tdd.pdf), VC2?<br/>Testing Lab                                           | |Reviews & Technical Help |HW3 Git |
 | 10. 10/5  | 8. [Testing II](http://jce-il.github.io/se-class/lecture/se14b-08-testing2.pdf) - TDD example<br/>Iteration Demo, Retrospective & Planning         | ~~Server Side - Storage~~<br/>Iteration Reviews & Demos<br/>| "  | HW4 TDD Kata |
 | 11. 17/5 | 9. [Testing III](http://jce-il.github.io/se-class/lecture/se14b-09-testing3-mocks.pdf) | VCS2? - Dependencies & Mocks<br/>Iteration Demo | ""  | Iteration Report & Planning  | 
-| 12. 24/5  | (Shavuot)                                                   | - | "" | "|
-| 13. 31/5 | 10. [Legacy Code](http://jce-il.github.io/se-class/lecture/se14b-10-legacy.pdf) ([Berkeley Slides](http://jce-il.github.io/se-class/lecture/se14b-10a-Berkeley-Legacy.pdf)) <br/>Iteration Demo       | ""| "" | "" |  
-| 14. 7/6 | 11. [Design Patterns](http://jce-il.github.io/se-class/lecture/se14b-11-patterns.pdf)<br/>Iteration Demo| "" | "" |  HW5 -Legacy |
-| 15. 14/6 | 12. [OO Design Principles](http://jce-il.github.io/se-class/lecture/se14b-12-oodp.pdf)<br/>Iteration Demo      |  | "" |  " |
-| 16. 21/6  | 13. [UX,  Advanced Tools](http://jce-il.github.io/se-class/lecture/se14b-13-ux-tools2.pdf)<br/>~~Guest Lecture~~<br/>Iteration Demo                                           |  | "" |  " |
+| 12. 24/5  | 10. [Legacy Code](http://jce-il.github.io/se-class/lecture/se14b-10-legacy.pdf) ([Berkeley Slides](http://jce-il.github.io/se-class/lecture/se14b-10a-Berkeley-Legacy.pdf)) <br/>Iteration Demo  | ? | "" | "|
+| 13. 31/5 | 11. [Design Patterns](http://jce-il.github.io/se-class/lecture/se14b-11-patterns.pdf)<br/>Iteration Demo    | ""| "" | "" |  
+| 14. 7/6 | 12. [OO Design Principles](http://jce-il.github.io/se-class/lecture/se14b-12-oodp.pdf)<br/>Iteration Demo | "" | "" |  HW5 -Legacy |
+| 15. 14/6 | 13. [UX,  Advanced Tools](http://jce-il.github.io/se-class/lecture/se14b-13-ux-tools2.pdf)      |  | "" |  " |
+| 16. 21/6  | Guest Lecture?<br/>Iteration Demo                                           |  | "" |  " |
 | 17. 28/6 | 14. [Summary](http://jce-il.github.io/se-class/lecture/se14b-14-summary.pdf), **Project** Demo                                        |                                    |     "      | HW6 Typing + HW7 Course summary & project Retrospective| 
 |          | Exam | | | |
