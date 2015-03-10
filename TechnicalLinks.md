@@ -32,7 +32,9 @@
 # Develppment Tools
 ## Python
 
-## Web
+# Web
+## Online courses
+- [Coursera: Web Application Architectures](https://www.coursera.org/course/webapplications)
 
 ## IDEs
 - PyCharm (license on targil chat)
