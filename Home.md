@@ -6,6 +6,7 @@ See right sidebar for course content!
 ### Weekly Typing Contest: [![Weekly Typing Contest](http://www.typing.com/tutor/images/trophies/324.png)](http://www.typing.com/tutor/scoreboard/)
 
 ### Announcements
+10/3 Please register to the varuois chat rooms.
 
 #### 11/2 pre-course
 Before the course starts we suggest that you look at the following resources:
