@@ -1,4 +1,5 @@
 * [[Home]]
+    * [[Schedule]]
 	* [[Projects]] and teams
 	* [[Meetings]]
 	* [Lecture Slides](https://github.com/jce-il/se-class/blob/master/lecture/)
