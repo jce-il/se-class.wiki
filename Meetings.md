@@ -6,6 +6,7 @@ Please register yourself in the table below ~~and also insert your 4 slides into
 
 | # | Idea | (Nick) Names | Links |
 |---|------|--------------|-------|
+|1 | FB2 | Yuri & Noga |[pres.](dropbox) [doc](dropbox) |
 
 
 ## SDS Personal Reviews
