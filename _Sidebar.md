@@ -3,7 +3,7 @@
 	* [[Projects]] and teams
 	* [[Meetings]]
 	* [Lecture Slides](https://github.com/jce-il/se-class/blob/master/lecture/)
-* Homework ([Submission Form](https://docs.google.com/forms/d/1zlBJ4l2n9x99HdrGE21cBhELxpfqN0lHVKp6ECD-M4c/viewform))
+* Homework ([Submission](https://docs.google.com/forms/d/1zlBJ4l2n9x99HdrGE21cBhELxpfqN0lHVKp6ECD-M4c/viewform))
     * 0-[Registration](http://jce-il.github.io/se-class/project/se15b-hw0-registration.pdf)      
     * 1-[HelloGAE](https://docs.google.com/document/d/18IjVacgT-TkaMxrGKnF5-l6ZHpfc3_jflW7znLJUrPQ)
     * 2-SDS Review
@@ -20,9 +20,7 @@
 	5. [ZFR](http://jce-il.github.io/se-class/project/se15b-proj05-zfr.pdf)	
 	6. [Iterations](http://jce-il.github.io/se-class/project/se15b-proj06-iterations.pdf)	
 * Course Forums- [General](https://gitter.im/jce-il/se-class/General)
-    - [Lecture](https://gitter.im/jce-il/se-class/Lecture)
-    - [Project](https://gitter.im/jce-il/se-class/project)
-    - [Homework](https://gitter.im/jce-il/se-class/hw)
+    - [Project&HW](https://gitter.im/jce-il/se-class/project)
     - [Random](https://gitter.im/jce-il/se-class/random)
 * [Course Syllabus](http://jce-il.github.io/se-class/downloads/se15b-syllabus.pdf)
 * [[TechnicalLinks]]
