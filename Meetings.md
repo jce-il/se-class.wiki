@@ -13,6 +13,7 @@ Please register yourself in the table below ~~and also insert your 4 slides into
 |5 | Stickarrot | Elkana & Uriel |
 ## SDS Personal Reviews
 Future
+|6 | wikiCook | Omri & Tamar | [pres.] (https://docs.google.com/presentation/d/1Udsbg1YsNyKKjLv50TRpRU1jckqPE_BGyn18PCT8PDk/edit?usp=sharing) |
 
 template for new row, copy to table above and insert your details:<br/>
 | # | <idea> | Name1,<br/>Name2 | [paper](<link>),<br/>[presentation] (<link>s) |
