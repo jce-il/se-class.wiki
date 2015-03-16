@@ -9,7 +9,7 @@ Please register yourself in the table below ~~and also insert your 4 slides into
 |1 | Social Inter-Store | Olesya & Itamar |[pres.](https://docs.google.com/presentation/d/1iRKqEEyGgkwE3Iy2-bHGbswTPbG8CPVTh_2dp3U6eiI/edit?usp=sharing) [doc](https://docs.google.com/document/d/1Cw-wv0j1zKyXWwt4gL5iJWXTFAOFwe7sT-eXKd8axpw/edit?usp=sharing) |
 |2 | for touriest | ofir & asaf |[pres.](https://docs.google.com/presentation/d/1K05-KMfArUoL-GQBUHteriUBJASRt3yYG-H5t0nuJ4U/present?ueb=true#slide=id.p4|
 |3 | work2day | Adi & Liran |[pres.]https://www.dropbox.com/s/e4wncvhpe66l7g9/work2day%20%D7%9E%D7%A6%D7%92%D7%AA%20%281%29.pptx?dl=0 [doc]https://www.dropbox.com/s/7stz9t1ppc7n13v/word2day.docx?dl=0 |
-|3 | Shift it easy | Tzuria & Dudi | [pres.](https://www.dropbox.com/s/lkrn3txp6d87mdr/%D7%A8%D7%A2%D7%99%D7%95%D7%9F%20%D7%9C%D7%A4%D7%A8%D7%95%D7%99%D7%99%D7%A7%D7%98%20%D7%91%D7%A7%D7%95%D7%A8%D7%A1%20%D7%94%D7%A0%D7%93%D7%A1%D7%AA%20%D7%AA%D7%95%D7%9B%D7%A0%D7%94.pptx?dl=0) [doc] (https://www.dropbox.com/s/nmbbtoyo8hzr6zj/Shift%20it%20easy.docx?dl=0) |
+|4 | Shift it easy | Tzuria & Dudi | [pres.](https://www.dropbox.com/s/lkrn3txp6d87mdr/%D7%A8%D7%A2%D7%99%D7%95%D7%9F%20%D7%9C%D7%A4%D7%A8%D7%95%D7%99%D7%99%D7%A7%D7%98%20%D7%91%D7%A7%D7%95%D7%A8%D7%A1%20%D7%94%D7%A0%D7%93%D7%A1%D7%AA%20%D7%AA%D7%95%D7%9B%D7%A0%D7%94.pptx?dl=0) [doc] (https://www.dropbox.com/s/nmbbtoyo8hzr6zj/Shift%20it%20easy.docx?dl=0) |
 
 ## SDS Personal Reviews
 Future
