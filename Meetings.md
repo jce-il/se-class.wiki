@@ -6,7 +6,7 @@ Please register yourself in the table below ~~and also insert your 4 slides into
 
 | # | Idea | (Nick) Names | Links |
 |---|------|--------------|-------|
-|1 | Social Iter-Store | Olesya & Itamar |[pres.](https://docs.google.com/presentation/d/1iRKqEEyGgkwE3Iy2-bHGbswTPbG8CPVTh_2dp3U6eiI/edit?usp=sharing) [doc](https://docs.google.com/document/d/1Cw-wv0j1zKyXWwt4gL5iJWXTFAOFwe7sT-eXKd8axpw/edit?usp=sharing) |
+|1 | Social Inter-Store | Olesya & Itamar |[pres.](https://docs.google.com/presentation/d/1iRKqEEyGgkwE3Iy2-bHGbswTPbG8CPVTh_2dp3U6eiI/edit?usp=sharing) [doc](https://docs.google.com/document/d/1Cw-wv0j1zKyXWwt4gL5iJWXTFAOFwe7sT-eXKd8axpw/edit?usp=sharing) |
 
 
 ## SDS Personal Reviews
