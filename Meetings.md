@@ -12,7 +12,7 @@ Please register yourself in the table below ~~and also insert your 4 slides into
 |4 | Shift it easy | Tzuria & Dudi | [pres.](https://www.dropbox.com/s/lkrn3txp6d87mdr/%D7%A8%D7%A2%D7%99%D7%95%D7%9F%20%D7%9C%D7%A4%D7%A8%D7%95%D7%99%D7%99%D7%A7%D7%98%20%D7%91%D7%A7%D7%95%D7%A8%D7%A1%20%D7%94%D7%A0%D7%93%D7%A1%D7%AA%20%D7%AA%D7%95%D7%9B%D7%A0%D7%94.pptx?dl=0) [doc] (https://www.dropbox.com/s/nmbbtoyo8hzr6zj/Shift%20it%20easy.docx?dl=0) |
 |5 | Stickarrot | Elkana & Uriel |
 |6 | wikiCook | Omri & Tamar | [pres.] (https://www.dropbox.com/s/46oob3z05ej6cdd/wikiCook.pptx?dl=0) [doc] (https://www.dropbox.com/s/a2ntw43njvhx9te/SOW.docx?dl=0) |
-|7 | ForexApp  | Aviram & Yaacov| [pres.] (https://www.dropbox.com/home/%D7%90%D7%99%D7%A9%D7%99/%D7%9C%D7%99%D7%9E%D7%95%D7%93%D7%99%D7%9D/%D7%A9%D7%A0%D7%94%20%D7%92/%D7%A1%D7%9E%D7%A1%D7%98%D7%A8%20%D7%91/%D7%94%D7%A0%D7%93%D7%A1%D7%AA%20%D7%AA%D7%95%D7%9B%D7%A0%D7%94/%D7%A4%D7%A8%D7%95%D7%99%D7%99%D7%A7%D7%98%20%D7%91%D7%94%D7%A0%D7%93%D7%A1%D7%AA%20%D7%AA%D7%95%D7%9B%D7%A0%D7%94) |
+|7 | ForexApp  | Aviram & Yaacov| [קישור] (https://www.dropbox.com/home/%D7%90%D7%99%D7%A9%D7%99/%D7%9C%D7%99%D7%9E%D7%95%D7%93%D7%99%D7%9D/%D7%A9%D7%A0%D7%94%20%D7%92/%D7%A1%D7%9E%D7%A1%D7%98%D7%A8%20%D7%91/%D7%94%D7%A0%D7%93%D7%A1%D7%AA%20%D7%AA%D7%95%D7%9B%D7%A0%D7%94/%D7%A4%D7%A8%D7%95%D7%99%D7%99%D7%A7%D7%98%20%D7%91%D7%94%D7%A0%D7%93%D7%A1%D7%AA%20%D7%AA%D7%95%D7%9B%D7%A0%D7%94) |
 
 
 ## SDS Personal Reviews
