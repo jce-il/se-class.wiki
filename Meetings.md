@@ -18,6 +18,7 @@ Please register yourself in the table below ~~and also insert your 4 slides into
 |10 | KosherWorld | Netanel & Zoya | 
 |11 | My little business | michal & racheli & hanni |  |
 |12 | myPlanner | Liran & Rotem | [pres.] (https://www.dropbox.com/s/qup8yryp3nccd3m/myPlanner.pptx?dl=0) [doc] (https://www.dropbox.com/s/1bzz1mgo5by3cpt/myPlanner.docx?dl=0) |
+|13 | Grosharies | Elad & Ilya | [pres.] (https://www.dropbox.com/s/8exxknthtxqmnlq/Grosharies.pptx?dl=0) [doc] (https://www.dropbox.com/s/46n05sv15sqpdzh/Grosharies.docx?dl=0) |
 ## SDS Personal Reviews
 Future
 
