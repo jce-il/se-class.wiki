@@ -17,7 +17,7 @@ Please register yourself in the table below ~~and also insert your 4 slides into
 |9 | shareLink | Moran & Shiran | [pres.] (https://www.dropbox.com/s/wv71w8iv3dh41ft/shareLink.pptx?dl=0) [doc] (https://www.dropbox.com/s/cjmfvlp3ypiqnno/ShareLink.docx?dl=0) |
 |10 | KosherWorld | Netanel & Zoya | 
 |11 | My little business | michal & racheli & hanni |  |
-
+|12 | myPlanner | Liran & Rotem | [pres.] (https://www.dropbox.com/s/qup8yryp3nccd3m/myPlanner.pptx?dl=0) [doc] (https://www.dropbox.com/s/1bzz1mgo5by3cpt/myPlanner.docx?dl=0) |
 ## SDS Personal Reviews
 Future
 
