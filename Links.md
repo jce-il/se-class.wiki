@@ -1,5 +1,5 @@
 ## Ideas, Startups
-- [How to start a startup](https://www.youtube.com/watch?v=CBYhVcO4WgI), 1st lecture in [Stanford course](http://startupclass.samaltman.com/], 2014
+- [How to start a startup](https://www.youtube.com/watch?v=CBYhVcO4WgI), 1st lecture in [Stanford course](http://startupclass.samaltman.com/), 2014
 
 ## Team
 - Atwood, [Cultivate Teams, Not Ideas](http://blog.codinghorror.com/cultivate-teams-not-ideas), Coding Horror Blog, 2010
