@@ -15,9 +15,8 @@ Please register yourself in the table below ~~and also insert your 4 slides into
 |7 | ForexApp  | Aviram & Yaacov| [link] (https://www.dropbox.com/home/%D7%90%D7%99%D7%A9%D7%99/%D7%9C%D7%99%D7%9E%D7%95%D7%93%D7%99%D7%9D/%D7%A9%D7%A0%D7%94%20%D7%92/%D7%A1%D7%9E%D7%A1%D7%98%D7%A8%20%D7%91/%D7%94%D7%A0%D7%93%D7%A1%D7%AA%20%D7%AA%D7%95%D7%9B%D7%A0%D7%94/%D7%A4%D7%A8%D7%95%D7%99%D7%99%D7%A7%D7%98%20%D7%91%D7%94%D7%A0%D7%93%D7%A1%D7%AA%20%D7%AA%D7%95%D7%9B%D7%A0%D7%94) |
 |8 | HomeWorkOrganizer | Denys & Rita | [pres.] (https://www.dropbox.com/s/czbo59px5ti7ezd/%D7%A8%D7%A2%D7%99%D7%95%D7%9F%20%D7%9C%D7%A4%D7%A8%D7%95%D7%99%D7%99%D7%A7%D7%98%20%D7%94%D7%A0%D7%93%D7%A1%D7%AA%20%D7%AA%D7%95%D7%9B%D7%A0%D7%94.pps?dl=0) [doc] (https://www.dropbox.com/s/ras1lwj4icx6ro8/%D7%A8%D7%A2%D7%99%D7%95%D7%9F%20%D7%9C%D7%A4%D7%A8%D7%95%D7%99%D7%99%D7%A7%D7%98%20%D7%91%D7%A7%D7%95%D7%A8%D7%A1%20%D7%94%D7%A0%D7%93%D7%A1%D7%AA%20%D7%AA%D7%95%D7%9B%D7%A0%D7%94.docx?dl=0)
 
-|9 | shareLink | Moran & Shiran | [doc] 
-(https://www.dropbox.com/s/cjmfvlp3ypiqnno/ShareLink.docx?dl=0),
-[pres.] (https://www.dropbox.com/s/wv71w8iv3dh41ft/shareLink.pptx?dl=0) |
+|9 | shareLink | Moran & Shiran | [pres.] (https://www.dropbox.com/s/wv71w8iv3dh41ft/shareLink.pptx?dl=0) [doc] (https://www.dropbox.com/s/cjmfvlp3ypiqnno/ShareLink.docx?dl=0) |
+
 
 ## SDS Personal Reviews
 Future
