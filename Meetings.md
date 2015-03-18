@@ -32,6 +32,7 @@ Each pair has 2 minutes for presentation + 1 minute of questions! [Countdown tim
 |20 | MitzvApp | Matan F. & Guy | [doc.](https://www.dropbox.com/s/9qwwl77lb591evp/mitzvaAPP.docx?dl=0) [pre.](https://www.dropbox.com/s/4l9vmjh2kwtzpdx/mitzvaApp.pptx?dl=0) |
 |21 | Budget Buddy | Nadav L. & Itai M. | [pre.](https://drive.google.com/file/d/0Bzyck3pe72v6TkJCU1NrOUwxYjg/view?usp=sharing) |
 |22 | GeTremp| Dan & Amiram |  [doc.](https://www.dropbox.com/s/8fatal8cuzw2x62/%D7%97%D7%91%D7%A8%D7%99%20%D7%94%D7%A6%D7%95%D7%95%D7%AA.docx?dl=0) [pres.] (https://www.dropbox.com/s/chlgy2ddt2b6sxm/%D7%9E%D7%A6%D7%92%D7%AA1.pptx?dl=0) |
+|23 | GeTremp| Shai |  [doc.](https://www.dropbox.com/s/9ixz4wwwpg6ccfv/Attender.docx?dl=0) [pres.] (http://app.emaze.com/@AOTQROTW/attender#3) |
 ## SDS Personal Reviews
 Future
 
