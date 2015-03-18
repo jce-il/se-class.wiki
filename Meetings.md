@@ -19,7 +19,7 @@ Each pair has 2 minutes for presentation + 1 minute of questions! [Countdown tim
 |7 | ForexApp  | Aviram & Yaacov| [link] (https://www.dropbox.com/sh/snn5xxv7k9xgsnr/AABCzIrC6Zjixzh5GYwSKzACa?dl=0) |
 |8 | HWOrganizer | Denys & Rita | [pres.] (https://www.dropbox.com/s/czbo59px5ti7ezd/%D7%A8%D7%A2%D7%99%D7%95%D7%9F%20%D7%9C%D7%A4%D7%A8%D7%95%D7%99%D7%99%D7%A7%D7%98%20%D7%94%D7%A0%D7%93%D7%A1%D7%AA%20%D7%AA%D7%95%D7%9B%D7%A0%D7%94.pps?dl=0) [doc] (https://www.dropbox.com/s/ras1lwj4icx6ro8/%D7%A8%D7%A2%D7%99%D7%95%D7%9F%20%D7%9C%D7%A4%D7%A8%D7%95%D7%99%D7%99%D7%A7%D7%98%20%D7%91%D7%A7%D7%95%D7%A8%D7%A1%20%D7%94%D7%A0%D7%93%D7%A1%D7%AA%20%D7%AA%D7%95%D7%9B%D7%A0%D7%94.docx?dl=0)
 |9 | shareLink | Moran & Shiran | [pres.] (https://www.dropbox.com/s/wv71w8iv3dh41ft/shareLink.pptx?dl=0) [doc] (https://www.dropbox.com/s/cjmfvlp3ypiqnno/ShareLink.docx?dl=0) |
-|10 | KosherWorld | Netanel & Zoya | 
+|10 | KosherWorld | Netanel & Zoya | [pres.] (https://www.dropbox.com/s/20v8k55nruc9vdr/%D7%9E%D7%A6%D7%92%D7%AA.ppt?dl=0) [doc] (https://www.dropbox.com/s/wkcu8hw3y0zkl9v/%D7%A4%D7%A8%D7%95%D7%99%D7%A7%D7%98.doc?dl=0) |
 |11 | My little business | michal & racheli & hanni | [pres.](https://www.dropbox.com/s/y1tmahe7kz4j61p/My%20little%20business%20%D7%9E%D7%A6%D7%92%D7%AA.pptx?dl=0) [doc] (https://www.dropbox.com/s/gbk91nwtna9pljf/My%20little%20business.docx?dl=0)|
 |12 | myPlanner | Liran & Rotem | [pres.] (https://www.dropbox.com/s/qup8yryp3nccd3m/myPlanner.pptx?dl=0) [doc] (https://www.dropbox.com/s/1bzz1mgo5by3cpt/myPlanner.docx?dl=0) |
 |13 | Grosharies | Elad & Ilya | [pres.] (https://www.dropbox.com/s/8exxknthtxqmnlq/Grosharies.pptx?dl=0) [doc] (https://www.dropbox.com/s/46n05sv15sqpdzh/Grosharies.docx?dl=0) |
