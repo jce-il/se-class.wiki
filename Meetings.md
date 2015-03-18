@@ -28,6 +28,7 @@ Each pair has 2 minutes for presentation + 1 minute of questions! [Countdown tim
 |16 | EasyPlanner | Matan S. & Chen | [doc.] () [pres.] () |
 |17 | SSM - Shift submitter | Ran G. & Elad Z. |  |
 |18 | Roomiz! | Tal B. & Shahar M. |  |
+|19 | ShiftsPlanner | Oshri M. & Valery Bol |  [doc.](https://www.dropbox.com/s/7rihghdcbvf5xjm/ShiftsPlanner.docx?dl=0) [pres.] (https://www.dropbox.com/s/lf88xrf1lvswj1b/%D7%94%D7%A0%D7%93%D7%A1%D7%AA%20%D7%AA%D7%95%D7%9B%D7%A0%D7%94.pptx?dl=0) |
 ## SDS Personal Reviews
 Future
 
