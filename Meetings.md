@@ -26,7 +26,7 @@ Each pair has 2 minutes for presentation + 1 minute of questions! [Countdown tim
 |14 | Fast Food | Muhammad & Omer | [pres.](https://www.dropbox.com/s/5kwjdhjdyqz9vna/FastFood.pptx?dl=0) [doc] (https://www.dropbox.com/s/bpe6g5ptux8tkrh/Fast%20Food.docx?dl=0) |
 |15 | List & Find | Ben & Snir | [doc.] (https://www.dropbox.com/s/74uekiy456rzdg9/Project%20Offering.docx?dl=0) |
 |16 | EasyPlanner | Matan S. & Chen | [doc.] () [pres.] () |
-|17 | SSM - Shift submitter | Ran G. & Elad Z. | [doc.] () [pres.] () |
+|17 | SSM - Shift submitter | Ran G. & Elad Z. |  |
 ## SDS Personal Reviews
 Future
 
