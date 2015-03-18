@@ -4,7 +4,9 @@
 
 ## 18/3 14:00 Room:001 Project Ideas Presentations / Review
 
-Please register yourself in the table below, and give links to your presentation and suggestion document
+Please register yourself in the table below, and give links to your presentation and suggestion document.
+
+Each pair has 2 minutes for presentation + 1 minute of questions! [Countdown timer](http://www.online-stopwatch.com/stay-on-top-stopwatch/).
 
 | # | Idea | (Nick) Names | Links |
 |---|------|--------------|-------|
