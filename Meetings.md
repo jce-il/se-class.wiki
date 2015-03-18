@@ -21,7 +21,7 @@ Please register yourself in the table below ~~and also insert your 4 slides into
 |13 | Grosharies | Elad & Ilya | [pres.] (https://www.dropbox.com/s/8exxknthtxqmnlq/Grosharies.pptx?dl=0) [doc] (https://www.dropbox.com/s/46n05sv15sqpdzh/Grosharies.docx?dl=0) |
 |14 | Fast Food | Muhammad & Omer | [pres.](https://www.dropbox.com/s/5kwjdhjdyqz9vna/FastFood.pptx?dl=0) [doc] (https://www.dropbox.com/s/bpe6g5ptux8tkrh/Fast%20Food.docx?dl=0) |
 |15 | List & Find | Ben & Snir | [doc.] (https://www.dropbox.com/s/74uekiy456rzdg9/Project%20Offering.docx?dl=0) |
-|16 | EasyPlanner | Matan S. & Chen | [doc.] () [pres.] () |
+|1 | EasyPlanner | Matan S. & Chen | [doc.] () [pres.] () |
 ## SDS Personal Reviews
 Future
 
