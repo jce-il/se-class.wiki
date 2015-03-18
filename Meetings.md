@@ -25,7 +25,7 @@ Each pair has 2 minutes for presentation + 1 minute of questions! [Countdown tim
 |13 | Grosharies | Elad & Ilya | [pres.] (https://www.dropbox.com/s/8exxknthtxqmnlq/Grosharies.pptx?dl=0) [doc] (https://www.dropbox.com/s/46n05sv15sqpdzh/Grosharies.docx?dl=0) |
 |14 | Fast Food | Muhammad & Omer | [pres.](https://www.dropbox.com/s/5kwjdhjdyqz9vna/FastFood.pptx?dl=0) [doc] (https://www.dropbox.com/s/bpe6g5ptux8tkrh/Fast%20Food.docx?dl=0) |
 |15 | List & Find | Ben & Snir | [pres.] (https://www.dropbox.com/s/rax1xqbqbp479f6/List%20%26%20Find.pptx?dl=0) [doc.] (https://www.dropbox.com/s/74uekiy456rzdg9/Project%20Offering.docx?dl=0) |
-|16 | EasyDos| Matan S. & Chen | [doc.] () [pres.] (https://www.dropbox.com/s/scoptp83upx0du5/%D7%94%D7%A0%D7%93%D7%A1%D7%AA%20%D7%AA%D7%95%D7%9B%D7%A0%D7%94%20-%20%D7%9E%D7%A6%D7%92%D7%AA.pptx?dl=0) |
+|16 | EasyDat| Matan S. & Chen | [doc.] (https://www.dropbox.com/s/qrq4f3hmz02dc64/EasyDat.docx?dl=0) [pres.] (https://www.dropbox.com/s/scoptp83upx0du5/%D7%94%D7%A0%D7%93%D7%A1%D7%AA%20%D7%AA%D7%95%D7%9B%D7%A0%D7%94%20-%20%D7%9E%D7%A6%D7%92%D7%AA.pptx?dl=0) |
 |17 | SSM - Shift submitter | Ran G. & Elad Z. |  |
 |18 | Roomiz! | Tal B. & Shahar M. |  |
 |19 | ShiftsPlanner | Oshri M. & Valery Bol |  [doc.](https://www.dropbox.com/s/7rihghdcbvf5xjm/ShiftsPlanner.docx?dl=0) [pres.] (https://www.dropbox.com/s/lf88xrf1lvswj1b/%D7%94%D7%A0%D7%93%D7%A1%D7%AA%20%D7%AA%D7%95%D7%9B%D7%A0%D7%94.pptx?dl=0) |
