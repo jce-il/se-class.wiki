@@ -30,6 +30,7 @@ Each pair has 2 minutes for presentation + 1 minute of questions! [Countdown tim
 |18 | Roomiz! | Tal B. & Shahar M. |  |
 |19 | ShiftsPlanner | Oshri M. & Valery Bol |  [doc.](https://www.dropbox.com/s/7rihghdcbvf5xjm/ShiftsPlanner.docx?dl=0) [pres.] (https://www.dropbox.com/s/lf88xrf1lvswj1b/%D7%94%D7%A0%D7%93%D7%A1%D7%AA%20%D7%AA%D7%95%D7%9B%D7%A0%D7%94.pptx?dl=0) |
 |20 | MitzvApp | Matan F. & Guy | [doc.](https://www.dropbox.com/s/9qwwl77lb591evp/mitzvaAPP.docx?dl=0) [pre.](https://www.dropbox.com/s/4l9vmjh2kwtzpdx/mitzvaApp.pptx?dl=0) |
+|21 | Budget Buddy | Nadav L. & Itai M. | [pre.](https://drive.google.com/file/d/0Bzyck3pe72v6TkJCU1NrOUwxYjg/view?usp=sharing) |
 ## SDS Personal Reviews
 Future
 
