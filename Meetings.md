@@ -1,8 +1,10 @@
 
+**Please preview before saving the page**
 
-## 18/3 14:00 M150 Project Ideas Presentations / Review
 
-Please register yourself in the table below ~~and also insert your 4 slides into this shared presentation: http://1drv.ms/1hWcxQG~~
+## 18/3 14:00 Room:001 Project Ideas Presentations / Review
+
+Please register yourself in the table below, and give links to your presentation and suggestion document
 
 | # | Idea | (Nick) Names | Links |
 |---|------|--------------|-------|
