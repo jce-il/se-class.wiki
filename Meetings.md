@@ -27,6 +27,7 @@ Each pair has 2 minutes for presentation + 1 minute of questions! [Countdown tim
 |15 | List & Find | Ben & Snir | [doc.] (https://www.dropbox.com/s/74uekiy456rzdg9/Project%20Offering.docx?dl=0) |
 |16 | EasyPlanner | Matan S. & Chen | [doc.] () [pres.] () |
 |17 | SSM - Shift submitter | Ran G. & Elad Z. |  |
+|18 | Roomiz! | Tal B. & Shahar M. |  |
 ## SDS Personal Reviews
 Future
 
