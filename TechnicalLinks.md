@@ -30,6 +30,7 @@
 
 # Develppment Tools
 ## Python
+- [PyCharm Education Edition](https://www.jetbrains.com/pycharm-educational/) (includes Python course)
 
 # Web
 ## Online courses
