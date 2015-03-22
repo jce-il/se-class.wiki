@@ -6,6 +6,8 @@
 |2|[Attender][NoName-repo]| nice pic with our logo | | | |
 |3|[Groceries][Groceries-repo] | ![][Groceries-logo] | soon | soon | [chat][Groceries-chat] |
 |4|[Budget-Buddy][Budget-Buddy-Repo] | ![][Budget-Buddy-logo] | | | [Chat][Budget-Buddy-Chat] |
+
+
 Link to [Past Projects](https://github.com/jce-il/se-class/wiki/PastProjects2)
 
 <!-- Links -->
