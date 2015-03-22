@@ -34,7 +34,7 @@ Each pair has 2 minutes for presentation + 1 minute of questions! [Countdown tim
 |22 | GeTremp| Dan & Amiram |  [doc.](https://www.dropbox.com/s/8fatal8cuzw2x62/%D7%97%D7%91%D7%A8%D7%99%20%D7%94%D7%A6%D7%95%D7%95%D7%AA.docx?dl=0) [pres.] (https://www.dropbox.com/s/chlgy2ddt2b6sxm/%D7%9E%D7%A6%D7%92%D7%AA1.pptx?dl=0) |
 |23 | ATTENDER| Shai |  [doc.](https://www.dropbox.com/s/9ixz4wwwpg6ccfv/Attender.docx?dl=0) [pres.] (http://app.emaze.com/@AOTQROTW/attender#1) |
 |24| MyWeddManager| Sultan |[doc.] (https://docs.google.com/document/d/1PlFUFaUgKoYGrrNMWkYJK3Tmc8zt-5c-oXyS8pvYtio/pub) [pres.](https://docs.google.com/presentation/d/1jmpaGa6-tJtmQ1tLvmANWhCx29NII61ihHLflyVG4Uk/pub?start=false&loop=false&delayms=3000) |
-|25| BarteRoom | AviramAlkobi & NadavMor | [doc.] ( https://www.dropbox.com/s/d68xlrd80mh53ez/BarteRoom.pdf?dl=0)[pres.] () |
+|25| BarteRoom | AviramAlkobi & NadavMor | [doc.] ( https://www.dropbox.com/s/d68xlrd80mh53ez/BarteRoom.pdf?dl=0)[pres.] (https://www.dropbox.com/s/fd8io4q71s25kgt/BarteRoom.pptx?dl=0) |
 ## SDS Personal Reviews
 Future
 
