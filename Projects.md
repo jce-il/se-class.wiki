@@ -3,7 +3,7 @@
 | # | Project (Name&Repo.) | Logo | Deployment | Task Board | Chat Room |
 |---|---------------------|---------|------|------------|------------|
 |1|[wikiCook][wikiCook-repo]| ![][wikiCook-logo]| | | |
-|2|[NoName][NoName-repo]| noname logo | | | |
+|2|[Attender][NoName-repo]| nice pic with our logo | | | |
 |3|[Groceries][Groceries-repo] | ![][Groceries-logo] | soon | soon | [chat][Groceries-chat] |
 
 Link to [Past Projects](https://github.com/jce-il/se-class/wiki/PastProjects2)
