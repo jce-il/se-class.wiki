@@ -10,6 +10,7 @@
 |6|[ShareLink][ShareLink-Repo]|![][ShareLink-logo]|||[chat][ShareLink-chat]
 |7|[BarteRoom][BarteRoom-Repo]| ![][BarteRoom-logo]| | | [chat][BarteRoom-chat] |
 |8|[My Little Business][MyLittleBusiness-Repo]| ![][MyLittleBusiness-logo]| | | [chat][MyLittleBusiness-chat] |
+|9|[Fast Food][Fast-Food-Repo]| ![][Fast-Food-logo]| soon | soon| [Chat][Fast-Food-chat]|
 Link to [Past Projects](https://github.com/jce-il/se-class/wiki/PastProjects2)
 
 <!-- Links -->
@@ -44,3 +45,7 @@ Link to [Past Projects](https://github.com/jce-il/se-class/wiki/PastProjects2)
 [MyLittleBusiness-logo]:https://cloud.githubusercontent.com/assets/11423875/6776163/db9b14a6-d143-11e4-8500-f9961a2b4ec1.jpg
 [MyLittleBusiness-chat]:https://gitter.im/racheliel/My-little-business
 [MyLittleBusiness-Repo]:https://github.com/racheliel/My-little-business/wiki
+
+[Fast-Food-Repo]:https://github.com/MuhammadNe/Fast-Food/wiki
+[Fast-Food-logo]:https://www.dropbox.com/s/nc1m80ojj5yb7r2/Untitled.jpg?dl=0
+[Fast-Food-chat]:https://gitter.im/MuhammadNe/JCEFastFood
