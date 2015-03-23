@@ -3,8 +3,8 @@
 | W.Date   | Lecture (Tue.)       | Lab (Wed.) | Targil (Wed.)   |  Submissions<br/>(PRJ till lecture, Personal HW till Targil)             | 
 |----------|----------|------------|-----------------|---------------------------|
 | 1. 8/3  | 1. [Introduction][l1:intro], Logistics,<br/> Project Demo | [HW0: Course Registration][hw0], [PRJ1: Idea][proj1] (Github & Wiki)  | [App Engine highlights][targil1:hello-gae], </br/>[HW1:HelloGAE][hw1:hello-gae] (Development/Deployment Environment) | HW0 |
-| 2. 15/3 | (Election Day)~~2. [Teams & SW Processes][l2:team-process],~~ | ---> | [PRJ2:Inception][proj2]<br/>Project Idea Presentation & Review                                | PRJ1, HW1 | 
-| 3. 22/3   | 3. [Requirements][l3:req],<br/>, Inception Review | [PRJ3:SRS][proj3]  | [App. Configuration][targil2:app-config] + templates    | PRJ2 | 
+| 2. 15/3 | (Election Day)~~2. [Teams & SW Processes][l2:team-process],~~ | ---> | [PRJ2:Initiation/Inception][proj2]<br/>Project Idea Presentation & Review                                | PRJ1, HW1 | 
+| 3. 22/3   | 3. [Requirements][l3:req],<br/>, Initiation Review | [PRJ3:SRS][proj3]  | [App. Configuration][targil2:app-config] + templates    | PRJ2 | 
 | 4. 29/3  | (Pesach) | | | |
 | 5. 5/4  | (Pesach) | | | |
 | 6. 12/4  | 4. [Design][l4:design], <br/>SRS Review                              |   PRJ4:SDS<br/>SRS Review |  [Datastore](https://cloud.google.com/appengine/docs/python/ndb/)<br/>Html & Design                             | PRJ3 + Review  | 
