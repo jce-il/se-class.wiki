@@ -8,7 +8,7 @@
 |4|[Budget-Buddy][Budget-Buddy-Repo] | ![][Budget-Buddy-logo] | | | [Chat][Budget-Buddy-Chat] |
 |5|[shift it easy][Shift-It-Easy-Repo]| ![][Shift-It-Easy-logo]| soon | soon| [chat][Shift-It-Easy-chat]|
 |6|[ShareLink][ShareLink-Repo]|![][ShareLink-logo]|||[chat][ShareLink-chat]
-|7|[BarteRoom][BarteRoom-Repo]| ![][BarteRoom-logo]| soon | soon | [chat][BarterRoom-chat] |
+|7|[BarteRoom][BarteRoom-Repo]| ![][BarteRoom-logo]| soon | soon | |
 Link to [Past Projects](https://github.com/jce-il/se-class/wiki/PastProjects2)
 
 <!-- Links -->
