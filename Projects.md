@@ -3,7 +3,7 @@
 | # | Project (Name&Repo.) | Logo | Deployment | Task Board | Chat Room |
 |---|---------------------|---------|------|------------|------------|
 |1|[wikiCook][wikiCook-repo]| ![][wikiCook-logo]| | | |
-|2|[Attender][ATTENDER-repo]| ![][ATTENDER-logo] | | | [chat][ATTENDER-chat] |
+|2|[Attender][ATTENDER-repo]| ![][ATTENDER-logo] | soon... | soon... | [chat][ATTENDER-chat] |
 |3|[Groceries][Groceries-repo] | ![][Groceries-logo] | soon | soon | [chat][Groceries-chat] |
 |4|[Budget-Buddy][Budget-Buddy-Repo] | ![][Budget-Buddy-logo] | | | [Chat][Budget-Buddy-Chat] |
 
@@ -16,7 +16,7 @@ Link to [Past Projects](https://github.com/jce-il/se-class/wiki/PastProjects2)
 
 [ATTENDER-repo]: https://github.com/denbedilov/ATTENDER
 [ATTENDER-chat]: https://gitter.im/denbedilov/ATTENDER
-[ATTENDER-logo]http://upng.co.il/uploads/73f5d7ccc904d3ba2d625102e3f41061.png
+[ATTENDER-logo]: http://upng.co.il/uploads/73f5d7ccc904d3ba2d625102e3f41061.png
 
 [Groceries-repo]: https://github.com/snir-sh/Grosharies/wiki
 [Groceries-logo]: http://i15.photobucket.com/albums/a364/eladmz/newlogo_smaller.jpg
