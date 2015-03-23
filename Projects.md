@@ -6,6 +6,7 @@
 |2|[ATTENDER][ATTENDER-repo]| ![][ATTENDER-logo] | soon... | soon... | [chat][ATTENDER-chat] |
 |3|[Groceries][Groceries-repo] | ![][Groceries-logo] | soon | soon | [chat][Groceries-chat] |
 |4|[Budget-Buddy][Budget-Buddy-Repo] | ![][Budget-Buddy-logo] | | | [Chat][Budget-Buddy-Chat] |
+|5|[shift it easy][Shift-It-Easy-Repo]| ![][Shift-It-Easy-logo]| soon | soon| [chat][Shift-It-Easy-chat]|
 
 
 Link to [Past Projects](https://github.com/jce-il/se-class/wiki/PastProjects2)
@@ -25,3 +26,7 @@ Link to [Past Projects](https://github.com/jce-il/se-class/wiki/PastProjects2)
 [Budget-Buddy-Repo]: https://github.com/itai-m/Budget-Buddy/wiki
 [Budget-Buddy-logo]: https://camo.githubusercontent.com/e366afd4a57509b2c1354e53cd084af5fc80e7e3/687474703a2f2f692e696d6775722e636f6d2f6a614c654c49712e6a7067
 [Budget-Buddy-Chat]: https://gitter.im/itai-m/Budget-Buddy
+
+[Shift-It-Easy-Repo]:https://github.com/tzuria/Shift-It-Easy/wiki
+[Shift-It-Easy-logo]:http://s13.postimg.org/9x36ucz2f/shift_it_easy2b.jpg
+[Shift-It-Easy-chat]:https://gitter.im/tzuria/Shift-It-Easy
