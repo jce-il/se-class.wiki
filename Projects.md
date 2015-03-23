@@ -18,7 +18,7 @@ Link to [Past Projects](https://github.com/jce-il/se-class/wiki/PastProjects2)
 
 [ATTENDER-repo]: https://github.com/denbedilov/ATTENDER
 [ATTENDER-chat]: https://gitter.im/denbedilov/ATTENDER
-[ATTENDER-logo]: http://upng.co.il/uploads/73f5d7ccc904d3ba2d625102e3f41061.png
+[ATTENDER-logo]: https://camo.githubusercontent.com/c0959d29c74e93036a0fd80eaeb91c61f8a94ad4/687474703a2f2f75706e672e636f2e696c2f75706c6f6164732f63303834343332343732663836353033316432353134333063623039353034632e706e67
 
 [Grosharies-repo]: https://github.com/snir-sh/Grosharies/wiki
 [Grosharies-logo]: http://i15.photobucket.com/albums/a364/eladmz/newlogo_smaller.jpg
