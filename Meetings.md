@@ -7,7 +7,7 @@
 | W. Date  | Review      | Project Link  | Remarks |
 |----------|-------------|---------------|---------|
 | 3. 24/3  | Initiation 1 |[example][example-repo]    |         |
-| 3. 24/3  | Initiation 2 |      |      |
+| 3. 24/3  | Initiation 2 |      [Grosharies](https://github.com/snir-sh/Grosharies/wiki)|      |
 | 6. 14/4  | SRS 1       |      |      |
 | 6. 14/4  | SRS 2       |      |      |
 | 6. 14/4  | SRS 3       |      |      |
