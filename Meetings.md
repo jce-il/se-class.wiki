@@ -1,6 +1,33 @@
 
 **Please preview before saving the page**
 
+## Reviews at Class 
+(each project need to register for at least two reviews - not incl. ideas, SRS and final)
+
+| W. Date  | Review      | Project Link  | Remarks |
+|----------|-------------|---------------|---------|
+| 3. 24/3  | Inception 1 |[example][example-repo]    |         |
+| 3. 24/3  | Inception 2 |      |      |
+| 6. 14/4  | SRS 1       |      |      |
+| 6. 14/4  | SRS 2       |      |      |
+| 6. 14/4  | SRS 3       |      |      |
+| 6. 14/4  | SRS 4       |      |      |
+| 6. 15/4  | SRS L1       |      |      |
+| 6. 15/4  | SRS L2       |      |      |
+| 6. 15/4  | SRS L3       |      |      |
+| 6. 15/4  | SRS L4       |      |      |
+| 8. 28/4 | ZFR 1 |   |
+| 8. 28/4 | ZFR 2 |   |
+| 10. 12/5 | Iteraion 1 |   |
+| 10. 12/5 | Iteraion 1 |   |
+| W. D | Iteraion X Review |   |
+
+[example-repo]: https://github.com/jce-il/se-class
+
+## SDS Rreviews
+| Reviewed Project | Reviewers (up to 5 per project) |
+|------------------|-----------|
+
 
 ## 18/3 14:00 Room:001 Project Ideas Presentations / Review
 
@@ -35,8 +62,6 @@ Each pair has 2 minutes for presentation + 1 minute of questions! [Countdown tim
 |23 | ATTENDER| Shai |  [doc.](https://www.dropbox.com/s/9ixz4wwwpg6ccfv/Attender.docx?dl=0) [pres.] (http://app.emaze.com/@AOTQROTW/attender#1) |
 |24| MyWeddManager| Sultan |[doc.] (https://docs.google.com/document/d/1PlFUFaUgKoYGrrNMWkYJK3Tmc8zt-5c-oXyS8pvYtio/pub) [pres.](https://docs.google.com/presentation/d/1jmpaGa6-tJtmQ1tLvmANWhCx29NII61ihHLflyVG4Uk/pub?start=false&loop=false&delayms=3000) |
 |25| BarteRoom | AviramAlkobi & NadavMor | [doc.] ( https://www.dropbox.com/s/d68xlrd80mh53ez/BarteRoom.pdf?dl=0)[pres.] (https://www.dropbox.com/s/fd8io4q71s25kgt/BarteRoom.pptx?dl=0) |
-## SDS Personal Reviews
-Future
 
 
 template for new row, copy to table above and insert your details:<br/>
