@@ -6,7 +6,7 @@
 |2|[ATTENDER][ATTENDER-repo]| ![][ATTENDER-logo] | soon... | soon... | [chat][ATTENDER-chat] |
 |3|[Grosharies][Grosharies-repo] | ![][Grosharies-logo] | soon | soon | [chat][Grosharies-chat] |
 |4|[Budget-Buddy][Budget-Buddy-Repo] | ![][Budget-Buddy-logo] | | | [Chat][Budget-Buddy-Chat] |
-|5|[shift it easy][Shift-It-Easy-Repo]| ![][Shift-It-Easy-logo]| soon | soon| [chat][Shift-It-Easy-chat]|
+|5|[shift it easy][Shift-It-Easy-Repo]| ![][Shift-It-Easy-logo]| soon | soon| [Chat][Shift-It-Easy-chat]|
 |6|[ShareLink][ShareLink-Repo]|![][ShareLink-logo]|||[chat][ShareLink-chat]
 |7|[BarteRoom][BarteRoom-Repo]| ![][BarteRoom-logo]| soon | soon | [chat][BarteRoom-chat] |
 Link to [Past Projects](https://github.com/jce-il/se-class/wiki/PastProjects2)
