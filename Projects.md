@@ -37,4 +37,4 @@ Link to [Past Projects](https://github.com/jce-il/se-class/wiki/PastProjects2)
 
 [BarteRoom-Repo]:https://github.com/AlkobiAviram/BarteRoom/wiki
 [BarteRoom-logo]:
-[BarteRoom-chat]:
+[BarteRoom-chat]:https://gitter.im/AlkobiAviram/BarteRoom
