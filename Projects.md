@@ -3,8 +3,8 @@
 | # | Project (Name&Repo.) | Logo | Deployment | Task Board | Chat Room |
 |---|---------------------|---------|------|------------|------------|
 |1|[wikiCook][wikiCook-repo]| ![][wikiCook-logo]| | | |
-|2|[Attender][NoName-repo]| nice pic with our logo | | | |
-|3|[Groceries][Groceries-repo] | ![][Groceries-logo] | soon | soon | [chat][Groceries-chat] |
+|2|[Attender][NoName-repo]| nice pic with our logo | | | [chat][ATTENDER-chat] |
+|3|[Groceries][Groceries-repo] | ![][Groceries-logo] | soon | soon | [chat](https://gitter.im/denbedilov/ATTENDER) |
 |4|[Budget-Buddy][Budget-Buddy-Repo] | ![][Budget-Buddy-logo] | | | [Chat][Budget-Buddy-Chat] |
 
 
