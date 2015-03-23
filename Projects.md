@@ -9,6 +9,7 @@
 |5|[shift it easy][Shift-It-Easy-Repo]| ![][Shift-It-Easy-logo]| soon | soon| [Chat][Shift-It-Easy-chat]|
 |6|[ShareLink][ShareLink-Repo]|![][ShareLink-logo]|||[chat][ShareLink-chat]
 |7|[BarteRoom][BarteRoom-Repo]| ![][BarteRoom-logo]| | | [chat][BarteRoom-chat] |
+|8|[My Little Business][MyLittleBusiness-Repo]| ![][MyLittleBusiness-logo]| | | [chat][MyLittleBusiness-chat] |
 Link to [Past Projects](https://github.com/jce-il/se-class/wiki/PastProjects2)
 
 <!-- Links -->
@@ -38,3 +39,7 @@ Link to [Past Projects](https://github.com/jce-il/se-class/wiki/PastProjects2)
 [BarteRoom-Repo]:https://github.com/AlkobiAviram/BarteRoom/wiki
 [BarteRoom-chat]:https://gitter.im/AlkobiAviram/BarterRoom
 [BarteRoom-logo]:https://cloud.githubusercontent.com/assets/11499413/6784915/342916b2-d18b-11e4-9ce8-32a5399f1e7e.JPG
+
+[MyLittleBusiness-logo]:https://cloud.githubusercontent.com/assets/11423875/6776163/db9b14a6-d143-11e4-8500-f9961a2b4ec1.jpg
+[MyLittleBusiness-chat]:https://gitter.im/racheliel/My-little-business?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=body_badge
+[MyLittleBusiness-Repo]:https://github.com/racheliel/My-little-business/wiki
