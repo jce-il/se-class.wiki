@@ -3,7 +3,7 @@
 | # | Project (Name&Repo.) | Logo | Deployment | Task Board | Chat Room |
 |---|---------------------|---------|------|------------|------------|
 |1|[wikiCook][wikiCook-repo]| ![][wikiCook-logo]| | | |
-|2|[Attender][NoName-repo]| nice pic with our logo | | | [chat][ATTENDER-chat] |
+|2|[Attender][ATTENDER-repo]| nice pic with our logo | | | [chat][ATTENDER-chat] |
 |3|[Groceries][Groceries-repo] | ![][Groceries-logo] | soon | soon | [chat][Groceries-chat] |
 |4|[Budget-Buddy][Budget-Buddy-Repo] | ![][Budget-Buddy-logo] | | | [Chat][Budget-Buddy-Chat] |
 
@@ -14,6 +14,7 @@ Link to [Past Projects](https://github.com/jce-il/se-class/wiki/PastProjects2)
 [wikiCook-repo]: https://github.com/tamarel/wikiCook
 [wikiCook-logo]: http://upng.co.il/uploads/4eb14c5367129ee22e74c863b7b7aaa3.png
 
+[ATTENDER-repo]: https://github.com/denbedilov/ATTENDER
 [ATTENDER-chat]: https://gitter.im/denbedilov/ATTENDER
 
 [Groceries-repo]: https://github.com/snir-sh/Grosharies/wiki
