@@ -8,7 +8,7 @@
 |4|[Budget-Buddy][Budget-Buddy-Repo] | ![][Budget-Buddy-logo] | | | [Chat][Budget-Buddy-Chat] |
 |5|[shift it easy][Shift-It-Easy-Repo]| ![][Shift-It-Easy-logo]| soon | soon| [chat][Shift-It-Easy-chat]|
 |6|[ShareLink][ShareLink-Repo]|![][ShareLink-logo]|||[chat][ShareLink-chat]
-|7|[BarteRoom][BarteRoom-Repo]|![][BarteRoom-logo]|||[chat][BarteRoom-chat]
+|7|[BarteRoom][BarteRoom-Repo]|![][BarteRoom-logo]|||[chat][BarterRoom-chat]
 Link to [Past Projects](https://github.com/jce-il/se-class/wiki/PastProjects2)
 
 <!-- Links -->
@@ -37,4 +37,4 @@ Link to [Past Projects](https://github.com/jce-il/se-class/wiki/PastProjects2)
 
 [BarteRoom-Repo]:https://github.com/AlkobiAviram/BarteRoom/wiki
 [BarteRoom-logo]:
-[BarteRoom-chat]:https://gitter.im/AlkobiAviram/BarterRoom?utm_source=share-link&utm_medium=link&utm_campaign=share-link
+[BarteRoom-chat]:https://gitter.im/AlkobiAviram/BarteRoom
