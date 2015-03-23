@@ -8,7 +8,7 @@
 |4|[Budget-Buddy][Budget-Buddy-Repo] | ![][Budget-Buddy-logo] | | | [Chat][Budget-Buddy-Chat] |
 |5|[shift it easy][Shift-It-Easy-Repo]| ![][Shift-It-Easy-logo]| soon | soon| [chat][Shift-It-Easy-chat]|
 |6|[ShareLink][ShareLink-Repo]|![][ShareLink-logo]|||[chat][ShareLink-chat]
-|7|[BarteRoom][]| ![][]| | | |
+|7|[BarteRoom][BarteRoom-Repo]| ![][]| | | |
 Link to [Past Projects](https://github.com/jce-il/se-class/wiki/PastProjects2)
 
 <!-- Links -->
@@ -34,3 +34,8 @@ Link to [Past Projects](https://github.com/jce-il/se-class/wiki/PastProjects2)
 [ShareLink-Repo]:https://github.com/moranmo29/ShareLink/wiki
 [ShareLink-logo]:http://upng.co.il/uploads/bbd88ec719a0e1076d3b6b236f8efe4e.png
 [ShareLink-chat]:https://gitter.im/moranmo29/teamShareLink
+
+
+[ShareLink-Repo]:
+[ShareLink-logo]:
+[ShareLink-chat]:
