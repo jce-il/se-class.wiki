@@ -35,7 +35,6 @@ Link to [Past Projects](https://github.com/jce-il/se-class/wiki/PastProjects2)
 [ShareLink-logo]:http://upng.co.il/uploads/bbd88ec719a0e1076d3b6b236f8efe4e.png
 [ShareLink-chat]:https://gitter.im/moranmo29/teamShareLink
 
-
-[ShareLink-Repo]:
-[ShareLink-logo]:
-[ShareLink-chat]:
+[BarteRoom-Repo]:
+[BarteRoom-logo]:
+[BarteRoom-chat]:
