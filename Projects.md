@@ -47,5 +47,5 @@ Link to [Past Projects](https://github.com/jce-il/se-class/wiki/PastProjects2)
 [MyLittleBusiness-Repo]:https://github.com/racheliel/My-little-business/wiki
 
 [Fast-Food-Repo]:https://github.com/MuhammadNe/Fast-Food/wiki
-[Fast-Food-logo]:https://www.dropbox.com/s/n24c5ukts57jn58/Untitled-2.jpg?dl=0
+[Fast-Food-logo]:http://s6.postimg.org/ag5c9mo2p/logo.jpg
 [Fast-Food-chat]:https://gitter.im/MuhammadNe/JCEFastFood
