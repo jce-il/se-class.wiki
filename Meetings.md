@@ -8,7 +8,7 @@
 |----------|-------------|---------------|---------|
 | 3. 24/3  | Initiation 1 |~~[example][example-repo]~~   |  example       |
 | 3. 24/3  | Initiation 2 |      [Grosharies](https://github.com/snir-sh/Grosharies/wiki)|      |
-| 6. 14/4  | SRS 1       |      |      |
+| 6. 14/4  | SRS 1       |[BudgetBuddy](https://github.com/itai-m/BudgetBuddy/wiki)|      |
 | 6. 14/4  | SRS 2       |      |      |
 | 6. 14/4  | SRS 3       |      |      |
 | 6. 14/4  | SRS 4       |      |      |
