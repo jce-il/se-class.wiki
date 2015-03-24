@@ -61,5 +61,6 @@
 [ForexApp-logo]:http://i.imgur.com/FSkn5dG.jpg
 [ForexApp-chat]:https://gitter.im/yaakov300/ForexApp
 
+[SSM-Repo]:https://github.com/ran632/SSM/wiki
 [SSM-logo]:https://www.imageupload.co.uk/images/2015/03/24/small-8771-4192881.png
 [SSM-chat]:https://gitter.im/ran632/SSM
