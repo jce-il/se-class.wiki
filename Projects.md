@@ -56,3 +56,7 @@ Link to [Past Projects](https://github.com/jce-il/se-class/wiki/PastProjects2)
 [Get Tremp-Repo]:https://github.com/elkana-d/Get-Tremp
 [Get Tremp-logo]:
 [Get Tremp-chat]:
+
+[ForexApp-Repo]:https://github.com/yaakov300/ForexApp
+[ForexApp-logo]:http://i.imgur.com/FSkn5dG.jpg
+[ForexApp-chat]:https://gitter.im/yaakov300/ForexApp
