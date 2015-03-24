@@ -13,7 +13,7 @@
 |9|[Fast Food][Fast-Food-Repo]| ![][Fast-Food-logo]| soon | soon| [Chat][Fast-Food-chat]|
 |10|[geTremp][geTremp-Repo]| ![][geTremp-logo]|||[chat][geTremp-chat]|
 |11|[ForexApp][ForexApp-Repo]| ![][ForexApp-logo]| soon | soon| [Chat][ForexApp-chat]|
-|12| SSM | ![][SSM-logo]| | |[chat][SSM-chat])
+|12| [SSM][SSM-Repo] | ![][SSM-logo]| | |[chat][SSM-chat])
 
 <!-- Links -->
 [wikiCook-repo]: https://github.com/tamarel/wikiCook
