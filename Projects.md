@@ -13,8 +13,7 @@
 |9|[Fast Food][Fast-Food-Repo]| ![][Fast-Food-logo]| soon | soon| [Chat][Fast-Food-chat]|
 |10|[geTremp][geTremp-Repo]| ![][geTremp-logo]|||[chat][geTremp-chat]|
 |11|[ForexApp][ForexApp-Repo]| ![][ForexApp-logo]| soon | soon| [Chat][ForexApp-chat]|
-|12| SSM | ![][SSM-logo]| | |[![Join the chat at https://gitter.im/ran632/SSM](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/ran632/SSM?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge) |
-Link to [Past Projects](https://github.com/jce-il/se-class/wiki/PastProjects2)
+|12| SSM | ![][SSM-logo]| | |[chat][SSM-chat])
 
 <!-- Links -->
 [wikiCook-repo]: https://github.com/tamarel/wikiCook
@@ -63,3 +62,4 @@ Link to [Past Projects](https://github.com/jce-il/se-class/wiki/PastProjects2)
 [ForexApp-chat]:https://gitter.im/yaakov300/ForexApp
 
 [SSM-logo]:https://www.imageupload.co.uk/images/2015/03/24/small-8771-4192881.png
+[SSM-chat]:https://gitter.im/ran632/SSM
