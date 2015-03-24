@@ -13,6 +13,7 @@
 |9|[Fast Food][Fast-Food-Repo]| ![][Fast-Food-logo]| soon | soon| [Chat][Fast-Food-chat]|
 |10|[Get Tremp][Get Tremp-Repo]| ![][Get Tremp-logo]|||[chat][Get Tremp-chat]|
 |11|[ForexApp][ForexApp-Repo]| ![][ForexApp-logo]| soon | soon| [Chat][ForexApp-chat]|
+|12| SSM | ![][SSM-logo]| | | |
 Link to [Past Projects](https://github.com/jce-il/se-class/wiki/PastProjects2)
 
 <!-- Links -->
@@ -60,3 +61,5 @@ Link to [Past Projects](https://github.com/jce-il/se-class/wiki/PastProjects2)
 [ForexApp-Repo]:https://github.com/yaakov300/ForexApp
 [ForexApp-logo]:http://i.imgur.com/FSkn5dG.jpg
 [ForexApp-chat]:https://gitter.im/yaakov300/ForexApp
+
+[SSM-logo]:https://www.imageupload.co.uk/images/2015/03/24/small-8771-4192881.png
