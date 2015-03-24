@@ -52,6 +52,6 @@ Link to [Past Projects](https://github.com/jce-il/se-class/wiki/PastProjects2)
 [Fast-Food-chat]:https://gitter.im/MuhammadNe/JCEFastFood
 
 
-[Get Tremp-Repo]:
+[Get Tremp-Repo]:https://github.com/elkana-d/Get-Tremp
 [Get Tremp-logo]:
 [Get Tremp-chat]:
