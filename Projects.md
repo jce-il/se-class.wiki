@@ -12,6 +12,7 @@
 |8|[My Little Business][MyLittleBusiness-Repo]| ![][MyLittleBusiness-logo]| | | [chat][MyLittleBusiness-chat] |
 |9|[Fast Food][Fast-Food-Repo]| ![][Fast-Food-logo]| soon | soon| [Chat][Fast-Food-chat]|
 |10|[Get Tremp][Get Tremp-Repo]| ![][Get Tremp-logo]|||[chat][Get Tremp-chat]|
+|11|[ForexApp][ForexApp-Repo]| ![][ForexApp-logo]| soon | soon| [Chat][ForexApp-chat]|
 Link to [Past Projects](https://github.com/jce-il/se-class/wiki/PastProjects2)
 
 <!-- Links -->
