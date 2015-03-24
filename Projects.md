@@ -11,7 +11,7 @@
 |7|[BarteRoom][BarteRoom-Repo]| ![][BarteRoom-logo]| | | [chat][BarteRoom-chat] |
 |8|[My Little Business][MyLittleBusiness-Repo]| ![][MyLittleBusiness-logo]| | | [chat][MyLittleBusiness-chat] |
 |9|[Fast Food][Fast-Food-Repo]| ![][Fast-Food-logo]| soon | soon| [Chat][Fast-Food-chat]|
-|10|[Get Tremp][Get Tremp-Repo]| ![][Get Tremp-logo]|||[chat][Get Tremp-chat]|
+|10|[geTremp][geTremp-Repo]| ![][geTremp-logo]|||[chat][geTremp-chat]|
 |11|[ForexApp][ForexApp-Repo]| ![][ForexApp-logo]| soon | soon| [Chat][ForexApp-chat]|
 |12| SSM | ![][SSM-logo]| | | |
 Link to [Past Projects](https://github.com/jce-il/se-class/wiki/PastProjects2)
@@ -54,9 +54,9 @@ Link to [Past Projects](https://github.com/jce-il/se-class/wiki/PastProjects2)
 [Fast-Food-chat]:https://gitter.im/MuhammadNe/JCEFastFood
 
 
-[Get Tremp-Repo]:https://github.com/elkana-d/geTremp/wiki
-[Get Tremp-logo]:http://www.nevetzuf-halamish.co.il/pics/tremp2.jpg
-[Get Tremp-chat]:
+[geTremp-Repo]:https://github.com/elkana-d/geTremp/wiki
+[geTremp-logo]:http://www.nevetzuf-halamish.co.il/pics/tremp2.jpg
+[geTremp-chat]:
 
 [ForexApp-Repo]:https://github.com/yaakov300/ForexApp
 [ForexApp-logo]:http://i.imgur.com/FSkn5dG.jpg
