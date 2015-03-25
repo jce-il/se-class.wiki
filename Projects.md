@@ -9,7 +9,7 @@
 |5|[shift it easy][Shift-It-Easy-Repo]| ![][Shift-It-Easy-logo]| soon | soon| [Chat][Shift-It-Easy-chat]|
 |6|[ShareLink][ShareLink-Repo]|![][ShareLink-logo]|||[chat][ShareLink-chat]
 |7|[BarteRoom][BarteRoom-Repo]| ![][BarteRoom-logo]| | | [chat][BarteRoom-chat] |
-|8|[My Little Business][MyLittleBusiness-Repo]| ![][MyLittleBusiness-logo]| | | [chat][MyLittleBusiness-chat] |
+|8|[My Little Business][MyLittleBusiness-Repo]| ![][MyLittleBusiness-logo]|soon | soon | [chat][MyLittleBusiness-chat] |
 |9|[Fast Food][Fast-Food-Repo]| ![][Fast-Food-logo]| soon | soon| [Chat][Fast-Food-chat]|
 |10|[geTremp][geTremp-Repo]| ![][geTremp-logo]|||[chat][geTremp-chat]|
 |11|[ForexApp][ForexApp-Repo]| ![][ForexApp-logo]| soon | soon| [Chat][ForexApp-chat]|
