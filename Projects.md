@@ -5,7 +5,7 @@
 |1|[wikiCook][wikiCook-repo]| ![][wikiCook-logo]| | | |
 |2|[ATTENDER][ATTENDER-repo]| ![][ATTENDER-logo] | [ATTENDER][ATTENDER-deploy] | soon... | [chat][ATTENDER-chat] |
 |3|[Grosharies][Grosharies-repo] | ![][Grosharies-logo] | soon | soon | [chat][Grosharies-chat] |
-|4|[Budget-Buddy][Budget-Buddy-Repo] | ![][Budget-Buddy-logo] | | | [Chat][Budget-Buddy-Chat] |
+|4|[BudgetBuddy][BudgetBuddy-Repo] | ![][BudgetBuddy-logo] | | | [Chat][BudgetBuddy-Chat] |
 |5|[shift it easy][Shift-It-Easy-Repo]| ![][Shift-It-Easy-logo]| soon | soon| [Chat][Shift-It-Easy-chat]|
 |6|[ShareLink][ShareLink-Repo]|![][ShareLink-logo]|||[chat][ShareLink-chat]
 |7|[BarteRoom][BarteRoom-Repo]| ![][BarteRoom-logo]| | | [chat][BarteRoom-chat] |
@@ -33,9 +33,9 @@
 [Grosharies-logo]: http://i15.photobucket.com/albums/a364/eladmz/newlogo_smaller.jpg
 [Grosharies-chat]: https://gitter.im/snir-sh/Grosharies
 
-[Budget-Buddy-Repo]: https://github.com/itai-m/Budget-Buddy/wiki
-[Budget-Buddy-logo]: https://camo.githubusercontent.com/e366afd4a57509b2c1354e53cd084af5fc80e7e3/687474703a2f2f692e696d6775722e636f6d2f6a614c654c49712e6a7067
-[Budget-Buddy-Chat]: https://gitter.im/itai-m/Budget-Buddy
+[BudgetBuddy-Repo]: https://github.com/itai-m/BudgetBuddy/wiki
+[BudgetBuddy-logo]: https://camo.githubusercontent.com/e366afd4a57509b2c1354e53cd084af5fc80e7e3/687474703a2f2f692e696d6775722e636f6d2f6a614c654c49712e6a7067
+[BudgetBuddy-Chat]: https://gitter.im/itai-m/BudgetBuddy
 
 [Shift-It-Easy-Repo]:https://github.com/tzuria/Shift-It-Easy/wiki
 [Shift-It-Easy-logo]:http://s13.postimg.org/9x36ucz2f/shift_it_easy2b.jpg
