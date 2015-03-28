@@ -14,7 +14,7 @@
 |10|[geTremp][geTremp-Repo]| ![][geTremp-logo]|||[chat][geTremp-chat]|
 |11|[ForexApp][ForexApp-Repo]| ![][ForexApp-logo]| soon | soon| [Chat][ForexApp-chat]|
 |12| [SSM][SSM-Repo] | ![][SSM-logo]| | |[chat][SSM-chat])
-|13| [SEhub][SEhub-repo] | ![SE-Hub][SEhub-logo] | Soon | Soon | [chat][SE-Chat]|
+|13| [SEhub][SEhub-repo] | ![SE-Hub][SEhub-logo] | [SEhub-site][SEhub-site] | [SE-Hub issue/task page][SEhub-issue] | [chat][SE-Chat]|
 
 <!-- Links -->
 [wikiCook-repo]: https://github.com/tamarel/wikiCook
@@ -23,6 +23,8 @@
 [SEhub-repo]: https://github.com/sagidayan/SE-Hub
 [SEhub-logo]: https://cloud.githubusercontent.com/assets/2984053/6825467/7c9d0402-d303-11e4-9827-62a6d66f937a.png
 [SE-Chat]: https://gitter.im/sagidayan/SE-Hub
+[SEhub-site]: http://se-hub.appspot.com/
+[SEhub-issue]: https://github.com/sagidayan/SE-Hub/issues
 
 [ATTENDER-repo]: https://github.com/denbedilov/ATTENDER
 [ATTENDER-deploy]: http://attender-mobile.appspot.com
