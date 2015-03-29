@@ -74,4 +74,4 @@
 
 [MitzvahApp-Repo]:https://github.com/chenbachar/MitzvahApp
 [MitzvahApp-logo]:soon
-[MitzvahApp-chat]:
+[MitzvahApp-chat]:soon
