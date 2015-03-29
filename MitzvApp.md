@@ -1,3 +1,0 @@
-### MitzvApp
-
-Coming soon...
