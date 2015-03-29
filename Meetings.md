@@ -58,8 +58,7 @@ Each pair has 2 minutes for presentation + 1 minute of questions! [Countdown tim
 |15 | List & Find | Ben & Snir | [pres.] (https://www.dropbox.com/s/rax1xqbqbp479f6/List%20%26%20Find.pptx?dl=0) [doc.] (https://www.dropbox.com/s/74uekiy456rzdg9/Project%20Offering.docx?dl=0) |
 |16 | EasyDat| Matan S. & Chen | [doc.] (https://www.dropbox.com/s/qrq4f3hmz02dc64/EasyDat.docx?dl=0) [pres.] (https://www.dropbox.com/s/scoptp83upx0du5/%D7%94%D7%A0%D7%93%D7%A1%D7%AA%20%D7%AA%D7%95%D7%9B%D7%A0%D7%94%20-%20%D7%9E%D7%A6%D7%92%D7%AA.pptx?dl=0) |
 |17 | SSM - Shift submitter | Ran G. & Elad Z. | [pres.] (https://docs.google.com/presentation/d/10SVjsBSJqLcteaT_UFGRhWnYWgArdbZnHf_9uFjStQY/edit?usp=sharing) [doc](https://docs.google.com/document/d/1xClzFLZQeW8bpMRUVtnPlGq-1xof8Bi6bHgSe9aacAI/edit?usp=sharing) |
-|18 | Roomiz! | Tal B. & Shahar M. | [pres.] (https://drive.google.com/file/d/0BwVfU2g-aDKRRjl5NXZhU1cyWU0/view?
-usp=sharing) [doc.] (https://drive.google.com/file/d/0BwVfU2g-aDKRSEFLSWlpR0lxT0U/view?usp=sharing) |
+|18 | Roomiz! | Tal B. & Shahar M. | [pres.] (https://drive.google.com/file/d/0BwVfU2g-aDKRRjl5NXZhU1cyWU0/view?usp=sharing ) [doc.] (https://drive.google.com/file/d/0BwVfU2g-aDKRSEFLSWlpR0lxT0U/view?usp=sharing ) |
 |19 | ShiftsPlanner | Oshri M. & Valery Bol |  [doc.](https://www.dropbox.com/s/7rihghdcbvf5xjm/ShiftsPlanner.docx?dl=0) [pres.] (https://www.dropbox.com/s/lf88xrf1lvswj1b/%D7%94%D7%A0%D7%93%D7%A1%D7%AA%20%D7%AA%D7%95%D7%9B%D7%A0%D7%94.pptx?dl=0) |
 |20 | MitzvApp | Matan F. & Guy | [doc.](https://www.dropbox.com/s/9qwwl77lb591evp/mitzvaAPP.docx?dl=0) [pre.](https://www.dropbox.com/s/4l9vmjh2kwtzpdx/mitzvaApp.pptx?dl=0) |
 |21 | Budget Buddy | Nadav L. & Itai M. | [pre.](https://drive.google.com/file/d/0Bzyck3pe72v6TkJCU1NrOUwxYjg/view?usp=sharing) |
