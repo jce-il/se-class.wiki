@@ -4,7 +4,7 @@
 ## SRS Review 14-15/4
 | #  | Project(Link) | SRS Document/Wiki Page | Remarks |
 |----|---------------|------------------------|---------|
-| 1. | [BudgetBuddy](https://github.com/itai-m/BudgetBuddy/wiki)| | |
+| 1. | [BudgetBuddy](https://github.com/itai-m/BudgetBuddy/wiki)| |15\4\15 |
 | 2. | | | |
 | 3. | | | |
 
