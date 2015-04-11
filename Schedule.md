@@ -7,7 +7,7 @@
 | 3. 22/3   | 3. [Requirements][l3:req],<br/>, Initiation Review | [PRJ3:SRS][proj3]  | [App. Configuration][targil2:app-config] + templates    | PRJ2 | 
 | 4. 29/3  | (Pesach) | | | |
 | 5. 5/4  | (Pesach) | | | |
-| 6. 12/4  | 4. [Design][l4:design], <br/>SRS Review                              |   PRJ4:SDS<br/>SRS Review |  [Datastore](https://cloud.google.com/appengine/docs/python/ndb/)<br/>Html & Design                             | PRJ3 + Review  | 
+| 6. 12/4  | 4. [Design][l4:design], <br/>SRS Review                              |   PRJ4:SDS<br/>SRS Review |  [Datastore](https://docs.google.com/presentation/d/1yhjkgiTTfWVv8Lrz9qTBwPu_zeCbm4MoRigxAfZB9mo/edit)<br/>Html & Design                             | PRJ3 + Review  | 
 | 7. 19/4  | 5. [Project Management][l5:management] & Scrum<br/> SDS Review | PRJ5:ZFR        | (MemorialDay)                            | HW2: SDS Review  | 
 | 8. 26/4  | 6. [Version Control][l6:vcs]<br/>ZFR Review                           |   Personal 3 Git      | ZFR Review/[Task queues](https://cloud.google.com/appengine/docs/python/taskqueue/overview-push)                                        | PRJ5 | 
 | 9. 3/5   | 7. [Testing I][l7:test1], VC2?<br/>Testing Lab                                           | |Reviews & Technical Help |HW3 Git |
