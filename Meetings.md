@@ -5,7 +5,7 @@
 | #  | Project(Link) | SRS Document/Wiki Page | Remarks |
 |----|---------------|------------------------|---------|
 | 1. | [BudgetBuddy](https://github.com/itai-m/BudgetBuddy/wiki)| |15\4\15 |
-| 2. | | | |
+| 2. | Attender|[SRS](https://docs.google.com/document/d/1JqcVqmay9Mws6uiqrx_Dh_1-JtBcML_C48R3gCQWLXk/edit) | 15\4\15 |
 | 3. | | | |
 
 ## Reviews at Class 
