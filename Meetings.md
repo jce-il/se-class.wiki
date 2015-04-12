@@ -13,6 +13,16 @@
 | 3. | wikiCook| [SRS](https://docs.google.com/document/d/1yv4SZvwVO6jdpuTyd7Z07OcgOvbF9dKND14b_zEq_Vo/edit?usp=sharing)| |
 | 4. | | | |
 
+## SDS Reviews
+(Submit till Sat. 24/4 - for each project, up to 5 reviewers from different teams!)
+
+| # | Reviewed Project | Reviewers (Review Link) |
+|---|------------------|-------------------------|
+|0. | [ExampleProject][example-repo] | 1. Ploni (Project X) [Review](link) |
+|   | [ExampleProject][example-repo] | 2. Almoni (Project Y) [Review](link) |
+|1. |  |  |
+
+
 ## Reviews at Class 
 (each project need to register for at least two reviews - not incl. ideas, SRS and final)
 
@@ -27,10 +37,6 @@
 | W. D | Iteraion X Review |    |      |
 
 [example-repo]: https://github.com/jce-il/se-class
-
-## SDS Rreviews
-| Reviewed Project | Reviewers (up to 5 per project) |
-|------------------|-----------|
 
 
 ## 18/3 14:00 Room:001 Project Ideas Presentations / Review
