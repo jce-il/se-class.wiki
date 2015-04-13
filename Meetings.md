@@ -19,7 +19,7 @@
 | # | Reviewed Project | Reviewers (Review Link) |
 |---|------------------|-------------------------|
 |0. | [ExampleProject][example-repo] | 1. Ploni (Project X) [Review](link) |
-|   | [ExampleProject][example-repo] | 2. Almoni (Project Y) [Review](link) |
+|   |                                | 2. Almoni (Project Y) [Review](link) |
 |1. |  |  |
 
 
