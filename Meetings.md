@@ -6,7 +6,7 @@
 |----|---------------|------------------------|---------|
 |14/4| | | |
 | 1. |  [ShareLink](https://github.com/moranmo29/ShareLink/wiki)| [SRS](https://www.dropbox.com/s/fqz279doxncaaw1/se-proj03-srs%D7%97%D7%93%D7%A9.docx?dl=0) | |
-| 2. | | | |
+| 2. | SE-Hub | | SRS in the making |
 |15/4| | | |
 | 1. | [BudgetBuddy](https://github.com/itai-m/BudgetBuddy/wiki)| | |
 | 2. | [Attender](https://github.com/denbedilov/ATTENDER)|[SRS](https://docs.google.com/document/d/1JqcVqmay9Mws6uiqrx_Dh_1-JtBcML_C48R3gCQWLXk/edit) |  |
