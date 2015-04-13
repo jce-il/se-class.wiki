@@ -15,7 +15,7 @@
 |11|[ForexApp][ForexApp-Repo]| ![][ForexApp-logo]| soon | soon| [Chat][ForexApp-chat]|
 |12| [SSM][SSM-Repo] | ![][SSM-logo]| | |[chat][SSM-chat])
 |13| [SEhub][SEhub-repo] | ![SE-Hub][SEhub-logo] | [SEhub-site][SEhub-site] | [SE-Hub issue/task page][SEhub-issue] | [chat][SE-Chat]|
-|14| [MitzvahApp][MitzvahApp-repo] | soon | soon | soon  |  [Chat][MitzvahApp-chat]|
+|14| [HelpApp][HelpApp-repo] | soon | soon | soon  |  [Chat][HelpApp-chat]|
 
 <!-- Links -->
 [wikiCook-repo]: https://github.com/tamarel/wikiCook
@@ -73,6 +73,6 @@
 [SSM-logo]:https://www.imageupload.co.uk/images/2015/03/24/small-8771-4192881.png
 [SSM-chat]:https://gitter.im/ran632/SSM
 
-[MitzvahApp-Repo]:https://github.com/chenbachar/MitzvahApp
-[MitzvahApp-logo]:soon
-[MitzvahApp-chat]:https://gitter.im/chenbachar/MitzvahApp-chat
+[HelpApp-Repo]:https://github.com/chenbachar/MitzvahApp
+[HelpApp-logo]:soon
+[HelpApp-chat]:https://gitter.im/chenbachar/MitzvahApp-chat
