@@ -74,5 +74,5 @@
 [SSM-chat]:https://gitter.im/ran632/SSM
 
 [HelpApp-Repo]:https://github.com/chenbachar/MitzvahApp
-[HelpApp-logo]:soon
+[HelpApp-logo]:https://cloud.githubusercontent.com/assets/11423600/7126202/161dc4f4-e240-11e4-8738-4bb2398c49e2.png
 [HelpApp-chat]:https://gitter.im/chenbachar/MitzvahApp-chat
