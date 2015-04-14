@@ -45,7 +45,7 @@
 [Shift-It-Easy-chat]:https://gitter.im/tzuria/Shift-It-Easy
 
 [ShareLink-Repo]:https://github.com/moranmo29/ShareLink/wiki
-[ShareLink-logo]:http://upng.co.il/uploads/bbd88ec719a0e1076d3b6b236f8efe4e.png
+[ShareLink-logo]:https://www.imageupload.co.uk/images/2015/04/14/sharelink-icon.png
 [ShareLink-chat]:https://gitter.im/moranmo29/teamShareLink
 
 [BarteRoom-Repo]:https://github.com/AlkobiAviram/BarteRoom/wiki
