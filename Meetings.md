@@ -27,12 +27,14 @@
 
 
 ## Reviews at Class 
-(each project need to register for at least two reviews - not incl. ideas, SRS and final)
+(each project need to register for at least two reviews - not incl. Idea~~, SRS~~ and final)
 
 | W. Date  | Review      | Project Link  | Remarks |
 |----------|-------------|---------------|---------|
 | 3. 24/3  | Initiation 1 |~~[example][example-repo]~~   |  example       |
-| 3. 24/3  | Initiation 2 | [Grosharies](https://github.com/snir-sh/Grosharies/wiki)|      |
+| 3. 24/3  | Initiation 2 | [Grosharies](https://github.com/snir-sh/Grosharies/wiki) |      |
+| 6. 14/4  | SRS 1       | [ShareLink](https://github.com/moranmo29/ShareLink/wiki)  |      |
+| 6. 14/4  | SRS 2       | [BudgetBuddy](https://github.com/itai-m/BudgetBuddy/wiki) |      |
 | 8. 28/4  | ZFR 1       |      |      |
 | 8. 28/4  | ZFR 2       |      |      |
 | 10. 12/5 | Iteraion 1  |      |      |
