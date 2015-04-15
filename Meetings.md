@@ -15,7 +15,7 @@
 | 5. | [BarteRoom] () | [SRS] () | SRS |
 | 6. | My Little Business | [SRS](https://www.dropbox.com/s/xy0g7b7z1sapln5/SRS.docx?dl=0)| |
 | 7. | [SSM](https://github.com/ran632/SSM/wiki) | [SRS](https://drive.google.com/file/d/0B9iOC99jKi1cdGFPYnZMUnVjem8/view?usp=sharing)| |
-| 8. | Shift It Easy | [SRS] (https://github.com/tzuria/Shift-It-Easy/wiki/SRS) | |
+| 8. | [Shift It Easy] (https://github.com/tzuria/Shift-It-Easy/wiki) | [SRS] (https://github.com/tzuria/Shift-It-Easy/wiki/SRS) | |
 
 # SDS Reviews
 (Submit till Sat. 24/4 - for each project, up to 5 reviewers from different teams!)
