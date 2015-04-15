@@ -9,7 +9,7 @@
 | 2. | SE-Hub | | SRS in the making |
 |15/4| | | |
 | 1. | [BudgetBuddy](https://github.com/itai-m/BudgetBuddy/wiki)| [SRS](https://www.dropbox.com/s/jezn14krods85eo/srs.docx?dl=0) | |
-| 2. | [Attender](https://github.com/denbedilov/ATTENDER)|[SRS](https://docs.google.com/document/d/1Nb8qIyNllFHEUo6v4j27-h6mLMIhX9EyRbs_Bel3VG0/edit) |  |
+| 2. | [Attender](https://github.com/denbedilov/ATTENDER)|[SRS](https://docs.google.com/document/d/1Nb8qIyNllFHEUo6v4j27-h6mLMIhX9EyRbs_Bel3VG0/edit?usp=sharing) |  |
 | 3. | My Little Business | [SRS](https://www.dropbox.com/s/5547p4bj3m16r8z/SRS.docx?dl=0)| |
 | 4. | FastFood | | SRS Nearly Done |
 | 5. | [Shift It Easy] (https://github.com/tzuria/Shift-It-Easy/wiki) | [SRS] (https://github.com/tzuria/Shift-It-Easy/wiki/SRS) | |
