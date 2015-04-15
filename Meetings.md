@@ -12,10 +12,11 @@
 | 2. | [Attender](https://github.com/denbedilov/ATTENDER)|[SRS](https://docs.google.com/document/d/1Nb8qIyNllFHEUo6v4j27-h6mLMIhX9EyRbs_Bel3VG0/edit) |  |
 | 3. | wikiCook| [SRS](https://docs.google.com/document/d/1yv4SZvwVO6jdpuTyd7Z07OcgOvbF9dKND14b_zEq_Vo/edit?usp=sharing)| |
 | 4. | FastFood | | SRS Nearly Done |
-| 5. | [BarteRoom] (https://github.com/AlkobiAviram/BarteRoom/wiki) | [SRS] (https://www.dropbox.com/s/re963628wf1ruoa/srs.docx?dl=0) | SRS |
-| 6. | My Little Business | [SRS](https://www.dropbox.com/s/5547p4bj3m16r8z/SRS.docx?dl=0)| |
-| 7. | [SSM](https://github.com/ran632/SSM/wiki) | [SRS](https://drive.google.com/file/d/0B9iOC99jKi1cdGFPYnZMUnVjem8/view?usp=sharing)| |
-| 8. | [Shift It Easy] (https://github.com/tzuria/Shift-It-Easy/wiki) | [SRS] (https://github.com/tzuria/Shift-It-Easy/wiki/SRS) | |
+| 5. | [Shift It Easy] (https://github.com/tzuria/Shift-It-Easy/wiki) | [SRS] (https://github.com/tzuria/Shift-It-Easy/wiki/SRS) | |
+| 6. | [BarteRoom] (https://github.com/AlkobiAviram/BarteRoom/wiki) | [SRS] (https://www.dropbox.com/s/re963628wf1ruoa/srs.docx?dl=0) | SRS |
+| 7. | My Little Business | [SRS](https://www.dropbox.com/s/5547p4bj3m16r8z/SRS.docx?dl=0)| |
+| 8. | [SSM](https://github.com/ran632/SSM/wiki) | [SRS](https://drive.google.com/file/d/0B9iOC99jKi1cdGFPYnZMUnVjem8/view?usp=sharing)| |
+
 
 # SDS Reviews
 (Submit till Sat. 24/4 - for each project, up to 5 reviewers from different teams!)
