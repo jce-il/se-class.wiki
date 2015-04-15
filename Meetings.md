@@ -24,7 +24,7 @@
 |---|------------------|-------------------------|
 |0. | [ExampleProject][example-repo] | 1. Ploni (Project X) [Review](link) |
 |   |                                | 2. Almoni (Project Y) [Review](link) |
-|1. |  |  |
+|1. | [Shift-It-Easy] (https://github.com/tzuria/Shift-It-Easy/wiki/SRS) |  |
 
 
 ## Reviews at Class 
