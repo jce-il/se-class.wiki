@@ -73,6 +73,6 @@
 [SSM-logo]:https://www.imageupload.co.uk/images/2015/03/24/small-8771-4192881.png
 [SSM-chat]:https://gitter.im/ran632/SSM
 
-[HelpApp-Repo]:https://github.com/chenbachar/MitzvahApp
+[HelpApp-Repo]:https://github.com/chenbachar/HelpApp
 [HelpApp-logo]:https://cloud.githubusercontent.com/assets/11423600/7126202/161dc4f4-e240-11e4-8738-4bb2398c49e2.png
-[HelpApp-chat]:https://gitter.im/chenbachar/MitzvahApp-chat
+[HelpApp-chat]:https://gitter.im/chenbachar/HelpApp-Chat
