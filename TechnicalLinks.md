@@ -44,15 +44,23 @@
 ## VCS/Git
 ### Github
 
-### Git Clients
+### Git Clients (Windows)
 - Github for Windwos
 - SourceTree (BitBucket)
 - GitExtenstions
 - TortoiseGit
 
 ### Tutorials
+- ProGit
+- ...
+
+### Online Courses
+- TryGit [@github](http://try.github.com), [@codeschool](https://www.codeschool.com/courses/try-git)
+- http://gitimmersion.com/
+- Udacity: [How to Use Git and GitHub](https://www.udacity.com/course/how-to-use-git-and-github--ud775)
 
 ## Deployment
+
 ## Google App Engine
 - GAE Launcher  
 
