@@ -65,7 +65,7 @@
 [geTremp-logo]:http://www.nevetzuf-halamish.co.il/pics/tremp2.jpg
 [geTremp-chat]:https://gitter.im/MottiDahan/GeTremp
 
-[ForexApp-Repo]:https://github.com/yaakov300/ForexApp
+[ForexApp-Repo]:https://github.com/yaakov300/ForexApp/wiki
 [ForexApp-logo]:http://i.imgur.com/FSkn5dG.jpg
 [ForexApp-chat]:https://gitter.im/yaakov300/ForexApp
 
