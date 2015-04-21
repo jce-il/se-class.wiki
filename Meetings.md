@@ -21,7 +21,7 @@
 |||3.|
 |||4.|
 |||5.|
-|4. | [Grosharies] (https://github.com/snir-sh/Grosharies/wiki/SDS)  | 1. Ploni_1 (Project X) [Review](link) |
+|4. | [Grosharies] (https://github.com/snir-sh/Grosharies/wiki/SDS)  | 1. olesyash (Attender) [Review](link) |
 |   |                                                                | 2. Ploni_2 (Project X) [Review](link) |
 |   |                                                                | 3. Ploni_3 (Project X) [Review](link) |
 |   |                                                                | 4. Ploni_4 (Project X) [Review](link) |
