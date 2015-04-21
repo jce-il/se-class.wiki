@@ -11,7 +11,11 @@
 |0. | [ExampleProject][example-repo] | 1. Ploni (Project X) [Review](link) |
 |   |                                | 2. Almoni (Project Y) [Review](link) |
 |1. | [Shift-It-Easy] (https://github.com/tzuria/Shift-It-Easy/wiki/SRS) |  |
-
+|2. | [BudgetBuddy] (https://github.com/itai-m/BudgetBuddy/wiki/SRS) | 1. Ploni_1 (Project X) [Review](link) |
+|   |                                                                | 2. Ploni_2 (Project X) [Review](link) |
+|   |                                                                | 3. Ploni_3 (Project X) [Review](link) |
+|   |                                                                | 4. Ploni_4 (Project X) [Review](link) |
+|   |                                                                | 5. Ploni_5 (Project X) [Review](link) |
 
 ## Reviews at Class 
 (each project need to register for at least two reviews - not incl. Idea~~, SRS~~ and final)
