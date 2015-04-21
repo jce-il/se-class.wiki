@@ -35,7 +35,7 @@
 |   |                                                                | 2. Ploni_2 (Project X) [Review](link) |
 |   |                                                                | 3. Ploni_3 (Project X) [Review](link) |
 |   |                                                                | 4. Ploni_4 (Project X) [Review](link) |
-|   |                                                                | 5. Ploni_5 (Project X) [Review](link) | 
+|   |                                                                | 5. Ploni_5 (Project X) [Review](https://docs.google.com/document/d/1l7Y34EIIpwow8IgW5Ah4BObdj0rYvhEUwJzmJW2uBEI/edit?usp=sharing) | 
 
 ## Reviews at Class 
 (each project need to register for at least two reviews - not incl. Idea~~, SRS~~ and final)
