@@ -36,7 +36,7 @@
 |   |                                                                | 3. Ploni_3 (Project X) [Review](https://docs.google.com/document/d/1O4SyhpDB3INCwlK1zxibdl-ADZHZYJbawH-y8AEQIuk/edit?usp=sharing) |
 |   |                                                                | 4. Ploni_4 (Project X) [Review](https://docs.google.com/document/d/1oQczYr9grFl6L8ijQ0zPaR1aaCV8518EKYPVr0wxIp0/edit?usp=sharing) |
 |   |                                                                | 5. Ploni_5 (Project X) [Review](https://docs.google.com/document/d/1l7Y34EIIpwow8IgW5Ah4BObdj0rYvhEUwJzmJW2uBEI/edit?usp=sharing) | 
-|6. | [BudgetBuddy] (https://github.com/itai-m/BudgetBuddy/wiki/SDS) | 1. Ploni_1 (Project X) [Review](link) |
+|6. | [geTremp] (https://github.com/elkana-d/SDS/wiki/SDS) | 1. Ploni_1 (Project X) [Review](link) |
 |   |                                                                | 2. Ploni_2 (Project X) [Review](link) |
 |   |                                                                | 3. Ploni_3 (Project X) [Review](link) |
 |   |                                                                | 4. Ploni_4 (Project X) [Review](link) |
