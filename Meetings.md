@@ -18,7 +18,7 @@
 |   |                                                                | 5. Ploni_5 (Project X) [Review](link) |
 |3. | [ShareLink] (https://github.com/moranmo29/ShareLink/wiki/SDS) | 1. Snir-sh (Grosharies) |
 ||| 2. Liran Ben Gida (BudgetBuddy)|
-|||3.|
+|||3. Tzuria Levin Rinenberg (Shift-It-Easy)|
 |||4.|
 |||5.|
 |4. | [Grosharies] (https://github.com/snir-sh/Grosharies/wiki/SDS)  | 1.RitaMarkovich(Attender) [Review](link) |
