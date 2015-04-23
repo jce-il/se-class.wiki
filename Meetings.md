@@ -17,7 +17,7 @@
 |||5. Reviewer (Project) [Review](https://docs.google.com/document/d/1_MLU6uczueMDEW_LDUA14uzlafZ4dYOvnVsVcVH_3AY/edit?usp=sharing)|
 |2. | [BudgetBuddy] (https://github.com/itai-m/BudgetBuddy/wiki/SDS) | 1. moranmo29 (SahreLink) [Review](https://github.com/itai-m/BudgetBuddy/wiki/SDS-Review##SDS-Review-1) |
 ||| 2. ItamarShDev (Attender) [Review](https://docs.google.com/document/d/1d3gG2CCpHDqNVQSTdBHM2foKD6NrQvjHgztxJo7npm8/edit?usp=sharing) |
-||| 3. Zoya Shaulove (Shift It Easy) [Review](https://www.dropbox.com/s/jaa7cukhuu68hg2/Review.docx?dl=0) |
+||| 3. Zoya Shaulove (Shift-It-Easy) [Review](https://www.dropbox.com/s/jaa7cukhuu68hg2/Review.docx?dl=0) |
 ||| 4. Ploni_4 (Project X) [Review](https://github.com/itai-m/BudgetBuddy/wiki/SDS-Review##SDS-Review-4) |
 ||| 5. Ploni_5 (Project X) [Review](https://github.com/itai-m/BudgetBuddy/wiki/SDS-Review##SDS-Review-5) |
 |3. | [ShareLink] (https://github.com/moranmo29/ShareLink/wiki/SDS) | 1. Snir Shilderman (Grosharies) [Review] (https://www.dropbox.com/s/6qcyu2o8ge0n8cm/SDS%20Review.docx?dl=0) |
