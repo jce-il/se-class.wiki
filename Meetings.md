@@ -12,11 +12,11 @@
 |   |                                | 2. Almoni (Project Y) [Review](link) |
 |1. | [Shift-It-Easy] (https://github.com/tzuria/Shift-It-Easy/wiki/SDS) | 1. olesyash (Attender) |
 |||2. adiGr (ShareLink)|
-|2. | [BudgetBuddy] (https://github.com/itai-m/BudgetBuddy/wiki/SDS) | 1. moranmo29 (SahreLink) [Review](link) |
+|2. | [BudgetBuddy] (https://github.com/itai-m/BudgetBuddy/wiki/SDS) | 1. moranmo29 (SahreLink) [Review](https://github.com/itai-m/BudgetBuddy/wiki/SDS-Review##SDS-Review-1) |
 |   |                                                                | 2. ItamarShDev (Attender) [Review](https://docs.google.com/document/d/1d3gG2CCpHDqNVQSTdBHM2foKD6NrQvjHgztxJo7npm8/edit?usp=sharing) |
-|   |                                                                | 3. Ploni_3 (Project X) [Review](link) |
-|   |                                                                | 4. Ploni_4 (Project X) [Review](link) |
-|   |                                                                | 5. Ploni_5 (Project X) [Review](link) |
+|   |                                                                | 3. Ploni_3 (Project X) [Review](https://github.com/itai-m/BudgetBuddy/wiki/SDS-Review##SDS-Review-3) |
+|   |                                                                | 4. Ploni_4 (Project X) [Review](https://github.com/itai-m/BudgetBuddy/wiki/SDS-Review##SDS-Review-4) |
+|   |                                                                | 5. Ploni_5 (Project X) [Review](https://github.com/itai-m/BudgetBuddy/wiki/SDS-Review##SDS-Review-5) |
 |3. | [ShareLink] (https://github.com/moranmo29/ShareLink/wiki/SDS) | 1. Snir-sh (Grosharies) |
 ||| 2. Liran Ben Gida (BudgetBuddy)|
 |||3. Tzuria Levin Rinenberg (Shift-It-Easy)|
