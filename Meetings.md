@@ -11,7 +11,7 @@
 |0. | [ExampleProject][example-repo] | 1. Ploni (Project X) [Review](link) |
 |   |                                | 2. Almoni (Project Y) [Review](link) |
 |1. | [Shift-It-Easy] (https://github.com/tzuria/Shift-It-Easy/wiki/SDS) | 1. olesyash (Attender) [Review](https://docs.google.com/document/d/1-Ci9GfKPGfRgXAPnSd2JBTrT3ImEygD1zv7P4rbqcp8/edit)|
-|||2. adiGr (ShareLink) [Review](https://docs.google.com/document/d/1CLSIMHr07V6zCr57IsnocDU_NcMh6ia2CbaWXZWkOS8/edit?usp=sharing)|
+|||2. adiGr (ShareLink) [Review](https://drive.google.com/file/d/0BzuVpqTuy2XmM2lWNUtjMGVHOHM/view?usp=sharing)|
 |||3. Shmilove (Grosharies)[Review](https://drive.google.com/file/d/0BziAIDoWY7PvTjBsdTE4UHZWX3c/view?usp=sharing)
 |||4. Hanniga (my little business) [Review](https://docs.google.com/document/d/1dMV7jKMCSXHwu2H2zVamu3LpKLAhvA0W56Edtv7KZho/edit?usp=sharing)|
 |||5. Reviewer (Project) [Review](https://docs.google.com/document/d/1_MLU6uczueMDEW_LDUA14uzlafZ4dYOvnVsVcVH_3AY/edit?usp=sharing)|
