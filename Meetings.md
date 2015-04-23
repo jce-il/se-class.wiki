@@ -12,7 +12,7 @@
 |   |                                | 2. Almoni (Project Y) [Review](link) |
 |1. | [Shift-It-Easy] (https://github.com/tzuria/Shift-It-Easy/wiki/SDS) | 1. olesyash (Attender) [Review](https://github.com/tzuria/Shift-It-Easy/wiki/SDS-review)|
 |||2. adiGr (ShareLink) [Review](https://github.com/tzuria/Shift-It-Easy/wiki/SDS-review)|
-|||3. Reviewer (Project) [Review](https://github.com/tzuria/Shift-It-Easy/wiki/SDS-review)|
+|||3. Shmilove (Grosharies) [Review](https://github.com/tzuria/Shift-It-Easy/wiki/SDS-review)|
 |||4. Reviewer (Project) [Review](https://github.com/tzuria/Shift-It-Easy/wiki/SDS-review)|
 |||5. Reviewer (Project) [Review](https://github.com/tzuria/Shift-It-Easy/wiki/SDS-review)|
 |2. | [BudgetBuddy] (https://github.com/itai-m/BudgetBuddy/wiki/SDS) | 1. moranmo29 (SahreLink) [Review](https://github.com/itai-m/BudgetBuddy/wiki/SDS-Review##SDS-Review-1) |
