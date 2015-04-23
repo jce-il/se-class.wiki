@@ -30,7 +30,7 @@
 |   |                                                                | 3. RotemNe (BudgetBuddy) [Review](https://docs.google.com/document/d/1qCruF3QsNVdPo1gaiBmfxU_b7K59fAI0HyI8VwCnbM4/edit?usp=sharing) |
 |   |                                                                | 4. Ploni_4 (Project X) [Review](link) |
 |   |                                                                | 5. Ploni_5 (Project X) [Review](link) | 
-|5. | [My-little-business] (https://github.com/racheliel/My-little-business/wiki/SDS)  | 1. Ploni_1 (Project X) [Review](link) |
+|5. | [My-little-business] (https://github.com/racheliel/My-little-business/wiki/SDS)  | 1. Zoya Shaulove (Shift It Easy) [Review](link) |
 |   |                                                                | 2. Ploni_2 (Project X) [Review](link) |
 |   |                                                                | 3. Ploni_3 (Project X) [Review](link) |
 |   |                                                                | 4. Ploni_4 (Project X) [Review](link) |
