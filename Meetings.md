@@ -73,7 +73,7 @@
 ## ZFR Review @Lab 29/4 (all groups except for 2 during lecture)
 | #  | Project(Link) | Remarks |
 |----|---------------|---------|
-| 1  | | |
+| 1  | [BudgetBuddy](https://github.com/itai-m/BudgetBuddy/wiki/ZFR)| |
 
 ## SRS Review 14-15/4
 | #  | Project(Link) | SRS Document/Wiki Page | Remarks |
