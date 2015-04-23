@@ -22,7 +22,7 @@
 ||| 5. Ploni_5 (Project X) [Review](https://github.com/itai-m/BudgetBuddy/wiki/SDS-Review##SDS-Review-5) |
 |3. | [ShareLink] (https://github.com/moranmo29/ShareLink/wiki/SDS) | 1. Snir Shilderman (Grosharies) [Review] (https://www.dropbox.com/s/6qcyu2o8ge0n8cm/SDS%20Review.docx?dl=0) |
 ||| 2. Liran Ben Gida (BudgetBuddy)|
-||| 3. Tzuria Levin Rinenberg (Shift-It-Easy)|
+||| 3. Tzuria Levin Rinenberg (Shift-It-Easy)[Review](https://www.dropbox.com/s/qe1gb35ewniphh8/%D7%A1%D7%A7%D7%A8%20SDS.docx?dl=0)|
 ||| 4. |
 ||| 5. |
 |4. | [Grosharies] (https://github.com/snir-sh/Grosharies/wiki/SDS)  | 1.RitaMarkovich(Attender) [Review]() |
