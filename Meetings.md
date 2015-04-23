@@ -28,7 +28,7 @@
 |4. | [Grosharies] (https://github.com/snir-sh/Grosharies/wiki/SDS)  | 1.RitaMarkovich(Attender) [Review]() |
 |   |                                                                | 2. liranharari (ShareLink) [Review](https://github.com/jce-il/se-class/wiki/link) |
 |   |                                                                | 3. RotemNe (BudgetBuddy) [Review](https://docs.google.com/document/d/1qCruF3QsNVdPo1gaiBmfxU_b7K59fAI0HyI8VwCnbM4/edit?usp=sharing) |
-|   |                                                                | 4. NetanelBd (Shift-It-Easy) [Review](link) |
+|   |                                                                | 4. Netanel Bendayan (Shift-It-Easy) [Review](link) |
 |   |                                                                | 5. Ploni_5 (Project X) [Review](link) | 
 |5. | [My-little-business] (https://github.com/racheliel/My-little-business/wiki/SDS)  | 1. Ploni_1 (Project X) [Review](link) |
 |   |                                                                | 2. Ploni_2 (Project X) [Review](link) |
