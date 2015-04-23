@@ -32,7 +32,7 @@
 |   |                                                                | 3. Ploni_3 (Project X) [Review](link) |
 |   |                                                                | 4. Ploni_4 (Project X) [Review](link) |
 |   |                                                                | 5. Ploni_5 (Project X) [Review](link) | 
-|5. | [Attender] (https://github.com/denbedilov/ATTENDER/wiki/SDS)  | 1. Ploni_1 (Project X) [Review](https://docs.google.com/document/d/1QpD9ULDlIV_IqQxTpaezKpqcsptdfUPU-ZWP-qXhinU/edit?usp=sharing) |
+|5. | [Attender] (https://github.com/denbedilov/ATTENDER/wiki/SDS)  | 1. dudiventura (Shift-It-Easy) [Review](https://docs.google.com/document/d/1QpD9ULDlIV_IqQxTpaezKpqcsptdfUPU-ZWP-qXhinU/edit?usp=sharing) |
 |   |                                                                | 2. Ploni_2 (Project X) [Review](https://docs.google.com/document/d/1aFTuQNsrchms8N-3erXEkmOv1trFHwF-CRzYCJFGllU/edit?usp=sharing) |
 |   |                                                                | 3. Ploni_3 (Project X) [Review](https://docs.google.com/document/d/1O4SyhpDB3INCwlK1zxibdl-ADZHZYJbawH-y8AEQIuk/edit?usp=sharing) |
 |   |                                                                | 4. Ploni_4 (Project X) [Review](https://docs.google.com/document/d/1oQczYr9grFl6L8ijQ0zPaR1aaCV8518EKYPVr0wxIp0/edit?usp=sharing) |
