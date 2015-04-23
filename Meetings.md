@@ -23,7 +23,7 @@
 |3. | [ShareLink] (https://github.com/moranmo29/ShareLink/wiki/SDS) | 1. Snir Shilderman (Grosharies) [Review] (https://www.dropbox.com/s/6qcyu2o8ge0n8cm/SDS%20Review.docx?dl=0) |
 ||| 2. Liran Ben Gida (BudgetBuddy)|
 ||| 3. Tzuria Levin Rinenberg (Shift-It-Easy)|
-||| 4. Somebody (Private Project)|
+||| 4. Zoya Shaulove (Shift It Easy)|
 ||| 5. Ploni_5 (Project X) |
 |4. | [Grosharies] (https://github.com/snir-sh/Grosharies/wiki/SDS)  | 1.RitaMarkovich(Attender) [Review]() |
 |   |                                                                | 2. liranharari (ShareLink) [Review](https://github.com/jce-il/se-class/wiki/link) |
