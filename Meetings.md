@@ -16,16 +16,16 @@
 |||4. Reviewer (Project) [Review](https://github.com/tzuria/Shift-It-Easy/wiki/SDS-review)|
 |||5. Reviewer (Project) [Review](https://github.com/tzuria/Shift-It-Easy/wiki/SDS-review)|
 |2. | [BudgetBuddy] (https://github.com/itai-m/BudgetBuddy/wiki/SDS) | 1. moranmo29 (SahreLink) [Review](https://github.com/itai-m/BudgetBuddy/wiki/SDS-Review##SDS-Review-1) |
-|   |                                                                | 2. ItamarShDev (Attender) [Review](https://docs.google.com/document/d/1d3gG2CCpHDqNVQSTdBHM2foKD6NrQvjHgztxJo7npm8/edit?usp=sharing) |
-|   |                                                                | 3. Ploni_3 (Project X) [Review](https://github.com/itai-m/BudgetBuddy/wiki/SDS-Review##SDS-Review-3) |
-|   |                                                                | 4. Ploni_4 (Project X) [Review](https://github.com/itai-m/BudgetBuddy/wiki/SDS-Review##SDS-Review-4) |
-|   |                                                                | 5. Ploni_5 (Project X) [Review](https://github.com/itai-m/BudgetBuddy/wiki/SDS-Review##SDS-Review-5) |
+||| 2. ItamarShDev (Attender) [Review](https://docs.google.com/document/d/1d3gG2CCpHDqNVQSTdBHM2foKD6NrQvjHgztxJo7npm8/edit?usp=sharing) |
+||| 3. Ploni_3 (Project X) [Review](https://github.com/itai-m/BudgetBuddy/wiki/SDS-Review##SDS-Review-3) |
+||| 4. Ploni_4 (Project X) [Review](https://github.com/itai-m/BudgetBuddy/wiki/SDS-Review##SDS-Review-4) |
+||| 5. Ploni_5 (Project X) [Review](https://github.com/itai-m/BudgetBuddy/wiki/SDS-Review##SDS-Review-5) |
 |3. | [ShareLink] (https://github.com/moranmo29/ShareLink/wiki/SDS) | 1. Snir Shilderman (Grosharies) [Review] 
 (https://www.dropbox.com/s/6qcyu2o8ge0n8cm/SDS%20Review.docx?dl=0) |
 ||| 2. Liran Ben Gida (BudgetBuddy)|
-|||3. Tzuria Levin Rinenberg (Shift-It-Easy)|
-|||4. Somebody (Private Project)|
-|||5. Ploni_5 (Project X) |
+||| 3. Tzuria Levin Rinenberg (Shift-It-Easy)|
+||| 4. Somebody (Private Project)|
+||| 5. Ploni_5 (Project X) |
 |4. | [Grosharies] (https://github.com/snir-sh/Grosharies/wiki/SDS)  | 1.RitaMarkovich(Attender) [Review]() |
 |   |                                                                | 2. liranharari (ShareLink) [Review](https://github.com/jce-il/se-class/wiki/link) |
 |   |                                                                | 3. RotemNe (BudgetBuddy) [Review](https://docs.google.com/document/d/1qCruF3QsNVdPo1gaiBmfxU_b7K59fAI0HyI8VwCnbM4/edit?usp=sharing) |
