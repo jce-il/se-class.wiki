@@ -10,8 +10,11 @@
 |---|------------------|-------------------------|
 |0. | [ExampleProject][example-repo] | 1. Ploni (Project X) [Review](link) |
 |   |                                | 2. Almoni (Project Y) [Review](link) |
-|1. | [Shift-It-Easy] (https://github.com/tzuria/Shift-It-Easy/wiki/SDS) | 1. olesyash (Attender) |
-|||2. adiGr (ShareLink)|
+|1. | [Shift-It-Easy] (https://github.com/tzuria/Shift-It-Easy/wiki/SDS) | 1. olesyash (Attender) [Review](https://github.com/tzuria/Shift-It-Easy/wiki/SDS-review)|
+|||2. adiGr (ShareLink) [Review](https://github.com/tzuria/Shift-It-Easy/wiki/SDS-review)|
+|||3. Reviewer (Project) [Review](https://github.com/tzuria/Shift-It-Easy/wiki/SDS-review)|
+|||4. Reviewer (Project) [Review](https://github.com/tzuria/Shift-It-Easy/wiki/SDS-review)|
+|||5. Reviewer (Project) [Review](https://github.com/tzuria/Shift-It-Easy/wiki/SDS-review)|
 |2. | [BudgetBuddy] (https://github.com/itai-m/BudgetBuddy/wiki/SDS) | 1. moranmo29 (SahreLink) [Review](https://github.com/itai-m/BudgetBuddy/wiki/SDS-Review##SDS-Review-1) |
 |   |                                                                | 2. ItamarShDev (Attender) [Review](https://docs.google.com/document/d/1d3gG2CCpHDqNVQSTdBHM2foKD6NrQvjHgztxJo7npm8/edit?usp=sharing) |
 |   |                                                                | 3. Ploni_3 (Project X) [Review](https://github.com/itai-m/BudgetBuddy/wiki/SDS-Review##SDS-Review-3) |
