@@ -13,7 +13,7 @@
 |1. | [Shift-It-Easy] (https://github.com/tzuria/Shift-It-Easy/wiki/SDS) | 1. olesyash (Attender) |
 |||2. adiGr (ShareLink)|
 |2. | [BudgetBuddy] (https://github.com/itai-m/BudgetBuddy/wiki/SDS) | 1. moranmo29 (SahreLink) [Review](link) |
-|   |                                                                | 2. ItamarShDev (Attender) [Review](link) |
+|   |                                                                | 2. ItamarShDev (Attender) [Review](https://docs.google.com/document/d/1d3gG2CCpHDqNVQSTdBHM2foKD6NrQvjHgztxJo7npm8/edit?usp=sharing) |
 |   |                                                                | 3. Ploni_3 (Project X) [Review](link) |
 |   |                                                                | 4. Ploni_4 (Project X) [Review](link) |
 |   |                                                                | 5. Ploni_5 (Project X) [Review](link) |
