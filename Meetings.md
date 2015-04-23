@@ -10,7 +10,7 @@
 |---|------------------|-------------------------|
 |0. | [ExampleProject][example-repo] | 1. Ploni (Project X) [Review](link) |
 |   |                                | 2. Almoni (Project Y) [Review](link) |
-|1. | [Shift-It-Easy] (https://github.com/tzuria/Shift-It-Easy/wiki/SDS) | 1. olesyash (Attender)|
+|1. | [Shift-It-Easy] (https://github.com/tzuria/Shift-It-Easy/wiki/SDS) | 1. olesyash (Attender) [Review](https://docs.google.com/document/d/1emsuXE5R00N-hgeW-sEpluoC8cym9e2yFuB4ba_hBfQ/edit)|
 |||2. adiGr (ShareLink)|
 |||3. Shmilove (Grosharies)
 |||4. Reviewer (Project)|
