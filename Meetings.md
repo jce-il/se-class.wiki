@@ -26,7 +26,7 @@
 ||| 4. Ploni_4 (Project X) [Review](link)|
 ||| 5.  Ploni_5 (Project X) [Review](link)|
 |4. | [Grosharies] (https://github.com/snir-sh/Grosharies/wiki/SDS)  | 1.RitaMarkovich(Attender) [Review](https://docs.google.com/document/d/1w_dOdFroBYfKIKF3oHD_ZNmh2qF75_FnIy1URB1GabA/edit) |
-|   |                                                                | 2. liranharari (ShareLink) [Review](https://github.com/jce-il/se-class/wiki/link) |
+|   |                                                                | 2. liranharari (ShareLink) [Review](https://docs.google.com/document/d/1tZLdwdU-A_qwguEpW1z0_x1mPhoDuJVAAY_eQ1iz0z8/edit?usp=sharing) |
 |   |                                                                | 3. RotemNe (BudgetBuddy) [Review](https://docs.google.com/document/d/1qCruF3QsNVdPo1gaiBmfxU_b7K59fAI0HyI8VwCnbM4/edit?usp=sharing) |
 |   |                                                                | 4. Netanel Bendayan (Shift-It-Easy) [Review](https://www.dropbox.com/s/ay6qnq43eqn4cnm/SRS%20REVIEW.docx?dl=0) |
 |   |                                                                | 5. Ploni_5 (Project X) [Review](link) | 
