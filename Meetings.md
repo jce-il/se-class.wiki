@@ -15,7 +15,7 @@
 |||3. Shmilove (Grosharies)[Review](https://drive.google.com/file/d/0BziAIDoWY7PvTjBsdTE4UHZWX3c/view?usp=sharing)
 |||4. Hanniga (my little business) [Review](https://docs.google.com/document/d/1dMV7jKMCSXHwu2H2zVamu3LpKLAhvA0W56Edtv7KZho/edit?usp=sharing)|
 |||5. Reviewer (Project) [Review](https://docs.google.com/document/d/1_MLU6uczueMDEW_LDUA14uzlafZ4dYOvnVsVcVH_3AY/edit?usp=sharing)|
-|2. | [BudgetBuddy] (https://github.com/itai-m/BudgetBuddy/wiki/SDS) | 1. moranmo29 (SahreLink) [Review](https://github.com/itai-m/BudgetBuddy/wiki/SDS-Review##SDS-Review-1) |
+|2. | [BudgetBuddy] (https://github.com/itai-m/BudgetBuddy/wiki/SDS) | 1. moranmo29 (ShareLink) [Review](https://github.com/itai-m/BudgetBuddy/wiki/SDS-Review##SDS-Review-1) |
 ||| 2. ItamarShDev (Attender) [Review](https://docs.google.com/document/d/1d3gG2CCpHDqNVQSTdBHM2foKD6NrQvjHgztxJo7npm8/edit?usp=sharing) |
 ||| 3. Zoya Shaulove (Shift-It-Easy) [Review](https://www.dropbox.com/s/jaa7cukhuu68hg2/Review.docx?dl=0) |
 ||| 4. Ploni_4 (Project X) [Review](https://github.com/itai-m/BudgetBuddy/wiki/SDS-Review##SDS-Review-4) |
