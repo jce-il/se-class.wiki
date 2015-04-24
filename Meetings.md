@@ -31,7 +31,7 @@
 |   |                                                                | 4. Netanel Bendayan (Shift-It-Easy) [Review](https://www.dropbox.com/s/ay6qnq43eqn4cnm/SRS%20REVIEW.docx?dl=0) |
 |   |                                                                | 5. michalgi (My-Little-Business) [Review](https://www.dropbox.com/s/1zh1ch5sfjscfun/sds%20review.docx?dl=0) | 
 |5. | [My-little-business] (https://github.com/racheliel/My-little-business/wiki/SDS)  | 1. DenBedilov(Attender) [Review](https://docs.google.com/document/d/1iPO5dNApFVhAudF7PL4FHjzN5ik3_FWblXbwACNrO6s/edit?usp=sharing) |
-|   |                                                                | 2. Ploni_2 (Project X) [Review](link) |
+|   |                                                                | 2. Daniel Korkotyan (ShareLink) [Review](https://onedrive.live.com/redir?resid=1135124136dcc948!714&authkey=!AI-rIU038QShHtg&ithint=file%2cdocx) |
 |   |                                                                | 3. Ploni_3 (Project X) [Review](link) |
 |   |                                                                | 4. Ploni_4 (Project X) [Review](link) |
 |   |                                                                | 5. Ploni_5 (Project X) [Review](link) | 
