@@ -17,7 +17,8 @@
 
 ## Online courses
 - [CodeCademy: Python](http://www.codecademy.com/en/tracks/python)
-- [TryPython](http://www.trypython.org/) (Interactive Tutirial)
+- [TryPython](http://www.trypython.org/) (Interactive Tutorial)
+- http://learnpython.org/
 
 - [Udacity:OOP with Python](https://www.udacity.com/course/ud036)
 - [Udacity:Intro to CS with Python](https://www.udacity.com/course/cs101)
@@ -28,7 +29,7 @@
 ## Comunity
 - http://www.python.org.il/
 
-# Develppment Tools
+# Develpment Tools
 ## Python
 - [PyCharm Education Edition](https://www.jetbrains.com/pycharm-educational/) (includes Python course)
 
