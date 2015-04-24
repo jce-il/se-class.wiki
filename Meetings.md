@@ -30,7 +30,7 @@
 |   |                                                                | 3. RotemNe (BudgetBuddy) [Review](https://docs.google.com/document/d/1qCruF3QsNVdPo1gaiBmfxU_b7K59fAI0HyI8VwCnbM4/edit?usp=sharing) |
 |   |                                                                | 4. Netanel Bendayan (Shift-It-Easy) [Review](https://www.dropbox.com/s/ay6qnq43eqn4cnm/SRS%20REVIEW.docx?dl=0) |
 |   |                                                                | 5. michalgi (My-Little-Business) [Review](https://www.dropbox.com/s/1zh1ch5sfjscfun/sds%20review.docx?dl=0) | 
-|5. | [My-little-business] (https://github.com/racheliel/My-little-business/wiki/SDS)  | 1. Ploni_1 (Project X) [Review](link) |
+|5. | [My-little-business] (https://github.com/racheliel/My-little-business/wiki/SDS)  | 1. DenBedilov(Attender) [Review](https://docs.google.com/document/d/1iPO5dNApFVhAudF7PL4FHjzN5ik3_FWblXbwACNrO6s/edit?usp=sharing) |
 |   |                                                                | 2. Ploni_2 (Project X) [Review](link) |
 |   |                                                                | 3. Ploni_3 (Project X) [Review](link) |
 |   |                                                                | 4. Ploni_4 (Project X) [Review](link) |
