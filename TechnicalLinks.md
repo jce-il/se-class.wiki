@@ -25,6 +25,7 @@
 - [Udacity: Programming Principles with Python by P. Norvig](https://www.udacity.com/course/cs212)
 - [MITx: 6.00.1x Introduction to Computer Science and Programming Using Python](https://courses.edx.org/courses/MITx/6.00.1x_5/1T2015/info)
 - [Udacity:WebDevelopment](https://www.udacity.com/course/cs253) (Python & GAE ([installations](https://www.youtube.com/watch?v=euox_iFW2eM)))
+- [Udacity:Developing Scalable Apps in Python with Google App Engine](https://www.udacity.com/course/ud858)
 
 ## Comunity
 - http://www.python.org.il/
