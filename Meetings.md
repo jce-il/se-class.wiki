@@ -45,7 +45,7 @@
 |   |                                                                | 3. Ploni_3 (Project X) [Review](link) |
 |   |                                                                | 4. Ploni_4 (Project X) [Review](link) |
 |   |                                                                | 5. Ploni_5 (Project X) [Review](link) |
-|7. | [SSM] (https://github.com/ran632/SSM/wiki/SDS) | 1. danmorde (GeTremp) [Review](https://docs.google.com/document/d/1DM69_8SwE7YG37pFfROxP0KbRlbiwxME1TLv0Bxnr6E/edit) |
+|7. | [SSM] (https://github.com/ran632/SSM/wiki/SDS) | 1. danmorde (GeTremp) [Review](https://docs.google.com/document/d/1DM69_8SwE7YG37pFfROxP0KbRlbiwxME1TLv0Bxnr6E/edit?usp=sharing) |
 |   |                                                                | 2. Ploni_2 (Project X) [Review](link) |
 |   |                                                                | 3. Ploni_3 (Project X) [Review](link) |
 |   |                                                                | 4. Ploni_4 (Project X) [Review](link) |
