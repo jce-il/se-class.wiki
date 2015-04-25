@@ -1,1 +1,0 @@
-[Sultan Khalaily (FastFood)](https://docs.google.com/document/d/1F22iWAqnnfMXD2vDGXy-n4j8yyE2ZNdV_2yguwT_Muw/pub)
