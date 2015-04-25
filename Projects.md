@@ -3,7 +3,7 @@
 | # | Project (Name&Repo.) | Logo | Deployment | Task Board | Chat Room |
 |---|---------------------|---------|------|------------|------------|
 |1|[wikiCook][wikiCook-repo]| ![][wikiCook-logo]| | | |
-|2|[ATTENDER][ATTENDER-repo]| ![][ATTENDER-logo] | [ATTENDER][ATTENDER-deploy] | soon... | [chat][ATTENDER-chat] |
+|2|[ATTENDER][ATTENDER-repo]| ![][ATTENDER-logo] | [ATTENDER][ATTENDER-deploy] | [TB][Attender Task Board] | [chat][ATTENDER-chat] |
 |3|[Grosharies][Grosharies-repo] | ![][Grosharies-logo] | [grosharies](http://grosharies-site.appspot.com/) | soon | [chat][Grosharies-chat] |
 |4|[BudgetBuddy][BudgetBuddy-Repo] | ![][BudgetBuddy-logo] | |[BudgetBuddy Gissues Board](http://gissues.com/?repo=itai-m%2FBudgetBuddy)| [Chat][BudgetBuddy-Chat] |
 |5|[shift it easy][Shift-It-Easy-Repo]| ![][Shift-It-Easy-logo]| soon | soon| [Chat][Shift-It-Easy-chat]|
@@ -29,6 +29,7 @@
 
 [ATTENDER-repo]: https://github.com/denbedilov/ATTENDER
 [ATTENDER-deploy]: http://attender-mobile.appspot.com
+[Attender Task Board]: https://huboard.com/denbedilov/ATTENDER#/
 [ATTENDER-chat]: https://gitter.im/denbedilov/ATTENDER
 [ATTENDER-logo]: https://camo.githubusercontent.com/c0959d29c74e93036a0fd80eaeb91c61f8a94ad4/687474703a2f2f75706e672e636f2e696c2f75706c6f6164732f63303834343332343732663836353033316432353134333063623039353034632e706e67
 
