@@ -53,7 +53,8 @@
 - TortoiseGit
 
 ### Tutorials
-- ProGit
+- The book: [ProGit](http://www.git-scm.com/book/en/v2)
+- [Github's git cheat sheet](https://training.github.com/kit/downloads/github-git-cheat-sheet.pdf)
 - [Just enough Git to be (less) dangerous](http://eev.ee/blog/2015/04/24/just-enough-git-to-be-less-dangerous/), Blog post, 2015
 
 ### Online Courses
