@@ -67,7 +67,7 @@
 |   |                                                                | 4. Ploni_4 (Project X) [Review](link) |
 |   |                                                                | 5. Ploni_5 (Project X) [Review](link) |
 |9. | [WikiCook] (https://github.com/tamarel/wikiCook/wiki/SDS)      | 1. NadavMor (BarteRoom) [Review](https://www.dropbox.com/s/5ecihdspn0y9wht/SDS%20-%20vikiCook.docx?dl=0) |
-|   |                                                                | 2. Ploni_2 (Project X) [Review](link) |
+|   |                                                                | 2. ElkanaDavid (geTremp) [Review](https://drive.google.com/file/d/0B6sa6axd_3TcSVNYaWZoOXQxcjg/view?usp=sharing) |
 |   |                                                                | 3. Ploni_3 (Project X) [Review](link) |
 |   |                                                                | 4. Ploni_4 (Project X) [Review](link) |
 |   |                                                                | 5. Ploni_5 (Project X) [Review](link) |
