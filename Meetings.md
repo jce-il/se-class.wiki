@@ -50,7 +50,7 @@
 |   |                                                                | 2. Daniel Korkotyan (ShareLink) [Review](https://onedrive.live.com/redir?resid=1135124136dcc948!714&authkey=!AI-rIU038QShHtg&ithint=file%2cdocx) |
 |   |                                                                | 3. Sultan Khalaily (FastFood) [Review] (https://docs.google.com/document/d/1F22iWAqnnfMXD2vDGXy-n4j8yyE2ZNdV_2yguwT_Muw/pub) |
 |   |                                                                | 4. MottiDahan (geTremp) [Review]
-(https://docs.google.com/document/d/1VJKwbaTP_HE61BnVRRl3vXp9JyJNGhtm49plnMctQXI/edit) |
+(link) |
 |   |                                                                | 5. Ploni_5 (Project X) [Review](link) | 
 |6. | [Attender] (https://github.com/denbedilov/ATTENDER/wiki/SDS)  | 1. dudiventura (Shift-It-Easy) [Review](https://docs.google.com/document/d/1QpD9ULDlIV_IqQxTpaezKpqcsptdfUPU-ZWP-qXhinU/edit?usp=sharing) |
 |   |                                                                | 2. ben-nakash (Grosharies) [Review](https://docs.google.com/document/d/1aFTuQNsrchms8N-3erXEkmOv1trFHwF-CRzYCJFGllU/edit?usp=sharing) |
