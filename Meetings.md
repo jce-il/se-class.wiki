@@ -1,6 +1,22 @@
 
 **Please preview before saving the page**
 
+## Reviews at Class 
+(each project need to register for at least two reviews - not incl. Idea~~, SRS~~ and final)
+
+| W. Date  | Review      | Project Link  | Remarks |
+|----------|-------------|---------------|---------|
+| 3. 24/3  | Initiation 1 |~~[example][example-repo]~~   |  example       |
+| 3. 24/3  | Initiation 2 | [Grosharies](https://github.com/snir-sh/Grosharies/wiki) |      |
+| 6. 14/4  | SRS 1       | [ShareLink](https://github.com/moranmo29/ShareLink/wiki)  |      |
+| 6. 14/4  | SRS 2       | [BudgetBuddy](https://github.com/itai-m/BudgetBuddy/wiki) |      |
+| 8. 28/4  | ZFR 1       |      |      |
+| 8. 28/4  | ZFR 2       |      |      |
+| 10. 12/5 | Iteraion 1  |      |      |
+| 10. 12/5 | Iteraion 1  |      |      |
+| W. D | Iteraion X Review |    |      |
+
+[example-repo]: https://github.com/jce-il/se-class
 
 
 # SDS Reviews
@@ -55,26 +71,6 @@
 |   |                                                                | 3. Ploni_3 (Project X) [Review](link) |
 |   |                                                                | 4. Ploni_4 (Project X) [Review](link) |
 |   |                                                                | 5. Ploni_5 (Project X) [Review](link) |
-
-
-
-
-## Reviews at Class 
-(each project need to register for at least two reviews - not incl. Idea~~, SRS~~ and final)
-
-| W. Date  | Review      | Project Link  | Remarks |
-|----------|-------------|---------------|---------|
-| 3. 24/3  | Initiation 1 |~~[example][example-repo]~~   |  example       |
-| 3. 24/3  | Initiation 2 | [Grosharies](https://github.com/snir-sh/Grosharies/wiki) |      |
-| 6. 14/4  | SRS 1       | [ShareLink](https://github.com/moranmo29/ShareLink/wiki)  |      |
-| 6. 14/4  | SRS 2       | [BudgetBuddy](https://github.com/itai-m/BudgetBuddy/wiki) |      |
-| 8. 28/4  | ZFR 1       |      |      |
-| 8. 28/4  | ZFR 2       |      |      |
-| 10. 12/5 | Iteraion 1  |      |      |
-| 10. 12/5 | Iteraion 1  |      |      |
-| W. D | Iteraion X Review |    |      |
-
-[example-repo]: https://github.com/jce-il/se-class
 
 
 ## ZFR Review @Lab 29/4 (all groups except for 2 during lecture)
