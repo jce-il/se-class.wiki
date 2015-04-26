@@ -54,7 +54,7 @@
 
 ### Tutorials
 - ProGit
-- ...
+- [Just enough Git to be (less) dangerous](http://eev.ee/blog/2015/04/24/just-enough-git-to-be-less-dangerous/), Blog post, 2015
 
 ### Online Courses
 - TryGit [@github](http://try.github.com), [@codeschool](https://www.codeschool.com/courses/try-git)
