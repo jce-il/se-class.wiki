@@ -35,7 +35,7 @@
 | #  | Project(Link) | Remarks |
 |----|---------------|---------|
 | 1  | | |
-| 2  | | |
+| 2  | [ForexApp](https://github.com/yaakov300/ForexApp/wiki) | |
 | 3  | | |
 | 4  | | |
 | 5  | | |
