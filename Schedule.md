@@ -9,9 +9,9 @@
 | 5. 5/4  | (Pesach) | | | |
 | 6. 12/4  | 4. [Design][l4:design], <br/>SRS Review                              |   PRJ4:SDS<br/>SRS Review |  [Datastore](https://docs.google.com/presentation/d/1yhjkgiTTfWVv8Lrz9qTBwPu_zeCbm4MoRigxAfZB9mo/edit)<br/>Html & Design                             | PRJ3 + Review  | 
 | 7. 19/4  | 5. [Project Management][l5:management] & Scrum<br/>Git Init | PRJ5:ZFR<br/>Git Help        | (MemorialDay)                            | HW2: SDS Review  | 
-| 8. 26/4  | 6. [Version Control][l6:vcs]<br/>ZFR Review                           |   Personal 3 Git      | ZFR Review/[Task queues](https://cloud.google.com/appengine/docs/python/taskqueue/overview-push)                                        | PRJ5 | 
-| 9. 3/5   | 7. [Testing I][l7:test1], VC2?<br/>Testing Lab                                           | |Reviews & Technical Help |HW3 Git |
-| 10. 10/5  | 8. [Testing II][l8:test2] - TDD example<br/>Iteration Demo, Retrospective & Planning         | ~~Server Side - Storage~~<br/>Iteration Reviews & Demos<br/>| "  | HW4 TDD Kata |
+| 8. 26/4  | 6. [Version Control][l6:vcs]<br/>ZFR Review                           |   HW3(b+c) Git      | ZFR Review/[Task queues](https://cloud.google.com/appengine/docs/python/taskqueue/overview-push)                                        | PRJ5, HW3a | 
+| 9. 3/5   | 7. [Testing I][l7:test1], VC2?<br/>Testing Lab                                           | |Reviews & Technical Help |HW3b |
+| 10. 10/5  | 8. [Testing II][l8:test2] - TDD example<br/>Iteration Demo, Retrospective & Planning         | ~~Server Side - Storage~~<br/>Iteration Reviews & Demos<br/>| "  | HW3c, HW4 TDD Kata |
 | 11. 17/5 | 9. [Testing III][l9:test3] | VCS2? - Dependencies & Mocks<br/>Iteration Demo | ""  | Iteration Report & Planning  | 
 | 12. 24/5  | 10. [Legacy Code][l10:legacy] ([Berkeley Slides](http://jce-il.github.io/se-class/lecture/se-10a-Berkeley-Legacy.pdf)) <br/>Iteration Demo  | ? | "" | "|
 | 13. 31/5 | 11. [Design Patterns][l11:dp]<br/>Iteration Demo    | ""| "" | "" |  
