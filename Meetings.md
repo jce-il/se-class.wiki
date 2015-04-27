@@ -34,7 +34,7 @@
 
 | #  | Project(Link) | Remarks |
 |----|---------------|---------|
-| 1  | | [FastFood] (https://github.com/MuhammadNe/Fast-Food/wiki/ZFR)| |
+| 1  | [FastFood] (https://github.com/MuhammadNe/Fast-Food/wiki/ZFR)| | 
 | 2  | [ForexApp](https://github.com/yaakov300/ForexApp/wiki) | |
 | 3  | | |
 | 4  | | |
