@@ -47,9 +47,9 @@
 # SDS Reviews
 (Submit till Sat. 24/4 - for each project, up to 5 reviewers from different teams!)
 
-| # | Reviewed Project | Reviewers (Review Link) |
+| # | Reviewed SDS | Reviewers (Review Link) |
 |---|------------------|-------------------------|
-|0. | [ExampleProject][example-repo] | 1. Ploni (Project X) [Review](link) |
+|0. | [ExampleProject SDS](wiki link) | 1. Ploni (Project X) [Review](link) |
 |   |                                | 2. Almoni (Project Y) [Review](link) |
 |1. | [Shift-It-Easy] (https://github.com/tzuria/Shift-It-Easy/wiki/SDS) | 1. olesyash (Attender) [Review](https://docs.google.com/document/d/1-Ci9GfKPGfRgXAPnSd2JBTrT3ImEygD1zv7P4rbqcp8/edit)|
 |||2. adiGr (ShareLink) [Review](https://drive.google.com/file/d/0BzuVpqTuy2XmM2lWNUtjMGVHOHM/view?usp=sharing)|
