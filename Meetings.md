@@ -28,7 +28,7 @@
 | 3  | [My Little Business](https://github.com/racheliel/My-little-business/wiki/ZFR)| |
 | 4  | [ShareLink](https://github.com/moranmo29/ShareLink/wiki/iter0--ZFR)| |
 | 5  | [geTremp](https://www.google.co.il)| |
-| 6  | | |
+| 6  | [wikiCook](https://github.com/tamarel/wikiCook/wiki)| |
 
 **Lab 2:**
 
