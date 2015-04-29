@@ -12,7 +12,7 @@
 |8|[My Little Business][MyLittleBusiness-Repo]| ![][MyLittleBusiness-logo]|soon | soon | [chat][MyLittleBusiness-chat] |
 |9|[Fast Food][Fast-Food-Repo]| ![][Fast-Food-logo]| soon | soon| [Chat][Fast-Food-chat]|
 |10|[geTremp][geTremp-Repo]| ![][geTremp-logo]|||[chat][geTremp-chat]|
-|11|[ForexApp][ForexApp-Repo]| ![][ForexApp-logo]| soon | soon| [Chat][ForexApp-chat]|
+|11|[ForexApp][ForexApp-Repo]| ![][ForexApp-logo]| soon | [TB][ForexApp-Task Board]| [Chat][ForexApp-chat]|
 |12| [SSM][SSM-Repo] | ![][SSM-logo]| | |[chat][SSM-chat])
 |13| [SEhub][SEhub-repo] | ![SE-Hub][SEhub-logo] | [SEhub-site][SEhub-site] | [SE-Hub issue/task page][SEhub-issue] | [chat][SE-Chat]|
 |14| [HelpApp][HelpApp-repo] | ![HelpApp][HelpApp-logo] | [HelpApp][HelpApp-web]| soon  |  [Chat][HelpApp-chat]|
@@ -69,6 +69,7 @@
 [ForexApp-Repo]:https://github.com/yaakov300/ForexApp/wiki
 [ForexApp-logo]:http://i.imgur.com/FSkn5dG.jpg
 [ForexApp-chat]:https://gitter.im/yaakov300/ForexApp
+[ForexApp-Task Board]: https://huboard.com/yaakov300/ForexApp
 
 [SSM-Repo]:https://github.com/ran632/SSM/wiki
 [SSM-logo]:https://www.imageupload.co.uk/images/2015/03/24/small-8771-4192881.png
