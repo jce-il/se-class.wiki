@@ -93,7 +93,7 @@
 |   |                                                                | 5. Ploni_5 (Project X) [Review](link) |
 |9. | [WikiCook] (https://github.com/tamarel/wikiCook/wiki/SDS)      | 1. NadavMor (BarteRoom) [Review](https://www.dropbox.com/s/5ecihdspn0y9wht/SDS%20-%20vikiCook.docx?dl=0) |
 |   |                                                                | 2. ElkanaDavid (geTremp) [Review](https://drive.google.com/file/d/0B6sa6axd_3TcSVNYaWZoOXQxcjg/view?usp=sharing) |
-|   |                                                                | 3.Idanbeck (forexApp) [Review](https://www.dropbox.com/s/bwxdsukndehap6c/SDS%20-%20vikiCook.docx?dl=0) |
+|   |                                                                | 3.IdanBeck (forexApp) [Review](https://www.dropbox.com/s/bwxdsukndehap6c/SDS%20-%20vikiCook.docx?dl=0) |
 |   |                                                                | 4. Ploni_4 (Project X) [Review](link) |
 |   |                                                                | 5. Ploni_5 (Project X) [Review](link) |
 |10. | [FastFood] (https://github.com/MuhammadNe/Fast-Food/wiki/SDS)  | 1. Ploni_1 (Project X) [Review](link) |
