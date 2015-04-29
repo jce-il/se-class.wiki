@@ -36,7 +36,7 @@
 |----|---------------|---------|
 | 1  | [FastFood] (https://github.com/MuhammadNe/Fast-Food/wiki/ZFR)| | 
 | 2  | [ForexApp](https://github.com/yaakov300/ForexApp/wiki) | |
-| 3  | [Shift-It-Easy]()||
+| 3  | [Shift-It-Easy](https://github.com/tzuria/Shift-It-Easy/wiki/ZFR)||
 | 4  | | |
 | 5  | | |
 | 6  | | |
