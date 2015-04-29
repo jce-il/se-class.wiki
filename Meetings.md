@@ -11,7 +11,7 @@
 | 6. 14/4  | SRS 1       | [ShareLink](https://github.com/moranmo29/ShareLink/wiki)  |      |
 | 6. 14/4  | SRS 2       | [BudgetBuddy](https://github.com/itai-m/BudgetBuddy/wiki) |      |
 | 8. 28/4  | ZFR 1       |  [Attender](https://github.com/denbedilov/ATTENDER)    |      |
-| 8. 28/4  | ZFR 2       |      |      |
+| 8. 28/4  | ZFR 2       |   [wikiCook] (https://github.com/tamarel/wikiCook/wiki)  |      |
 | 10. 12/5 | Iteraion 1  |      |      |
 | 10. 12/5 | Iteraion 1  |      |      |
 | W. D | Iteraion X Review |    |      |
