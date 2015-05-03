@@ -6,7 +6,7 @@
 |2|[ATTENDER][ATTENDER-repo]| ![][ATTENDER-logo] | [ATTENDER][ATTENDER-deploy] | [TB][Attender Task Board] | [chat][ATTENDER-chat] |
 |3|[Grosharies][Grosharies-repo] | ![][Grosharies-logo] | [grosharies](http://grosharies-site.appspot.com/) | [TB](https://huboard.com/snir-sh/grosharies#/) | [chat][Grosharies-chat] |
 |4|[BudgetBuddy][BudgetBuddy-Repo] | ![][BudgetBuddy-logo] | |[BudgetBuddy Gissues Board](http://gissues.com/?repo=itai-m%2FBudgetBuddy)| [Chat][BudgetBuddy-Chat] |
-|5|[shift it easy][Shift-It-Easy-Repo]| ![][Shift-It-Easy-logo]| soon | soon| [Chat][Shift-It-Easy-chat]|
+|5|[shift it easy][Shift-It-Easy-Repo]| ![][Shift-It-Easy-logo]| soon | [TB](https://huboard.com/tzuria/Shift-It-Easy)| [Chat][Shift-It-Easy-chat]|
 |6|[ShareLink][ShareLink-Repo]|![][ShareLink-logo]|| [TB] (https://huboard.com/moranmo29/ShareLink#/milestones)|[chat][ShareLink-chat]
 |7|[BarteRoom][BarteRoom-Repo]| ![][BarteRoom-logo]| | | [chat][BarteRoom-chat] |
 |8|[My Little Business][MyLittleBusiness-Repo]| ![][MyLittleBusiness-logo]|soon | [TB](https://huboard.com/racheliel/My-little-business#/)| [chat][MyLittleBusiness-chat] |
