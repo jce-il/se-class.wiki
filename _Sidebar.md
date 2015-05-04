@@ -8,7 +8,7 @@
     * 1-[HelloGAE](https://docs.google.com/document/d/18IjVacgT-TkaMxrGKnF5-l6ZHpfc3_jflW7znLJUrPQ)
     * 2-SDS Review
     * 3-[Git](http://jce-il.github.io/se-class/project/se-hw3-git.pdf)
-    * 4-[TDD Kata](http://jce-il.github.io/se-class/project/se-hw4-tdd.pdf)
+    * 4-<a href="http://jce-il.github.io/se-class/project/se-hw4-tdd.pdf" target="_blank">TDD Kata</a>
     * 5-Legacy Code
     * 6-Typing
     * 7-Summary
