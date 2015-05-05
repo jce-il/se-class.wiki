@@ -22,6 +22,6 @@
 * Course Forums- [General](https://gitter.im/jce-il/se-class/General)
     - [Project&HW](https://gitter.im/jce-il/se-class/project)
     - [Random](https://gitter.im/jce-il/se-class/random)
-* [Course Syllabus](http://jce-il.github.io/se-class/downloads/se-syllabus.pdf)
+* [Course Syllabus](http://jce-il.github.io/se-class/downloads/se15b-syllabus.pdf)
 * [[TechnicalLinks]]
 * [[Links]]
