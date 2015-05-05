@@ -1,4 +1,5 @@
 *Attention*: Future plans are subject to change.
+Most content is pdf files.
 
 | W.Date   | Lecture (Tue.)       | Lab (Wed.) | Targil (Wed.)   |  Submissions<br/>(PRJ till lecture, Personal HW till Targil)             | 
 |----------|----------|------------|-----------------|---------------------------|
