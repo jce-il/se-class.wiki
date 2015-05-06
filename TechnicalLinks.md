@@ -14,12 +14,14 @@
     - Lutz, [Programming Python, 4th Edition](https://safaribooksonline.jce.ac.il/book/programming/python/9781449398712)
     - Lutz, [Python Pocket Reference, 5th Edition](https://safaribooksonline.jce.ac.il/book/programming/python/9781449357009) (currently also [3rd edition](https://safaribooksonline.jce.ac.il/book/programming/python/9780596802042) on site)
     - [Python Testing Cookbook](https://safaribooksonline.jce.ac.il/book/programming/python/9781849514668)
+- Other free books:
+  - [Dive Into Python](http://www.diveintopython.net/)
 
 ## Online courses
 - [CodeCademy: Python](http://www.codecademy.com/en/tracks/python)
 - [TryPython](http://www.trypython.org/) (Interactive Tutorial)
 - http://learnpython.org/
-
+- [How to Think Like a Computer Scientist, Learning with Python: Interactive Edition 2.0](http://interactivepython.org/courselib/static/thinkcspy/index.html)
 - [Udacity:OOP with Python](https://www.udacity.com/course/ud036)
 - [Udacity:Intro to CS with Python](https://www.udacity.com/course/cs101)
 - [Udacity: Programming Principles with Python by P. Norvig](https://www.udacity.com/course/cs212)
