@@ -1,8 +1,8 @@
 # Chat/IM @gitter
 - [Gitter.Apps](https://gitter.im/apps) (Desktop/mobile/web), course channels:
-    - [Genaral](https://gitter.im/jce-il/se-class/General) for course announcents/news and geenral questions
+    - [Genaral](https://gitter.im/jce-il/se-class/General) for course announcents/news and general questions
     - [Project](https://gitter.im/jce-il/se-class/project) project & heomwork related issues and questions
-    - [Random](https://gitter.im/jce-il/se-class/random) All other nteresting stuff
+    - [Random](https://gitter.im/jce-il/se-class/random) All other interesting stuff
     - Leter in the course we open also team channels
     
 # [Python](https://www.python.org/), [Web](http://www.w3schools.com/) & [GAE](https://cloud.google.com/appengine/docs/python/)
