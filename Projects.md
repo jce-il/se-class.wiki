@@ -12,7 +12,7 @@
 |8|[My Little Business][MyLittleBusiness-Repo]| ![][MyLittleBusiness-logo]|[My Little Business](http://my-little-business.appspot.com/) | [TB](https://huboard.com/racheliel/My-little-business#/)| [chat][MyLittleBusiness-chat] |
 |9|[Fast Food][Fast-Food-Repo]| ![][Fast-Food-logo]| soon | [TB] (https://huboard.com/MuhammadNe/Fast-Food#/)| [Chat][Fast-Food-chat]|
 |10|[geTremp][geTremp-Repo]| ![][geTremp-logo]|||[chat][geTremp-chat]|
-|11|[ForexApp][ForexApp-Repo]| ![][ForexApp-logo]| ForexApp | [TB][ForexApp-Task Board]| [Chat][ForexApp-chat]|
+|11|[ForexApp][ForexApp-Repo]| ![][ForexApp-logo]| [ForexApp](http://youforrexapp.appspot.com/) | [TB][ForexApp-Task Board]| [Chat][ForexApp-chat]|
 |12| [SSM][SSM-Repo] | ![][SSM-logo]| | |[chat][SSM-chat])
 |13| [SEhub][SEhub-repo] | ![SE-Hub][SEhub-logo] | [SEhub-site][SEhub-site] | [SE-Hub issue/task page][SEhub-issue] | [chat][SE-Chat]|
 |14| [HelpApp][HelpApp-repo] | ![HelpApp][HelpApp-logo] | [HelpApp][HelpApp-web]|  [TB][HelpApp-Task Board]  |  [Chat][HelpApp-chat]|
