@@ -15,7 +15,7 @@
 |11|[ForexApp][ForexApp-Repo]| ![][ForexApp-logo]| soon | [TB][ForexApp-Task Board]| [Chat][ForexApp-chat]|
 |12| [SSM][SSM-Repo] | ![][SSM-logo]| | |[chat][SSM-chat])
 |13| [SEhub][SEhub-repo] | ![SE-Hub][SEhub-logo] | [SEhub-site][SEhub-site] | [SE-Hub issue/task page][SEhub-issue] | [chat][SE-Chat]|
-|14| [HelpApp][HelpApp-repo] | ![HelpApp][HelpApp-logo] | [HelpApp][HelpApp-web]| soon  |  [Chat][HelpApp-chat]|
+|14| [HelpApp][HelpApp-repo] | ![HelpApp][HelpApp-logo] | [HelpApp][HelpApp-web]|  [HelpApp][HelpApp-TaskBoard]  |  [Chat][HelpApp-chat]|
 
 <!-- Links -->
 [wikiCook-repo]: https://github.com/tamarel/wikiCook
