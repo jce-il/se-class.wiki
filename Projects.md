@@ -79,3 +79,4 @@
 [HelpApp-logo]:https://cloud.githubusercontent.com/assets/11423600/7126202/161dc4f4-e240-11e4-8738-4bb2398c49e2.png
 [HelpApp-chat]:https://gitter.im/chenbachar/HelpApp-Chat
 [HelpApp-web]:http://helpapp-seproject.appspot.com/
+[HelpApp-Task Board]:https://huboard.com/chenbachar/HelpApp#/
