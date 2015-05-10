@@ -21,7 +21,7 @@
 - [CodeCademy: Python](http://www.codecademy.com/en/tracks/python)
 - [TryPython](http://www.trypython.org/) (Interactive Tutorial)
 - http://learnpython.org/
-- http://www.pythonlearn.com/
+- http://www.pythonlearn.com (@[Coursera](https://www.coursera.org/course/pythonlearn))
 - [How to Think Like a Computer Scientist, Learning with Python: Interactive Edition 2.0](http://interactivepython.org/courselib/static/thinkcspy/index.html)
 - [Udacity:OOP with Python](https://www.udacity.com/course/ud036)
 - [Udacity:Intro to CS with Python](https://www.udacity.com/course/cs101)
