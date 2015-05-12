@@ -20,7 +20,7 @@
 
 | Date | Lab 1/2 | Project Link                | Iteration | Remarks |
 |------|---------|-----------------------------|-----------|---------|
-| 13/5 | 1       |~~[example][example-repo]~~  | 1         | example |
+| 13/5 | 1       | [My-little-business](http://my-little-business.appspot.com/) | 1         | example |
 | 13/5 | 1       |                             |           |         |
 
 
