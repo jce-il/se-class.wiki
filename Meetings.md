@@ -21,7 +21,7 @@
 | Date | Lab 1/2 | Project Link                | Iteration | Remarks |
 |------|---------|-----------------------------|-----------|---------|
 | 13/5 | 1       | [My-little-business](http://my-little-business.appspot.com/) | 1         | example |
-| 13/5 | 1       |                             |           |         |
+| 13/5 | 1       | [Grosharies](http://grosharies-site.appspot.com/) | 2         |         |
 
 
 [example-repo]: https://github.com/jce-il/se-class
