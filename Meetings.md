@@ -20,7 +20,7 @@
 
 | Date | Lab 1/2 | Project Link                | Iteration | Remarks |
 |------|---------|-----------------------------|-----------|---------|
-| 13/5 | 1       | [My-little-business](http://my-little-business.appspot.com/) | 1         | example |
+| 13/5 | 1       | [My-little-business](http://my-little-business.appspot.com/) | 2        |  |
 | 13/5 | 1       | [Grosharies](http://grosharies-site.appspot.com/) | 2         |         |
 |13/5   |1       |[ShareLink](http://sharelink2015.appspot.com/)                 |1         |         |
 |13/5   |1       |[ForexApp](http://youforrexapp.appspot.com/)                 |1         |         |
