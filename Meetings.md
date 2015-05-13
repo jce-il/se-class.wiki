@@ -28,6 +28,7 @@
 | 13/5 | 1       | [wikiCook](http://wiki-cook.appspot.com/) | 1         |  |
 | 13/5 | 2      | [SSM](https://github.com/ran632/SSM) | 1         |         |
 | 13/5 | 2      | [FastFood](https://github.com/MuhammadNe/Fast-Food/wiki) | 1         |         |
+| 13/5 | 2      | [ATTENDER](https://github.com/denbedilov/ATTENDER) | 1 |        |
 [example-repo]: https://github.com/jce-il/se-class
 
 ## ZFR Review @Lab 29/4 (all groups except for 2 during lecture)
