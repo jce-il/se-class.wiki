@@ -2,7 +2,7 @@
 
 | # | Project (Name&Repo.) | Logo | Deployment | Task Board | Chat Room |
 |---|---------------------|---------|------|------------|------------|
-|1|[wikiCook][wikiCook-repo]| ![][wikiCook-logo]|[wiki-cook](http://wiki-cook.appspot.com/)  | | [chat][wikiCook-chat] |
+|1|[wikiCook][wikiCook-repo]| ![][wikiCook-logo]|[wiki-cook](http://wiki-cook.appspot.com/)|| [chat][wikiCook-chat] |
 |2|[ATTENDER][ATTENDER-repo]| ![][ATTENDER-logo] | [ATTENDER][ATTENDER-deploy] | [TB][Attender Task Board] | [chat][ATTENDER-chat] |
 |3|[Grosharies][Grosharies-repo] | ![][Grosharies-logo] | [grosharies](http://grosharies-site.appspot.com/) | [TB](https://huboard.com/snir-sh/grosharies#/) | [chat][Grosharies-chat] |
 |4|[BudgetBuddy][BudgetBuddy-Repo] | ![][BudgetBuddy-logo] |[BudgetBuddy](http://budgetbuddy001.appspot.com/) |[BudgetBuddy Gissues Board](http://gissues.com/?repo=itai-m%2FBudgetBuddy)| [Chat][BudgetBuddy-Chat] |
