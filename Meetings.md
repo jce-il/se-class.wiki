@@ -24,7 +24,7 @@
 | 13/5 | 1       | [Grosharies](http://grosharies-site.appspot.com/) | 2         |         |
 |13/5   |1       |[ShareLink](http://sharelink2015.appspot.com/)                 |1         |         |
 |13/5   |1       |[ForexApp](http://youforrexapp.appspot.com/)                 |1         |         |
-|13/5   |1       |[BarteRoom]()                 |1         |         |
+|13/5   |1       |[BarteRoom](https://github.com/AlkobiAviram/BarteRoom/wiki)                 |1         |         |
 | 13/5 | 1       | [wikiCook](http://wiki-cook.appspot.com/) | 1         |  |
 [example-repo]: https://github.com/jce-il/se-class
 
