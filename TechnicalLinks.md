@@ -7,6 +7,9 @@
     
 # [Python](https://www.python.org/), [Web](http://www.w3schools.com/) & [GAE](https://cloud.google.com/appengine/docs/python/)
 
+## Quick Tutorials
+- http://ai.berkeley.edu/tutorial.html#PythonBasics
+
 ## Books & Tutorials
 - Safary books from our library (needs JCE credentials, Max 2 users so please logout when not reading):
     - [Python for Google App Engine](https://safaribooksonline.jce.ac.il/book/web-development/9781784398194)
