@@ -14,8 +14,8 @@ Most content is pdf files.
 | 9. 3/5   | 7. [Testing I][l7:test1]<br/>HW4 TDD Kata      | Git cont. |Server Side - Storage<br/>Reviews & Technical Help |HW3b |
 | 10. 10/5  | 8. [Testing II][l8:test2] - TDD LAB cont.<br/>Iteration Demo, Retrospective & Planning    | TDD Lab | Iteration Reviews & Demos<br/>  | HW3c |
 | 11. 17/5 | 9. [Testing III][l9:test3]  - Dependencies & Mocks<br/>Iteration Demo | ""  | " | HW4<br>Iteration Report & Planning  | 
-| 12. 24/5  | 10. [Legacy Code][l10:legacy] ([Berkeley Slides](http://jce-il.github.io/se-class/lecture/se-10a-Berkeley-Legacy.pdf)) <br/>Iteration Demo  | ? | "" | "|
-| 13. 31/5 | 11. [Design Patterns][l11:dp]<br/>Iteration Demo    | ""| "" | "" |  
+| 12. 24/5  | 10. 2. [Teams & SW Processes][l2:team-process]<br/>~~[Legacy Code][l10:legacy] ([Berkeley Slides](http://jce-il.github.io/se-class/lecture/se-10a-Berkeley-Legacy.pdf))~~ <br/>Iteration Demo  | HW6 Typing | "" | "|
+| 13. 31/5 | 11. [Design Patterns][l11:dp]<br/>Iteration Demo    | Meetings | "" | "" |  
 | 14. 7/6 | 12. [OO Design Principles][l12:oodp]<br/>Iteration Demo | "" | "" |  HW5 -Legacy |
 | 15. 14/6 | 13. [UX,  Advanced Tools][l13:ux]      |  | "" |  " |
 | 16. 21/6  | Guest Lecture?<br/>Iteration Demo                                           |  | "" |  " |
