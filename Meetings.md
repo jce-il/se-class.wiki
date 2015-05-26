@@ -39,6 +39,7 @@
 | 27/5 | 1       | [Grosharies](http://grosharies-site.appspot.com/) | 2         |         |
 | 27/5 | 1       | [ATTENDER](https://github.com/denbedilov/ATTENDER) | 2 |    -1- | 
 | 27/5 | 1       | [ForexApp](https://github.com/yaakov300/ForexApp/wiki) | 2 |     | 
+| 27/5 | 2       | [SSM](https://github.com/ran632/SSM) | 2 |     | 
 [example-repo]: https://github.com/jce-il/se-class
 
 ## ZFR Review @Lab 29/4 (all groups except for 2 during lecture)
