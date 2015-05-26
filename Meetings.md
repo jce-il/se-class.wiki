@@ -36,6 +36,7 @@
 |13/5   |1       |[BarteRoom](https://github.com/AlkobiAviram/BarteRoom/wiki)   |1         |         |
 | 27/5 | 1       | [Grosharies](http://grosharies-site.appspot.com/) | 2         |         |
 | 27/5 | 1       | [ATTENDER](https://github.com/denbedilov/ATTENDER) | 2 |    -1- | 
+| 27/5 | 1       | [ForexApp](https://github.com/denbedilov/ATTENDER) | 2 |    -1- | 
 [example-repo]: https://github.com/jce-il/se-class
 
 ## ZFR Review @Lab 29/4 (all groups except for 2 during lecture)
