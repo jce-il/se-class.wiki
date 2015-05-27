@@ -17,7 +17,6 @@
 | 11. 20/05  | ZFR      | [HelpAPP](https://github.com/chenbachar/HelpApp/wiki)  |      |
 | 11. 27/05  | Iteraion 1    | [geTremp](http://stalwart-yen-92513.appspot.com/)  |   [geTremp](https://drive.google.com/file/d/0B6sa6axd_3TcMlk4RTVaTVNBUlE/view?usp=sharing)   |
 | 12. 27/05  | Iteraion 2| [ForexApp](https://github.com/yaakov300/ForexApp/wiki)  |      |
-| 13. 27/05  | Iteraion 2| [My-little-business](http://my-little-business.appspot.com/)  |      |
 |14. 27/5|Iteration 2 |[BudgetBuddy] (https://github.com/itai-m/BudgetBuddy/wiki/Iteration-2,-Datastore-API) ||
 | W. D | Iteraion X Review |    |      |
 
@@ -45,6 +44,7 @@
 | 27/5 | 1       |[BudgetBuddy] (https://github.com/itai-m/BudgetBuddy/wiki/Iteration-2,-Datastore-API) |2| |
 | 27/5 | 2       |[wikiCook](https://github.com/tamarel/wikiCook)|2||
 | 27/5 | 1       |[Shift-It-Easy](https://github.com/tzuria/Shift-It-Easy)|2||
+| 27/05 | 1| [My-little-business](http://my-little-business.appspot.com/)  |      |
 [example-repo]: https://github.com/jce-il/se-class
 ## ZFR Review @Lab 29/4 (all groups except for 2 during lecture)
 **Lab 1:**
