@@ -45,6 +45,7 @@
 | 27/5 | 2       |[wikiCook](https://github.com/tamarel/wikiCook)|2||
 | 27/5 | 1       |[Shift-It-Easy](https://github.com/tzuria/Shift-It-Easy)|2||
 | 27/05 | 1| [My-little-business](http://my-little-business.appspot.com/)  |      |
+| 27/05 | 2| [FastFood](http://jce-fastfood-project.appspot.com/)  |      |
 [example-repo]: https://github.com/jce-il/se-class
 ## ZFR Review @Lab 29/4 (all groups except for 2 during lecture)
 **Lab 1:**
