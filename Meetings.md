@@ -43,7 +43,7 @@
 | 27/5 | 2       |[ShareLink](https://github.com/moranmo29/ShareLink)|2||
 | 27/5 | 2       |[BarteRoom](https://github.com/AlkobiAviram/BarteRoom)|1||
 | 27/5 | 1       |[BudgetBuddy] (https://github.com/itai-m/BudgetBuddy/wiki/Iteration-2,-Datastore-API) |1| |
-| 27/5 | 2       |[wikiCook](https://github.com/tamarel/wikiCook)|1||
+| 27/5 | 2       |[wikiCook](https://github.com/tamarel/wikiCook)|2||
 [example-repo]: https://github.com/jce-il/se-class
 ## ZFR Review @Lab 29/4 (all groups except for 2 during lecture)
 **Lab 1:**
