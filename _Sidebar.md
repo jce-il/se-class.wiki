@@ -9,7 +9,7 @@
     * 2-SDS Review
     * 3-[Git](http://jce-il.github.io/se-class/project/se-hw3-git.pdf)
     * 4-[TDD Kata](https://github.com/jce-il/TDD-Kata-FindAPerson)
-    * 5-Legacy Code
+    * 5-[Legacy Code](https://github.com/jce-il/GildedRose)
     * 6-Typing
     * 7-Summary
 * Project ([Submission](https://docs.google.com/forms/d/1kEyW6ZPL6WwhaxwG14Ln3RkJ5klSqMGORVtg-EiJkcs/viewform))
