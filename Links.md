@@ -12,6 +12,7 @@
 - Online course by edX: [MITx: 15.390x: Entrepreneurship 101: Who is your customer?](https://www.edx.org/course/mitx/mitx-15-390x-entrepreneurship-101-who-1312)
 
 ## Design and Architecture
+- Gary Bernhardt, [Boundries](https://www.destroyallsoftware.com/talks/boundaries), OO and functional architectures, SCNA 2012
 - R. C. Martin, [A Little About Patterns](http://blog.cleancoder.com/uncle-bob/2014/06/30/ALittleAboutPatterns.html), The Clean Code Blog, 2014
 - Kevlin Henney, [The Architecture of Uncertainty](http://www.infoq.com/presentations/Architecture-Uncertainty), 2013. Broad discussion about architecture and related famous quotes.
 - [Oh, the Methods You'll Compose](http://www.youtube.com/watch?v=3QbheQitF74) - about code readability (Dr. Seuss inspired short video)
