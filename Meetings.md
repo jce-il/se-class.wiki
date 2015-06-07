@@ -49,7 +49,7 @@
 | 27/05 | 1| [My-little-business](http://my-little-business.appspot.com/)  |      |
 | 27/05 | 2| [FastFood](http://jce-fastfood-project.appspot.com/)  |      1||
 | 10/06 | 3| [ForexApp](http://youforrexapp.appspot.com/)  |      3||
-| 10/06 | 3| [wikiCook](http://wiki-cook.appspot.com/)  |      3||
+| 10/06 | 1| [wikiCook](http://wiki-cook.appspot.com/)  |      3||
 [example-repo]: https://github.com/jce-il/se-class
 ## ZFR Review @Lab 29/4 (all groups except for 2 during lecture)
 **Lab 1:**
