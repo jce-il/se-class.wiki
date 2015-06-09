@@ -21,7 +21,6 @@
 |15. 02/06|Iteration 3 |[ShareLink] (https://github.com/moranmo29/ShareLink/wiki/iteration-3) ||
 |16. 03/06|Iteration 3 |[barteroom] (https://github.com/AlkobiAviram/BarteRoom) ||
 | 17. 03/06  | Iter1      | [HelpAPP](https://github.com/chenbachar/HelpApp/wiki)  |      |
-|18. 10/06|Iteration 3 |[SSM] (https://github.com/ran632/SSM/wiki) ||
 |19. 09/06| Iteration 3|  [ATTENDER](https://github.com/denbedilov/ATTENDER)| |
 |20. 09/06| Iteration 3|  [ForexApp](https://github.com/yaakov300/ForexApp/wiki)| |
 | W. D | Iteraion X Review |    |      |
