@@ -12,13 +12,13 @@
     * 5-[Legacy Code](https://github.com/jce-il/GildedRose) (optional)
     * 6-Typing
     * 7-Summary
-* Project ([Submission](https://docs.google.com/forms/d/1kEyW6ZPL6WwhaxwG14Ln3RkJ5klSqMGORVtg-EiJkcs/viewform))
+* Project ([Submission](https://docs.google.com/forms/d/1kEyW6ZPL6WwhaxwG14Ln3RkJ5klSqMGORVtg-EiJkcs/viewform))<br/>->[Peer Evaluation](http://goo.gl/forms/3HrOLOYo3J)
 	1. [Idea](http://jce-il.github.io/se-class/project/se-proj01-idea.pdf)
 	2. [Initiation](http://jce-il.github.io/se-class/project/se-proj02-inception.pdf)
 	3. [SRS](http://jce-il.github.io/se-class/project/se-proj03-srs.pdf)
 	4. [SDS](http://jce-il.github.io/se-class/project/se-proj04-sds.pdf)
 	5. [ZFR](http://jce-il.github.io/se-class/project/se-proj05-zfr.pdf)	
-	6. [Iterations](http://jce-il.github.io/se-class/project/se-proj06-iterations.pdf)<br/>->[Peer Evaluation](http://goo.gl/forms/3HrOLOYo3J)
+	6. [Iterations](http://jce-il.github.io/se-class/project/se-proj06-iterations.pdf)
 * Course Forums- [General](https://gitter.im/jce-il/se-class/General)
     - [Project&HW](https://gitter.im/jce-il/se-class/project)
     - [Random](https://gitter.im/jce-il/se-class/random)
