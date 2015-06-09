@@ -55,7 +55,7 @@
 | 10/06 | 1| [BudgetBuddy](https://github.com/itai-m/BudgetBuddy/wiki/Iteration-2,-Datastore-API)|3| |[example-repo]: https://github.com/jce-il/se-class
 | 10/06 | 1| [SSM](https://github.com/ran632/SSM/wiki)  |      3||
 | 10/06 | 1| [geTremp](http://www.google.co.il/)  |      2||
-| 10/06 | 2| [My Little Business](https://github.com/racheliel/My-little-business/wiki)|  |      3||
+| 10/06 | 2| [My Little Business](https://github.com/racheliel/My-little-business/wiki)|  3||
 ## ZFR Review @Lab 29/4 (all groups except for 2 during lecture)
 **Lab 1:**
 
