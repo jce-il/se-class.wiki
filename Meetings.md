@@ -21,7 +21,6 @@
 |15. 02/06|Iteration 3 |[ShareLink] (https://github.com/moranmo29/ShareLink/wiki/iteration-3) ||
 |16. 03/06|Iteration 3 |[barteroom] (https://github.com/AlkobiAviram/BarteRoom) ||
 | 17. 03/06  | Iter1      | [HelpAPP](https://github.com/chenbachar/HelpApp/wiki)  |      |
-|18. 10/06|Iteration 3 |[SSM] (https://github.com/ran632/SSM/wiki) ||
 |19. 09/06| Iteration 3|  [ATTENDER](https://github.com/denbedilov/ATTENDER)| |
 |20. 09/06| Iteration 3|  [ForexApp](https://github.com/yaakov300/ForexApp/wiki)| |
 | W. D | Iteraion X Review |    |      |
@@ -55,6 +54,8 @@
 | 10/06 | 1| [BudgetBuddy](https://github.com/itai-m/BudgetBuddy/wiki/Iteration-2,-Datastore-API)|3| |[example-repo]: https://github.com/jce-il/se-class
 | 10/06 | 1| [SSM](https://github.com/ran632/SSM/wiki)  |      3||
 | 10/06 | 1| [geTremp](http://www.google.co.il/)  |      2||
+| 10/06 | 2| [My Little Business](https://github.com/racheliel/My-little-business/wiki)|  3||
+| 10/06 | 2| [BarteRoom](https://github.com/AlkobiAviram/BarteRoom/wiki)|  3||
 ## ZFR Review @Lab 29/4 (all groups except for 2 during lecture)
 **Lab 1:**
 
@@ -146,7 +147,7 @@
 |12.| [ForexApp](https://github.com/yaakov300/ForexApp/wiki/SDS)| 1. amiramel (geTremp) [Review](https://docs.google.com/document/d/1iIikyLhQ12-9jhvH6bDdAod1OWAsRiIn9w8Kng8eeoQ/edit?usp=sharing) |
 |||5. MuhammadNe (FastFood) [Review](https://docs.google.com/document/d/1TFACA3cPYYeMBD23Kjh8eSVMmbpnQQ4cZ6b1nY0pMfg/edit?usp=sharing)|
 |   |                                                                | 3. ofir cohen (WikiCook) [Review](https://www.dropbox.com/s/um9k6duqx9eqlah/SDS%20Review.docx?dl=0) |
-|   |                                                                | 4. Ploni_4 (Project X) [Review](link) |
+|   |                                                                | 4.urielsh (My-Little-Business) [Review](https://cdn.fbsbx.com/hphotos-xpa1/v/t59.2708-21/11168598_10155483732690150_1280335018_n.pdf/se-proj04-sds.pdf?oh=00ea9cc5bb77a0b4d23feb6959fec059&oe=55795C07&dl=1) |
 |   |                                                                | 5. Ploni_5 (Project X) [Review](link) |
 |13.| [HelpApp](https://github.com/chenbachar/HelpApp/wiki/SDS)| 1. Ploni_1 (Project X) [Review](link) |
 |   |                                                                | 2. Ploni_2 (Project X) [Review](link) |
