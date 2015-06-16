@@ -162,7 +162,7 @@
 |   |                                                                | 5. Ploni_5 (Project X) [Review](link) |
 |13.| [HelpApp](https://github.com/chenbachar/HelpApp/wiki/SDS)                                                      |1.Shmilove (Grosharies) [Review](https://github.com/snir-sh/Grosharies/blob/master/reviewHelpApp.pdf)   |
 |   |                                                                | 2. Zoya Shaulove (Shift-It-Easy) [Review](https://www.dropbox.com/home/KosherWorld?preview=Review+helpapp.docx)|
-|   |                                                                | 3. Ploni_3 (Project X) [Review](link) |
+|   |                                                                | 3. Netanel Bendayan (Shift-It-Easy) [Review](https://www.dropbox.com/home/KosherWorld?preview=REVIEW-help+app.docx) |
 |   |                                                                | 4. Ploni_4 (Project X) [Review](link) |
 |   |                                                                | 5. Ploni_5 (Project X) [Review](link) |
 
