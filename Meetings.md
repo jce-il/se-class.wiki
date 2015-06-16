@@ -27,6 +27,7 @@
 |21. 16/06| Iteration 3.5|  [SSM](https://github.com/ran632/SSM)| |
 |22. 16/06  |Iteration 3.5       |   [wikiCook] (https://github.com/tamarel/wikiCook/wiki)  |      |
 |23. 16/06  | Iteration 2 + 3      | [HelpAPP](https://github.com/chenbachar/HelpApp/wiki)  |      |
+|24. 23/06  | One more Iteration      | [Shift-It-Eazy](https://github.com/tzuria/Shift-It-Easy/wiki)  |      |
 
 
 | W. D | Iteraion X Review |    |      |
