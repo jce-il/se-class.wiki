@@ -26,7 +26,7 @@
 |20. 16/06| Iteration 2|  [geTremp](http://stalwart-yen-92513.appspot.com/)| |
 |21. 16/06| Iteration 3.5|  [SSM](https://github.com/ran632/SSM)| |
 |22. 16/06  |Iteration 3.5       |   [wikiCook] (https://github.com/tamarel/wikiCook/wiki)  |      |
-|23. 16/06  | Iteration 2 + 3      | [HelpAPP](https://github.com/chenbachar/HelpApp/wiki)  |      |
+|23. 16/06  | Iteration 2      | [HelpAPP](https://github.com/chenbachar/HelpApp/wiki)  |      |
 |24. 23/06  | Iteration 3 + 4      | [Shift-It-Eazy](https://github.com/tzuria/Shift-It-Easy/wiki)  |      |
 |25. 23/06  | Iteration 3 + 4      | [My-little-business](https://github.com/racheliel/My-little-business/wiki) |      |
 
