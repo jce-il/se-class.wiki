@@ -161,7 +161,7 @@
 |   |                                                                | 4.urielsh (My-Little-Business) [Review](https://cdn.fbsbx.com/hphotos-xpa1/v/t59.2708-21/11168598_10155483732690150_1280335018_n.pdf/se-proj04-sds.pdf?oh=00ea9cc5bb77a0b4d23feb6959fec059&oe=55795C07&dl=1) |
 |   |                                                                | 5. Ploni_5 (Project X) [Review](link) |
 |13.| [HelpApp](https://github.com/chenbachar/HelpApp/wiki/SDS)                                                      |1.Shmilove (Grosharies) [Review](https://github.com/snir-sh/Grosharies/blob/master/reviewHelpApp.pdf)   |
-|   |                                                                | 2. Ploni_1 (Project X) [Review](link) |
+|   |                                                                | 2. Zoya Shaulove (Shift-It-Easy) [Review]()|
 |   |                                                                | 3. Ploni_3 (Project X) [Review](link) |
 |   |                                                                | 4. Ploni_4 (Project X) [Review](link) |
 |   |                                                                | 5. Ploni_5 (Project X) [Review](link) |
