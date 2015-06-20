@@ -1,9 +1,9 @@
 
 **Please preview before saving the page**
 ## Final iteration review
-| W. Date  | Review      | Project Link  | Remarks |
-|----------|-------------|---------------|---------|
-| 3. 24/3  | Initiation 1 |~~[example][example-repo]~~   |  example       |
+| | Project Link  | Remarks |
+|-|---------------|---------|
+| 1. | example | example   |
 ## Reviews at Class 
 (each project need to register for at least two reviews - not incl. Idea~~, SRS~~ and final)
 
