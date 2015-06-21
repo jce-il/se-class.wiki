@@ -4,6 +4,7 @@
 | W. Date  | Project Link  | Remarks |
 |----------|---------------|---------|
 | 1. 30/6  |~~[example][example-repo]~~   |  example       |
+|2. 30/6   | [forexApp](http://youforrexapp.appspot.com/)||
 ## Reviews at Class 
 (each project need to register for at least two reviews - not incl. Idea~~, SRS~~ and final)
 
