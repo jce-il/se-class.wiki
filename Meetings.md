@@ -5,6 +5,7 @@
 |----------|---------------|---------|
 | 1. 30/6  |~~[example][example-repo]~~   |  example       |
 |2. 30/6   | [forexApp](http://youforrexapp.appspot.com/)||
+|2. 30/6   | [wikiCook](http://wi-ki1.appspot.com/)||
 ## Reviews at Class 
 (each project need to register for at least two reviews - not incl. Idea~~, SRS~~ and final)
 
