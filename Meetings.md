@@ -4,8 +4,8 @@
 | #  | Demo/Production  | Iteration Page | Speakers |
 |----------|---------------|---------|
 
-|1.  | [wikiCook](http://wi-ki1.appspot.com/)| | | 
-|2.  | [BudgetBuddy](http://budgetbuddy001.appspot.com/Login) | | |
+|1.  | [wikiCook](http://wi-ki1.appspot.com/)|  |  | 
+|2.  | [BudgetBuddy](http://budgetbuddy001.appspot.com/Login) |  |  |
 |3.  | [FastFood] (https://github.com/MuhammadNe/Fast-Food/wiki) | | |
 |4.  | [forexApp](http://youforrexapp.appspot.com/)| | |
 
