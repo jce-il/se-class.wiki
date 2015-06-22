@@ -36,8 +36,8 @@
 |23. 16/06  | Iteration 2      | [HelpAPP](https://github.com/chenbachar/HelpApp/wiki)  |      |
 |24. 23/06  | Iteration 3 + 4      | [Shift-It-Eazy](https://github.com/tzuria/Shift-It-Easy/wiki)  |      |
 |25. 23/06  | Iteration 3 + 4      | [My-little-business](https://github.com/racheliel/My-little-business/wiki) |      |
-|23. 23/06  | Iteration 3      | [HelpAPP](https://github.com/chenbachar/HelpApp/wiki)  |      |
-|23. 23/06  | Iteration 3      | [FastFood](https://github.com/MuhammadNe/Fast-Food/wiki)  |      |
+|26. 23/06  | Iteration 3      | [HelpAPP](https://github.com/chenbachar/HelpApp/wiki)  |      |
+|27. 23/06  | Iteration 3      | [FastFood](https://github.com/MuhammadNe/Fast-Food/wiki)  |      |
 
 
 | W. D | Iteraion X Review |    |      |
