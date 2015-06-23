@@ -9,6 +9,7 @@ Each team has total of 7 minutes, please prepare short demo and retrospective, w
 |2.  | [BudgetBuddy](http://budgetbuddy001.appspot.com/Login) |  |  |
 |3.  | [FastFood] (https://github.com/MuhammadNe/Fast-Food/wiki) | | |
 |4.  | [forexApp](http://youforrexapp.appspot.com/)| | |
+|5.  |[shift it easy](https://github.com/tzuria/Shift-It-Easy/wiki)| | |
 
 ## Reviews at Class 
 (each project need to register for at least two reviews - not incl. Idea~~, SRS~~ and final)
