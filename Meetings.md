@@ -14,6 +14,7 @@ Each team has total of 7 minutes, please prepare short demo and retrospective, w
 |7.  | | | |
 |8.  |[SSM](https://shiftssm.appspot.com)| |[Ran](https://github.com/ran632), [Elad](https://github.com/elad-da)|
 |9.  |[ShareLink](https://github.com/moranmo29/ShareLink/wiki) | | |
+|10. |[My Little Business](https://github.com/racheliel/My-little-business/wiki)|  | |
 
 ## Reviews at Class 
 (each project need to register for at least two reviews - not incl. Idea~~, SRS~~ and final)
