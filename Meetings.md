@@ -37,9 +37,10 @@ Each team has total of 7 minutes, please prepare short demo and retrospective, w
 |22. 16/06  |Iteration 3.5       |   [wikiCook] (https://github.com/tamarel/wikiCook/wiki)  |      |
 |23. 16/06  | Iteration 2      | [HelpAPP](https://github.com/chenbachar/HelpApp/wiki)  |      |
 |24. 23/06  | Iteration 3 + 4      | [Shift-It-Eazy](https://github.com/tzuria/Shift-It-Easy/wiki)  |      |
-|25. 23/06  | Iteration 3      | [HelpAPP](https://github.com/chenbachar/HelpApp/wiki)  |      |
-|26. 23/06  | Iteration 3      | [FastFood](https://github.com/MuhammadNe/Fast-Food/wiki)  |      |
-|26. 23/06  | Iteration 4      | [Grosharies](https://github.com/snir-sh/Grosharies/wiki)  |      |
+|25. 23/06|Iteration 3 + 4     | [My-little-business](http://mylittlebusiness.azurewebsites.net/)   |  |
+|26. 23/06  | Iteration 3      | [HelpAPP](https://github.com/chenbachar/HelpApp/wiki)  |      |
+|27. 23/06  | Iteration 3      | [FastFood](https://github.com/MuhammadNe/Fast-Food/wiki)  |      |
+|28. 23/06  | Iteration 4      | [Grosharies](https://github.com/snir-sh/Grosharies/wiki)  |      |
 
 
 | W. D | Iteraion X Review |    |      |
@@ -47,7 +48,7 @@ Each team has total of 7 minutes, please prepare short demo and retrospective, w
 
 | Date | Lab 1/2 | Project Link                | Iteration | Remarks |
 |------|---------|-----------------------------|-----------|---------|
-| 13/5 | 1       | [My-little-business](http://my-little-business.appspot.com/) | 2        |  |
+| 13/5 | 1       | [My-little-business](http://mylittlebusiness.azurewebsites.net/) | 2        |  |
 | 13/5 | 1       | [Grosharies](http://grosharies-site.appspot.com/) | 1         |         |
 |13/5   |1       |[ShareLink](http://sharelink2015.appspot.com/)     |1         |[ShareLink wiki](https://github.com/moranmo29/ShareLink)   |
 |13/5   |1       |[ForexApp](http://youforrexapp.appspot.com/)                 |1         |         |
