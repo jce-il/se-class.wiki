@@ -66,7 +66,7 @@ Each team has total of 7 minutes, please prepare short demo and retrospective, w
 | 27/5 | 1       | [ForexApp](https://github.com/yaakov300/ForexApp/wiki) | 2 |     | 
 | 27/5 | 2       | [SSM](https://github.com/ran632/SSM) | 2 |     | 
 | 27/5 | 2       |[ShareLink](https://github.com/moranmo29/ShareLink)|2||
-| 27/5 | 2       |[BarteRoom](https://github.com/AlkobiAviram/BarteRoom)|1||
+| 27/5 | 2       |[BarteRoom](https://github.com/AlkobiAviram/BarteRoom)|2||
 | 27/5 | 1       |[BudgetBuddy] (https://github.com/itai-m/BudgetBuddy/wiki/Iteration-2,-Datastore-API) |2| |
 | 27/5 | 2       |[wikiCook](https://github.com/tamarel/wikiCook)|2||
 | 27/5 | 1       |[Shift-It-Easy](https://github.com/tzuria/Shift-It-Easy)|2||
@@ -83,7 +83,7 @@ Each team has total of 7 minutes, please prepare short demo and retrospective, w
 | 10/06 | 2| [Shift-It_Easy](https://github.com/tzuria/Shift-It-Easy/wiki/Iteration-3-%28Refactoring%29) | 3 |
 | 10/06 | 2| [FastFood](https://github.com/MuhammadNe/Fast-Food/wiki) | 3 |
 | 17/06 | 1| [geTremp](http://www.google.co.il/)  |      2||
-| 17/06 | 1| [BarteRoom]()  |      3||
+| 17/06 | 1| [BarteRoom](https://github.com/AlkobiAviram/BarteRoom/wiki)  |3||
 | 24/06 | 1| [BudgetBuddy](https://github.com/itai-m/BudgetBuddy/wiki/Iteration-4,-Refactoring,-Testing,-Features-and-Deploying)|4|
 | 24/06 | 1| [SE-Hub](https://github.com/sagidayan/se-hub/wiki)|2|
 | 24/06 | 2| [My Little Business](https://github.com/racheliel/My-little-business/wiki)|  4||
