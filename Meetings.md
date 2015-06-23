@@ -10,6 +10,9 @@ Each team has total of 7 minutes, please prepare short demo and retrospective, w
 |3.  | [FastFood] (https://github.com/MuhammadNe/Fast-Food/wiki) | | |
 |4.  | [forexApp](http://youforrexapp.appspot.com/)| | |
 |5.  |[shift it easy](https://github.com/tzuria/Shift-It-Easy/wiki)| | |
+|6.  | | | |
+|7.  | | | |
+|8.  |[SSM](https://shiftssm.appspot.com)| |[Ran](https://github.com/ran632), [Elad](https://github.com/elad-da)|
 
 ## Reviews at Class 
 (each project need to register for at least two reviews - not incl. Idea~~, SRS~~ and final)
