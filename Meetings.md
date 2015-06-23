@@ -87,6 +87,7 @@ Each team has total of 7 minutes, please prepare short demo and retrospective, w
 | 24/06 | 1| [BudgetBuddy](https://github.com/itai-m/BudgetBuddy/wiki/Iteration-4,-Refactoring,-Testing,-Features-and-Deploying)|4|
 | 24/06 | 1| [SE-Hub](https://github.com/sagidayan/se-hub/wiki)|2|
 | 24/06 | 2| [My Little Business](https://github.com/racheliel/My-little-business/wiki)|  4||
+| 24/06 | 2| [BarteRoom](https://github.com/AlkobiAviram/BarteRoom/wiki)|  4||
 ## ZFR Review @Lab 29/4 (all groups except for 2 during lecture)
 **Lab 1:**
 
