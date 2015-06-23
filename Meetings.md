@@ -10,7 +10,7 @@ Each team has total of 7 minutes, please prepare short demo and retrospective, w
 |3.  | [FastFood] (https://github.com/MuhammadNe/Fast-Food/wiki) | | |
 |4.  | [forexApp](http://youforrexapp.appspot.com/)| | |
 |5.  |[shift it easy](https://github.com/tzuria/Shift-It-Easy/wiki)| | |
-|6.  | | | |
+|6.  |[ATTENDER](https://github.com/denbedilov/ATTENDER/wiki) | | |
 |7.  | | | |
 |8.  |[SSM](https://shiftssm.appspot.com)| |[Ran](https://github.com/ran632), [Elad](https://github.com/elad-da)|
 
