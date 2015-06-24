@@ -5,7 +5,7 @@ Each team has total of 7 minutes, please prepare short demo and retrospective, w
 
 | #  | Demo/Production  | Iteration Page | Speakers |
 |----------|---------------|---------|---------|
-|1.  | [wikiCook](http://wi-ki1.appspot.com/)| [Iteration-4](https://github.com/tamarel/wikiCook/wiki/Iteration-4)|Omri,Tamar,Ofir,Assaf  | 
+|1.  | [wikiCook](http://wi-ki1.appspot.com/)| [Iteration-4](https://github.com/tamarel/wikiCook/wiki/Iteration-4)|[Omri](https://github.com/omrisa),[Tamar](https://github.com/tamarel),[Ofir](https://github.com/ofirch),[Assaf](https://github.com/babaniassaf)  | 
 |2.  | [BudgetBuddy](http://budgetbuddy001.appspot.com/Login) |  |  |
 |3.  | [FastFood] (https://github.com/MuhammadNe/Fast-Food/wiki) | | |
 |4.  | [forexApp](http://youforrexapp.appspot.com/)| | |
