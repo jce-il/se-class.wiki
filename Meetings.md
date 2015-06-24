@@ -11,7 +11,7 @@ Each team has total of 7 minutes, please prepare short demo and retrospective, w
 |4.  | [forexApp](http://youforrexapp.appspot.com/)| | |
 |5.  |[shift it easy](https://github.com/tzuria/Shift-It-Easy/wiki)| | |
 |6.  |[ATTENDER](https://github.com/denbedilov/ATTENDER/wiki) | | |
-|7.  |[BarteRoom](https://github.com/AlkobiAviram/BarteRoom/wiki)||[BART](https://github.com/AlkobiAviram/BarteRoom/wiki)|
+|7.  |[BarteRoom](https://github.com/AlkobiAviram/BarteRoom/wiki)||[BART](https://github.com/AlkobiAviram/BarteRoom/wiki/Team-(BART))|
 |8.  |[SSM](https://shiftssm.appspot.com)| |[Ran](https://github.com/ran632), [Elad](https://github.com/elad-da)|
 |9.  |[ShareLink](https://github.com/moranmo29/ShareLink/wiki) | | |
 |10. |[My Little Business](https://github.com/racheliel/My-little-business/wiki)|  | |
