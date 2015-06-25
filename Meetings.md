@@ -135,7 +135,7 @@ Each team has total of 7 minutes, please prepare short demo and retrospective, w
 ||| 4. eladmz (Grosharies) [Review](https://drive.google.com/file/d/0Bw4pM9sEqOAVWE5QUEdkMFFBb0k/view?usp=sharing) |
 ||| 5. Ploni_5 (Project X) [Review](https://github.com/itai-m/BudgetBuddy/wiki/SDS-Review##SDS-Review-5) |
 |3. | [ShareLink] (https://github.com/moranmo29/ShareLink/wiki/SDS) | 1. Snir Shilderman (Grosharies) [Review] (https://www.dropbox.com/s/6qcyu2o8ge0n8cm/SDS%20Review.docx?dl=0) |
-||| 2. Liran Ben Gida (BudgetBuddy)[Review](https://www.dropbox.com/s/h3bb1p43vnwa3xh/SDS%20Review.docx?dl=0)|
+||| 2. Liran Ben Gida (BudgetBuddy)[Review](https://www.dropbox.com/s/h3bb1p43vnwa3xh/SDS%20Review.docx?dl=0)   [Link2](https://docs.google.com/document/d/1uf0YVbe7za2j5PwdkbU5TXleVvOlc7KsvQHIScrUR2A/edit?usp=sharing)|
 ||| 3. Tzuria Levin Rinenberg (Shift-It-Easy)[Review](https://www.dropbox.com/s/qe1gb35ewniphh8/%D7%A1%D7%A7%D7%A8%20SDS.docx?dl=0)|
 ||| 4. Racheliel (My-little-business) [Review](https://www.dropbox.com/s/rdt2mpwyomg5kw3/%D7%A1%D7%A7%D7%99%D7%A8%D7%AA%20SDS.docx?dl=0)|
 ||| 5.  Netanel Gabay (BarteRoom) [Review](https://www.dropbox.com/s/8rocqbmhuhpvsky/SDS%20-sherdLink.docx?dl=0)|
