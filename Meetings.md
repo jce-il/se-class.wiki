@@ -17,7 +17,7 @@ Each team has total of 7 minutes, please prepare short demo and retrospective, w
 |10. |[My Little Business](https://github.com/racheliel/My-little-business/wiki)|  | |
 |11. |[geTremp](http://getremp-israel.appspot.com/)|  | |
 |12. |[Grosharies](http://grosharies-site.appspot.com/)| Project summary | |
-
+|13. |[HelpAPP](http://helpapp-seproject.appspot.com/)| [Iter4](https://github.com/chenbachar/HelpApp/wiki/Iter4-(FINAL)) | |
 ## Reviews at Class 
 (each project need to register for at least two reviews - not incl. Idea~~, SRS~~ and final)
 
