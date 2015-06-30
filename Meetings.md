@@ -17,7 +17,7 @@ Each team has total of 7 minutes, please prepare short demo and retrospective, w
 |11. |[HelpAPP](http://helpapp-seproject.appspot.com/)| [Iter4](https://github.com/chenbachar/HelpApp/wiki/Iter4-(FINAL)) | |
 |12.  |[BarteRoom](http://barteroom.azurewebsites.net/Home.aspx)||[BART](https://github.com/AlkobiAviram/BarteRoom/wiki/Team-(BART))|
 |13. |[Grosharies](http://grosharies-site.appspot.com/)| [Project summary](https://github.com/snir-sh/Grosharies/wiki/Project-Summary) | |
-|14. |[My Little Business](https://github.com/racheliel/My-little-business/wiki)| [Iter4](https://github.com/racheliel/My-little-business/wiki/Iteration-4) |[site](http://www.rosh.co.il/) |
+|14. |[My Little Business](https://github.com/racheliel/My-little-business/wiki)| [Iter4](https://github.com/racheliel/My-little-business/wiki/Iteration-4) |Racheli, Hanni, Michal, Uriel |
 ## Reviews at Class 
 (each project need to register for at least two reviews - not incl. Idea~~, SRS~~ and final)
 
