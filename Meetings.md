@@ -11,7 +11,7 @@ Each team has total of 7 minutes, please prepare short demo and retrospective, w
 |4.  | [forexApp](http://youforrexapp.appspot.com/)|[Iteration 4](https://github.com/yaakov300/ForexApp/wiki/Iteration-4) | |
 |5.  |[shift it easy](https://github.com/tzuria/Shift-It-Easy/wiki)| |Netanel - Zoya - Tzuria - Dudi |
 |6.  |[ATTENDER](https://github.com/denbedilov/ATTENDER/wiki) | [project summary](https://github.com/denbedilov/ATTENDER/wiki/Project-Summary)| Rita, Shay, Denis, Itamar, Olesya |
-|8.  |[SSM](https://shiftssm.appspot.com)| |[Ran](https://github.com/ran632), [Elad](https://github.com/elad-da)|
+|8.  |[SSM](https://shiftssm.appspot.com)|Iter4 (https://github.com/ran632/SSM/wiki/Testing-&-Refactoring,-Iter4) |[Ran](https://github.com/ran632), [Elad](https://github.com/elad-da)|
 |9.  |[ShareLink](https://github.com/moranmo29/ShareLink/wiki) |[Iteration4](https://github.com/moranmo29/ShareLink/wiki/iteration-4) |[Adi](https://github.com/adiGr),[Shiran](https://github.com/shiranmo),[Liran](https://github.com/liranharari),[Moran](https://github.com/moranmo29),[Daniel](https://github.com/korkotyan)|
 |10. |[geTremp](http://getremp-israel.appspot.com/)|  | |
 |11. |[HelpAPP](http://helpapp-seproject.appspot.com/)| [Iter4](https://github.com/chenbachar/HelpApp/wiki/Iter4-(FINAL)) | |
