@@ -8,6 +8,7 @@
 | 9:00  | | |
 | 9:15  | | |
 | 11:30  |geTremp | |
+| 12:00  |SSM | |
 | 12:30 |[forexApp](http://youforrexapp.appspot.com/)|         |
 
 ## 30/6 Iteration 4 Demo & Review
