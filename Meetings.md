@@ -1,5 +1,14 @@
 
 **Please preview before saving the page**
+
+## 22/7 Project Meetings, Office 106 - 9:00-14:30
+
+| time  | Project(Link) | Remarks |
+|-------|---------------|---------|
+| 9:00  | | |
+| 9:15  | | |
+| 9:30  | | |
+
 ## 30/6 Iteration 4 Demo & Review
 Each team has total of 7 minutes, please prepare short demo and retrospective, write down the order of presenting members!
 
@@ -18,6 +27,7 @@ Each team has total of 7 minutes, please prepare short demo and retrospective, w
 |12.  |[BarteRoom](http://barteroom.azurewebsites.net/Home.aspx)||[BART](https://github.com/AlkobiAviram/BarteRoom/wiki/Team-(BART))|
 |13. |[Grosharies](http://grosharies-site.appspot.com/)| [Project summary](https://github.com/snir-sh/Grosharies/wiki/Project-Summary) | |
 |14. |[My Little Business](https://github.com/racheliel/My-little-business/wiki)| [Iter4](https://github.com/racheliel/My-little-business/wiki/Iteration-4) |Racheli, Hanni, Michal, Uriel |
+
 ## Reviews at Class 
 (each project need to register for at least two reviews - not incl. Idea~~, SRS~~ and final)
 
