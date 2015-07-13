@@ -8,6 +8,7 @@
 | 9:00  | | |
 | 9:15  | | |
 | 9:30  | | |
+| 12:30 | ForexApp      |         |
 
 ## 30/6 Iteration 4 Demo & Review
 Each team has total of 7 minutes, please prepare short demo and retrospective, write down the order of presenting members!
