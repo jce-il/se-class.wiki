@@ -9,9 +9,8 @@
 | 9:15  | | |
 | 11:30  |geTremp | |
 | 12:00  |SSM | |
-| 12:30 |[forexApp]|
-(http://youforrexapp.appspot.com/)|         |
-| 13:00 |[BarteRoom]
+| 12:30 |[forexApp]|  |
+| 13:00 |[BarteRoom]||
 ## 30/6 Iteration 4 Demo & Review
 Each team has total of 7 minutes, please prepare short demo and retrospective, write down the order of presenting members!
 
