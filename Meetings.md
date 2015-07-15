@@ -8,7 +8,7 @@
 | 9:00  | | |
 | 9:15  | | |
 | 11:30  |geTremp | |
-| 12:00  |SSM | |
+| 12:00  |[SSM](http://shiftssm.appspot.com) | |
 | 12:30 |[forexApp]()|  |
 | 13:00 |[BarteRoom]()||
 | 13:30 |[HelpAPP]()||
