@@ -1,12 +1,12 @@
 
 **Please preview before saving the page**
 
-## 22/7 Project Meetings, Office 106 - 9:00-14:30
+## 22/7 Project Meetings, Office 106 - 10:00-14:30
 
 | time  | Project(Link) | Remarks |
 |-------|---------------|---------|
-| 9:00  | | |
-| 9:15  | | |
+| 10:00  | | |
+| 10:15  | | |
 | 11:30  |geTremp | |
 | 12:00  |[SSM](http://shiftssm.appspot.com) | |
 | 12:30 |[forexApp]()|  |
