@@ -8,7 +8,7 @@
 | 10:00  | | |
 | 10:15  | | |
 | 10:30  | Attender| | |
-| 11:30 |[forexApp]()|  |
+| 11:00 |[forexApp]()|  |
 | 13:00 |[BarteRoom]()||
 | 13:30 |[HelpAPP]()||
 | 13:45 |[HelpAPP]()||
