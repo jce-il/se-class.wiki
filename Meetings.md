@@ -1,17 +1,20 @@
 
 **Please preview before saving the page**
 
-## 22/7 Project Meetings, Office 106 - 10:00-14:30
+## 22/7 Project Meetings, Office 106 - 10:15-11:30, 13:00-14:30
 
 | time  | Project(Link) | Remarks |
 |-------|---------------|---------|
-| 10:00  | | |
-| 10:15  | | |
-| 10:30  | Attender| | |
-| 11:00 |[forexApp]()|  |
-| 13:00 |[BarteRoom]()||
-| 13:30 |[HelpAPP]()||
-| 13:45 |[HelpAPP]()||
+| 10:15 | | |
+| 10:30 | Attender | | |
+| 11:00 | [forexApp]() | |
+
+| time  | Project(Link) | Remarks |
+|-------|--------------|---------|
+| 13:00 |[BarteRoom]() | |
+| 13:30 |[HelpAPP]() | |
+| 13:45 |[HelpAPP]() | |
+
 ## 30/6 Iteration 4 Demo & Review
 Each team has total of 7 minutes, please prepare short demo and retrospective, write down the order of presenting members!
 
