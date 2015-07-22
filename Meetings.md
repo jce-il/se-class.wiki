@@ -8,7 +8,7 @@
 | 10:15 |[BarteRoom]()||
 | 10:30 | Attender | | |
 | 11:00 | [forexApp]() | |
-| 11:15 |  | |
+| 11:15 |[BarteRoom]()| |
 
 | time  | Project(Link) | Remarks |
 |-------|--------------|---------|
