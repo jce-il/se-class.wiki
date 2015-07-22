@@ -8,11 +8,11 @@
 | 10:15 |[BarteRoom]()||
 | 10:30 | Attender | | |
 | 11:00 | [forexApp]() | |
-| 11:15 |[BarteRoom]()| |
+| 11:15 || |
 
 | time  | Project(Link) | Remarks |
 |-------|--------------|---------|
-| 13:00 |[BarteRoom]() | |
+| 13:00 || |
 | 13:15 | | |
 | 13:30 |[HelpAPP]() | |
 | 13:45 |[HelpAPP]() | |
