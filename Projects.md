@@ -17,6 +17,8 @@
 |13| [SEhub][SEhub-repo] | ![SE-Hub][SEhub-logo] | [SEhub-site][SEhub-site] | [SE-Hub issue/task page][SEhub-issue] | [chat][SE-Chat]|
 |14| [HelpApp][HelpApp-repo] | ![HelpApp][HelpApp-logo] | [HelpApp][HelpApp-web]|  [TB][HelpApp-Task Board]  |  [Chat][HelpApp-chat]|
 
+[[PastProjects2]]
+
 <!-- Links -->
 [wikiCook-repo]: https://github.com/tamarel/wikiCook
 [wikiCook-logo]: http://upng.co.il/uploads/4eb14c5367129ee22e74c863b7b7aaa3.png
