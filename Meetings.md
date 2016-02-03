@@ -1,6 +1,9 @@
 
 **Please preview before saving the page**
 
+## 7/3
+## Project Ideas
+
 ## 22/7 Project Meetings, Office 106 - 10:15-11:30, 13:00-14:30
 
 | time  | Project(Link) | Remarks |
