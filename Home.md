@@ -1,9 +1,11 @@
 ## Welcome to the se-class wiki!
 [![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/jce-il/se-class/General)
 
-See right sidebar for course content!
+See right sidebar for course content! 
 
-### Weekly Typing Contest: [![Weekly Typing Contest](http://www.typing.com/tutor/images/trophies/324.png)](http://www.typing.com/tutor/scoreboard/)
+Content for next semester (under construction): http://jce-il.github.io/se-class16b/modules/intro/
+
+### Weekly Typing Contest: [![Weekly Typing Contest](http://sunigeria.org/images/trophy.png)](http://www.typing.com/tutor/scoreboard/)
 
 [Shared repository for exam questions](https://github.com/jce-il/se2015b-exam) (private)
 
