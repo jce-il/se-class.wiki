@@ -1,4 +1,12 @@
 # Ideas From Previous Semesters
+
+## 2016 New idea by course team
+
+| # | Idea | Link | Examined by |
+|---|------|--------------|-------|
+| 1 | Grade Submission System for elementary School | |
+| 2 | Analyze team activity @github | |
+
 ## 2015b
 
 
@@ -30,4 +38,3 @@
 |24| MyWeddManager| Sultan |[doc.] (https://docs.google.com/document/d/1PlFUFaUgKoYGrrNMWkYJK3Tmc8zt-5c-oXyS8pvYtio/pub) [pres.](https://docs.google.com/presentation/d/1jmpaGa6-tJtmQ1tLvmANWhCx29NII61ihHLflyVG4Uk/pub?start=false&loop=false&delayms=3000) |
 |25| BarteRoom | AviramAlkobi & NadavMor | [doc.] ( https://www.dropbox.com/s/d68xlrd80mh53ez/BarteRoom.pdf?dl=0)[pres.] (https://www.dropbox.com/s/fd8io4q71s25kgt/BarteRoom.pptx?dl=0) |
 |26| SE-Hub | sagi & aran & matan & etye | [Doc](https://drive.google.com/file/d/0BwBOu8RSEI0fTkxtZE43b3E1SEk/view?usp=sharing) [Pres.] (https://drive.google.com/file/d/0BwBOu8RSEI0fLVE4UFRTWERqVjQ/view?usp=sharing)|
-
