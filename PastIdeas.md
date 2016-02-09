@@ -1,0 +1,33 @@
+# Ideas From Previous Semesters
+## 2015b
+
+
+| # | Idea | (Nick) Names | Links |
+|---|------|--------------|-------|
+|1 | Social Inter-Store | Olesya & Itamar |[pres.](https://docs.google.com/presentation/d/1iRKqEEyGgkwE3Iy2-bHGbswTPbG8CPVTh_2dp3U6eiI/edit?usp=sharing) [doc](https://docs.google.com/document/d/1Cw-wv0j1zKyXWwt4gL5iJWXTFAOFwe7sT-eXKd8axpw/edit?usp=sharing) |
+|2 | for tourist | ofir & asaf |[pres.](https://www.dropbox.com/sh/zsjhf3wtr8fwewo/AAAan2p3XKO_zYFbPMJ3-PSDa?dl=0)|
+|3 | work2day | Adi & Liran |[pres.](https://www.dropbox.com/s/o4aifthk04cfvgt/work2day%20%D7%9E%D7%A6%D7%92%D7%AA.pptx?dl=0)[doc] (https://www.dropbox.com/s/7stz9t1ppc7n13v/word2day.docx?dl=0) |
+|4 | Shift it easy | Tzuria & Dudi | [pres.](https://www.dropbox.com/s/wyodb59zy32xyaj/%D7%A8%D7%A2%D7%99%D7%95%D7%9F%20%D7%9C%D7%A4%D7%A8%D7%95%D7%99%D7%99%D7%A7%D7%98%20%D7%91%D7%A7%D7%95%D7%A8%D7%A1%20%D7%94%D7%A0%D7%93%D7%A1%D7%AA%20%D7%AA%D7%95%D7%9B%D7%A0%D7%94.pptx?dl=0) [doc] (https://www.dropbox.com/s/uknv4azxjxjje8c/Shift%20it%20easy.docx?dl=0) |
+|5 | Stickarrot | Elkana & Uriel |[pres.] (https://www.dropbox.com/s/xuyxctv0w11wsv3/pres.pptx?dl=0) [doc] (https://www.dropbox.com/s/y32vu56h7k3bkbs/stickarrot.docx?dl=0) |
+|6 | wikiCook | Omri & Tamar | [pres.] (https://www.dropbox.com/s/46oob3z05ej6cdd/wikiCook.pptx?dl=0) [doc] (https://www.dropbox.com/s/a2ntw43njvhx9te/SOW.docx?dl=0) |
+|7 | ForexApp  | Aviram & Yaacov| [link] (https://www.dropbox.com/sh/snn5xxv7k9xgsnr/AABCzIrC6Zjixzh5GYwSKzACa?dl=0) |
+|8 | HWOrganizer | Denys & Rita | [pres.] (https://www.dropbox.com/s/czbo59px5ti7ezd/%D7%A8%D7%A2%D7%99%D7%95%D7%9F%20%D7%9C%D7%A4%D7%A8%D7%95%D7%99%D7%99%D7%A7%D7%98%20%D7%94%D7%A0%D7%93%D7%A1%D7%AA%20%D7%AA%D7%95%D7%9B%D7%A0%D7%94.pps?dl=0) [doc] (https://www.dropbox.com/s/ras1lwj4icx6ro8/%D7%A8%D7%A2%D7%99%D7%95%D7%9F%20%D7%9C%D7%A4%D7%A8%D7%95%D7%99%D7%99%D7%A7%D7%98%20%D7%91%D7%A7%D7%95%D7%A8%D7%A1%20%D7%94%D7%A0%D7%93%D7%A1%D7%AA%20%D7%AA%D7%95%D7%9B%D7%A0%D7%94.docx?dl=0)
+|9 | shareLink | Moran & Shiran | [pres.] (https://www.dropbox.com/s/wv71w8iv3dh41ft/shareLink.pptx?dl=0) [doc] (https://www.dropbox.com/s/cjmfvlp3ypiqnno/ShareLink.docx?dl=0) |
+|10 | KosherWorld | Netanel & Zoya | [pres.] (https://www.dropbox.com/s/20v8k55nruc9vdr/%D7%9E%D7%A6%D7%92%D7%AA.ppt?dl=0) [doc] (https://www.dropbox.com/s/wkcu8hw3y0zkl9v/%D7%A4%D7%A8%D7%95%D7%99%D7%A7%D7%98.doc?dl=0) |
+|11 | My little business | michal & racheli & hanni | [pres.](https://www.dropbox.com/s/y1tmahe7kz4j61p/My%20little%20business%20%D7%9E%D7%A6%D7%92%D7%AA.pptx?dl=0) [doc] (https://www.dropbox.com/s/gbk91nwtna9pljf/My%20little%20business.docx?dl=0)|
+|12 | myPlanner | Liran & Rotem | [pres.] (https://www.dropbox.com/s/qup8yryp3nccd3m/myPlanner.pptx?dl=0) [doc] (https://www.dropbox.com/s/1bzz1mgo5by3cpt/myPlanner.docx?dl=0) |
+|13 | Grosharies | Elad & Ilya | [pres.] (https://www.dropbox.com/s/8exxknthtxqmnlq/Grosharies.pptx?dl=0) [doc] (https://www.dropbox.com/s/46n05sv15sqpdzh/Grosharies.docx?dl=0) |
+|14 | Fast Food | Muhammad & Omer | [pres.](https://www.dropbox.com/s/5kwjdhjdyqz9vna/FastFood.pptx?dl=0) [doc] (https://www.dropbox.com/s/bpe6g5ptux8tkrh/Fast%20Food.docx?dl=0) |
+|15 | List & Find | Ben & Snir | [pres.] (https://www.dropbox.com/s/rax1xqbqbp479f6/List%20%26%20Find.pptx?dl=0) [doc.] (https://www.dropbox.com/s/74uekiy456rzdg9/Project%20Offering.docx?dl=0) |
+|16 | EasyDat| Matan S. & Chen | [doc.] (https://www.dropbox.com/s/qrq4f3hmz02dc64/EasyDat.docx?dl=0) [pres.] (https://www.dropbox.com/s/scoptp83upx0du5/%D7%94%D7%A0%D7%93%D7%A1%D7%AA%20%D7%AA%D7%95%D7%9B%D7%A0%D7%94%20-%20%D7%9E%D7%A6%D7%92%D7%AA.pptx?dl=0) |
+|17 | SSM - Shift submitter | Ran G. & Elad Z. | [pres.] (https://docs.google.com/presentation/d/10SVjsBSJqLcteaT_UFGRhWnYWgArdbZnHf_9uFjStQY/edit?usp=sharing) [doc](https://docs.google.com/document/d/1xClzFLZQeW8bpMRUVtnPlGq-1xof8Bi6bHgSe9aacAI/edit?usp=sharing) |
+|18 | Roomiz! | Tal B. & Shahar M. | [pres.] (https://drive.google.com/file/d/0BwVfU2g-aDKRRjl5NXZhU1cyWU0/view?usp=sharing ) [doc.] (https://drive.google.com/file/d/0BwVfU2g-aDKRSEFLSWlpR0lxT0U/view?usp=sharing ) |
+|19 | ShiftsPlanner | Oshri M. & Valery Bol |  [doc.](https://www.dropbox.com/s/7rihghdcbvf5xjm/ShiftsPlanner.docx?dl=0) [pres.] (https://www.dropbox.com/s/lf88xrf1lvswj1b/%D7%94%D7%A0%D7%93%D7%A1%D7%AA%20%D7%AA%D7%95%D7%9B%D7%A0%D7%94.pptx?dl=0) |
+|20 | MitzvApp | Matan F. & Guy | [doc.](https://www.dropbox.com/s/9qwwl77lb591evp/mitzvaAPP.docx?dl=0) [pre.](https://www.dropbox.com/s/4l9vmjh2kwtzpdx/mitzvaApp.pptx?dl=0) |
+|21 | Budget Buddy | Nadav L. & Itai M. | [pre.](https://drive.google.com/file/d/0Bzyck3pe72v6TkJCU1NrOUwxYjg/view?usp=sharing) |
+|22 | GeTremp| Dan & Amiram |  [doc.](https://www.dropbox.com/s/8fatal8cuzw2x62/%D7%97%D7%91%D7%A8%D7%99%20%D7%94%D7%A6%D7%95%D7%95%D7%AA.docx?dl=0) [pres.] (https://www.dropbox.com/s/chlgy2ddt2b6sxm/%D7%9E%D7%A6%D7%92%D7%AA1.pptx?dl=0) |
+|23 | ATTENDER| Shai |  [doc.](https://www.dropbox.com/s/9ixz4wwwpg6ccfv/Attender.docx?dl=0) [pres.] (http://app.emaze.com/@AOTQROTW/attender#1) |
+|24| MyWeddManager| Sultan |[doc.] (https://docs.google.com/document/d/1PlFUFaUgKoYGrrNMWkYJK3Tmc8zt-5c-oXyS8pvYtio/pub) [pres.](https://docs.google.com/presentation/d/1jmpaGa6-tJtmQ1tLvmANWhCx29NII61ihHLflyVG4Uk/pub?start=false&loop=false&delayms=3000) |
+|25| BarteRoom | AviramAlkobi & NadavMor | [doc.] ( https://www.dropbox.com/s/d68xlrd80mh53ez/BarteRoom.pdf?dl=0)[pres.] (https://www.dropbox.com/s/fd8io4q71s25kgt/BarteRoom.pptx?dl=0) |
+|26| SE-Hub | sagi & aran & matan & etye | [Doc](https://drive.google.com/file/d/0BwBOu8RSEI0fTkxtZE43b3E1SEk/view?usp=sharing) [Pres.] (https://drive.google.com/file/d/0BwBOu8RSEI0fLVE4UFRTWERqVjQ/view?usp=sharing)|
+
