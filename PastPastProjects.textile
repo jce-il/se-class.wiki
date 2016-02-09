@@ -1,5 +1,5 @@
 * Current [[Projects]]
-* More recent [[PastProjects2]]
+* More recent [[PastProjects]]
 
 Remark: this page tables are built with texile (before ghf markdown had tables)
 
