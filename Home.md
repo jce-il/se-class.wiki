@@ -5,7 +5,7 @@ See right sidebar for course content!
 
 Content for next semester (under construction): http://jce-il.github.io/se-class16b/modules/intro/
 
-### Weekly Typing Contest: [![Weekly Typing Contest](http://sunigeria.org/images/trophy.png)](http://www.typing.com/tutor/scoreboard/)
+### [Weekly Typing Contest]((http://www.typing.com/tutor/scoreboard/)) <img alt="Weekly Typing Contest" src="http://sunigeria.org/images/trophy.png" height="60"/>
 
 [Shared repository for exam questions](https://github.com/jce-il/se2015b-exam) (private)
 
