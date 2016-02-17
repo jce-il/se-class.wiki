@@ -6,6 +6,7 @@
 |---|------|--------------|-------|
 | 1 | Grade Submission System for elementary School | |
 | 2 | Analyze team activity @github | |
+| 3 | Learning Management System for Final Project above Github | [slides](http://robi-y.github.io/presentations/SeKinneret2016) |
 
 ## 2015b
 
