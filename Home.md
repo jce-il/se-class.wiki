@@ -4,7 +4,8 @@ Machar: [![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/
 
 See right sidebar for course content! 
 
-Course materials (under construction): http://jce-il.github.io/se-class16b/modules/intro/ ([private repo](http://www.github.com/jce-il/se-class16b) for helping)
+Course materials (under construction): http://jce-il.github.io/se-class16b/
+- Bugs: [private repo](https://github.com/jce-il/se-class16b/tree/gh-pages/morea)
 
 ### [Weekly Typing Contest]((http://www.typing.com/tutor/scoreboard/)) <img alt="Weekly Typing Contest" src="http://sunigeria.org/images/trophy.png" height="60"/>
 
