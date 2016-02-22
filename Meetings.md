@@ -2,6 +2,14 @@
 **Please preview before saving the page**
 
 ## Project Ideas
+29/2
+
+| # | Names      | Project Idea  | Links |
+|-------|-------------|---------------|---------|
+| 1    | |    |      |
+| 2    | |    |      |
+
+
 7/3
 
 ## Reviews at Class 
