@@ -7,7 +7,7 @@ See right sidebar for course content!
 Course materials (under construction): http://jce-il.github.io/se-class16b/
 - Corrections/Suggestions/Bugs: [private repo](https://github.com/jce-il/se-class16b/tree/master/src/morea)
 
-### [Weekly Typing Contest]((http://www.typing.com/tutor/scoreboard/)) <img alt="Weekly Typing Contest" src="http://sunigeria.org/images/trophy.png" height="60"/>
+### [Weekly Typing Contest](https://www.typing.com/student/scoreboard) <img alt="Weekly Typing Contest" src="http://sunigeria.org/images/trophy.png" height="60"/>
 
 ### [Shared repository for exam questions](https://github.com/jce-il/se2016b-exam) (private)
 
