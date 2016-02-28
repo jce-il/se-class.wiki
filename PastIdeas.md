@@ -1,6 +1,6 @@
 # Ideas From Previous Semesters
 
-## 2016 New idea by course team
+## 2016 New ideas suggested by course team
 
 | # | Idea | Link | Examined by |
 |---|------|--------------|-------|
