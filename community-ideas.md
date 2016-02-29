@@ -1,3 +1,4 @@
 | Suggestion # | Examiners     | Project Title|
 |--------------|---------------|--------------|
 |       8       |hilaop & To0oM      |פעמונים       |
+|      30        |moranas & alonaya      |הפינה החמה       |
