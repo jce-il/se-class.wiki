@@ -14,7 +14,7 @@
 | 6 | Batzion & Tamar & Goldi | Paleta | Links - Will come... |  
 | 7 |  Ruth & Adar & Chana & Cheli | Tmura | Links - will come... |  
 | 8 |  Chavi & Yaeli | Calculight | Link - will come.. |  
-| 9 |      |   |  |  
+| 9 | chedvi & chavi & ester    |  comparable | Link-will come |  
 
 <!-- links -->
 [slides-1]: https://github.com/jce-il/se-class/files/150434/default.pptx
