@@ -7,13 +7,14 @@
 | # | Names      | Project Idea  | Links |
 |---|-------------|---------------|---------|
 | 1 | Raceli. K & ?? | Tip-Tipa    | [Slides][slides-1], [Report][report-1]  |
-| 2 |    |    |      |
+| 2 | Sarah H & Nava C| Fit Your Seat | [paper][report-2], [presentation][slides-2]  |
 | 3 |    |    |      |
 
 <!-- links -->
 [slides-1]: https://github.com/jce-il/se-class/files/150434/default.pptx
 [report-1]: ????
-
+[slides-2]: https://github.com/jce-il/se-class/blob/master/FIT.YOUR.SEAT.pptx
+[report-2]:https://github.com/jce-il/se-class/blob/master/Fit.your.seat.docx
 7/3
 
 ## Reviews at Class 
