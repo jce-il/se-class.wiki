@@ -6,14 +6,14 @@
 
 | # | Names      | Project Idea  | Links |
 |---|-------------|---------------|---------|
-| 1 | Raceli. K & ?? | Tip-Tipa    | [Slides][slides-1], [Report][report-1]  |
+| 1 | Racheli & Efrat | Tip-Tipa    | [Slides][slides-1], [Report][report-1]  |
 | 2 | Sarah H & Nava C| Fit Your Seat | [paper][report-2], [presentation][slides-2]  |
 | 3 | Shirlley C & Efrat T| GrinBox | [paper][report-3], [presentation][slides-3]  |
 | 4 |  Rivki R & Elisheva L  |  My-Gym  | [Slides][slides-4], [Report][report-4]  |
 | 5 |   Avigail & Ora |  SuitShop | [Slides][slides-5]|
-| 6 | Batzion & Tamar | Paleta | Links - Will come... |  
-| 7 |      |   |  |  
-| 8 |      |   |  |  
+| 6 | Batzion & Tamar & Goldi | Paleta | Links - Will come... |  
+| 7 |  Ruth & Adar & Chana & Cheli | Tmura | Links - will come... |  
+| 8 |  Chavi & Yaeli | Calculight | Link - will come.. |  
 | 9 |      |   |  |  
 
 <!-- links -->
