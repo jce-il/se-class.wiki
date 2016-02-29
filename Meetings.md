@@ -7,14 +7,14 @@
 | # | Names      | Project Idea  | Links |
 |---|-------------|---------------|---------|
 | 1 | Racheli & Efrat | Tip-Tipa    | [Slides][slides-1], [Report][report-1]  |
-| 2 | Sarah H & Nava C & Chagit C| Fit Your Seat | [paper][report-2], [presentation][slides-2]  |
+| 2 | Sarah H & Nava C| Fit Your Seat | [paper][report-2], [presentation][slides-2]  |
 | 3 | Shirlley C & Efrat T| GrinBox | [paper][report-3], [presentation][slides-3]  |
 | 4 |  Rivki R & Elisheva L  |  My-Gym  | [Slides][slides-4], [Report][report-4]  |
 | 5 |   Avigail & Ora |  SuitShop | [Slides][slides-5]|
 | 6 | Batzion & Tamar & Goldi | Paleta | Links - Will come... |  
 | 7 |  Ruth & Adar & Chana & Cheli | Tmura | Links - will come... |  
 | 8 |  Chavi & Yaeli | Calculight | Link - will come.. |  
-| 9 | chedvi & chavi & ester    |  comparable | Link-will come |  
+| 9 |  Lea Ackerman && Sara Diseldorf    |  PlanEat | [slieds-6] |  
 
 <!-- links -->
 [slides-1]: https://github.com/jce-il/se-class/files/150434/default.pptx
@@ -26,7 +26,7 @@
 [slides-4]:https://github.com/elishla/se-class/blob/f49a03de0c0c94220d5bb4edd45252c2c3e732f5/My-Gym.pptx
 [report-4]: ????
 [slides-5]:https://github.com/avigailab/se-class/blob/master/SuitShop.pptx
-
+[slides-6]:https://github.com/sharaak/se-class/blob/master/default.pptx
 7/3
 
 ## Reviews at Class 
