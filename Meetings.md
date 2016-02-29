@@ -7,7 +7,7 @@
 | # | Names      | Project Idea  | Links |
 |---|-------------|---------------|---------|
 | 1 | Racheli & Efrat | Tip-Tipa    | [Slides][slides-1], [Report][report-1]  |
-| 2 | Sarah H & Nava C| Fit Your Seat | [paper][report-2], [presentation][slides-2]  |
+| 2 | Sarah H & Nava C & Chagit C| Fit Your Seat | [paper][report-2], [presentation][slides-2]  |
 | 3 | Shirlley C & Efrat T| GrinBox | [paper][report-3], [presentation][slides-3]  |
 | 4 |  Rivki R & Elisheva L  |  My-Gym  | [Slides][slides-4], [Report][report-4]  |
 | 5 |   Avigail & Ora |  SuitShop | [Slides][slides-5]|
