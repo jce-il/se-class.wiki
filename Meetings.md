@@ -15,7 +15,7 @@
 | 7 |  Ruth & Adar & Chana & Cheli | Tmura | Links - will come... |  
 | 8 |  Chavi & Yaeli | Calculight | Link - will come.. |  
 | 9 |  Lea Ackerman && Sara Diseldorf    |  PlanEat | [Slides][slieds-6] |  
-
+| 10 | Oshrit & Sari & Giti | speech therapy | [Slides][slides-7]	
 <!-- links -->
 [slides-1]: https://github.com/jce-il/se-class/files/150434/default.pptx
 [report-1]: ????
@@ -27,6 +27,7 @@
 [report-4]: ????
 [slides-5]:https://github.com/avigailab/se-class/blob/master/SuitShop.pptx
 [slides-6]:https://github.com/sharaak/se-class/blob/master/default.pptx
+[slides-7]:https://github.com/oshritush/se-class/blob/master/speech therapy.pptx
 7/3
 
 ## Reviews at Class 
