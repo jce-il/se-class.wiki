@@ -16,6 +16,7 @@
 | 8 |  Chavi & Yaeli | Calculight | Link - will come.. |  
 | 9 |  Lea Ackerman && Sara Diseldorf    |  PlanEat | [Slides][slides-6], [Report][report-6] |  
 | 10 | Oshrit & Sari & Giti | Speech Therapy | [Slides][slides-7]	
+| 11 |  Miri Yakobi && Yafit Hemilton    |  ClickATable| [Slides][slides-11], [Report][report-11] |  
 <!-- links -->
 [slides-1]: https://github.com/jce-il/se-class/files/150434/default.pptx
 [report-1]: ????
@@ -28,6 +29,8 @@
 [slides-5]:https://github.com/avigailab/se-class/blob/master/SuitShop.pptx
 [slides-6]:https://github.com/sharaak/se-class/blob/master/default.pptx
 [slides-7]:https://github.com/oshritush/se-class/blob/master/speech.therapy.pptx
+[slides-11]:https://github.com/miriyak/se-class/blob/master/clickatable.pptx
+[report-11]:https://github.com/miriyak/se-class/blob/master/ClickATable.docx
 7/3
 
 ## Reviews at Class 
