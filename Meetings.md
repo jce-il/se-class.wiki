@@ -27,7 +27,7 @@
 [report-4]: ????
 [slides-5]:https://github.com/avigailab/se-class/blob/master/SuitShop.pptx
 [slides-6]:https://github.com/sharaak/se-class/blob/master/default.pptx
-[slides-7]:https://github.com/oshritush/se-class/blob/master/speech therapy.pptx
+[slides-7]:https://github.com/oshritush/se-class/blob/master/speech.therapy.pptx
 7/3
 
 ## Reviews at Class 
