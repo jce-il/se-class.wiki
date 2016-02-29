@@ -5,10 +5,14 @@
 29/2
 
 | # | Names      | Project Idea  | Links |
-|-------|-------------|---------------|---------|
-| 1    | |    |      |
-| 2    | |    |      |
+|---|-------------|---------------|---------|
+| 1 | Raceli. K & ?? | Tip-Tipa    | [Slides][slides-1], [Report][report-1]  |
+| 2 |    |    |      |
+| 3 |    |    |      |
 
+<!-- links -->
+[slides-1]: https://github.com/jce-il/se-class/files/150434/default.pptx
+[report-1]: ????
 
 7/3
 
