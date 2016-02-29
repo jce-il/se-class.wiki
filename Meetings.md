@@ -14,7 +14,7 @@
 | 6 | Batzion & Tamar & Goldi | Paleta | Links - Will come... |  
 | 7 |  Ruth & Adar & Chana & Cheli | Tmura | Links - will come... |  
 | 8 |  Chavi & Yaeli | Calculight | Link - will come.. |  
-| 9 |  Lea Ackerman && Sara Diseldorf    |  PlanEat | [Slides][slieds-6] |  
+| 9 |  Lea Ackerman && Sara Diseldorf    |  PlanEat | [Slides][slides-6], [Report][report-6] |  
 | 10 | Oshrit & Sari & Giti | speech therapy | [Slides][slides-7]	
 <!-- links -->
 [slides-1]: https://github.com/jce-il/se-class/files/150434/default.pptx
