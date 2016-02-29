@@ -8,13 +8,16 @@
 |---|-------------|---------------|---------|
 | 1 | Raceli. K & ?? | Tip-Tipa    | [Slides][slides-1], [Report][report-1]  |
 | 2 | Sarah H & Nava C| Fit Your Seat | [paper][report-2], [presentation][slides-2]  |
-| 3 |    |    |      |
+| 3 | Shirlley C & Efrat T| GrinBox | [paper][report-3], [presentation][slides-3]  |
+| 4 |    |    |      |
 
 <!-- links -->
 [slides-1]: https://github.com/jce-il/se-class/files/150434/default.pptx
 [report-1]: ????
-[slides-2]: https://github.com/jce-il/se-class/blob/master/FIT.YOUR.SEAT.pptx
+[slides-2]:https://github.com/jce-il/se-class/blob/master/FIT.YOUR.SEAT.pptx
 [report-2]:https://github.com/jce-il/se-class/blob/master/Fit.your.seat.docx
+[slides-3]:https://github.com/wall-et/se-class/blob/master/Presentation-embedded.ppsx
+[report-3]:https://github.com/wall-et/se-class/blob/master/default.pdf
 7/3
 
 ## Reviews at Class 
