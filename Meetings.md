@@ -11,6 +11,11 @@
 | 3 | Shirlley C & Efrat T| GrinBox | [paper][report-3], [presentation][slides-3]  |
 | 4 |  Rivki R & Elisheva L  |  My-Gym  | [Slides][slides-4], [Report][report-4]  |
 | 5 |   Avigail & Ora |  SuitShop | [Slides][slides-5]|
+| 6 | Batzion & Tamar | Paleta | Links - Will come... |  
+| 7 |      |   |  |  
+| 8 |      |   |  |  
+| 9 |      |   |  |  
+
 <!-- links -->
 [slides-1]: https://github.com/jce-il/se-class/files/150434/default.pptx
 [report-1]: ????
