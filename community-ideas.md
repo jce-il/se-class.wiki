@@ -3,4 +3,4 @@
 |       8       |hilaop & To0oM      |פעמונים       |
 |      30        |moranas & alonaya      |הפינה החמה       |
 |      37        |AlumaK & guybi |התנועה הירושלמית       |
-|      36        |moria0525 |קרוב לבית       |
+|      36        |moria0525 & shani-la |קרוב לבית       |
