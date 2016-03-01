@@ -33,8 +33,8 @@
 <!-- links -->
 [slides-1]: https://github.com/jce-il/se-class/files/150434/default.pptx
 [report-1]: ????
-[slides-2]:https://github.com/jce-il/se-class/blob/master/Nava/FIT.YOUR.SEAT.pptx
-[report-2]:https://github.com/jce-il/se-class/blob/master/Nava/Fit.your.seat.docx
+[slides-2]:https://github.com/jce-il/se-class/blob/master/ideas/2016/FIT.YOUR.SEAT.pptx
+[report-2]:https://github.com/jce-il/se-class/blob/master/ideas/2016/Fit.your.seat.docx
 [slides-3]:https://github.com/wall-et/se-class/blob/master/Presentation-embedded.ppsx
 [report-3]:https://github.com/wall-et/se-class/blob/master/default.pdf
 [slides-4]:https://github.com/elishla/se-class/blob/f49a03de0c0c94220d5bb4edd45252c2c3e732f5/My-Gym.pptx
