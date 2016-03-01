@@ -6,6 +6,7 @@
 | # | Names      | Project Idea  | Links |
 |---|------------|---------------|-------|
 | 1 |  NetanelD & DanD          |  Project 'Hands'             | [slides][link1] [report][link1]  |
+| 2 |  moria0525 & shani-la          |  Project KarovLabait             | [slides][link1] [report][link1]  |
 
 <!-- links go here -->
 [link1]: http://google.com
