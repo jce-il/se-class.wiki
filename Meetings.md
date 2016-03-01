@@ -2,7 +2,15 @@
 **Please preview before saving the page**
 
 ## Project Ideas
-29/2
+#### 7/3
+| # | Names      | Project Idea  | Links |
+|---|------------|---------------|-------|
+| 1 |            |               | [slides][link1] [report][link1]  |
+
+<!-- links go here -->
+[link1]: http://google.com
+
+#### 29/2
 
 | # | Names      | Project Idea  | Links |
 |---|-------------|---------------|---------|
@@ -17,6 +25,7 @@
 | 9 |  Lea Ackerman && Sara Diseldorf    |  PlanEat | [Slides][slides-6], [Report][report-6] |  
 | 10 | Oshrit & Sari & Giti | Speech Therapy | [Slides][slides-7]	
 | 11 |  Miri Yakobi && Yafit Hemilton    |  ClickATable| [Slides][slides-11], [Report][report-11] |  
+
 <!-- links -->
 [slides-1]: https://github.com/jce-il/se-class/files/150434/default.pptx
 [report-1]: ????
@@ -31,7 +40,7 @@
 [slides-7]:https://github.com/oshritush/se-class/blob/master/speech.therapy.pptx
 [slides-11]:https://github.com/miriyak/se-class/blob/master/clickatable.pptx
 [report-11]:https://github.com/miriyak/se-class/blob/master/ClickATable.docx
-7/3
+
 
 ## Reviews at Class 
 (each project need to register for at least two reviews - not incl. Idea~~, SRS~~ and final)
