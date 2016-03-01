@@ -25,6 +25,7 @@
 | 9 |  Lea Ackerman && Sara Diseldorf    |  PlanEat | [Slides][slides-6], [Report][report-6] |  
 | 10 | Oshrit & Sari & Giti | Speech Therapy | [Slides][slides-7]	
 | 11 |  Miri Yakobi && Yafit Hemilton    |  ClickATable| [Slides][slides-11], [Report][report-11] |  
+| 12 | Sara Katz && Efrat Wex | Event Organization| Links - will come...|
 
 <!-- links -->
 [slides-1]: https://github.com/jce-il/se-class/files/150434/default.pptx
