@@ -47,7 +47,7 @@
 [slides-7]:https://github.com/oshritush/se-class/blob/master/speech.therapy.pptx
 [slides-11]:https://github.com/miriyak/se-class/blob/master/clickatable.pptx
 [report-11]:https://github.com/miriyak/se-class/blob/master/ClickATable.docx
-[slides-13]:https://github.com/jce-il/se-class/blob/master/ideas/2016/sugia.docx
+[slides-13]:https://github.com/jce-il/se-class/blob/master/ideas/2016/Sugia.pptx
 [report-13]:https://github.com/jce-il/se-class/blob/master/ideas/2016/sugia.docx
 
 ## Reviews at Class 
