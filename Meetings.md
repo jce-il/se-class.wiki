@@ -35,7 +35,7 @@
 | 13 |  Avigail & Ora   |  Sugia| [Slides][slides-13], [Report][report-13] | 
 <!-- links -->
 [slides-1]: https://github.com/jce-il/se-class/files/150434/default.pptx
-[report-1]: ????
+[report-1]: https://github.com/effi-l/se-class/blob/master/document-tip.tipa.docx
 [slides-2]:https://github.com/jce-il/se-class/blob/master/ideas/2016/FIT.YOUR.SEAT.pptx
 [report-2]:https://github.com/jce-il/se-class/blob/master/ideas/2016/Fit.your.seat.docx
 [slides-3]:https://github.com/wall-et/se-class/blob/master/Presentation-embedded.ppsx
