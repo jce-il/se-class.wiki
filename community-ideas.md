@@ -10,3 +10,4 @@
 |      7         |davidohayonse & roizundak| maden JLM |
 |      17        |moshena & talgarusi  | עמותת תפוח |
 |      2         |shon-otmazgin & galzkn | מכון ירושלים לחקר ישראל |
+|      27        |DorianTs & Devimotors_sh| מחשבה טובה
