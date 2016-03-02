@@ -11,3 +11,4 @@
 |      17        |moshena & talgarusi  | עמותת תפוח |
 |      2         |shon-otmazgin & galzkn | מכון ירושלים לחקר ישראל |
 |      27        |DorianTs & RubyLichtenstein| מחשבה טובה
+|      14        |afek590 & Tal-C| פרויקט שי
