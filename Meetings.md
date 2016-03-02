@@ -32,7 +32,7 @@
 | 10 | Oshrit & Sari & Giti | Speech Therapy | [Slides][slides-7]	
 | 11 |  Miri Yakobi && Yafit Hemilton    |  ClickATable| [Slides][slides-11], [Report][report-11] |  
 | 12 | Sara Katz && Efrat Wex | Event Organization| Links - will come...|
-
+| 13 |  Avigail & Ora   |  Sugia| [Slides][slides-13], [Report][report-13] | 
 <!-- links -->
 [slides-1]: https://github.com/jce-il/se-class/files/150434/default.pptx
 [report-1]: ????
@@ -47,7 +47,8 @@
 [slides-7]:https://github.com/oshritush/se-class/blob/master/speech.therapy.pptx
 [slides-11]:https://github.com/miriyak/se-class/blob/master/clickatable.pptx
 [report-11]:https://github.com/miriyak/se-class/blob/master/ClickATable.docx
-
+[slides-13]:https://github.com/jce-il/se-class/blob/master/ideas/2016/sugia.docx
+[report-13]:https://github.com/jce-il/se-class/blob/master/ideas/2016/sugia.docx
 
 ## Reviews at Class 
 (each project need to register for at least two reviews - not incl. Idea~~, SRS~~ and final)
