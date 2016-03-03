@@ -28,7 +28,7 @@
 | 5 |   Avigail & Ora |  SuitShop | [Slides][slides-5]|
 | 6 | Batzion & Tamar & Goldi | Paleta | Links - Will come... |  
 | 7 |  Ruth & Adar & Chana & Cheli | Tmura | Links - will come... |  
-| 8 |  Chavi & Yaeli | Calculight | Link - will come.. |  
+| 8 |  Chavi & Yaeli | Calculight | https://github.com/evelev/se-class/upload |  
 | 9 |  Lea Ackerman && Sara Diseldorf    |  PlanEat | [Slides][slides-6], [Report][report-6] |  
 | 10 | Oshrit & Sari & Giti | Speech Therapy | [Slides][slides-7]	
 | 11 |  Miri Yakobi && Yafit Hemilton    |  ClickATable| [Slides][slides-11], [Report][report-11] |  
