@@ -2,7 +2,7 @@
 |--------------|---------------|--------------|
 |       8       |hilaop & To0oM      |פעמונים       |
 |      30        |moranas & alonaya      |הפינה החמה       |
-|      37        |AlumaK & guybi |התנועה הירושלמית       |
+|      37        |AlumaK & guybi & stavdv |התנועה הירושלמית       |
 | 32 | NetanelD & DanD | פרויקט ידיים |
 |      10        |ihabZhaika & tareqsa | 15 דקות       |
 |      7         |alonshmilo & Dor-H  | maden JLM |
