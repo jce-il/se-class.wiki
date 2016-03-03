@@ -3,7 +3,6 @@
 |       8       |hilaop & To0oM      |פעמונים       |
 |      30        |moranas & alonaya      |הפינה החמה       |
 |      37        |AlumaK & guybi |התנועה הירושלמית       |
-|      36        |moria0525 & shani-la |קרוב לבית       |
 | 32 | NetanelD & DanD | פרויקט ידיים |
 |      10        |ihabZhaika & tareqsa | 15 דקות       |
 |      7         |alonshmilo & Dor-H  | maden JLM |
@@ -14,3 +13,4 @@
 |      14        |afek590 & Tal-C| פרויקט שי
 |      34        |OriAmir & matanan| יוצאים ללמוד
 |      3         |talshi & gabrielaes| יוצאים ללמוד
+|      36        |moria0525 & shani-la |קרוב לבית       |
