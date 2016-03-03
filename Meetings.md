@@ -28,7 +28,7 @@
 | 5 |   Avigail & Ora |  SuitShop | [Slides][slides-5]|
 | 6 | Batzion & Tamar & Goldi | Paleta | Links - Will come... |  
 | 7 |  Ruth & Adar & Chana & Cheli | Tmura | Links - will come... |  
-| 8 |  Chavi & Yaeli | Calculight | https://github.com/evelev/se-class/upload |  
+| 8 |  Chavi & Yaeli | Calculight | [Slides][slides-8], [Report][report-8] |  
 | 9 |  Lea Ackerman && Sara Diseldorf    |  PlanEat | [Slides][slides-6], [Report][report-6] |  
 | 10 | Oshrit & Sari & Giti | Speech Therapy | [Slides][slides-7]	
 | 11 |  Miri Yakobi && Yafit Hemilton    |  ClickATable| [Slides][slides-11], [Report][report-11] |  
@@ -46,6 +46,8 @@
 [slides-5]:https://github.com/avigailab/se-class/blob/master/SuitShop.pptx
 [slides-6]:https://github.com/sharaak/se-class/blob/master/default.pptx
 [slides-7]:https://github.com/oshritush/se-class/blob/master/speech.therapy.pptx
+[slides-8]https://github.com/evelev/se-class/upload
+[report-8]https://github.com/evelev/se-class/upload
 [slides-11]:https://github.com/miriyak/se-class/blob/master/clickatable.pptx
 [report-11]:https://github.com/miriyak/se-class/blob/master/ClickATable.docx
 [slides-13]:https://github.com/jce-il/se-class/blob/master/ideas/2016/Sugia.pptx
