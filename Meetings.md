@@ -13,7 +13,7 @@
 | 6 | roizundak & davidohayonse    | madein JLM | [slides][5-slides] [report][link1]|
 | 7 | talshi & gabrielaes    | עלם | [slides][5-slides] [report][link1]|
 | 8 | DorianTs & RubyLichtenstein    | מחשבה טובה | [slides][link1] [report][link1]|
-| 9 | yuval66 & itaysa    | תחבורה- שבוס | [slides][link1] [report][link1]|
+| 9 | yuval66 & itaysaidoff    | תחבורה- שבוס | [slides][link1] [report][link1]|
 
 <!-- links go here -->
 [link1]: http://google.com
