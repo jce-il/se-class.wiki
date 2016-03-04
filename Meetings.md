@@ -12,13 +12,14 @@
 | 5 | alonshmilo & Dor-H    | madein JLM | [slides][5-slides] [report][link1]|
 | 6 | roizundak & davidohayonse    | madein JLM | [slides][5-slides] [report][link1]|
 | 7 | talshi & gabrielaes    | עלם | [slides][5-slides] [report][link1]|
-| 8 | DorianTs & RubyLichtenstein    | מחשבה טובה | [slides][link1] [report][link1]|
+| 8 | DorianTs & RubyLichtenstein    | מחשבה טובה | [slides][link1] [report][8-report]|
 | 9 | yuval66 & itaysaidoff    | תחבורה- שבוס | [slides][link1] [report][link1]|
 | 10 | afek590 & Tal-C    | פרוייקט שי | [slides][link1] [report][link1]|
 
 <!-- links go here -->
 [link1]: http://google.com
 [5-slides]: https://github.com/alonshmilo/slides/blob/master/slides.pptx
+[8-report]: https://github.com/DorianTs/SE-project/blob/master/Seniors.In.Touchnology.docx
 
 #### 29/2
 
