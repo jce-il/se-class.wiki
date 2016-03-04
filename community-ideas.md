@@ -17,4 +17,4 @@
 |      14        |neviko & Ross10| פרויקט שי
 |      11        |yuval66 & itaysaidoff| תחבורה
 |      38        |tomerach & ???| המחלקה לשירותים חברתיים |
-|      33        |rotemsd & hudeda |מדור סיוע jce|
+|      33        |rotemsd & hudeda & flashxyz|מדור סיוע jce|
