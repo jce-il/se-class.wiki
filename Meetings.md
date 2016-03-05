@@ -19,6 +19,8 @@
 | 12 |rotemsd & aryeko |מדור סיוע jce| [slides][link1] [report][link1]|
 | 13 |flashxyz & liorsap1 |בליבה חומה|[slides][link1] [report][link1]|
 | 14 |ihabZhaika & tareqsa|15 דקות|[slides][link1] [report][link1]|
+| 15 |OriAmir & matanan	|יוצאים ללמוד|[slides][link1] [report][link1]|
+
 
 <!-- links go here -->
 [link1]: http://google.com
