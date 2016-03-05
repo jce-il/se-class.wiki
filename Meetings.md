@@ -15,7 +15,7 @@
 | 8 | DorianTs & RubyLichtenstein    | מחשבה טובה | [slides][link1] [report][8-report]|
 | 9 | yuval66 & itaysaidoff    | תחבורה- שבוס | [slides][link1] [report][link1]|
 | 10 | afek590 & Tal-C    | פרוייקט שי | [slides][link1] [report][link1]|
-
+| 11 |nirbm & hudeda |מוזיאון המדע|[slides][link1] [report][link1]|
 <!-- links go here -->
 [link1]: http://google.com
 [5-slides]: https://github.com/alonshmilo/slides/blob/master/slides.pptx
