@@ -13,7 +13,6 @@
 |      14        |afek590 & Tal-C| פרויקט שי
 |      34        |OriAmir & matanan| יוצאים ללמוד
 |      3         |talshi & gabrielaes| עלם
-|      36        |moria0525 & shani-la |קרוב לבית       |
 |      14        |neviko & Ross10| פרויקט שי
 |      11        |yuval66 & itaysaidoff| תחבורה
 |      38        |tomerach & amitayben | המחלקה לשירותים חברתיים |
@@ -21,3 +20,4 @@
 |      33        |flashxyz & liorsap1 |בליבה חומה|
 |      13        |nirbm & hudeda |מוזיאון המדע|
 |      31        |monder93 & hosamkh |שפים לשלום|
+|      36        |moria0525  |קרוב לבית       |
