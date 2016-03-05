@@ -6,7 +6,7 @@
 | # | Names      | Project Idea  | Links |
 |---|------------|---------------|-------|
 | 1 |  NetanelD & DanD           |  'Hands'        | [slides](https://github.com/Nexxado/ProjectHands/raw/master/Project.Presentation.pptx) [report][link1]  |
-| 2 |  moria0525 & shani-la      |  KarovLabait    | [slides][link1] [report][link1]  |
+| 2 |  moria0525      |  KarovLabait    | [2-slides][link1] [report][link1]  |
 | 3 |  alonaya & moranas      |  Hapina Hachama    | [slides][link1] [report][link1]  |
 | 4 |  hilaop & To0oM        | פעמונים       | [slides][link1] [report][link1]  |
 | 5 | alonshmilo & Dor-H    | madein JLM | [slides][5-slides] [report][link1]|
@@ -27,6 +27,7 @@
 [link1]: http://google.com
 [5-slides]: https://github.com/alonshmilo/slides/blob/master/slides.pptx
 [8-report]: https://github.com/DorianTs/SE-project/blob/master/Seniors.In.Touchnology.docx
+[2-slides]: https://github.com/jce-il/se-class/blob/master/ideas/2016/KarovLabait.pptx
 
 #### 29/2
 
