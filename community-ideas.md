@@ -20,3 +20,4 @@
 |      27        |rotemsd & aryeko |מדור סיוע jce|
 |      33        |flashxyz & liorsap1 |בליבה חומה|
 |      13        |nirbm & hudeda |מוזיאון המדע|
+|      31        |monder93 & hosamkh |שפים לשלום|
