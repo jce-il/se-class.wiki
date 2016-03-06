@@ -36,7 +36,7 @@
 [2-slides]: https://github.com/jce-il/se-class/blob/master/ideas/2016/KarovLabait.pptx
 [7a-slides]:https://github.com/DavidOhayonSe/madeJlm/blob/master/default.pptx
 [link7a]: https://github.com/DavidOhayonSe/madeJlm/blob/master/Project.Vision.docx
-[9-slides]: https://github.com/jce-il/se-class/blob/master/ideas/2016/shabos.pptx
+[9-slides]: https://github.com/jce-il/se-class/blob/master/ideas/2016/shabos2.pptx
 [9-report]: https://github.com/jce-il/se-class/blob/master/ideas/2016/shabos.docx
 [10-slides]: https://github.com/afek590/Ex1-Idea/blob/master/slides.pptx
 [10-report]: https://github.com/afek590/Ex1-Idea/blob/master/report.docx
