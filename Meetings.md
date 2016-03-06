@@ -27,7 +27,7 @@
 | 20 | mohamadir & mayasma  | חיבורים | [slides][link20] [report][link20]|
 | 21 | talgarusi & moshena  | עמותת תפוח | [slides][link1] [report][link1]|
 | 22 | katiapr & Lee-Bit    | כתף אל כתף | 
-| 23 | tanya-luk & ShaniJoffe  | מדור סיוע jce|[slides][link1] [report][link1]|
+| 23 | tanya-luk & ShaniJoffe  | אור שלם|[slides][link1] [report][link1]|
 | 24 | einavshazo & shani-la  | ידידים|[slides][link1] [report][link1]|
 <!-- links go here -->
 [link20]: https://github.com/mohamadir/ex1/blob/master/pro.pre.pptx
