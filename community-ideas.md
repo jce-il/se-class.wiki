@@ -12,7 +12,7 @@
 |      27        |DorianTs & RubyLichtenstein| מחשבה טובה
 |      14        |afek590 & Tal-C| פרויקט שי
 |      34        |OriAmir & matanan| יוצאים ללמוד
-|      3         |talshi & gabrielaes| עלם
+|      25        |talshi & gabrielaes| עלם
 |      14        |neviko & Ross10| פרויקט שי
 |      11        |yuval66 & itaysaidoff| תחבורה
 |      38        |tomerach & amitayben | המחלקה לשירותים חברתיים |
