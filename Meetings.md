@@ -32,6 +32,8 @@
 | 26 |  uriasho & raphym & ediAm |  Reshit    | [slides][26-slides] [report][link1]  |
 | 27 |  amirl1086 & oronsa |  מחשבה טובה    | [slides][27-slides] [report][link]  |
 | 28 |  AlumaK & guybi & stavdv |  התנועה הירושלמית    | [slides][28-slides] [report][28-report]  |
+| 29 | tomerach & amitayben | המחלקה לשירותים חברתיים | [slides][29-slides] [report][29-report]  |
+
 <!-- links go here -->
 [link20]: https://github.com/mohamadir/ex1/blob/master/pro.pre.pptx
 [link21]: https://github.com/mohamadir/ex1/blob/master/pro.pre.pptx
@@ -70,6 +72,8 @@
 #### 29/2
 [28-slides]:https://github.com/jce-il/se-class/blob/master/ideas/2016/YarushalmitMovement-slide.pptx
 [28-report]: https://github.com/jce-il/se-class/blob/master/ideas/2016/YarushalmitMovement-report.pdf
+[29-slides]: https://www.dropbox.com/s/juunhj04frxtr6z/easyVol.pptx?dl=0
+[29-report]: https://www.dropbox.com/s/zu8behidwth566u/easyVol.docx?dl=0
 
 | # | Names      | Project Idea  | Links |
 |---|-------------|---------------|---------|
