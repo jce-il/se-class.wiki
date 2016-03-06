@@ -37,6 +37,8 @@
 [link20-slides]: https://github.com/shon-otmazgin/iSearch/raw/master/Jerusalem.iSearch.pptx
 [19-slides]: https://github.com/shon-otmazgin/iSearch/raw/master/Jerusalem.iSearch.pptx
 [19-report]: https://github.com/shon-otmazgin/iSearch/raw/master/idea.report.docx
+[slides-4]: https://github.com/jce-il/se-class/blob/master/ideas/2016/Paamonim.-.presentation.pptx
+[report-4]: https://github.com/jce-il/se-class/blob/master/ideas/2016/Paamonim.-.report.docx
 [5-slides]: https://github.com/alonshmilo/slides/blob/master/slides.pptx
 [5-report]: https://github.com/jce-il/se-class/blob/master/ideas/2016/MadeinJLM.for.students.docx
 [8-report]: https://github.com/DorianTs/SE-project/blob/master/Seniors.In.Touchnology.docx
