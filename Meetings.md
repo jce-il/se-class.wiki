@@ -7,7 +7,7 @@
 |---|------------|---------------|-------|
 | 1 |  NetanelD & DanD           |  'Hands'        | [slides](https://github.com/Nexxado/ProjectHands/raw/master/Project.Presentation.pptx) [report](https://github.com/Nexxado/ProjectHands/raw/master/Statement.of.Work.pdf)  |
 | 2 |  alonaya & moranas           |  Hapina Hachama        | [slides](https://github.com/alonaya/Pina-Chama/raw/master/PinaChama.pptx) [report](https://github.com/alonaya/Pina-Chama/raw/master/PinaChama.pdf)  |
-| 4 |  hilaop & To0oM        | פעמונים       | [Slides][slides-4] [Report][report-4]  |
+| 4 |  hilaop & To0oM        | פעמונים       | [Slides][4-slides] [Report][4-report]  |
 | 5 | alonshmilo & Dor-H    | MadeinJLM for students | [slides][5-slides] [report][5-report]|
 | 6 | roizundak & davidohayonse    | madein JLM | [slides][7a-slides] [report][link7a]|
 | 7 | talshi & gabrielaes    | עלם | [slides][5-slides] [report][link1]|
@@ -37,8 +37,8 @@
 [link20-slides]: https://github.com/shon-otmazgin/iSearch/raw/master/Jerusalem.iSearch.pptx
 [19-slides]: https://github.com/shon-otmazgin/iSearch/raw/master/Jerusalem.iSearch.pptx
 [19-report]: https://github.com/shon-otmazgin/iSearch/raw/master/idea.report.docx
-[slides-4]: https://github.com/jce-il/se-class/blob/master/ideas/2016/Paamonim.-.presentation.pptx
-[report-4]: https://github.com/jce-il/se-class/blob/master/ideas/2016/Paamonim.-.report.docx
+[4-slides]: https://github.com/jce-il/se-class/blob/master/ideas/2016/Paamonim.-.presentation.pptx
+[4-report]: https://github.com/jce-il/se-class/blob/master/ideas/2016/Paamonim.-.report.docx
 [5-slides]: https://github.com/alonshmilo/slides/blob/master/slides.pptx
 [5-report]: https://github.com/jce-il/se-class/blob/master/ideas/2016/MadeinJLM.for.students.docx
 [8-report]: https://github.com/DorianTs/SE-project/blob/master/Seniors.In.Touchnology.docx
