@@ -23,7 +23,7 @@
 | 16 | neviko & Ross10  | פרוייקט שי | [slides][link1] [report][link1]|
 | 17 | saadiaelad & sh00ki  | יוצאים ללמוד | [slides][link1] [report][link1]|
 | 18 | moriatu & noyBarak | עמותת שק"ל | [slides][20-slides] [report][20-report]|
-| 19 | shon-otmazgin & galzkn  | the jerusalem institute for israel studies | [slides][19-slides] [report][19-report]|
+| 19 | shon-otmazgin & galzkn  | Jerusalem iSearch | [slides][19-slides] [report][19-report]|
 | 20 | mohamadir & mayasma  | חיבורים | [slides][link20] [report][link20]|
 | 21 | talgarusi & moshena  | עמותת תפוח | [slides][link1] [report][link1]|
 | 22 | katiapr & Lee-Bit    | כתף אל כתף | 
