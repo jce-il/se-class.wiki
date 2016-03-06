@@ -14,7 +14,7 @@
 | 7 | talshi & gabrielaes    | עלם | [slides][5-slides] [report][link1]|
 | 8 | DorianTs & RubyLichtenstein    | מחשבה טובה | [slides][link1] [report][8-report]|
 | 9 | yuval66 & itaysaidoff    | תחבורה- שבוס | [slides][9-slides] [report][9-report]|
-| 10 | afek590 & Tal-C    | פרוייקט שי | [slides][link1] [report][link1]|
+| 10 | afek590 & Tal-C    | פרוייקט שי | [slides][10-slides] [report][10-report]|
 | 11 |nirbm & hudeda |מוזיאון המדע|[slides][link1] [report][link1]|
 | 12 |rotemsd & aryeko |מדור סיוע jce| [slides][link1] [report][link1]|
 | 13 |flashxyz & liorsap1 |בליבה חומה|[slides][link1] [report][link1]|
@@ -34,6 +34,8 @@
 [link7a]: https://github.com/DavidOhayonSe/madeJlm/blob/master/Project.Vision.docx
 [9-slides]: https://github.com/jce-il/se-class/blob/master/ideas/2016/shabos.pptx
 [9-report]: https://github.com/jce-il/se-class/blob/master/ideas/2016/shabos.docx
+[10-slides]: https://github.com/afek590/Ex1-Idea/blob/master/slides.pptx
+[10-report]: https://github.com/afek590/Ex1-Idea/blob/master/report.docx
 
 #### 29/2
 
