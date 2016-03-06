@@ -5,7 +5,7 @@
 #### 7/3
 | # | Names      | Project Idea  | Links |
 |---|------------|---------------|-------|
-| 1 |  NetanelD & DanD           |  'Hands'        | [slides](https://github.com/Nexxado/ProjectHands/raw/master/Project.Presentation.pptx) [report][link1]  |
+| 1 |  NetanelD & DanD           |  'Hands'        | [slides](https://github.com/Nexxado/ProjectHands/raw/master/Project.Presentation.pptx) [report](https://github.com/Nexxado/ProjectHands/raw/master/Statement.of.Work.pdf)  |
 | 2 |  moria0525      |  KarovLabait    | [slides][2-slides] [report][link1]  |
 | 3 |  alonaya & moranas      |  Hapina Hachama    | [slides][link1] [report][link1]  |
 | 4 |  hilaop & To0oM        | פעמונים       | [slides][link1] [report][link1]  |
