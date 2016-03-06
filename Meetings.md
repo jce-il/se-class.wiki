@@ -30,7 +30,7 @@
 | 23 | tanya-luk & ShaniJoffe  | מדור סיוע jce|[slides][link1] [report][link1]|
 | 24 | einavshazo & shani-la  | ידידים|[slides][link1] [report][link1]|
 <!-- links go here -->
-[link20]: http://https://github.com/mohamadir/ex1/blob/master/pro.pre.pptx
+[link20]: https://github.com/mohamadir/ex1/blob/master/pro.pre.pptx
 [link1]: http://https://github.com/mohamadir/ex1/blob/master/pro.pre.pptx
 [link20-slides]: https://github.com/shon-otmazgin/iSearch/raw/master/Jerusalem.iSearch.pptx
 [19-slides]: https://github.com/shon-otmazgin/iSearch/raw/master/Jerusalem.iSearch.pptx
