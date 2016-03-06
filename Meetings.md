@@ -28,7 +28,7 @@
 | 22 | katiapr & Lee-Bit    | כתף אל כתף | 
 | 23 | tanya-luk & ShaniJoffe  | אור שלם|[slides][23-slides] [report][23-report]|
 | 24 | einavshazo & shani-la  | ידידים|[slides][24-slides] [report][24-report]|
-| 25 |  moria0525 & GershonGraos |  KarovLabait    | [slides][25-slides] [report][link1]  |
+| 25 |  moria0525 & GershonGraos |  KarovLabait    | [slides][25-slides] [report][25-report]  |
 | 26 |  uriasho & raphym & ediAm |  Reshit    | [slides][26-slides] [report][link1]  |
 <!-- links go here -->
 [link20]: https://github.com/mohamadir/ex1/blob/master/pro.pre.pptx
@@ -44,6 +44,7 @@
 [8-report]: https://github.com/DorianTs/SE-project/blob/master/Seniors.In.Touchnology.docx
 [8-slides]: https://github.com/DorianTs/SE-project/blob/master/presentation.pptx
 [25-slides]: https://github.com/jce-il/se-class/blob/master/ideas/2016/KarovLabait.pptx
+[25-report]: https://github.com/jce-il/se-class/blob/master/ideas/2016/report_karovLabait.docx
 [7a-slides]:https://github.com/DavidOhayonSe/madeJlm/blob/master/default.pptx
 [link7a]: https://github.com/DavidOhayonSe/madeJlm/blob/master/Project.Vision.docx
 [9-slides]: https://github.com/jce-il/se-class/blob/master/ideas/2016/shabos2.pptx
