@@ -23,6 +23,7 @@
 | 16 | neviko & Ross10  | פרוייקט שי | [slides][link1] [report][link1]|
 | 17 | saadiaelad & sh00ki  | יוצאים ללמוד | [slides][link1] [report][link1]|
 | 18 | moriatu & noyBarak | עמותת שק"ל | [slides][link1] [report][link1]|
+| 19 | shon-otmazgin & galzkn  | the jerusalem institute for israel studies | [slides][link1] [report][link1]|
 
 <!-- links go here -->
 [link1]: http://google.com
