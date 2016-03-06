@@ -9,7 +9,7 @@
 | 2 |  moria0525      |  KarovLabait    | [slides][2-slides] [report][link1]  |
 | 3 |  alonaya & moranas      |  Hapina Hachama    | [slides][link1] [report][link1]  |
 | 4 |  hilaop & To0oM        | פעמונים       | [slides][link1] [report][link1]  |
-| 5 | alonshmilo & Dor-H    | Madein JLM for students | [slides][5-slides] [report][5-report]|
+| 5 | alonshmilo & Dor-H    | MadeinJLM for students | [slides][5-slides] [report][5-report]|
 | 6 | roizundak & davidohayonse    | madein JLM | [slides][7a-slides] [report][link7a]|
 | 7 | talshi & gabrielaes    | עלם | [slides][5-slides] [report][link1]|
 | 8 | DorianTs & RubyLichtenstein    | מחשבה טובה | [slides][link1] [report][8-report]|
