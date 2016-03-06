@@ -30,6 +30,7 @@
 | 24 | einavshazo & shani-la  | ידידים|[slides][24-slides] [report][24-report]|
 | 25 |  moria0525 & GershonGraos |  KarovLabait    | [slides][25-slides] [report][25-report]  |
 | 26 |  uriasho & raphym & ediAm |  Reshit    | [slides][26-slides] [report][link1]  |
+| 27 |  amirl1086 & oronsa |  מחשבה טובה    | [slides][27-slides] [report][link]  |
 <!-- links go here -->
 [link20]: https://github.com/mohamadir/ex1/blob/master/pro.pre.pptx
 [link21]: https://github.com/mohamadir/ex1/blob/master/pro.pre.pptx
@@ -58,11 +59,13 @@
 [21-slides]: https://github.com/sh00ki/ex1-jce-se-sh00ki/blob/master/ppt.pptx
 [21-report]: https://github.com/sh00ki/ex1-jce-se-sh00ki/blob/master/doc.docx
 [23-slides]:https://www.dropbox.com/s/tubtwdg89hpyj1e/%D7%90%D7%A8%D7%92%D7%95%20%D7%90%D7%95%D7%A8%20%D7%A9%D7%9C%D7%9D%D7%9F.pptx?dl=0
+[27-slides]:https://www.dropbox.com/s/gf4e9oliworvizd/%D7%9E%D7%97%D7%A9%D7%91%D7%94%20%D7%98%D7%95%D7%91%D7%94.pptx?dl=0
 [23-report]:https://www.dropbox.com/s/lf5w1yz5xhkp8by/%D7%90%D7%95%D7%A8_%D7%A9%D7%9C%D7%9D.docx?dl=0
 [24-slides]:https://www.dropbox.com/s/13f6ey1uuqgrboo/yedidim.pptx?dl=0
 [24-report]:https://www.dropbox.com/s/1v2nj6kf0tigygn/yedidim.docx?dl=0
-[26-slides]:https://www.dropbox.com/s/1dxyezdvl679mny/%D7%9E%D7%A6%D7%92%D7%AA%20%D7%90%D7%A4%D7%9C%D7%99%D7%A7%D7%A6%D7%99%D7%99%D7%AA%20%D7%A1%D7%99%D7%95%D7%A8%D7%99%20%D7%A9%D7%98%D7%97.pptx?dl=0
+[26slides]:https://www.dropbox.com/s/1dxyezdvl679mny/%D7%9E%D7%A6%D7%92%D7%AA%20%D7%90%D7%A4%D7%9C%D7%99%D7%A7%D7%A6%D7%99%D7%99%D7%AA%20%D7%A1%D7%99%D7%95%D7%A8%D7%99%20%D7%A9%D7%98%D7%97.pptx?dl=0
 #### 29/2
+
 
 | # | Names      | Project Idea  | Links |
 |---|-------------|---------------|---------|
