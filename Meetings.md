@@ -14,8 +14,8 @@
 | 8 | DorianTs & RubyLichtenstein    | מחשבה טובה | [slides][8-slides] [report][8-report]|
 | 9 | yuval66 & itaysaidoff    | תחבורה- שבוס | [slides][9-slides] [report][9-report]|
 | 10 | afek590 & Tal-C    | פרוייקט שי | [slides][10-slides] [report][10-report]|
-| 11 |nirbm & hudeda |מוזיאון המדע|[slides][link1] [report][link1]|
-| 12 |rotemsd & aryeko |מדור סיוע jce| [slides][12-slides] [report][12-report]|
+| 11 |nirbm & hudeda |מדור סיוע jce|[slides][11-slides] [report][11-report]|
+| 12 |rotemsd & aryeko |מוזיאון המדע| [slides][12-slides] [report][12-report]|
 | 13 |flashxyz & liorsap1 |בליבה חומה|[slides][link1] [report][link1]|
 | 14 |ihabZhaika & tareqsa|15 דקות|[slides][link1] [report][link1]|
 | 15 |OriAmir & matanan	|ובחרת|[slides][15-slides] [report][15-report]|
@@ -59,6 +59,8 @@
 [15-report]: https://github.com/OriAmir/Ex1---IDEA/blob/master/report.docx
 [12-slides]: https://github.com/rotemsd/project/blob/master/smartVisitor.pptx?raw=true
 [12-report]: https://github.com/rotemsd/project/blob/master/smartvisitor.docx?raw=true
+[11-slides]:
+[11-report]: 
 [20-slides]: https://github.com/jce-il/se-class/blob/master/ideas/2016/shekel.pptx
 [20-report]: https://github.com/jce-il/se-class/blob/master/ideas/2016/shekel.docx
 [21-slides]: https://github.com/sh00ki/ex1-jce-se-sh00ki/blob/master/ppt.pptx
