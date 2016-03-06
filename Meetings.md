@@ -68,8 +68,8 @@
 [24-report]:https://www.dropbox.com/s/1v2nj6kf0tigygn/yedidim.docx?dl=0
 [26slides]:https://www.dropbox.com/s/1dxyezdvl679mny/%D7%9E%D7%A6%D7%92%D7%AA%20%D7%90%D7%A4%D7%9C%D7%99%D7%A7%D7%A6%D7%99%D7%99%D7%AA%20%D7%A1%D7%99%D7%95%D7%A8%D7%99%20%D7%A9%D7%98%D7%97.pptx?dl=0
 #### 29/2
-[28-slides]: https://github.com/jce-il/se-class/ideas/2016/YarushalmitMovement-slide.pptx
-[28-report]: https://github.com/jce-il/se-class/ideas/2016/YarushalmitMovement-report.pdf
+[28-slides]:https://github.com/jce-il/se-class/blob/master/ideas/2016/YarushalmitMovement-slide.pptx
+[28-report]: https://github.com/jce-il/se-class/blob/master/ideas/2016/YarushalmitMovement-report.pdf
 
 | # | Names      | Project Idea  | Links |
 |---|-------------|---------------|---------|
