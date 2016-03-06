@@ -23,12 +23,14 @@
 | 16 | neviko & Ross10  | פרוייקט שי | [slides][link1] [report][link1]|
 | 17 | saadiaelad & sh00ki  | יוצאים ללמוד | [slides][link1] [report][link1]|
 | 18 | moriatu & noyBarak | עמותת שק"ל | [slides][20-slides] [report][20-report]|
-| 19 | shon-otmazgin & galzkn  | the jerusalem institute for israel studies | [slides][link1] [report][link1]|
+| 19 | shon-otmazgin & galzkn  | the jerusalem institute for israel studies | [slides][19-slides] [report][19-report]|
 | 20 | mohamadir & mayasma  | חיבורים | [slides][link1] [report][link1]|
 | 21 | talgarusi & moshena  | עמותת תפוח | [slides][link1] [report][link1]|
 | 22 | katiapr & Lee-Bit    | כתף אל כתף | 
 <!-- links go here -->
 [link1]: http://google.com
+[19-slides]: https://github.com/shon-otmazgin/iSearch/raw/master/Jerusalem.iSearch.pptx
+[19-report]: https://github.com/shon-otmazgin/iSearch/raw/master/idea.report.docx
 [5-slides]: https://github.com/alonshmilo/slides/blob/master/slides.pptx
 [8-report]: https://github.com/DorianTs/SE-project/blob/master/Seniors.In.Touchnology.docx
 [2-slides]: https://github.com/jce-il/se-class/blob/master/ideas/2016/KarovLabait.pptx
