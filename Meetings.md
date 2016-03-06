@@ -9,7 +9,7 @@
 | 2 |  alonaya & moranas           |  Hapina Hachama        | [slides](https://github.com/alonaya/Pina-Chama/raw/master/PinaChama.pptx) [report](https://github.com/alonaya/Pina-Chama/raw/master/PinaChama.pdf)  |
 | 3 |  hilaop & To0oM        | פעמונים       | [Slides][3-slides] [Report][3-report]  |
 | 5 | alonshmilo & Dor-H    | MadeinJLM for students | [slides][5-slides] [report][5-report]|
-| 6 | roizundak & davidohayonse    | madein JLM | [slides][7a-slides] [report][link7a]|
+| 6 | roizundak & davidohayonse    | madeinJLM  | [slides][7a-slides] [report][link7a]|
 | 7 | talshi & gabrielaes    | עלם | [slides][5-slides] [report][link1]|
 | 8 | DorianTs & RubyLichtenstein    | מחשבה טובה | [slides][8-slides] [report][8-report]|
 | 9 | yuval66 & itaysaidoff    | תחבורה- שבוס | [slides][9-slides] [report][9-report]|
