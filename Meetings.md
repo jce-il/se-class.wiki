@@ -22,7 +22,7 @@
 | 15 |OriAmir & matanan	|ובחרת|[slides][15-slides] [report][15-report]|
 | 16 | neviko & Ross10  | פרוייקט שי | [slides][link1] [report][link1]|
 | 17 | saadiaelad & sh00ki  | יוצאים ללמוד | [slides][link1] [report][link1]|
-| 18 | moriatu & noyBarak | עמותת שק"ל | [slides][link1] [report][link1]|
+| 18 | moriatu & noyBarak | עמותת שק"ל | [slides][20-slides] [report][20-report]|
 | 19 | shon-otmazgin & galzkn  | the jerusalem institute for israel studies | [slides][link1] [report][link1]|
 | 20 | mohamadir & mayasma  | חיבורים | [slides][link1] [report][link1]|
 | 21 | talgarusi & moshena  | עמותת תפוח | [slides][link1] [report][link1]|
@@ -40,6 +40,8 @@
 [10-report]: https://github.com/afek590/Ex1-Idea/blob/master/report.docx
 [15-slides]: https://github.com/OriAmir/Ex1---IDEA/blob/master/slides.pptx
 [15-report]: https://github.com/OriAmir/Ex1---IDEA/blob/master/report.docx
+[20-slides]: https://github.com/jce-il/se-class/blob/master/ideas/2016/shekel.pptx
+[20-report]: https://github.com/jce-il/se-class/blob/master/ideas/2016/shekel.docx
 #### 29/2
 
 | # | Names      | Project Idea  | Links |
