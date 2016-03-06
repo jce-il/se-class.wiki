@@ -29,6 +29,7 @@
 | 23 | tanya-luk & ShaniJoffe  | אור שלם|[slides][23-slides] [report][23-report]|
 | 24 | einavshazo & shani-la  | ידידים|[slides][24-slides] [report][24-report]|
 | 25 |  moria0525 & GershonGraos |  KarovLabait    | [slides][25-slides] [report][link1]  |
+| 26 |  uriasho & raphym & ediAm |  Reshit    | [slides][26-slides] [report][link1]  |
 <!-- links go here -->
 [link20]: https://github.com/mohamadir/ex1/blob/master/pro.pre.pptx
 [link21]: https://github.com/mohamadir/ex1/blob/master/pro.pre.pptx
@@ -57,6 +58,7 @@
 [23-report]:https://www.dropbox.com/s/lf5w1yz5xhkp8by/%D7%90%D7%95%D7%A8_%D7%A9%D7%9C%D7%9D.docx?dl=0
 [24-slides]:https://www.dropbox.com/s/13f6ey1uuqgrboo/yedidim.pptx?dl=0
 [24-report]:https://www.dropbox.com/s/1v2nj6kf0tigygn/yedidim.docx?dl=0
+[26-slides]:https://www.dropbox.com/s/1dxyezdvl679mny/%D7%9E%D7%A6%D7%92%D7%AA%20%D7%90%D7%A4%D7%9C%D7%99%D7%A7%D7%A6%D7%99%D7%99%D7%AA%20%D7%A1%D7%99%D7%95%D7%A8%D7%99%20%D7%A9%D7%98%D7%97.pptx?dl=0
 #### 29/2
 
 | # | Names      | Project Idea  | Links |
