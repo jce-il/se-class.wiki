@@ -26,7 +26,7 @@
 | 20 | mohamadir & mayasma  | חיבורים | [slides][link20] [report][link20]|
 | 21 | talgarusi & moshena  | עמותת תפוח | [slides][link1] [report][link1]|
 | 22 | katiapr & Lee-Bit    | כתף אל כתף | 
-| 23 | tanya-luk & ShaniJoffe  | אור שלם|[slides][link1] [report][link1]|
+| 23 | tanya-luk & ShaniJoffe  | אור שלם|[slides][23-slides] [report][23-report]|
 | 24 | einavshazo & shani-la  | ידידים|[slides][24-slides] [report][24-report]|
 | 25 |  moria0525 & GershonGraos |  KarovLabait    | [slides][25-slides] [report][link1]  |
 <!-- links go here -->
@@ -52,6 +52,8 @@
 [20-report]: https://github.com/jce-il/se-class/blob/master/ideas/2016/shekel.docx
 [21-slides]: https://github.com/sh00ki/ex1-jce-se-sh00ki/blob/master/ppt.pptx
 [21-report]: https://github.com/sh00ki/ex1-jce-se-sh00ki/blob/master/doc.docx
+[23-slides]:https://www.dropbox.com/s/tubtwdg89hpyj1e/%D7%90%D7%A8%D7%92%D7%95%20%D7%90%D7%95%D7%A8%20%D7%A9%D7%9C%D7%9D%D7%9F.pptx?dl=0
+[23-report]:https://www.dropbox.com/s/lf5w1yz5xhkp8by/%D7%90%D7%95%D7%A8_%D7%A9%D7%9C%D7%9D.docx?dl=0
 [24-slides]:https://www.dropbox.com/s/13f6ey1uuqgrboo/yedidim.pptx?dl=0
 [24-report]:https://www.dropbox.com/s/1v2nj6kf0tigygn/yedidim.docx?dl=0
 #### 29/2
