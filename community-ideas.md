@@ -11,7 +11,7 @@
 |      2         |shon-otmazgin & galzkn | מכון ירושלים לחקר ישראל |
 |      27        |DorianTs & RubyLichtenstein| מחשבה טובה
 |      14        |afek590 & Tal-C| פרויקט שי
-|      34        |OriAmir & matanan| יוצאים ללמוד
+|      29        |OriAmir & matanan| ובחרת
 |      25        |talshi & gabrielaes| עלם
 |      14        |neviko & Ross10| פרויקט שי
 |      11        |yuval66 & itaysaidoff| תחבורה
