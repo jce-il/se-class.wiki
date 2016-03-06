@@ -31,7 +31,7 @@
 | 25 |  moria0525 & GershonGraos |  KarovLabait    | [slides][25-slides] [report][25-report]  |
 | 26 |  uriasho & raphym & ediAm |  Reshit    | [slides][26-slides] [report][link1]  |
 | 27 |  amirl1086 & oronsa |  מחשבה טובה    | [slides][27-slides] [report][link]  |
-| 28 |  amirl1086 & oronsa |  מחשבה טובה    | [slides][28-slides] [report][28-report]  |
+| 28 |  AlumaK & guybi & stavdv |  התנועה הירושלמית    | [slides][28-slides] [report][28-report]  |
 <!-- links go here -->
 [link20]: https://github.com/mohamadir/ex1/blob/master/pro.pre.pptx
 [link21]: https://github.com/mohamadir/ex1/blob/master/pro.pre.pptx
