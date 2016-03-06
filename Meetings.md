@@ -27,6 +27,7 @@
 | 20 | mohamadir & mayasma  | חיבורים | [slides][link1] [report][link1]|
 | 21 | talgarusi & moshena  | עמותת תפוח | [slides][link1] [report][link1]|
 | 22 | katiapr & Lee-Bit    | כתף אל כתף | 
+| 23 | tanya-luk & ShaniJoffe  | מדור סיוע jce|[slides][link1] [report][link1]|
 <!-- links go here -->
 [link1]: http://google.com
 [19-slides]: https://github.com/shon-otmazgin/iSearch/raw/master/Jerusalem.iSearch.pptx
