@@ -11,7 +11,7 @@
 | 5 | alonshmilo & Dor-H    | MadeinJLM for students | [slides][5-slides] [report][5-report]|
 | 6 | roizundak & davidohayonse    | madein JLM | [slides][7a-slides] [report][link7a]|
 | 7 | talshi & gabrielaes    | עלם | [slides][5-slides] [report][link1]|
-| 8 | DorianTs & RubyLichtenstein    | מחשבה טובה | [slides][link1] [report][8-report]|
+| 8 | DorianTs & RubyLichtenstein    | מחשבה טובה | [slides][8-slides] [report][8-report]|
 | 9 | yuval66 & itaysaidoff    | תחבורה- שבוס | [slides][9-slides] [report][9-report]|
 | 10 | afek590 & Tal-C    | פרוייקט שי | [slides][10-slides] [report][10-report]|
 | 11 |nirbm & hudeda |מוזיאון המדע|[slides][link1] [report][link1]|
