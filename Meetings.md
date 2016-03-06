@@ -19,7 +19,7 @@
 | 12 |rotemsd & aryeko |מדור סיוע jce| [slides][link1] [report][link1]|
 | 13 |flashxyz & liorsap1 |בליבה חומה|[slides][link1] [report][link1]|
 | 14 |ihabZhaika & tareqsa|15 דקות|[slides][link1] [report][link1]|
-| 15 |OriAmir & matanan	|יוצאים ללמוד|[slides][link1] [report][link1]|
+| 15 |OriAmir & matanan	|ובחרת|[slides][link1] [report][link1]|
 | 16 | neviko & Ross10  | פרוייקט שי | [slides][link1] [report][link1]|
 | 17 | saadiaelad & sh00ki  | יוצאים ללמוד | [slides][link1] [report][link1]|
 | 18 | moriatu & noyBarak | עמותת שק"ל | [slides][link1] [report][link1]|
