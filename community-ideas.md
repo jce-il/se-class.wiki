@@ -23,4 +23,5 @@
 |      36        |moria0525  |קרוב לבית       |
 |      28        |moriatu & noyBarak | עמותת שק"ל|
 |      7        |mohamadir & mayasma| חיבורים|
+|      3        |ediAm & raphyn & uriasho| המרכז לסיורים ולימודי ירושלים - ראשית|
 
