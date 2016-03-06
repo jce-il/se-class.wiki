@@ -26,7 +26,7 @@
 | 19 | shon-otmazgin & galzkn  | the jerusalem institute for israel studies | [slides][link1] [report][link1]|
 | 20 | mohamadir & mayasma  | חיבורים | [slides][link1] [report][link1]|
 | 21 | talgarusi & moshena  | עמותת תפוח | [slides][link1] [report][link1]|
-| 22 | katiapr & Lee-Bit    | כתף אל כתף | 
+| 22 | katiapr & Lee-Bit    | כתף אל כתף | [slides] [report]
 <!-- links go here -->
 [link1]: http://google.com
 [5-slides]: https://github.com/alonshmilo/slides/blob/master/slides.pptx
