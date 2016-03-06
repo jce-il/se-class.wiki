@@ -6,7 +6,7 @@
 | # | Names      | Project Idea  | Links |
 |---|------------|---------------|-------|
 | 1 |  NetanelD & DanD           |  'Hands'        | [slides](https://github.com/Nexxado/ProjectHands/raw/master/Project.Presentation.pptx) [report](https://github.com/Nexxado/ProjectHands/raw/master/Statement.of.Work.pdf)  |
-| 3 |  alonaya & moranas      |  Hapina Hachama    | [slides][link1] [report][link1]  |
+| 2 |  alonaya & moranas           |  Hapina Hachama        | [slides](https://github.com/alonaya/Pina-Chama/raw/master/PinaChama.pptx) [report](https://github.com/alonaya/Pina-Chama/raw/master/PinaChama.pdf)  |
 | 4 |  hilaop & To0oM        | פעמונים       | [slides][link1] [report][link1]  |
 | 5 | alonshmilo & Dor-H    | MadeinJLM for students | [slides][5-slides] [report][5-report]|
 | 6 | roizundak & davidohayonse    | madein JLM | [slides][7a-slides] [report][link7a]|
