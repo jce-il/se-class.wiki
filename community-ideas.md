@@ -24,4 +24,4 @@
 |      28        |moriatu & noyBarak | עמותת שק"ל|
 |      7        |mohamadir & mayasma| חיבורים|
 |      3        |ediAm & raphyn & uriasho| המרכז לסיורים ולימודי ירושלים - ראשית|
-
+|      16       | shimriper & maienab | מרכז סולם לחינוך מיוחד |
