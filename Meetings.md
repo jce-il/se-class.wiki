@@ -24,7 +24,7 @@
 | 17 | saadiaelad & sh00ki  | יוצאים ללמוד | [slides][link1] [report][link1]|
 | 18 | moriatu & noyBarak | עמותת שק"ל | [slides][link1] [report][link1]|
 | 19 | shon-otmazgin & galzkn  | the jerusalem institute for israel studies | [slides][link1] [report][link1]|
-
+| 20 | mohamadir & mayasma  | חיבורים | [slides][link1] [report][link1]|
 <!-- links go here -->
 [link1]: http://google.com
 [5-slides]: https://github.com/alonshmilo/slides/blob/master/slides.pptx
