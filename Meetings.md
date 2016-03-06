@@ -19,7 +19,7 @@
 | 12 |rotemsd & aryeko |מדור סיוע jce| [slides][link1] [report][link1]|
 | 13 |flashxyz & liorsap1 |בליבה חומה|[slides][link1] [report][link1]|
 | 14 |ihabZhaika & tareqsa|15 דקות|[slides][link1] [report][link1]|
-| 15 |OriAmir & matanan	|ובחרת|[slides][link1] [report][link1]|
+| 15 |OriAmir & matanan	|ובחרת|[slides][15-slides] [report][15-report]|
 | 16 | neviko & Ross10  | פרוייקט שי | [slides][link1] [report][link1]|
 | 17 | saadiaelad & sh00ki  | יוצאים ללמוד | [slides][link1] [report][link1]|
 | 18 | moriatu & noyBarak | עמותת שק"ל | [slides][link1] [report][link1]|
@@ -37,7 +37,8 @@
 [9-report]: https://github.com/jce-il/se-class/blob/master/ideas/2016/shabos.docx
 [10-slides]: https://github.com/afek590/Ex1-Idea/blob/master/slides.pptx
 [10-report]: https://github.com/afek590/Ex1-Idea/blob/master/report.docx
-
+[15-slides]: https://github.com/OriAmir/Ex1---IDEA/blob/master/slides.pptx
+[15-report]: https://github.com/OriAmir/Ex1---IDEA/blob/master/report.docx
 #### 29/2
 
 | # | Names      | Project Idea  | Links |
