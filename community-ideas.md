@@ -25,3 +25,4 @@
 |      7        |mohamadir & mayasma| חיבורים|
 |      3        |ediAm & raphyn & uriasho| המרכז לסיורים ולימודי ירושלים - ראשית|
 |      16       | shimriper & maienab | מרכז סולם לחינוך מיוחד |
+|      1       | amirl1086 & oronsa  | מחשבה טובה |
