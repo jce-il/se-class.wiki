@@ -6,7 +6,6 @@
 | # | Names      | Project Idea  | Links |
 |---|------------|---------------|-------|
 | 1 |  NetanelD & DanD           |  'Hands'        | [slides](https://github.com/Nexxado/ProjectHands/raw/master/Project.Presentation.pptx) [report](https://github.com/Nexxado/ProjectHands/raw/master/Statement.of.Work.pdf)  |
-| 2 |  moria0525      |  KarovLabait    | [slides][2-slides] [report][link1]  |
 | 3 |  alonaya & moranas      |  Hapina Hachama    | [slides][link1] [report][link1]  |
 | 4 |  hilaop & To0oM        | פעמונים       | [slides][link1] [report][link1]  |
 | 5 | alonshmilo & Dor-H    | MadeinJLM for students | [slides][5-slides] [report][5-report]|
@@ -29,6 +28,7 @@
 | 22 | katiapr & Lee-Bit    | כתף אל כתף | 
 | 23 | tanya-luk & ShaniJoffe  | אור שלם|[slides][link1] [report][link1]|
 | 24 | einavshazo & shani-la  | ידידים|[slides][link1] [report][link1]|
+| 25 |  moria0525 & GershonGraos |  KarovLabait    | [slides][25-slides] [report][link1]  |
 <!-- links go here -->
 [link20]: https://github.com/mohamadir/ex1/blob/master/pro.pre.pptx
 [link21]: https://github.com/mohamadir/ex1/blob/master/pro.pre.pptx
@@ -39,7 +39,7 @@
 [5-slides]: https://github.com/alonshmilo/slides/blob/master/slides.pptx
 [5-report]: https://github.com/jce-il/se-class/blob/master/ideas/2016/MadeinJLM.for.students.docx
 [8-report]: https://github.com/DorianTs/SE-project/blob/master/Seniors.In.Touchnology.docx
-[2-slides]: https://github.com/jce-il/se-class/blob/master/ideas/2016/KarovLabait.pptx
+[25-slides]: https://github.com/jce-il/se-class/blob/master/ideas/2016/KarovLabait.pptx
 [7a-slides]:https://github.com/DavidOhayonSe/madeJlm/blob/master/default.pptx
 [link7a]: https://github.com/DavidOhayonSe/madeJlm/blob/master/Project.Vision.docx
 [9-slides]: https://github.com/jce-il/se-class/blob/master/ideas/2016/shabos2.pptx
