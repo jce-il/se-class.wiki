@@ -9,7 +9,7 @@
 | 2 |  moria0525      |  KarovLabait    | [slides][2-slides] [report][link1]  |
 | 3 |  alonaya & moranas      |  Hapina Hachama    | [slides][link1] [report][link1]  |
 | 4 |  hilaop & To0oM        | פעמונים       | [slides][link1] [report][link1]  |
-| 5 | alonshmilo & Dor-H    | madein JLM | [slides][5-slides] [report][link1]|
+| 5 | alonshmilo & Dor-H    | madein JLM | [slides][5-slides] [report][5-report]|
 | 6 | roizundak & davidohayonse    | madein JLM | [slides][7a-slides] [report][link7a]|
 | 7 | talshi & gabrielaes    | עלם | [slides][5-slides] [report][link1]|
 | 8 | DorianTs & RubyLichtenstein    | מחשבה טובה | [slides][link1] [report][8-report]|
@@ -34,6 +34,7 @@
 [19-slides]: https://github.com/shon-otmazgin/iSearch/raw/master/Jerusalem.iSearch.pptx
 [19-report]: https://github.com/shon-otmazgin/iSearch/raw/master/idea.report.docx
 [5-slides]: https://github.com/alonshmilo/slides/blob/master/slides.pptx
+[5-report]: https://github.com/se-class/ideas/2016/MadeinJLM.for.students.docx
 [8-report]: https://github.com/DorianTs/SE-project/blob/master/Seniors.In.Touchnology.docx
 [2-slides]: https://github.com/jce-il/se-class/blob/master/ideas/2016/KarovLabait.pptx
 [7a-slides]:https://github.com/DavidOhayonSe/madeJlm/blob/master/default.pptx
