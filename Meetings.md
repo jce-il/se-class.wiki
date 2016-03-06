@@ -27,7 +27,7 @@
 | 21 | talgarusi & moshena  | עמותת תפוח | [slides][link1] [report][link1]|
 | 22 | katiapr & Lee-Bit    | כתף אל כתף | 
 | 23 | tanya-luk & ShaniJoffe  | אור שלם|[slides][link1] [report][link1]|
-| 24 | einavshazo & shani-la  | ידידים|[slides][link1] [report][link1]|
+| 24 | einavshazo & shani-la  | ידידים|[slides][24-slides] [report][24-report]|
 | 25 |  moria0525 & GershonGraos |  KarovLabait    | [slides][25-slides] [report][link1]  |
 <!-- links go here -->
 [link20]: https://github.com/mohamadir/ex1/blob/master/pro.pre.pptx
@@ -52,6 +52,8 @@
 [20-report]: https://github.com/jce-il/se-class/blob/master/ideas/2016/shekel.docx
 [21-slides]: https://github.com/sh00ki/ex1-jce-se-sh00ki/blob/master/ppt.pptx
 [21-report]: https://github.com/sh00ki/ex1-jce-se-sh00ki/blob/master/doc.docx
+[24-slides]:https://www.dropbox.com/s/13f6ey1uuqgrboo/yedidim.pptx?dl=0
+[24-report]:https://www.dropbox.com/s/1v2nj6kf0tigygn/yedidim.docx?dl=0
 #### 29/2
 
 | # | Names      | Project Idea  | Links |
