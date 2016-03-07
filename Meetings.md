@@ -23,7 +23,7 @@
 | 17 | saadiaelad & sh00ki  | יוצאים ללמוד | [slides][21-slides] [report][21-report]|
 | 18 | moriatu & noyBarak | עמותת שק"ל | [slides][20-slides] [report][20-report]|
 | 19 | shon-otmazgin & galzkn  | Jerusalem iSearch | [slides][19-slides] [report][19-report]|
-| 20 | mohamadir & mayasma  | חיבורים | [slides][link20] [report][link20]|
+| 20 | mohamadir & mayasma  | חיבורים | [slides][link20] [report][link21]|
 | 21 | talgarusi & moshena  | עמותת תפוח | [slides][link1] [report][link1]|
 | 22 | katiapr & Lee-Bit    | כתף אל כתף | [slides][22-slids] [report][22-report]|
 | 23 | tanya-luk & ShaniJoffe  | אור שלם|[slides][23-slides] [report][23-report]|
