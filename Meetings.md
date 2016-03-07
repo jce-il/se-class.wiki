@@ -25,7 +25,7 @@
 | 18 | alonshmilo & Dor-H    | MadeinJLM for students | [slides][5-slides] [report][5-report]|
 | 19 | shon-otmazgin & galzkn  | Jerusalem iSearch | [slides][19-slides] [report][19-report]|
 | 20 | mohamadir & mayasma  | חיבורים | [slides][link20] [report][link21]|
-| 21 | talgarusi & moshena  | עמותת תפוח | [slides][21-slides] [report][link21]|
+| 21 | talgarusi & moshena  | עמותת תפוח | [slides][21s-slides] [report][21r-report]|
 | 22 | katiapr & Lee-Bit    | כתף אל כתף | [slides][22-slids] [report][22-report]|
 | 23 | tanya-luk & ShaniJoffe  | אור שלם|[slides][23-slides] [report][23-report]|
 | 24 | einavshazo & shani-la  | ידידים|[slides][24-slides] [report][24-report]|
@@ -61,6 +61,8 @@
 [link20-slides]: https://github.com/shon-otmazgin/iSearch/raw/master/Jerusalem.iSearch.pptx
 [19-slides]: https://github.com/shon-otmazgin/iSearch/raw/master/Jerusalem.iSearch.pptx
 [19-report]: https://github.com/shon-otmazgin/iSearch/raw/master/idea.report.docx
+[21s-slides]: https://drive.google.com/open?id=0B6tDsWXetZTYR3pvaTlVYXVINXhZOXNRYy1fZS1kbVdQSXhv
+[21r-report]: https://google.com
 [3-slides]: https://github.com/jce-il/se-class/raw/master/ideas/2016/Paamonim.-.presentation.pptx
 [3-report]: https://github.com/jce-il/se-class/raw/master/ideas/2016/Paamonim.-.report.docx
 [5-slides]: https://github.com/alonshmilo/slides/blob/master/slides.pptx
