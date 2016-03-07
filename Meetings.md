@@ -33,8 +33,9 @@
 | 27 |  amirl1086 & oronsa |  מחשבה טובה    | [slides][27-slides] [report][link]  |
 | 28 |  AlumaK & guybi & stavdv |  התנועה הירושלמית    | [slides][28-slides] [report][28-report]  |
 | 29 | tomerach & amitayben | המחלקה לשירותים חברתיים | [slides][29-slides] [report][29-report]  |
-
+| 30| hosenja & osyedja | 15 minutes | [slides][link22] [report][link22]  |
 <!-- links go here -->
+[link22]: https://github.com/hosenja/opa/blob/master/15min.pptx
 [link20]: https://github.com/mohamadir/ex1/blob/master/pro.pre.pptx
 [link21]: https://github.com/mohamadir/ex1/blob/master/pro.pre.pptx
 [link1]: http://https://github.com/mohamadir/ex1/blob/master/pro.pre.pptx
