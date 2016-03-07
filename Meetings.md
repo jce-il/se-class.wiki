@@ -25,7 +25,7 @@
 | 18 | alonshmilo & Dor-H    | MadeinJLM for students | [slides][5-slides] [report][5-report]|
 | 19 | shon-otmazgin & galzkn  | Jerusalem iSearch | [slides][19-slides] [report][19-report]|
 | 20 | mohamadir & mayasma  | חיבורים | [slides][link20] [report][link21]|
-| 21 | talgarusi & moshena  | עמותת תפוח | [slides][link1] [report][link1]|
+| 21 | talgarusi & moshena  | עמותת תפוח | [slides][https://drive.google.com/open?id=0B6tDsWXetZTYR3pvaTlVYXVINXhZOXNRYy1fZS1kbVdQSXhv] [report][link1]|
 | 22 | katiapr & Lee-Bit    | כתף אל כתף | [slides][22-slids] [report][22-report]|
 | 23 | tanya-luk & ShaniJoffe  | אור שלם|[slides][23-slides] [report][23-report]|
 | 24 | einavshazo & shani-la  | ידידים|[slides][24-slides] [report][24-report]|
