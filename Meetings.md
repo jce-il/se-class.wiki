@@ -36,7 +36,7 @@
 | 31 | flashxyz & liorsap1 |בליבה חומה|[slides][13-slides] [report][13-report]|
 | 32|  anisbi |  bedAcademy    | [slides][234-slides] [report]  |
 | 33|  shimriper &  maienab  | you can better  | [slides][link50] [report][link51]  |
-|34| ofirnagadi & orihalyo | 15 דקות | [slides][34-slides] [Report][34-report] |
+|34| ofirnagadi & orihalyo | 15 דקות | [slides][34-slides] [report][34-report] |
 | 35|  monder93 & hosamkh  | שפים לשלום  | [slides][linkm1] [report][linkm2]  |
 |36| net4nel | ארגון אור לשלום| [slides][36-slides] [report][36-report] |
 | 37 |  moria0525 & GershonGraos |  KarovLabait    | [slides][37-slides] [report][37-report]  |
