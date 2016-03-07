@@ -71,7 +71,7 @@
 [8-slides]: https://github.com/DorianTs/SE-project/blob/master/presentation.pptx
 [37-slides]: https://github.com/jce-il/se-class/blob/master/ideas/2016/KarovLabait.pptx
 [37-report]: https://github.com/jce-il/se-class/blob/master/ideas/2016/report_karovLabait.docx
-[7a-slides]:https://github.com/DavidOhayonSe/madeJlm/blob/master/default.pptx
+[7a-slides]:https://github.com/https://github.com/RoiZundak/madeJLM-Company/blob/master/Doc/First_presentation.pptx
 [link7a]: https://github.com/DavidOhayonSe/madeJlm/blob/master/Project.Vision.docx
 [9-slides]: https://github.com/jce-il/se-class/blob/master/ideas/2016/shabos2.pptx
 [9-report]: https://github.com/jce-il/se-class/blob/master/ideas/2016/shabos.docx
