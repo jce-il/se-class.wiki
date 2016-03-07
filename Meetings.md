@@ -19,7 +19,7 @@
 | 13 |flashxyz & liorsap1 |בליבה חומה|[slides][13-slides] [report][13-report]|
 | 14 |ihabZhaika & tareqsa|15 דקות|[slides][link1] [report][link1]|
 | 15 |OriAmir & matanan	|ובחרת|[slides][15-slides] [report][15-report]|
-| 16 | neviko & Ross10  | פרוייקט שי | [slides][link1] [report][link1]|
+| 16 | neviko & Ross10  | פרוייקט שי | [slides][16-slides] [report][16-report]|
 | 17 | saadiaelad & sh00ki  | יוצאים ללמוד | [slides][21-slides] [report][21-report]|
 | 18 | moriatu & noyBarak | עמותת שק"ל | [slides][20-slides] [report][20-report]|
 | 19 | shon-otmazgin & galzkn  | Jerusalem iSearch | [slides][19-slides] [report][19-report]|
@@ -85,6 +85,8 @@
 [28-report]: https://github.com/jce-il/se-class/blob/master/ideas/2016/YarushalmitMovement-report.pdf
 [29-slides]: https://www.dropbox.com/s/juunhj04frxtr6z/easyVol.pptx?dl=0
 [29-report]: https://www.dropbox.com/s/zu8behidwth566u/easyVol.docx?dl=0
+[16-slides]: https://github.com/neviko/SOR/blob/master/Different.sign.pptx
+[16-report]: https://github.com/neviko/SOR/blob/master/SOR-.different.sign.docx
 
 | # | Names      | Project Idea  | Links |
 |---|-------------|---------------|---------|
