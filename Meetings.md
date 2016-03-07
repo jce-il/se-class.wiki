@@ -61,7 +61,7 @@
 [19-slides]: https://github.com/shon-otmazgin/iSearch/raw/master/Jerusalem.iSearch.pptx
 [19-report]: https://github.com/shon-otmazgin/iSearch/raw/master/idea.report.docx
 [21s-slides]: https://drive.google.com/open?id=0B6tDsWXetZTYR3pvaTlVYXVINXhZOXNRYy1fZS1kbVdQSXhv
-[21r-report]: https://google.com
+[21r-report]: https://drive.google.com/file/d/0B6tDsWXetZTYcFotdzRlUG9NdlE/view?usp=sharing
 [3-slides]: https://github.com/jce-il/se-class/raw/master/ideas/2016/Paamonim.-.presentation.pptx
 [3-report]: https://github.com/jce-il/se-class/raw/master/ideas/2016/Paamonim.-.report.docx
 [5-slides]: https://github.com/alonshmilo/slides/blob/master/slides.pptx
