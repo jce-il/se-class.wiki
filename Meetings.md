@@ -37,6 +37,8 @@
 | 32|  anisbi |  bedAcademy    | [slides][234-slides] [report][234-report]  |
 
 <!-- links go here -->
+[22-slids]:https://github.com/mohamadir/aaa/blob/master/slides.pptx
+[22-report]:https://github.com/mohamadir/aaa/blob/master/report.docx
 [234-slides]: https://drive.google.com/file/d/0B0FYo_rDWAaHT1FzbC1JZ3lYSUk/view?usp=sharing
 [69-report]: https://github.com/jce-il/se-class/blob/master/ideas/2016/wakeup1.docx
 [link69]: https://github.com/jce-il/se-class/blob/master/ideas/2016/wake.up.pptx
