@@ -41,7 +41,10 @@
 |36| net4nel | ארגון אור לשלום| [slides][36-slides] [report][36-report] |
 | 37 |  moria0525 & GershonGraos |  KarovLabait    | [slides][37-slides] [report][37-report]  |
 |38| Tomer | ידיים | [slides][link29] [report][report29]|
+|39| hosenja & osyedja| 15 דקות| [slides][lik111] [report][lik111]|
+
 <!-- links go here -->
+[lik111]:https://github.com/hosenja/ex1/blob/master/15min.pptx
 [link29]:https://drive.google.com/open?id=0B2PVfxtg-W_3UW5wVWNlWENfVU0
 [report29]:https://drive.google.com/open?id=0B2PVfxtg-W_3VUtiZ2hPMlFqRlU
 [linkt1]:https://drive.google.com/file/d/0B1ki2Nt169lsUjE3TmdiRW9ycDg/view?usp=sharing
