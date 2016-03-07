@@ -29,7 +29,7 @@
 | 22 | katiapr & Lee-Bit    | כתף אל כתף | [slides][22-slids] [report][22-report]|
 | 23 | tanya-luk & ShaniJoffe  | אור שלם|[slides][23-slides] [report][23-report]|
 | 24 | einavshazo & shani-la  | ידידים|[slides][24-slides] [report][24-report]|
-|25| Tomer | ידיים | [slides][link29]|
+
 | 26 |  uriasho & raphym & ediAm |  Reshit    | [slides][26-slides] [report][link1]  |
 | 27 |  amirl1086 & oronsa |  מחשבה טובה    | [slides][27-slides] [report][27-report]  |
 | 28 |  AlumaK & guybi & stavdv |  התנועה הירושלמית    | [slides][28-slides] [report][28-report]  |
@@ -41,7 +41,7 @@
 | 35|  monder93 & hosamkh  | שפים לשלום  | [slides][linkm1] [report][linkm2]  |
 |36| net4nel | ארגון אור לשלום| [slides][36-slides] [report][36-report] |
 | 37 |  moria0525 & GershonGraos |  KarovLabait    | [slides][37-slides] [report][37-report]  |
-
+|38| Tomer | ידיים | [slides][link29]|
 <!-- links go here -->
 [link29]:https://drive.google.com/open?id=0B2PVfxtg-W_3UW5wVWNlWENfVU0
 [linkt1]:https://drive.google.com/file/d/0B1ki2Nt169lsUjE3TmdiRW9ycDg/view?usp=sharing
