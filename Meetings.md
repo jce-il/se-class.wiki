@@ -29,7 +29,7 @@
 | 22 | katiapr & Lee-Bit    | כתף אל כתף | [slides][22-slids] [report][22-report]|
 | 23 | tanya-luk & ShaniJoffe  | אור שלם|[slides][23-slides] [report][23-report]|
 | 24 | einavshazo & shani-la  | ידידים|[slides][24-slides] [report][24-report]|
-| 25 |  moria0525 & GershonGraos |  KarovLabait    | [slides][25-slides] [report][25-report]  |
+
 | 26 |  uriasho & raphym & ediAm |  Reshit    | [slides][26-slides] [report][link1]  |
 | 27 |  amirl1086 & oronsa |  מחשבה טובה    | [slides][27-slides] [report][27-report]  |
 | 28 |  AlumaK & guybi & stavdv |  התנועה הירושלמית    | [slides][28-slides] [report][28-report]  |
@@ -40,7 +40,7 @@
 |34| ofirnagadi & orihalyo | 15 דקות | [slides][34-slides] [Report][34-report] |
 | 35|  monder93 & hosamkh  | שפים לשלום  | [slides][linkm1] [report][linkm2]  |
 |36| net4nel | ארגון אור לשלום| [slides][36-slides] [report][36-report] |
-
+| 37 |  moria0525 & GershonGraos |  KarovLabait    | [slides][37-slides] [report][37-report]  |
 
 <!-- links go here -->
 [linkt1]:https://drive.google.com/file/d/0B1ki2Nt169lsUjE3TmdiRW9ycDg/view?usp=sharing
@@ -66,8 +66,8 @@
 [5-report]: https://github.com/jce-il/se-class/blob/master/ideas/2016/MadeinJLM.for.students.docx
 [8-report]: https://github.com/DorianTs/SE-project/blob/master/Seniors.In.Touchnology.docx
 [8-slides]: https://github.com/DorianTs/SE-project/blob/master/presentation.pptx
-[25-slides]: https://github.com/jce-il/se-class/blob/master/ideas/2016/KarovLabait.pptx
-[25-report]: https://github.com/jce-il/se-class/blob/master/ideas/2016/report_karovLabait.docx
+[37-slides]: https://github.com/jce-il/se-class/blob/master/ideas/2016/KarovLabait.pptx
+[37-report]: https://github.com/jce-il/se-class/blob/master/ideas/2016/report_karovLabait.docx
 [7a-slides]:https://github.com/DavidOhayonSe/madeJlm/blob/master/default.pptx
 [link7a]: https://github.com/DavidOhayonSe/madeJlm/blob/master/Project.Vision.docx
 [9-slides]: https://github.com/jce-il/se-class/blob/master/ideas/2016/shabos2.pptx
