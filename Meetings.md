@@ -30,7 +30,7 @@
 | 24 | einavshazo & shani-la  | ידידים|[slides][24-slides] [report][24-report]|
 | 25 |  moria0525 & GershonGraos |  KarovLabait    | [slides][25-slides] [report][25-report]  |
 | 26 |  uriasho & raphym & ediAm |  Reshit    | [slides][26-slides] [report][link1]  |
-| 27 |  amirl1086 & oronsa |  מחשבה טובה    | [slides][27-slides] [report][link]  |
+| 27 |  amirl1086 & oronsa |  מחשבה טובה    | [slides][27-slides] [report][27-report]  |
 | 28 |  AlumaK & guybi & stavdv |  התנועה הירושלמית    | [slides][28-slides] [report][28-report]  |
 | 29 | tomerach & amitayben | המחלקה לשירותים חברתיים | [slides][29-slides] [report][29-report]  |
 | 30|  hosenja & osyedja |  15 דקות    | [slides][90-slids] [report][90-slids]  |
@@ -88,6 +88,7 @@
 [21-report]: https://github.com/sh00ki/ex1-jce-se-sh00ki/blob/master/doc.docx
 [23-slides]:https://www.dropbox.com/s/tubtwdg89hpyj1e/%D7%90%D7%A8%D7%92%D7%95%20%D7%90%D7%95%D7%A8%20%D7%A9%D7%9C%D7%9D%D7%9F.pptx?dl=0
 [27-slides]:https://www.dropbox.com/s/gf4e9oliworvizd/%D7%9E%D7%97%D7%A9%D7%91%D7%94%20%D7%98%D7%95%D7%91%D7%94.pptx?dl=0
+[27-report]:https://www.dropbox.com/s/jzuuwkzui47ks0a/%D7%9E%D7%A1%D7%9E%D7%9A%20%D7%A4%D7%A8%D7%95%D7%99%D7%A7%D7%98%20%D7%9E%D7%97%D7%A9%D7%91%D7%94%20%D7%98%D7%95%D7%91%D7%94.docx?dl=0
 [23-report]:https://www.dropbox.com/s/lf5w1yz5xhkp8by/%D7%90%D7%95%D7%A8_%D7%A9%D7%9C%D7%9D.docx?dl=0
 [24-slides]:https://www.dropbox.com/s/13f6ey1uuqgrboo/yedidim.pptx?dl=0
 [24-report]:https://www.dropbox.com/s/1v2nj6kf0tigygn/yedidim.docx?dl=0
