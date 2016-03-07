@@ -35,7 +35,7 @@
 | 29 | tomerach & amitayben | המחלקה לשירותים חברתיים | [slides][29-slides] [report][29-report]  |
 | 31 | flashxyz & liorsap1 |בליבה חומה|[slides][13-slides] [report][13-report]|
 | 32|  anisbi |  bedAcademy    | [slides][234-slides] [report][234-report]  |
-| 33|  shimriper|  maienab    | [slides][ink50] [report][link51]  |
+| 33|  shimriper &  maienab  | you can better  | [slides][link50] [report][link51]  |
 <!-- links go here -->
 [link50]: https://github.com/shimriper/EX1_200550788_301770467/blob/master/default.pptx
 [link51]: https://github.com/shimriper/EX1_200550788_301770467/blob/master/default.docx
