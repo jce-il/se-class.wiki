@@ -33,8 +33,8 @@
 | 27 |  amirl1086 & oronsa |  מחשבה טובה    | [slides][27-slides] [report][link]  |
 | 28 |  AlumaK & guybi & stavdv |  התנועה הירושלמית    | [slides][28-slides] [report][28-report]  |
 | 29 | tomerach & amitayben | המחלקה לשירותים חברתיים | [slides][29-slides] [report][29-report]  |
-| 30| assafas & bu1li | התעוררות | [slides][link69] [report][69-report]  |
-| 31|  anisbi |  bedAcademy    | [slides][234-slides] [report][234-report]  |
+| 31| assafas & bu1li | התעוררות | [slides][link69] [report][69-report]  |
+| 32|  anisbi |  bedAcademy    | [slides][234-slides] [report][234-report]  |
 
 <!-- links go here -->
 [234-slides]: https://drive.google.com/file/d/0B0FYo_rDWAaHT1FzbC1JZ3lYSUk/view?usp=sharing
