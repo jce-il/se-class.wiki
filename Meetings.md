@@ -25,7 +25,7 @@
 | 19 | shon-otmazgin & galzkn  | Jerusalem iSearch | [slides][19-slides] [report][19-report]|
 | 20 | mohamadir & mayasma  | חיבורים | [slides][link20] [report][link20]|
 | 21 | talgarusi & moshena  | עמותת תפוח | [slides][link1] [report][link1]|
-| 22 | katiapr & Lee-Bit    | כתף אל כתף | 
+| 22 | katiapr & Lee-Bit    | כתף אל כתף | [slides][22-slids] [report][22-report]|
 | 23 | tanya-luk & ShaniJoffe  | אור שלם|[slides][23-slides] [report][23-report]|
 | 24 | einavshazo & shani-la  | ידידים|[slides][24-slides] [report][24-report]|
 | 25 |  moria0525 & GershonGraos |  KarovLabait    | [slides][25-slides] [report][25-report]  |
