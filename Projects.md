@@ -6,6 +6,7 @@
 | 2 |  [Click-a-Table] [Click-a-Table-repo]  | [azure][project2-depl] |
 | 3 | [madeJLM-Company][projectMadeJLM-repo] | [azure][projectMadeJLM-dep1] |
 | 4 | [Sugia][sugia-repo] |  |
+| 5 | [MadeinJLM-Student] [5-wiki]| [azure] [5-azure] |
 
 <!-- Links -->
 [project1-repo]: https://github.com/tamarel/wikiCook
@@ -15,5 +16,6 @@
 [Click-a-Table-repo]:https://github.com/navacohen90/Click-a-Table
 [project2-depl]: http://click-a-table.azurewebsites.net/
 [sugia-repo]:https://github.com/avigailab/Sugia
-
+[5-wiki]: https://github.com/alonshmilo/MadeinJLM-students.git
+[5-azure]: http://projectmadeinjlmstudents.azurewebsites.net
 [[PastProjects]]
