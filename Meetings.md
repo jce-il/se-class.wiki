@@ -9,7 +9,7 @@
 | 2 |  alonaya & moranas           |  Hapina Hachama        | [slides](https://github.com/alonaya/Pina-Chama/raw/master/PinaChama.pptx) [report](https://github.com/alonaya/Pina-Chama/raw/master/PinaChama.pdf)  |
 | 3 |  hilaop & To0oM        | פעמונים       | [Slides][3-slides] [Report][3-report]  |
 | 4 |assafas & bu1ly | התעוררות | [slides][link69] [report][69-report] |
-| 5 | moriatu & noyBarak | עמותת שק"ל | [slides][20-slides] [report][20-report]|
+| 5 | alonshmilo & Dor-H    | MadeinJLM for students | [slides][5-slides] [report][5-report]|
 | 6 | roizundak & davidohayonse    | madeinJLM  | [slides][7a-slides] [report][link7a]|
 | 7 | talshi & gabrielaes    | עלם | [slides](https://github.com/talshi/taldev/raw/master/default.pptx) [report](https://github.com/talshi/taldev/raw/master/default.docx)|
 | 8 | DorianTs & RubyLichtenstein    | מחשבה טובה | [slides][8-slides] [report][8-report]|
@@ -17,7 +17,7 @@
 | 10 | afek590 & Tal-C    | פרוייקט שי | [slides][10-slides] [report][10-report]|
 | 11 |nirbm & hudeda |מדור סיוע jce|[slides][11-slides] [report][11-report]|
 | 12 |rotemsd & aryeko |מוזיאון המדע| [slides][12-slides] [report][12-report]|
-| 13 |
+| 13 | moriatu & noyBarak | עמותת שק"ל | [slides][20-slides] [report][20-report]|
 | 14 |ihabZhaika & tareqsa|15 דקות|[slides][linkt1] [report][linkt2]
 | 15 |OriAmir & matanan	|ובחרת|[slides][15-slides] [report][15-report]|
 | 16 | neviko & Ross10  | פרוייקט שי | [slides][16-slides] [report][16-report]|
