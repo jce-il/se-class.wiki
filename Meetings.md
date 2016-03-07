@@ -41,8 +41,9 @@
 | 35|  monder93 & hosamkh  | שפים לשלום  | [slides][linkm1] [report][linkm2]  |
 |36| net4nel | ארגון אור לשלום| [slides][36-slides] [report][36-report] |
 | 37 |  moria0525 & GershonGraos |  KarovLabait    | [slides][37-slides] [report][37-report]  |
-
+|38| Tomer | ידיים | [slides][link29]|
 <!-- links go here -->
+[link29]:https://drive.google.com/open?id=0B2PVfxtg-W_3UW5wVWNlWENfVU0
 [linkt1]:https://drive.google.com/file/d/0B1ki2Nt169lsUjE3TmdiRW9ycDg/view?usp=sharing
 [linkt2]:https://drive.google.com/file/d/0B_AFMME1kY1oQ0hJX0NQblcyU0k/view?usp=sharing
 [linkm1]:https://github.com/monder93/Ex1/blob/master/Project-hrtsaa.pptx
