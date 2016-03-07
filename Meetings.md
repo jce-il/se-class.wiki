@@ -121,7 +121,7 @@
 
 | Date  | Review      | Project Link  | Remarks |
 |-------|-------------|---------------|---------|
-| D     | Iteraion X Review |    |      |
+| 1     | Sugia | https://github.com/avigailab/Sugia |    |
 | D     | Iteraion X Review |    |      |
 
 ## Iteration Reviews - Targil
