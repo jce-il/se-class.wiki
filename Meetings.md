@@ -16,7 +16,7 @@
 | 10 | afek590 & Tal-C    | פרוייקט שי | [slides][10-slides] [report][10-report]|
 | 11 |nirbm & hudeda |מדור סיוע jce|[slides][11-slides] [report][11-report]|
 | 12 |rotemsd & aryeko |מוזיאון המדע| [slides][12-slides] [report][12-report]|
-| 13 |flashxyz & liorsap1 |בליבה חומה|[slides][13-slides] [report][13-report]|
+| 13 |assafas & bu1li | התעוררות | [slides][link69] [report][69-report] |
 | 14 |ihabZhaika & tareqsa|15 דקות|[slides][link1] [report][link1]|
 | 15 |OriAmir & matanan	|ובחרת|[slides][15-slides] [report][15-report]|
 | 16 | neviko & Ross10  | פרוייקט שי | [slides][16-slides] [report][16-report]|
@@ -33,7 +33,7 @@
 | 27 |  amirl1086 & oronsa |  מחשבה טובה    | [slides][27-slides] [report][link]  |
 | 28 |  AlumaK & guybi & stavdv |  התנועה הירושלמית    | [slides][28-slides] [report][28-report]  |
 | 29 | tomerach & amitayben | המחלקה לשירותים חברתיים | [slides][29-slides] [report][29-report]  |
-| 31| assafas & bu1li | התעוררות | [slides][link69] [report][69-report]  |
+| 31 | flashxyz & liorsap1 |בליבה חומה|[slides][13-slides] [report][13-report]|
 | 32|  anisbi |  bedAcademy    | [slides][234-slides] [report][234-report]  |
 
 <!-- links go here -->
