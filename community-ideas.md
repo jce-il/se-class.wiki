@@ -16,9 +16,9 @@
 |      14        |neviko & Ross10| פרויקט שי
 |      11        |yuval66 & itaysaidoff| תחבורה
 |      38        |tomerach & amitayben | המחלקה לשירותים חברתיים |
-|      27        |rotemsd & aryeko |מדור סיוע jce|
+|      27        |rotemsd & aryeko |מוזיאון המדע|
 |      33        |flashxyz & liorsap1 |בליבה חומה|
-|      13        |nirbm & hudeda |מוזיאון המדע|
+|      13        |nirbm & hudeda |מדור סיוע jce|
 |      31        |monder93 & hosamkh |שפים לשלום|
 |      36        |moria0525 & GershonGraos  |קרוב לבית       |
 |      28        |moriatu & noyBarak | עמותת שק"ל|
