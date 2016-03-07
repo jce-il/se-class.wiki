@@ -34,7 +34,7 @@
 | 28 |  AlumaK & guybi & stavdv |  התנועה הירושלמית    | [slides][28-slides] [report][28-report]  |
 | 29 | tomerach & amitayben | המחלקה לשירותים חברתיים | [slides][29-slides] [report][29-report]  |
 | 31 | flashxyz & liorsap1 |בליבה חומה|[slides][13-slides] [report][13-report]|
-| 32|  anisbi |  bedAcademy    | [slides][234-slides] [report][234-report]  |
+| 32|  anisbi |  bedAcademy    | [slides][234-slides] [report]  |
 | 33|  shimriper &  maienab  | you can better  | [slides][link50] [report][link51]  |
 |34| ofirnagadi & orihalyo | 15 דקות | [slides][34-slides] [Report][34-report] |
 | 35|  monder93 & hosamkh  | שפים לשלום  | [slides][linkm1] [report][linkm2]  |
