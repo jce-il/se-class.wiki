@@ -43,7 +43,7 @@
 |38| Tomer | ידיים | [slides][link29] [report][report29]|
 <!-- links go here -->
 [link29]:https://drive.google.com/open?id=0B2PVfxtg-W_3UW5wVWNlWENfVU0
-[report29]:https://drive.google.com/open?id=0B2PVfxtg-W_3UW5wVWNlWENfVU0
+[report29]:https://drive.google.com/open?id=0B2PVfxtg-W_3VUtiZ2hPMlFqRlU
 [linkt1]:https://drive.google.com/file/d/0B1ki2Nt169lsUjE3TmdiRW9ycDg/view?usp=sharing
 [linkt2]:https://drive.google.com/file/d/0B_AFMME1kY1oQ0hJX0NQblcyU0k/view?usp=sharing
 [linkm1]:https://github.com/monder93/Ex1/blob/master/Project-hrtsaa.pptx
