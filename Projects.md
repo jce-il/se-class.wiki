@@ -8,7 +8,7 @@
 
 <!-- Links -->
 [project1-repo]: https://github.com/tamarel/wikiCook
-[projectMadeJLM-repo]: https://google.com
+[projectMadeJLM-repo]: https://github.com/RoiZundak/madeJLM-Company
 [projectMadeJLM-dep1]: https://google.com
 [project1-depl]: ...
 [Click-a-Table-repo]:https://github.com/navacohen90/Click-a-Table
