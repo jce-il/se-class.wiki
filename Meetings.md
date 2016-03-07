@@ -10,7 +10,7 @@
 | 3 |  hilaop & To0oM        | פעמונים       | [Slides][3-slides] [Report][3-report]  |
 | 5 | alonshmilo & Dor-H    | MadeinJLM for students | [slides][5-slides] [report][5-report]|
 | 6 | roizundak & davidohayonse    | madeinJLM  | [slides][7a-slides] [report][link7a]|
-| 7 | talshi & gabrielaes    | עלם | [slides][5-slides] [report][link1]|
+| 7 | talshi & gabrielaes    | עלם | [slides]https://github.com/talshi/taldev/raw/master/default.pptx [report](https://github.com/talshi/taldev/raw/master/default.docx)|
 | 8 | DorianTs & RubyLichtenstein    | מחשבה טובה | [slides][8-slides] [report][8-report]|
 | 9 | yuval66 & itaysaidoff    | תחבורה- שבוס | [slides][9-slides] [report][9-report]|
 | 10 | afek590 & Tal-C    | פרוייקט שי | [slides][10-slides] [report][10-report]|
