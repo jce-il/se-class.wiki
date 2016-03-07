@@ -34,9 +34,10 @@
 | 28 |  AlumaK & guybi & stavdv |  התנועה הירושלמית    | [slides][28-slides] [report][28-report]  |
 | 29 | tomerach & amitayben | המחלקה לשירותים חברתיים | [slides][29-slides] [report][29-report]  |
 | 30| hosenja & osyedja | 15 minutes | [slides][link22] [report][link22]  |
-| 31| assafas & bu1li | התעוררות | [slides][5-slides] [report][10-report]  |
+| 31| assafas & bu1li | התעוררות | [slides][link69] [report][link69]  |
 
 <!-- links go here -->
+[link69]: https://github.com/jce-il/se-class/blob/master/ideas/2016/wake.up.pptx
 [link22]: https://github.com/hosenja/opa/blob/master/15min.pptx
 [link20]: https://github.com/mohamadir/ex1/blob/master/pro.pre.pptx
 [link21]: https://github.com/mohamadir/ex1/blob/master/pro.pre.pptx
