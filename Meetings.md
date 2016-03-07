@@ -45,8 +45,8 @@
 
 <!-- links go here -->
 [lik111]:https://github.com/hosenja/ex1/blob/master/15min.pptx
-[link29]:https://drive.google.com/open?id=0B2PVfxtg-W_3UW5wVWNlWENfVU0
-[report29]:https://drive.google.com/open?id=0B2PVfxtg-W_3VUtiZ2hPMlFqRlU
+[link29]:https://drive.google.com/file/d/0B2PVfxtg-W_3UW5wVWNlWENfVU0/view?usp=sharing
+[report29]:https://drive.google.com/file/d/0B2PVfxtg-W_3VUtiZ2hPMlFqRlU/view?usp=sharing
 [linkt1]:https://drive.google.com/file/d/0B1ki2Nt169lsUjE3TmdiRW9ycDg/view?usp=sharing
 [linkt2]:https://drive.google.com/file/d/0B_AFMME1kY1oQ0hJX0NQblcyU0k/view?usp=sharing
 [linkm1]:https://github.com/monder93/Ex1/blob/master/Project-hrtsaa.pptx
