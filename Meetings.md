@@ -65,8 +65,8 @@
 [12-report]: https://github.com/rotemsd/project/blob/master/smartvisitor.docx?raw=true
 [13-slides]: https://www.dropbox.com/s/oix9i7jwyyanhqa/academyTogether.pptx?dl=0
 [13-report]: https://www.dropbox.com/s/xu072r8ogpv79fb/Academytogether.docx?dl=0
-[11-slides]:https://github.com/rotemsd/project/blob/master/ToRemindYou.pptx?raw=true
-[11-report]: https://github.com/rotemsd/project/blob/master/ToRemindYou.docx?raw=true
+[11-slides]:https://github.com/Hudeda/project/blob/master/ToRemindYou.pptx?raw=true
+[11-report]: https://github.com/Hudeda/project/blob/master/ToRemindYou.docx?raw=true
 [20-slides]: https://github.com/jce-il/se-class/blob/master/ideas/2016/shekel.pptx
 [20-report]: https://github.com/jce-il/se-class/blob/master/ideas/2016/shekel.docx
 [21-slides]: https://github.com/sh00ki/ex1-jce-se-sh00ki/blob/master/ppt.pptx
