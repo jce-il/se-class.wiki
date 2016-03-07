@@ -40,6 +40,7 @@
 | 33|  shimriper &  maienab  | you can better  | [slides][link50] [report][link51]  |
 |34| ofirnagadi & orihalyo | 15 דקות | [slides][34-slides] [Report][34-report] |
 | 35|  monder93 & hosamkh  | שפים לשלום  | [slides][linkm1] [report][linkm2]  |
+|36| net4nel | ארגון אור לשלום| [slides][36-slides] [report][36-report] |
 
 
 <!-- links go here -->
@@ -103,6 +104,8 @@
 [16-report]: https://github.com/neviko/SOR/blob/master/SOR-.different.sign.docx
 [34-slides]: https://www.dropbox.com/s/o3cwvykzehldne1/%D7%A4%D7%A8%D7%95%D7%99%D7%99%D7%A7%D7%98%20%D7%90%D7%A8%D7%92%D7%95%D7%9F%2015%20%D7%93%D7%A7%D7%95%D7%AA.pptx?dl=0
 [34-report]: https://www.dropbox.com/s/spkn91vjhnk6xvm/15Min%20report.docx?dl=0
+[36-slides]: https://www.dropbox.com/s/x7xym9x1g5b9lng/%D7%90%D7%A8%D7%92%D7%95%D7%9F%20%D7%90%D7%95%D7%A8-%D7%A9%D7%9C%D7%95%D7%9D.pptx?dl=0
+[36-report]: https://www.dropbox.com/s/5g1ux98wljzq6du/OR_SHALOM.docx?dl=0
 
 
 | # | Names      | Project Idea  | Links |
