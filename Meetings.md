@@ -35,8 +35,10 @@
 | 29 | tomerach & amitayben | המחלקה לשירותים חברתיים | [slides][29-slides] [report][29-report]  |
 | 30| hosenja & osyedja | 15 minutes | [slides][link22] [report][link22]  |
 | 31| assafas & bu1li | התעוררות | [slides][link69] [report][69-report]  |
+| 32|  anisbi |  bedAcademy    | [slides][234-slides] [report][234-report]  |
 
 <!-- links go here -->
+[234-slides]: https://drive.google.com/file/d/0B0FYo_rDWAaHT1FzbC1JZ3lYSUk/view?usp=sharing
 [69-report]: https://github.com/jce-il/se-class/blob/master/ideas/2016/wakeup1.docx
 [link69]: https://github.com/jce-il/se-class/blob/master/ideas/2016/wake.up.pptx
 [link22]: https://github.com/hosenja/opa/blob/master/15min.pptx
