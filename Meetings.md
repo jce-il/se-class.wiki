@@ -33,12 +33,12 @@
 | 27 |  amirl1086 & oronsa |  מחשבה טובה    | [slides][27-slides] [report][link]  |
 | 28 |  AlumaK & guybi & stavdv |  התנועה הירושלמית    | [slides][28-slides] [report][28-report]  |
 | 29 | tomerach & amitayben | המחלקה לשירותים חברתיים | [slides][29-slides] [report][29-report]  |
-| 30 | hosenja& osyedja| 15 דקות | [slides][332-slides] [report][report]  |
+| 30|  hosenja & osyedja |  15 דקות    | [slides][90-slids] [report][90-slids]  |
 | 31 | flashxyz & liorsap1 |בליבה חומה|[slides][13-slides] [report][13-report]|
 | 32|  anisbi |  bedAcademy    | [slides][234-slides] [report][234-report]  |
 | 33|  shimriper &  maienab  | you can better  | [slides][link50] [report][link51]  |
 <!-- links go here -->
-[332-slids]:https://github.com/hosenja/opa/blob/master/15min.pptx
+[90-slids]:https://github.com/hosenja/opa/blob/master/15min.pptx
 [link50]: https://github.com/shimriper/EX1_200550788_301770467/blob/master/default.pptx
 [link51]: https://github.com/shimriper/EX1_200550788_301770467/blob/master/default.docx
 [22-slids]:https://github.com/mohamadir/aaa/blob/master/slides.pptx
