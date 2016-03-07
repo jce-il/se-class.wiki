@@ -9,7 +9,7 @@
 | 2 |  alonaya & moranas           |  Hapina Hachama        | [slides](https://github.com/alonaya/Pina-Chama/raw/master/PinaChama.pptx) [report](https://github.com/alonaya/Pina-Chama/raw/master/PinaChama.pdf)  |
 | 3 |  hilaop & To0oM        | פעמונים       | [Slides][3-slides] [Report][3-report]  |
 | 4 |assafas & bu1ly | התעוררות | [slides][link69] [report][69-report] |
-| 5 | alonshmilo & Dor-H    | MadeinJLM for students | [slides][5-slides] [report][5-report]|
+| 5 | moriatu & noyBarak | עמותת שק"ל | [slides][20-slides] [report][20-report]|
 | 6 | roizundak & davidohayonse    | madeinJLM  | [slides][7a-slides] [report][link7a]|
 | 7 | talshi & gabrielaes    | עלם | [slides](https://github.com/talshi/taldev/raw/master/default.pptx) [report](https://github.com/talshi/taldev/raw/master/default.docx)|
 | 8 | DorianTs & RubyLichtenstein    | מחשבה טובה | [slides][8-slides] [report][8-report]|
@@ -22,7 +22,7 @@
 | 15 |OriAmir & matanan	|ובחרת|[slides][15-slides] [report][15-report]|
 | 16 | neviko & Ross10  | פרוייקט שי | [slides][16-slides] [report][16-report]|
 | 17 | saadiaelad & sh00ki  | יוצאים ללמוד | [slides][21-slides] [report][21-report]|
-| 18 | moriatu & noyBarak | עמותת שק"ל | [slides][20-slides] [report][20-report]|
+| 18 | alonshmilo & Dor-H    | MadeinJLM for students | [slides][5-slides] [report][5-report]|
 | 19 | shon-otmazgin & galzkn  | Jerusalem iSearch | [slides][19-slides] [report][19-report]|
 | 20 | mohamadir & mayasma  | חיבורים | [slides][link20] [report][link21]|
 | 21 | talgarusi & moshena  | עמותת תפוח | [slides][link1] [report][link1]|
@@ -40,7 +40,7 @@
 | 33|  shimriper &  maienab  | you can better  | [slides][link50] [report][link51]  |
 |34| ofirnagadi & orihalyo | 15 דקות | [slides][34-slides] [Report][34-report] |
 | 35|  monder93 & hosamkh  | שפים לשלום  | [slides][linkm1] [report][linkm2]  |
-|36| Net4nel | ארגון אור שלום | [slides][36-slides]
+
 
 <!-- links go here -->
 [linkt1]:https://drive.google.com/file/d/0B1ki2Nt169lsUjE3TmdiRW9ycDg/view?usp=sharing
@@ -103,7 +103,6 @@
 [16-report]: https://github.com/neviko/SOR/blob/master/SOR-.different.sign.docx
 [34-slides]: https://www.dropbox.com/s/o3cwvykzehldne1/%D7%A4%D7%A8%D7%95%D7%99%D7%99%D7%A7%D7%98%20%D7%90%D7%A8%D7%92%D7%95%D7%9F%2015%20%D7%93%D7%A7%D7%95%D7%AA.pptx?dl=0
 [34-report]: https://www.dropbox.com/s/spkn91vjhnk6xvm/15Min%20report.docx?dl=0
-[36-slides]: https://www.dropbox.com/s/x7xym9x1g5b9lng/%D7%90%D7%A8%D7%92%D7%95%D7%9F%20%D7%90%D7%95%D7%A8-%D7%A9%D7%9C%D7%95%D7%9D.pptx?dl=0
 
 
 | # | Names      | Project Idea  | Links |
