@@ -38,8 +38,11 @@
 | 32|  anisbi |  bedAcademy    | [slides][234-slides] [report][234-report]  |
 | 33|  shimriper &  maienab  | you can better  | [slides][link50] [report][link51]  |
 |34| ofirnagadi & orihalyo | 15 דקות | [slides][34-slides] [Report][34-report] |
+| 35|  monder93 & hosamkh  | שפים לשלום  | [slides][linkm1] [report][linkm2]  |
 
 <!-- links go here -->
+[linkm1]:https://github.com/monder93/Ex1/blob/master/Project-hrtsaa.pptx
+[linkm2]:https://github.com/monder93/Ex1/blob/master/Project-dreshot.docx
 [90-slids]:https://github.com/hosenja/opa/blob/master/15min.pptx
 [link50]: https://github.com/shimriper/EX1_200550788_301770467/blob/master/default.pptx
 [link51]: https://github.com/shimriper/EX1_200550788_301770467/blob/master/default.docx
