@@ -28,3 +28,4 @@
 |      1       | amirl1086 & oronsa  | מחשבה טובה |
 |      6       | assafas & bu1ly  | התעוררות |
 |      23       | Net4nel  | ארגון אור שלום |
+|      35       | ofirnagadi & orihalyo  | עמותת 15 דקות |
