@@ -37,6 +37,8 @@
 | 31 | flashxyz & liorsap1 |בליבה חומה|[slides][13-slides] [report][13-report]|
 | 32|  anisbi |  bedAcademy    | [slides][234-slides] [report][234-report]  |
 | 33|  shimriper &  maienab  | you can better  | [slides][link50] [report][link51]  |
+|34| ofirnagadi & orihalyo | 15 דקות | [slides][34-slides] [Report][34-report] |
+
 <!-- links go here -->
 [90-slids]:https://github.com/hosenja/opa/blob/master/15min.pptx
 [link50]: https://github.com/shimriper/EX1_200550788_301770467/blob/master/default.pptx
@@ -91,6 +93,9 @@
 [29-report]: https://www.dropbox.com/s/zu8behidwth566u/easyVol.docx?dl=0
 [16-slides]: https://github.com/neviko/SOR/blob/master/Different.sign.pptx
 [16-report]: https://github.com/neviko/SOR/blob/master/SOR-.different.sign.docx
+[34-slides]: https://www.dropbox.com/s/o3cwvykzehldne1/%D7%A4%D7%A8%D7%95%D7%99%D7%99%D7%A7%D7%98%20%D7%90%D7%A8%D7%92%D7%95%D7%9F%2015%20%D7%93%D7%A7%D7%95%D7%AA.pptx?dl=0
+[34-report]: https://www.dropbox.com/s/spkn91vjhnk6xvm/15Min%20report.docx?dl=0
+
 
 | # | Names      | Project Idea  | Links |
 |---|-------------|---------------|---------|
