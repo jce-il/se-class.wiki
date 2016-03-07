@@ -43,7 +43,7 @@
 [69-report]: https://github.com/jce-il/se-class/blob/master/ideas/2016/wakeup1.docx
 [link69]: https://github.com/jce-il/se-class/blob/master/ideas/2016/wake.up.pptx
 [link20]: https://github.com/mohamadir/ex1/blob/master/pro.pre.pptx
-[link21]: https://github.com/mohamadir/ex1/blob/master/pro.pre.pptx
+[link21]: https://github.com/mohamadir/aaa/blob/master/ddd.docx
 [link1]: http://https://github.com/mohamadir/ex1/blob/master/pro.pre.pptx
 [link20-slides]: https://github.com/shon-otmazgin/iSearch/raw/master/Jerusalem.iSearch.pptx
 [19-slides]: https://github.com/shon-otmazgin/iSearch/raw/master/Jerusalem.iSearch.pptx
