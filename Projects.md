@@ -9,6 +9,7 @@
 | 5 | [MadeinJLM-Student] [5-wiki]| [azure] [5-azure] |
 | 6 | [Paleta] [paleta-repo]|  |
 | 7 | [Speech-Therapy] [Speech-Therapy-repo]|  |
+| 8 | ['Hands'](https://github.com/Nexxado/ProjectHands) | Undetermined
 
 
 <!-- Links -->
