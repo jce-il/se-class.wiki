@@ -8,6 +8,7 @@
 | 4 | [Sugia][sugia-repo] |  |
 | 5 | [MadeinJLM-Student] [5-wiki]| [azure] [5-azure] |
 | 6 | [Paleta] [paleta-repo]|  |
+| 7 |  [Speech Therapy] [Speech Therapy-repo]  | [azure][project2-depl] |
 
 <!-- Links -->
 [project1-repo]: https://github.com/tamarel/wikiCook
@@ -20,4 +21,5 @@
 [5-wiki]: https://github.com/alonshmilo/MadeinJLM-students.git
 [5-azure]: http://projectmadeinjlmstudents.azurewebsites.net
 [paleta-repo]: https://github.com/Buzz2000/Paleta
+[Speech Therapy-repo] :https://github.com/oshritush/seproject-team-template
 [[PastProjects]]
