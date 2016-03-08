@@ -24,4 +24,5 @@
 
 [paleta-repo]: https://github.com/Buzz2000/Paleta
 [Speech-Therapy] : https://github.com/oshritush/seproject-team-template
+
 [[PastProjects]]
