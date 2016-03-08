@@ -7,8 +7,9 @@
 | 3 | [madeJLM-Company][projectMadeJLM-repo] | [azure][projectMadeJLM-dep1] |
 | 4 | [Sugia][sugia-repo] |  |
 | 5 | [MadeinJLM-Student] [5-wiki]| [azure] [5-azure] |
-| 7 | [Paleta] [paleta-repo]|  |
 | 6 | [Speech-Therapy] [Speech-Therapy-repo]  |  |
+| 7 | [Paleta] [paleta-repo]|  |
+
 
 <!-- Links -->
 [project1-repo]: https://github.com/tamarel/wikiCook
