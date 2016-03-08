@@ -20,7 +20,7 @@
 [sugia-repo]:https://github.com/avigailab/Sugia
 [5-wiki]: https://github.com/alonshmilo/MadeinJLM-students.git
 [5-azure]: http://projectmadeinjlmstudents.azurewebsites.net
-[Speech Therapy-repo] :https://github.com/oshritush/seproject-team-template
+[Speech Therapy-repo] : https://github.com/oshritush/seproject-team-template
 [paleta-repo]: https://github.com/Buzz2000/Paleta
 
 [[PastProjects]]
