@@ -10,7 +10,7 @@
 | 6 | [Paleta] [paleta-repo]|  |
 | 7 | [Speech-Therapy] (https://github.com/oshritush/seproject-team-template)|  |
 | 8 | ['Hands'](https://github.com/Nexxado/ProjectHands) | Undetermined
-| 9 | ['jump_app'](https://github.com/relimo/JumpAPP/) | 
+| 9 | [jump_app](https://github.com/relimo/JumpAPP/) | 
 
 
 <!-- Links -->
