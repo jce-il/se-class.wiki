@@ -8,7 +8,7 @@
 | 4 | [Sugia][sugia-repo] |  |
 | 5 | [MadeinJLM-Student] [5-wiki]| [azure] [5-azure] |
 | 6 | [Paleta] [paleta-repo]|  |
-| 7 | [Speech Therapy] [Speech Therapy-repo]  | 
+| 7 | [Speech Therapy] [Speech Therapy-repo]  | |
 
 <!-- Links -->
 [project1-repo]: https://github.com/tamarel/wikiCook
