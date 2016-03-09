@@ -6,10 +6,11 @@
 
 | Date  | Review      | Project Link  | Remarks |
 |-------|-------------|---------------|---------|
-|   14/03    |      Iteraion 1 Review       |     MadeinJLM-students [link1]           |         |
+|   14/03    |      Iteraion 1 Review       |     [MadeinJLM-students]          |         |
 
 Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
-[link1]:https://github.com/moria0525/MadeinJLM-students.git
+[MadeinJLM-students]:https://github.com/moria0525/MadeinJLM-students.git
+
 ## Reviews at Class - Mahar
 
 | Date  | Review      | Project Link  | Remarks |
