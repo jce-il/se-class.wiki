@@ -40,7 +40,7 @@ Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
 | # | Names      | Project Idea  | Links |
 |---|------------|---------------|-------|
 | 1 |  NetanelD & DanD           |  'Hands'        | [slides](https://github.com/Nexxado/ProjectHands/raw/master/Project.Presentation.pptx) [report](https://github.com/Nexxado/ProjectHands/raw/master/Statement.of.Work.pdf)  |
-| 2 |  alonaya & moranas           |  Hapina Hachama        | [slides](https://github.com/alonaya/Pina-Chama/raw/master/PinaChama.pptx) [report](https://github.com/alonaya/Pina-Chama/raw/master/PinaChama.pdf)  |
+| 2 |  alonaya & moranas           |  Hapina Hachama        | [2-slides][2-report] |
 | 3 |  hilaop & To0oM        | פעמונים       | [Slides][3-slides] [Report][3-report]  |
 | 4 |assafas & bu1ly | התעוררות | [slides][link69] [report][69-report] |
 | 5 | alonshmilo & Dor-H    | MadeinJLM for students | [slides][5-slides] [report][5-report]|
@@ -101,6 +101,8 @@ Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
 [19-report]: https://github.com/shon-otmazgin/iSearch/raw/master/idea.report.docx
 [21s-slides]: https://drive.google.com/open?id=0B6tDsWXetZTYR3pvaTlVYXVINXhZOXNRYy1fZS1kbVdQSXhv
 [21r-report]: https://drive.google.com/file/d/0B6tDsWXetZTYcFotdzRlUG9NdlE/view?usp=sharing
+[2-slides]: https://github.com/alonaya/Pina-Chama/raw/master/docs/presentation.pptx
+[2-report]: https://github.com/alonaya/Pina-Chama/raw/master/docs/idea.pdf
 [3-slides]: https://github.com/jce-il/se-class/raw/master/ideas/2016/Paamonim.-.presentation.pptx
 [3-report]: https://github.com/jce-il/se-class/raw/master/ideas/2016/Paamonim.-.report.docx
 [5-slides]: https://github.com/alonshmilo/slides/blob/master/slides.pptx
