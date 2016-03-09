@@ -6,7 +6,7 @@
 
 | Date  | Review      | Project Link  | Remarks |
 |-------|-------------|---------------|---------|
-|   14/03    |      Iteraion 1 Review       |     [MyProject][MyLink]           |         |
+|   14/03    |      Iteraion 1 Review       |     MadeinJLM-students [https://github.com/moria0525/MadeinJLM-students.git]           |         |
 
 Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
 
