@@ -1,23 +1,27 @@
-## Project sites
+## Community Project sites
 
 | # | Project (Name&Repo.)      | Deployment |
 |---|---------------------------|------------|
-| 1 | [project1][project1-repo] | [azure][project1-depl] |
-| 2 |  [Click-a-Table] [Click-a-Table-repo]  | [azure][project2-depl] |
-| 3 | [madeJLM-Company][projectMadeJLM-repo] | [azure][projectMadeJLM-dep1] |
-| 4 | [Sugia][sugia-repo] |  |
-| 5 | [MadeinJLM-Student] [5-wiki]| [azure] [5-azure] |
-| 6 | [Paleta] [paleta-repo]|  |
-| 7 | [Speech-Therapy] (https://github.com/oshritush/seproject-team-template)|  |
-| 8 | ['Hands'](https://github.com/Nexxado/ProjectHands) | Undetermined
-| 9 | [jump_app](https://github.com/relimo/JumpAPP/) | 
+| 1 | [madeJLM-Company][projectMadeJLM-repo] | [azure][projectMadeJLM-dep1] |
+| 2 | [MadeinJLM-Student] [5-wiki]| [azure] [5-azure] |
+| 3 | ['Hands'](https://github.com/Nexxado/ProjectHands) | Undetermined
+| 4 | [jump_app](https://github.com/relimo/JumpAPP/) | 
 
+## Project sites (Mahahr)
+
+| # | Project (Name&Repo.)      | Deployment |
+|---|---------------------------|------------|
+| 1 |  [Click-a-Table] [Click-a-Table-repo]  | [azure][project2-depl] |
+| 2 | [Sugia][sugia-repo] |  |
+| 3 | [Paleta] [paleta-repo]|  |
+| 4 | [Speech-Therapy] (https://github.com/oshritush/seproject-team-template)|  |
+
+Table row example: ```| 1 | [project1][project1-repo] | [azure][project1-depl] |```<br/>
+Link example: ```[project1-repo]: https://google.com```
 
 <!-- Links -->
-[project1-repo]: https://github.com/tamarel/wikiCook
 [projectMadeJLM-repo]: https://github.com/RoiZundak/madeJLM-Company
 [projectMadeJLM-dep1]: https://google.com
-[project1-depl]: ...
 [Click-a-Table-repo]:https://github.com/navacohen90/Click-a-Table
 [project2-depl]: http://click-a-table.azurewebsites.net/
 [sugia-repo]:https://github.com/avigailab/Sugia
