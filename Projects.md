@@ -17,6 +17,7 @@
 | 2 | [Sugia][sugia-repo] |  |
 | 3 | [Paleta] [paleta-repo]|  |
 | 4 | [Speech-Therapy] (https://github.com/oshritush/seproject-team-template)|  |
+| 5 | [jump_app](https://github.com/relimo/JumpAPP/) |  |
 
 Table row example: ```| 1 | [project1][project1-repo] | [azure][project1-depl] |```<br/>
 Link example: ```[project1-repo]: https://google.com```
