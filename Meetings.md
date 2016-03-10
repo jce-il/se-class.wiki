@@ -66,7 +66,7 @@ Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
 | 22 | katiapr & Lee-Bit    | כתף אל כתף | [slides][22-slids] [report][22-report]|
 | 23 | tanya-luk & ShaniJoffe  | אור שלם|[slides][23-slides] [report][23-report]|
 | 24 | einavshazo & shani-la  | ידידים|[slides][24-slides] [report][24-report]|
-| 26 |  uriasho & raphym & ediAm |  Reshit    | [slides][26-slides] [report][link1]  |
+| 26 |  uriasho & raphym & ediAm |  Reshit    | [slides][26-slides] [report][26-report]  |
 | 27 |  amirl1086 & oronsa |  מחשבה טובה    | [slides][27-slides] [report][27-report]  |
 | 28 |  AlumaK & guybi & stavdv |  התנועה הירושלמית    | [slides][28-slides] [report][28-report]  |
 | 29 | tomerach & amitayben | המחלקה לשירותים חברתיים | [slides][29-slides] [report][29-report]  |
@@ -139,7 +139,8 @@ Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
 [23-report]:https://www.dropbox.com/s/lf5w1yz5xhkp8by/%D7%90%D7%95%D7%A8_%D7%A9%D7%9C%D7%9D.docx?dl=0
 [24-slides]:https://www.dropbox.com/s/13f6ey1uuqgrboo/yedidim.pptx?dl=0
 [24-report]:https://www.dropbox.com/s/1v2nj6kf0tigygn/yedidim.docx?dl=0
-[26-slides]:https://www.dropbox.com/s/1dxyezdvl679mny/%D7%9E%D7%A6%D7%92%D7%AA%20%D7%90%D7%A4%D7%9C%D7%99%D7%A7%D7%A6%D7%99%D7%99%D7%AA%20%D7%A1%D7%99%D7%95%D7%A8%D7%99%20%D7%A9%D7%98%D7%97.pptx?dl=0
+[26-slides]:https://github.com/ediAm/Ex1_project/blob/f0265e56bcce1f24968a5bde4d417e96628efaee/default.pptx
+[26-report]:https://github.com/ediAm/Ex1_project/blob/f0265e56bcce1f24968a5bde4d417e96628efaee/default.docx
 #### 29/2
 [28-slides]:https://github.com/jce-il/se-class/blob/master/ideas/2016/YarushalmitMovement-slide.pptx
 [28-report]: https://github.com/jce-il/se-class/blob/master/ideas/2016/YarushalmitMovement-report.pdf
