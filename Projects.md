@@ -15,7 +15,7 @@
 | # | Project (Name&Repo.)      | Deployment |
 |---|---------------------------|------------|
 | 1 |  [Click-a-Table] [Click-a-Table-repo]  | [azure][project2-depl] |
-| 2 | [Sugia][sugia-repo] |  |
+| 2 | [GrinBOX][grinbox-repo] |  |
 | 3 | [Paleta] [paleta-repo]|  |
 | 4 | [Speech-Therapy] (https://github.com/oshritush/seproject-team-template)|  |
 | 5 | [jump_app](https://github.com/relimo/JumpAPP/) |  |
@@ -28,7 +28,7 @@ Link example: ```[project1-repo]: https://google.com```
 [projectMadeJLM-dep1]: https://google.com
 [Click-a-Table-repo]:https://github.com/navacohen90/Click-a-Table
 [project2-depl]: http://click-a-table.azurewebsites.net/
-[sugia-repo]:https://github.com/avigailab/Sugia
+[grinbox-repo]:https://github.com/avigailab/GrinBOX
 [5-wiki]: https://github.com/moria0525/MadeinJLM-students.git
 [5-azure]: http://projectmadeinjlmstudents.azurewebsites.net
 
