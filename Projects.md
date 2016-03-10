@@ -8,7 +8,7 @@
 | 4 | [jump_app](https://github.com/relimo/JumpAPP/) | 
 | 5 | [RemindYOU](https://github.com/flashxyz/RemindYou/) | Undetermined
 | 6 | [Pina-Chama](https://github.com/alonaya/Pina-Chama) | Undetermined
-| 7 | [Yedidim](https://github.com/einavshazo/project_Amigos.git) | Undetermined
+| 7 | [Yedidim](https://github.com/einavshazo/Amigos.git) | Undetermined
 
 ## Project sites (Mahahr)
 
