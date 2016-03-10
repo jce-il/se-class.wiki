@@ -6,13 +6,14 @@
 
 | Date  | Review      | Project Link  | Remarks |
 |-------|-------------|---------------|---------|
-|   14/03    |      Inception       |     [MadeinJLM-students]         |         |
+|   14/03    |      [Inception]       |     [MadeinJLM-students]         |         |
 |   14/03    |      Iteraion 1 Review       |     [Yedidim]         |         |
 
 
 Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
 
 [MadeinJLM-students]:https://github.com/moria0525/MadeinJLM-students.git 
+[Inception]:https://github.com/moria0525/MadeinJLM-students/wiki/Project-Inception-and-Planing
 
 ## Reviews at Class - Mahar
 
