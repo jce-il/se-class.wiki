@@ -28,7 +28,7 @@ Link example: ```[project1-repo]: https://google.com```
 [Click-a-Table-repo]:https://github.com/navacohen90/Click-a-Table
 [project2-depl]: http://click-a-table.azurewebsites.net/
 [sugia-repo]:https://github.com/avigailab/Sugia
-[5-wiki]: https://github.com/alonshmilo/MadeinJLM-students.git
+[5-wiki]: https://github.com/moria0525/MadeinJLM-students.git
 [5-azure]: http://projectmadeinjlmstudents.azurewebsites.net
 
 [paleta-repo]: https://github.com/Buzz2000/Paleta
