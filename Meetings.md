@@ -6,7 +6,7 @@
 
 | Date  | Review      | Project Link  | Remarks |
 |-------|-------------|---------------|---------|
-|   14/03    |      Iteraion 1 Review       |     [MadeinJLM-students]         |         |
+|   14/03    |      Inception       |     [MadeinJLM-students]         |         |
 |   14/03    |      Iteraion 1 Review       |     [Yedidim]         |         |
 
 
