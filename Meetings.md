@@ -189,7 +189,7 @@ Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
 [slides-13]:https://github.com/jce-il/se-class/blob/master/ideas/2016/Sugia.pptx
 [report-13]:https://github.com/jce-il/se-class/blob/master/ideas/2016/sugia.docx
 [slides-14]:???
-[report-14]:???
+[report-14]:https://github.com/chavayut/se-class/blob/4f573d35402a071db2d26b3b544fc2df94a88038/ideas/2016/compareable.pptx
 
 ## Project Ideas Presentations / Review
 18/3 
