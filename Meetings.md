@@ -80,7 +80,7 @@ Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
 |39| hosenja & osyedja| 15 דקות| [slides][lik111] [report][aassd1]|
 
 <!-- links go here -->
-[Yedidim]:https://github.com/einavshazo/project_Amigos.git
+[Yedidim]:https://github.com/einavshazo/Amigos.git
 [aassd1]:https://github.com/hosenja/report/blob/master/15Min%20report.docx
 [lik111]:https://github.com/hosenja/ex1/blob/master/15min.pptx
 [link29]:https://drive.google.com/file/d/0B2PVfxtg-W_3UW5wVWNlWENfVU0/view?usp=sharing
