@@ -9,7 +9,7 @@
 | 5 | [RemindYOU](https://github.com/flashxyz/RemindYou/) | Undetermined
 | 6 | [Pina-Chama](https://github.com/alonaya/Pina-Chama) | Undetermined
 | 7 | [Yedidim](https://github.com/einavshazo/Amigos.git) | Undetermined
-
+| 8 | [15-minutes](https://github.com/mohamadir/15-minutes) | Undetermined
 ## Project sites (Mahahr)
 
 | # | Project (Name&Repo.)      | Deployment |
