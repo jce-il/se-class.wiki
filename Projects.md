@@ -13,6 +13,7 @@
 | 9 | [Machshava-Tova](https://github.com/afek590/Machshava-Tova---SE-Project) | Undetermined
 | 10 | [Community Services Department](https://github.com/tomerach/EasyVol-SWE-Project) | Undetermined
 | 11 | [jerorg](https://github.com/talshi/jerorg) | Undetermined
+| 12 | [YotzimLilmod] (https://github.com/katiapr/YotzimLilmod) | Undetermined
 ## Project sites (Mahahr)
 
 | # | Project (Name&Repo.)      | Deployment |
