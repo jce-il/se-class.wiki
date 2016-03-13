@@ -7,7 +7,7 @@
 | 3 | ['Hands'](https://github.com/Nexxado/ProjectHands) | Azure
 | 4 | [jump_app](https://github.com/relimo/JumpAPP/) | 
 | 5 | [RemindYOU](https://github.com/flashxyz/RemindYou/) | Undetermined
-| 6 | [Pina-Chama](https://github.com/alonaya/Pina-Chama) | Undetermined
+| 6 | [Pina-Chama](https://github.com/alonaya/Pina-Chama) | [azure](http://pina-chama.azurewebsites.net)
 | 7 | [Yedidim](https://github.com/einavshazo/Amigos.git) | Undetermined
 | 8 | [15-minutes](https://github.com/mohamadir/15-minutes) |  [azure][linkForAzure15Minutes]
 | 9 | [Machshava-Tova](https://github.com/afek590/Machshava-Tova---SE-Project) | Undetermined
