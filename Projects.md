@@ -34,7 +34,7 @@ Table row example: ```| 1 | [project1][project1-repo] | [azure][project1-depl] |
 Link example: ```[project1-repo]: https://google.com```
 
 <!-- Links -->
-[linkForAzure15Minutes]: https://http://15min.azurewebsites.net
+[linkForAzure15Minutes]:http://15min.azurewebsites.net
 [projectMadeJLM-repo]: https://github.com/RoiZundak/madeJLM-Company
 [projectMadeJLM-dep1]: https://google.com
 [Click-a-Table-repo]:https://github.com/navacohen90/Click-a-Table
