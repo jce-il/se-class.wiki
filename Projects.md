@@ -17,8 +17,7 @@
 | 13 | [DiffSign] (https://github.com/neviko/Different-sign-project.git) | Undetermined
 | 14 | [ChefsForPeace] (https://github.com/monder93/ChefsForPeace) | Undetermined
 | 15 | [Ein Prat] (https://github.com/Bu1ly/classProject) | Undetermined
-
-
+| 16 | [shoulder2shoulder] (https://github.com/oronsa/shoulder2shoulder.git) | Undetermined
 
 ## Project sites (Mahahr)
 
