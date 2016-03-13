@@ -9,7 +9,7 @@
 | 5 | [RemindYOU](https://github.com/flashxyz/RemindYou/) | Undetermined
 | 6 | [Pina-Chama](https://github.com/alonaya/Pina-Chama) | Undetermined
 | 7 | [Yedidim](https://github.com/einavshazo/Amigos.git) | Undetermined
-| 8 | [15-minutes](https://github.com/mohamadir/15-minutes) | Undetermined
+| 8 | [15-minutes](https://github.com/mohamadir/15-minutes) |  [azure][linkForAzure15Minutes]
 | 9 | [Machshava-Tova](https://github.com/afek590/Machshava-Tova---SE-Project) | Undetermined
 | 10 | [Community Services Department](https://github.com/tomerach/EasyVol-SWE-Project) | Undetermined
 | 11 | [jerorg](https://github.com/talshi/jerorg) | Undetermined
@@ -34,6 +34,7 @@ Table row example: ```| 1 | [project1][project1-repo] | [azure][project1-depl] |
 Link example: ```[project1-repo]: https://google.com```
 
 <!-- Links -->
+[linkForAzure15Minutes]: https://http://15min.azurewebsites.net
 [projectMadeJLM-repo]: https://github.com/RoiZundak/madeJLM-Company
 [projectMadeJLM-dep1]: https://google.com
 [Click-a-Table-repo]:https://github.com/navacohen90/Click-a-Table
