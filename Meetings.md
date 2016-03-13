@@ -8,7 +8,6 @@
 |-------|-------------|---------------|---------|
 |   14/03    |      [Inception]       |     [MadeinJLM-students]         |         |
 |   14/03    |      Iteraion 1 Review       |     [Yedidim]         |         |
-|   14/03    |      [Inception](https://github.com/talshi/jerorg/wiki/Inception)       |     [jerorg](https://github.com/talshi/jerorg)         |         |
 
 
 Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
