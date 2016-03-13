@@ -12,7 +12,7 @@
 | 8 | [15-minutes](https://github.com/mohamadir/15-minutes) |  [azure][linkForAzure15Minutes]
 | 9 | [Machshava-Tova](https://github.com/afek590/Machshava-Tova---SE-Project) | Undetermined
 | 10 | [Community Services Department](https://github.com/tomerach/EasyVol-SWE-Project) | Undetermined
-| 11 | [jerorg](https://github.com/talshi/jerorg) | Undetermined
+| 11 | [jerorg](https://github.com/talshi/jerorg) | [azure](http://taldev.azurewebsites.net)
 | 12 | [OutTOLearn] (https://github.com/katiapr/YotzimLilmod) | Undetermined
 | 13 | [DiffSign] (https://github.com/neviko/Different-sign-project.git) | Undetermined
 | 14 | [ChefsForPeace] (https://github.com/monder93/ChefsForPeace) | Undetermined
