@@ -3,7 +3,7 @@
 | # | Project (Name&Repo.)      | Deployment |
 |---|---------------------------|------------|
 | 1 | [madeJLM-Company][projectMadeJLM-repo] | [azure][projectMadeJLM-dep1] |
-| 2 | [MadeinJLM-Student] [5-wiki]| [azure] [5-azure] |
+| 2 | [MadeinJLM-Student] [5-wiki]| [Application] [5-azure] |
 | 3 | ['Hands'](https://github.com/Nexxado/ProjectHands) | Azure
 | 4 | [jump_app](https://github.com/relimo/JumpAPP/) | 
 | 5 | [RemindYOU](https://github.com/flashxyz/RemindYou/) | Undetermined
