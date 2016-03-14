@@ -42,7 +42,7 @@ Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
 #### 7/3
 | # | Names      | Project Idea  | Links |
 |---|------------|---------------|-------|
-| 1 |  NetanelD & DanD           |  'Hands'        | [slides](https://github.com/Nexxado/ProjectHands/raw/master/Project.Presentation.pptx) [report](https://github.com/Nexxado/ProjectHands/raw/master/Statement.of.Work.pdf)  |
+| 1 |  NetanelD & DanD           |  'Hands'        | [slides](https://github.com/Nexxado/ProjectHands/raw/master/documents/Project.Presentation.pptx) [report](https://github.com/Nexxado/ProjectHands/raw/master/documents/Statement.of.Work.pdf)  |
 | 2 |  alonaya & moranas           |  Hapina Hachama        | [Slides][2-slides] [Report][2-report] |
 | 3 |  hilaop & To0oM        | פעמונים       | [Slides][3-slides] [Report][3-report]  |
 | 4 |assafas & bu1ly | התעוררות | [slides][link69] [report][69-report] |
