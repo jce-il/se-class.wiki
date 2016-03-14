@@ -41,7 +41,7 @@ Link example: ```[project1-repo]: https://google.com```
 [project2-depl]: http://click-a-table.azurewebsites.net/
 [grinbox-repo]:https://github.com/avigailab/GrinBOX
 [5-wiki]: https://github.com/moria0525/MadeinJLM-students.git
-[5-azure]: http://tar1.azurewebsites.net
+[5-azure]: http://task1-moria0525.azurewebsites.net
 
 [paleta-repo]: https://github.com/Buzz2000/Paleta
 
