@@ -19,6 +19,7 @@
 | 15 | [Ein Prat] (https://github.com/Bu1ly/classProject) | Undetermined
 | 16 | [shoulder2shoulder] (https://github.com/oronsa/shoulder2shoulder.git) | Undetermined
 | 17 | [Itorerut] (https://github.com/talgarusi/Itorerut-Project.git) | Undetermined
+| 18 | [OutToLearn](https://github.com/katiapr/YotzimLilmod) | Undetermined
 
 ## Project sites (Mahahr)
 
