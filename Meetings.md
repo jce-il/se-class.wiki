@@ -33,7 +33,7 @@ Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
 
 | #    | Project(Link) | SRS Document/Wiki Page | Remarks |
 |---------|---------------|------------------------|---------|
-| 1.13:00 |               |                        |         |
+| 1.13:00 |       [MadeinJLM-students]         |                        |         |
 | 2.13:10 |               |                        |         |
 | 3.13:20 |               |                        |         |
 | 4.13:30 |               |                        |         |
