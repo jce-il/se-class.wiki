@@ -36,7 +36,7 @@ Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
 | 1.13:00 |               |                        |         |
 | 2.13:10 |               |                        |         |
 | 3.13:20 |          [MadeinJLM-students]      |                        |         |
-| 4.13:30 |               |                        |         |
+| 4.13:30 |          [jerorg]     |                        |         |
 | 5.13:40 |               |                        |         |
 | 6.13:50 |               |                        |         |
 | 7.14:00 |               |                        |         |
@@ -44,6 +44,8 @@ Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
 | 9.14:20 |               |                        |         |
 |10.14:30 |               |                        |         |
 |11.14:40 |               |                        |         |
+
+[jerorg]:https://github.com/talshi/jerorg
 
 23/3 ??:00
 
