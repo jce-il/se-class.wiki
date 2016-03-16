@@ -7,10 +7,10 @@
 | 3 | ['Hands'](https://github.com/Nexxado/ProjectHands) | Azure
 | 4 | [RemindYOU](https://github.com/flashxyz/RemindYou/) | Undetermined
 | 5 | [Pina-Chama](https://github.com/alonaya/Pina-Chama) | [azure](http://pina-chama.azurewebsites.net)
-| 6 | [Yedidim](https://github.com/einavshazo/Amigos.git) | Undetermined
+| 6 | [Amigos](https://github.com/einavshazo/Amigos.git) | Undetermined
 | 7 | [15-minutes](https://github.com/mohamadir/15-minutes) |  [azure][linkForAzure15Minutes]
 | 8 | [Machshava-Tova](https://github.com/afek590/Machshava-Tova---SE-Project) | Undetermined
-| 9 | [Community Services Department](https://github.com/tomerach/EasyVol-SWE-Project) | Undetermined
+| 9 | [EasyVol](https://github.com/tomerach/EasyVol-SWE-Project) | Undetermined
 | 10 | [jerorg](https://github.com/talshi/jerorg) | [azure](http://taldev.azurewebsites.net)
 | 11 | [OutTOLearn] (https://github.com/katiapr/YotzimLilmod) | Undetermined
 | 12 | [DiffSign] (https://github.com/neviko/Different-sign-project.git) | Undetermined
@@ -18,7 +18,6 @@
 | 14 | [Ein Prat] (https://github.com/Bu1ly/classProject) | Undetermined
 | 15 | [shoulder2shoulder] (https://github.com/oronsa/shoulder2shoulder.git) | Undetermined
 | 16 | [Itorerut] (https://github.com/talgarusi/Itorerut-Project.git) | Undetermined
-| 17 | [OutToLearn](https://github.com/katiapr/YotzimLilmod) | Undetermined
 
 ## Project sites (Mahahr)
 
