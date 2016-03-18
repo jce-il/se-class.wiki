@@ -38,7 +38,7 @@ Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
 | 3.13:20 |          [MadeinJLM-students]      |                        |         |
 | 4.13:30 |          [jerorg]     |                        |         |
 | 5.13:40 |     [Machshava-Tova]          |                        |         |
-| 6.13:50 |       [Hands]      |    [Srs wiki]:https://github.com/Nexxado/ProjectHands/wiki/srs      |         |
+| 6.13:50 |       Hands      |   (https://github.com/Nexxado/ProjectHands/wiki/srs) [SRS wiki]      |         |
 | 7.14:00 |               |                        |         |
 | 8.14:10 |               |                        |         |
 | 9.14:20 |               |                        |         |
