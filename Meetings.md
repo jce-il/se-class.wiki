@@ -34,7 +34,7 @@ Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
 | #    | Project(Link) | SRS Document/Wiki Page | Remarks |
 |---------|---------------|------------------------|---------|
 | 1.13:00 |  [Hands]   |    [SRS WIKI](https://github.com/Nexxado/ProjectHands/wiki/srs)                      |         |
-| 2.13:10 |    15 minutes  |                        |         |
+| 2.13:10 |    [15 minutes]  |                        |         |
 | 3.13:20 |          [MadeinJLM-students]      |                        |         |
 | 4.13:30 |          [jerorg]     |                        |         |
 | 5.13:40 |     [Machshava-Tova]          |                        |         |
@@ -48,7 +48,7 @@ Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
 [jerorg]:https://github.com/talshi/jerorg
 [Machshava-Tova]: https://github.com/afek590/Machshava-Tova---SE-Project
 [Hands]:https://github.com/Nexxado/ProjectHands
-
+[15 minutes]:https://github.com/mohamadir/15-minutes
 23/3 ??:00
 
 | #    | Project(Link) | SRS Document/Wiki Page | Remarks |
