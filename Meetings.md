@@ -39,7 +39,7 @@ Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
 | 4.13:30 |          [jerorg]     |                        |         |
 | 5.13:40 |     [Machshava-Tova]          |                        |         |
 | 6.13:50 |         |      |         |
-| 7.14:00 |               |                        |         |
+| 7.14:00 |  [Pina-Chama]             |                        |         |
 | 8.14:10 |               |                        |         |
 | 9.14:20 |               |                        |         |
 |10.14:30 |               |                        |         |
