@@ -70,13 +70,16 @@ Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
 ## SRS Reviews - Machar
 21/3 16:40
 
-| #    | Project(Link) | SRS Document/Wiki Page | Remarks |
-|---------|---------------|------------------------|---------|
-| 1.16:40 |               |                        |         |
-| 2.16:50 |               |                        |         |
-| 3.17:00 |               |                        |         |
-| 4.17:10 |               |                        |         |
-| 5.17:20 |               |                        |         |
+| #    | Project(Link)       | SRS Document/Wiki Page | Remarks |
+|---------|------------------|------------------------|---------|
+| 1.16:40 |                  |                        |         |
+| 2.16:50 |                  |                        |         |
+| 3.17:00 |                  |                        |         |
+| 4.17:10 |                  |                        |         |
+| 5.17:20 |  [ClickATable]   |    [SRS-ClickATable]   |         |
+
+[ClickATable]:https://github.com/navacohen90/Click-a-Table/
+[SRS-ClickATable]:https://github.com/navacohen90/Click-a-Table/wiki/SRS-Review-Summary
 
 24/3 18:00
 
