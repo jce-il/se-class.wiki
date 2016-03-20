@@ -40,7 +40,7 @@ Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
 | 5.13:50 |     [jerorg]          |                        |         |
 | 6.14:00 |     [Machshava-Tova]|      |         |
 | 7.14:10 |  [Pina-Chama]             |                        |         |
-| 8.14:20 |               |                        |         |
+| 8.14:20 |[RemindYou]|[SRS](https://github.com/flashxyz/RemindYou/wiki/SRS-Review-Summary)|         |
 | 9.14:30 |               |                        |         |
 |10.14:40 |               |                        |         |
 
@@ -50,6 +50,7 @@ Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
 [MadeinJLM-Company]:https://github.com/RoiZundak/madeJLM-Company
 [15 minutes]:https://github.com/mohamadir/15-minutes
 [Pina-Chama]:https://github.com/alonaya/Pina-Chama
+[RemindYou]:https://github.com/flashxyz/RemindYou
 23/3 ??:00
 
 | #    | Project(Link) | SRS Document/Wiki Page | Remarks |
