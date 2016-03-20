@@ -7,7 +7,7 @@
 | Date  | Review      | Project Link  | Remarks |
 |-------|-------------|---------------|---------|
 |   14/03    |  [Inception][Inception-MadeinJLM-students]    |     [MadeinJLM-students]         |         |
-|   21/03    |  [Inception-out-to-learn]   |  [Out-to-Learn]
+|   21/03    |    |  
 |   28/03    |  [SDS]          |          |         |
 
 Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
