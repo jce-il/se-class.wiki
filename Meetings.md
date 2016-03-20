@@ -212,7 +212,7 @@ Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
 | 7 |  Ruth & Adar & Chana & Cheli | Tmura | Links - will come... |  
 | 8 |  Chavi & Yaeli | Calculight | [Slides][slides-8], [Report][report-8] |  
 | 9 |  Lea Ackerman && Sara Diseldorf    |  PlanEat | [Slides][slides-6], [Report][report-6] |  
-| 10 | Oshrit & Sari & Giti | Speech Therapy | [presentation][slides-7][Slides][slides-77]	
+| 10 | Oshrit & Sari & Giti | Speech Therapy | [presentation][slides-7] , [Slides][slides-77]	
 | 11 |  Miri Yakobi && Yafit Hemilton    |  ClickATable| [Slides][slides-11], [Report][report-11] |  
 | 12 | Sara Katz && Efrat Wex | Event Organization| Links - will come...|
 | 13 |  Avigail & Ora   |  Sugia| [Slides][slides-13], [Report][report-13] | 
