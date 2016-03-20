@@ -212,7 +212,7 @@ Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
 | 7 |  Ruth & Adar & Chana & Cheli | Tmura | Links - will come... |  
 | 8 |  Chavi & Yaeli | Calculight | [Slides][slides-8], [Report][report-8] |  
 | 9 |  Lea Ackerman && Sara Diseldorf    |  PlanEat | [Slides][slides-6], [Report][report-6] |  
-| 10 | Oshrit & Sari & Giti | Speech Therapy | [Slides][slides-7]	
+| 10 | Oshrit & Sari & Giti | Speech Therapy | [presentation][slides-7][Slides][slides-77]	
 | 11 |  Miri Yakobi && Yafit Hemilton    |  ClickATable| [Slides][slides-11], [Report][report-11] |  
 | 12 | Sara Katz && Efrat Wex | Event Organization| Links - will come...|
 | 13 |  Avigail & Ora   |  Sugia| [Slides][slides-13], [Report][report-13] | 
@@ -237,6 +237,7 @@ Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
 [report-13]:https://github.com/jce-il/se-class/blob/master/ideas/2016/sugia.docx
 [slides-14]:https://github.com/chavayut/se-class/blob/master/ideas/2016/compareable.pptx
 [report-14]:https://github.com/chavayut/se-class/blob/master/ideas/2016/Compareable.docx
+[slides-77]:
 ## Project Ideas Presentations / Review
 18/3 
 Please register yourself in the table below, and give links to your presentation and suggestion document.
