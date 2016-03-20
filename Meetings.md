@@ -235,8 +235,8 @@ Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
 [slides-7]:https://github.com/oshritush/se-class/blob/master/speech.therapy.pptx
 [slides-8] :https://github.com/evelev/se-class/upload
 [report-8] :https://github.com/evelev/se-class/upload
-[slides-11]:https://github.com/miriyak/se-class/blob/master/clickatable.pptx
-[report-11]:https://github.com/miriyak/se-class/blob/master/ClickATable.docx
+[slides-11]:https://github.com/miriyak/se-class/blob/master/clickatable.pptx?raw=true
+[report-11]:https://github.com/miriyak/se-class/blob/master/ClickATable.docx?raw=true
 [slides-13]:https://github.com/jce-il/se-class/blob/master/ideas/2016/Sugia.pptx
 [report-13]:https://github.com/jce-il/se-class/blob/master/ideas/2016/sugia.docx
 [slides-14]:https://github.com/chavayut/se-class/blob/master/ideas/2016/compareable.pptx
