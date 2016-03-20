@@ -60,8 +60,10 @@ Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
 | 3.10:20 |               |                        |         |
 | 4.10:30 |               |                        |         |
 | 5.10:40 |               |                        |         |
-| 6.10:50 |               |                        |         |
+| 6.10:50 |[Amigos]       |  [SRS-Amigos]                     |         |
 
+[Amigos]:https://github.com/einavshazo/Amigos.git
+[SRS-Amigos]:https://github.com/einavshazo/Amigos/wiki/SRS-Review-Summary
 ## SRS Reviews - Machar
 21/3 16:40
 
