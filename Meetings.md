@@ -36,7 +36,7 @@ Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
 | 1.13:00 |  [Hands]   |    [SRS WIKI](https://github.com/Nexxado/ProjectHands/wiki/srs)                      |         |
 | 2.13:10 |    [15 minutes]  |                        |         |
 | 3.13:20 |          [MadeinJLM-students]      |                        |         |
-| 4.13:30 |          [MadeinJLM-company]     |                        |         |
+| 4.13:30 |[MadeinJLM-Company]|[SRS](https://github.com/RoiZundak/madeJLM-Company/wiki/srs)|         |
 | 5.13:40 |     [jerorg]          |                        |         |
 | 6.13:50 |     [Machshava-Tova]|      |         |
 | 7.14:00 |  [Pina-Chama]             |                        |         |
@@ -48,6 +48,7 @@ Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
 [jerorg]:https://github.com/talshi/jerorg
 [Machshava-Tova]: https://github.com/afek590/Machshava-Tova---SE-Project
 [Hands]:https://github.com/Nexxado/ProjectHands
+[MadeinJLM-Company]:https://github.com/RoiZundak/madeJLM-Company
 [15 minutes]:https://github.com/mohamadir/15-minutes
 [Pina-Chama]:https://github.com/alonaya/Pina-Chama
 23/3 ??:00
