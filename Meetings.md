@@ -56,7 +56,7 @@ Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
 [15 minutes]:https://github.com/mohamadir/15-minutes
 [Pina-Chama]:https://github.com/alonaya/Pina-Chama
 [RemindYou]:https://github.com/flashxyz/RemindYou
-23/3 ??:00
+22/3 ??:00
 
 | #    | Project(Link) | SRS Document/Wiki Page | Remarks |
 |---------|---------------|------------------------|---------|
