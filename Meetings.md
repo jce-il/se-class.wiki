@@ -81,7 +81,7 @@ Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
 [ClickATable]:https://github.com/navacohen90/Click-a-Table/
 [SRS-ClickATable]:https://github.com/navacohen90/Click-a-Table/wiki/SRS-Review-Summary
 [jump_app]:https://github.com/relimo/JumpAPP/
-[SRS-jump_app]:
+[SRS-jump_app]:https://github.com/relimo/JumpAPP/wiki
 24/3 18:00
 
 | #    | Project(Link) | SRS Document/Wiki Page | Remarks |
