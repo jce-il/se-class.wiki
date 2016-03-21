@@ -74,10 +74,10 @@ Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
 | #    | Project(Link)       | SRS Document/Wiki Page | Remarks |
 |---------|------------------|------------------------|---------|
 | 1.16:40 |  [jump_app]      |   [SRS-jump_app]       |         |
-| 2.16:50 |   [ClickATable]   | [SRS-ClickATable]     |         |      
+| 2.16:50 |   [ClickATable]  | [SRS-ClickATable]     |         |      
 | 3.17:00 |                  |                        |         |
 | 4.17:10 |[Speech Therapy]  |  [SRS-Speech Therapy]  |         |
-| 5.17:20 |                  |                        |         |
+| 5.17:20 |  [Paleta Rep]    |  [SRS Paleta]          |         |
 
 [ClickATable]:https://github.com/navacohen90/Click-a-Table/
 [SRS-ClickATable]:https://github.com/navacohen90/Click-a-Table/wiki/SRS-Review-Summary
@@ -85,6 +85,8 @@ Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
 [SRS-jump_app]:https://github.com/relimo/JumpAPP/wiki
  [SRS-Speech Therapy]:https://github.com/jce-il/se-class/blob/master/Speech%20Therapy%20SRS%20%20final.docx
 [Speech Therapy]:https://github.com/oshritush/Speech-Therapy
+[Paleta Rep]:https://github.com/Buzz2000/Paleta
+[SRS Paleta]:https://github.com/Buzz2000/Paleta/blob/master/SRS.pdf
 24/3 18:00
 
 | #    | Project(Link) | SRS Document/Wiki Page | Remarks |
