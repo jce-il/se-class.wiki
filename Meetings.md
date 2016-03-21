@@ -39,7 +39,7 @@ Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
 | 2.13:20 |    [15 minutes]  | [SRS](https://github.com/mohamadir/15-minutes/blob/master/SRS-15minutes.docx)              |         |
 | 3.13:30 |          [MadeinJLM-students]      | [SRS](https://github.com/moria0525/MadeinJLM-students/wiki/SRS)    |         |
 | 4.13:40 |[MadeinJLM-Company]|[SRS](https://github.com/RoiZundak/madeJLM-Company/wiki/srs)|         |
-| 5.13:50 |     [jerorg]          | [SRS](https://github.com/talshi/jerorg/raw/master/project3-srs-submission-jerorg.docx)       |                |         |
+| 5.13:50 |     [jerorg]          | [SRS](https://github.com/talshi/jerorg/raw/master/project3-srs-submission-jerorg.docx) [Wiki](https://github.com/talshi/jerorg/wiki)       |                |         |
 | 6.14:00 |     [Machshava-Tova]| [SRS](https://github.com/afek590/Machshava-Tova---SE-Project/wiki/srs)      |         |
 | 7.14:10 |  [Pina-Chama]|[SRS](https://github.com/alonaya/Pina-Chama/raw/master/docs/SRS.docx)|         |
 | 8.14:20 |[RemindYou]|[SRS](https://github.com/flashxyz/RemindYou/wiki/SRS-Review-Summary)|         |
