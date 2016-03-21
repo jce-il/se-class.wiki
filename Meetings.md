@@ -63,7 +63,7 @@ Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
 | 1.10:00 |               |                        |         |
 | 2.10:10 |               |                        |         |
 | 3.10:20 |               |                        |         |
-| 4.10:30 |               |                        |         |
+| 4.10:30 |[ChefsForPeace](https://github.com/monder93/ChefsForPeace)|[SRS](https://github.com/monder93/ChefsForPeace/wiki/srs )|         |
 | 5.10:40 |               |                        |         |
 | 6.10:50 |[Amigos]       |  [SRS-Amigos]                     |         |
 
