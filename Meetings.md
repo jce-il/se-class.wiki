@@ -46,7 +46,6 @@ Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
 | 9.14:30 |[Itorerut - VMS](https://github.com/talgarusi/Itorerut-Project)|[SRS](https://github.com/talgarusi/Itorerut-Project/wiki/SRS )|         |
 |10.14:40 |  [Inception-out-to-learn]             |      [SRS](https://github.com/katiapr/YotzimLilmod/wiki/SRS-Review-Summary)                  |         |
 | 1.14:50 |  [shoulder2shoulder](https://github.com/oronsa/shoulder2shoulder)   |    [SRS WIKI](https://github.com/oronsa/shoulder2shoulder/wiki/SRS)                      |         |
-| 12.15:00 |[ChefsForPeace](https://github.com/monder93/ChefsForPeace)|[SRS](https://github.com/monder93/ChefsForPeace/wiki/srs )|         |
 | 12.15:10 | [Shay-project] (https://github.com/neviko/Diff-sign-project) | [SRS wiki] (https://github.com/neviko/Diff-sign-project/wiki/srs)
 
 [jerorg]:https://github.com/talshi/jerorg
