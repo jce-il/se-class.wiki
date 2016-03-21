@@ -77,7 +77,7 @@ Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
 | 2.16:50 |   [ClickATable]  | [SRS-ClickATable]     |         |      
 | 3.17:00 |                  |                        |         |
 | 4.17:10 |[Speech Therapy]  |  [SRS-Speech Therapy]  |         |
-| 5.17:20 |  [Paleta Rep]    |  [SRS Paleta]          |         |
+| 5.17:20 |  [Paleta]        |  [SRS Paleta]          |         |
 
 [ClickATable]:https://github.com/navacohen90/Click-a-Table/
 [SRS-ClickATable]:https://github.com/navacohen90/Click-a-Table/wiki/SRS-Review-Summary
