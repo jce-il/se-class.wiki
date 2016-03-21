@@ -9,7 +9,7 @@
 | 5 | [Pina-Chama](https://github.com/alonaya/Pina-Chama) | [azure](http://pina-chama.azurewebsites.net)
 | 6 | [Amigos](https://github.com/einavshazo/Amigos.git) | Undetermined
 | 7 | [15-minutes](https://github.com/mohamadir/15-minutes) |  [azure][linkForAzure15Minutes]
-| 8 | [Machshava-Tova](https://github.com/afek590/Machshava-Tova---SE-Project) | Undetermined
+| 8 | [Seniors-In-Touchnology](https://github.com/afek590/Seniors-In-Touchnology) | [azure](http://seniorsintouchnology.azurewebsites.net/)
 | 9 | [EasyVol](https://github.com/tomerach/EasyVol-SWE-Project) | Undetermined
 | 10 | [jerorg](https://github.com/talshi/jerorg) | [azure](http://taldev.azurewebsites.net)
 | 11 | [OutTOLearn] (https://github.com/katiapr/YotzimLilmod) | Undetermined
