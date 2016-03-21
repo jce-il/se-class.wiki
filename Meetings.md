@@ -83,7 +83,7 @@ Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
 [SRS-ClickATable]:https://github.com/navacohen90/Click-a-Table/wiki/SRS-Review-Summary
 [jump_app]:https://github.com/relimo/JumpAPP/
 [SRS-jump_app]:https://github.com/relimo/JumpAPP/wiki
- [SRS-Speech Therapy]:https://github.com/jce-il/se-class/blob/master/Speech%20Therapy%20SRS.docx
+ [SRS-Speech Therapy]:https://github.com/jce-il/se-class/blob/master/Speech%20Therapy%20SRS%20%20final.docx
 [Speech Therapy]:https://github.com/oshritush/Speech-Therapy
 24/3 18:00
 
