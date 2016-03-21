@@ -40,7 +40,7 @@ Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
 | 3.13:30 |          [MadeinJLM-students]      | [SRS](https://github.com/moria0525/MadeinJLM-students/wiki/SRS)    |         |
 | 4.13:40 |[MadeinJLM-Company]|[SRS](https://github.com/RoiZundak/madeJLM-Company/wiki/srs)|         |
 | 5.13:50 |     [jerorg]          | [SRS](https://github.com/talshi/jerorg/raw/master/project3-srs-submission-jerorg.docx) [Wiki](https://github.com/talshi/jerorg/wiki)       |                |         |
-| 6.14:00 |     [Machshava-Tova]| [SRS](https://github.com/afek590/Machshava-Tova---SE-Project/wiki/srs)      |         |
+| 6.14:00 |     [Seniors-In-Touchnology]| [SRS](https://github.com/afek590/Seniors-In-Touchnology/wiki/srs)      |         |
 | 7.14:10 |  [Pina-Chama]|[SRS](https://github.com/alonaya/Pina-Chama/raw/master/docs/SRS.docx)|         |
 | 8.14:20 |[RemindYou]|[SRS](https://github.com/flashxyz/RemindYou/wiki/SRS-Review-Summary)|         |
 | 9.14:30 |[Itorerut - VMS](https://github.com/talgarusi/Itorerut-Project)|[SRS](https://github.com/talgarusi/Itorerut-Project/wiki/SRS )|         |
@@ -49,7 +49,7 @@ Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
 | 12.15:10 | [Shay-project] (https://github.com/neviko/Diff-sign-project) | [SRS wiki] (https://github.com/neviko/Diff-sign-project/wiki/srs)
 
 [jerorg]:https://github.com/talshi/jerorg
-[Machshava-Tova]: https://github.com/afek590/Machshava-Tova---SE-Project
+[Seniors-In-Touchnology]: https://github.com/afek590/Seniors-In-Touchnology
 [Hands]:https://github.com/Nexxado/ProjectHands
 [MadeinJLM-Company]:https://github.com/RoiZundak/madeJLM-Company
 [15 minutes]:https://github.com/mohamadir/15-minutes
