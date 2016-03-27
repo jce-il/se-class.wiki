@@ -54,7 +54,7 @@ Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
 | 12.15:10 | ~~[Shay-project] (https://github.com/neviko/Diff-sign-project)~~ | ~~[SRS wiki] (https://github.com/neviko/Diff-sign-project/wiki/srs)~~
 | 28/3 Office 013 |  | | |
 | 1.11:30 | [EasyVol](https://github.com/tomerach/EasyVol-SWE-Project) | [SRS] (https://github.com/tomerach/EasyVol-SWE-Project/wiki/srs) | |
-| 2.11:40 |  | | |
+| 2.11:40 | [Ein Prat](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership/wiki) |[SRS](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership/wiki/SRS---Software-Requirements-Specification) | |
 
 [jerorg]:https://github.com/talshi/jerorg
 [Seniors-In-Touchnology]: https://github.com/afek590/Seniors-In-Touchnology
