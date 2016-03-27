@@ -53,7 +53,7 @@ Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
 | 1.14:50 |  [shoulder2shoulder](https://github.com/oronsa/shoulder2shoulder)   |    [SRS WIKI](https://github.com/oronsa/shoulder2shoulder/wiki/SRS)                      |         |
 | 12.15:10 | ~~[Shay-project] (https://github.com/neviko/Diff-sign-project)~~ | ~~[SRS wiki] (https://github.com/neviko/Diff-sign-project/wiki/srs)~~
 | 28/3 Office 013 |  | | |
-| 1.11:30 |  | | |
+| 1.11:30 | [EasyVol](https://github.com/tomerach/EasyVol-SWE-Project) | [SRS] (https://github.com/tomerach/EasyVol-SWE-Project/wiki/srs) | |
 | 2.11:40 |  | | |
 
 [jerorg]:https://github.com/talshi/jerorg
