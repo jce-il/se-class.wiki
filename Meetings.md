@@ -17,7 +17,7 @@ Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
 
 | Date  | Review      | Project Link  | Remarks |
 |-------|-------------|---------------|---------|
-|    4/4| [Speech Therapy](https://github.com/oshritush/Speech-Therapy/wiki/sds) |https://github.com/oshritush/Speech-Therapy               |         |
+|    4/4| [ZFR](https://github.com/oshritush/Speech-Therapy/wiki/sds) |[Speech Therapy](https://github.com/oshritush/Speech-Therapy)               |         |
 
 ## ZFR Reviews 
 Lecture 4/4 13:20
