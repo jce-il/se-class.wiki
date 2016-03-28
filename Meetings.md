@@ -8,7 +8,7 @@
 |-------|-------------|---------------|---------|
 |   14/03    |  [Inception][Inception-MadeinJLM-students]    |     [MadeinJLM-students]         |         |
 |   21/03    |    |  
-|   28/03    |  [SDS][SDS-MadeinJLM-Company]  | [MadeinJLM-Company]         |         |
+|   28/03    |  [SDS][SDS-Itorerut Project]  | [Itorerut Project]         |         |
 |   28/03    | [SDS][SDS-Hands]       | [Hands]           |          |
 
 Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
@@ -51,8 +51,8 @@ Targil Mahar 6/4 18:??
  
 [MadeinJLM-students]:https://github.com/moria0525/MadeinJLM-students.git 
 [Inception-MadeinJLM-students]:https://github.com/moria0525/MadeinJLM-students/wiki/Project-Inception-and-Planing
-[MadeinJLM-Company]:https://github.com/RoiZundak/madeJLM-Company.git
-[SDS-MadeinJLM-Company]:https://github.com/RoiZundak/madeJLM-Company/wiki/sds
+[Itorerut Project]:https://github.com/talgarusi/Itorerut-Project/wiki
+[SDS-Itorerut Project]:https://github.com/talgarusi/Itorerut-Project/wiki/SDS
 [Inception-out-to-learn]:https://github.com/katiapr/YotzimLilmod/wiki/Inception
 [Out-to-Learn]:https://github.com/katiapr/YotzimLilmod
 [Hands]:https://github.com/Nexxado/ProjectHands
