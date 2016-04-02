@@ -34,7 +34,25 @@ Lecture Mahar 4/4 17:10
 | 1.17:10 |               |          |         |
 | 3.17:20 |               |          |         |
 
-Targil 5/4 ??:??
+Targil 5/4 10:00 or 14:00
+> Please registered in ordered way, following the last group and dont spread it.
+
+> Each group will register in the class where most of the members are sign into.
+
+> Do it from the beginning of the class!
+
+| #       | Project(Link) | ZFR Page | Remarks |
+|---------|---------------|----------|---------|
+| 1.      |               |          |         |
+| 3.      |               |          |         |
+
+
+Targil 6/4 14:00
+> Please registered in ordered way, following the last group and dont spread it
+
+> Each group will register in the class where most of the members are sign into.
+
+> Do it from the beginning of the class!
 
 | #       | Project(Link) | ZFR Page | Remarks |
 |---------|---------------|----------|---------|
