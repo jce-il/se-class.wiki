@@ -32,7 +32,7 @@ Lecture Mahar 4/4 17:10
 | #       | Project(Link) | ZFR Page | Remarks |
 |---------|---------------|----------|---------|
 | 1.17:10 |               |          |         |
-| 3.17:20 |               |          |         |
+| 3.17:20 |[Click-A-Table](https://github.com/navacohen90/Click-a-Table)| [ZFR](https://github.com/navacohen90/Click-a-Table/wiki/Iter-0-ZFR)         |         |
 
 Targil 5/4 10:00 or 14:00
 > Please registered in ordered way, following the last group and dont spread it.
