@@ -43,7 +43,7 @@ Targil 5/4 10:00 or 14:00
 
 | #       | Project(Link) | ZFR Page | Remarks |
 |---------|---------------|----------|---------|
-| 1.      |               |          |         |
+| 1. 10:00    |       [Pina-Chama](https://github.com/alonaya/Pina-Chama)        |      [ZFR](https://github.com/alonaya/Pina-Chama/wiki/ZFR-(Iteration0))    |         |
 | 3.      |               |          |         |
 
 
