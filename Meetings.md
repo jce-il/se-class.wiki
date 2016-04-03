@@ -24,7 +24,7 @@ Lecture 4/4 13:20
 
 | #       | Project(Link) | ZFR Page | Remarks |
 |---------|---------------|----------|---------|
-| 1.13:20 |               |          |         |
+| 1.13:20 | [Hands](https://github.com/Nexxado/ProjectHands)| [ZFR](https://github.com/Nexxado/ProjectHands/wiki/Iteration-0) |         |
 | 2.13:30 |               |          |         |
 
 Lecture Mahar 4/4 17:10
