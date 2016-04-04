@@ -6,7 +6,7 @@
 
 | Date  | Review      | Project Link  | Remarks |
 |-------|-------------|---------------|---------|
-|   4/4    |  [ZFR](https://github.com/talshi/Yerushalmit/wiki/Zero-Feature-Release-(ZFR))  | [Yerushalmit](https://github.com/talshi/Yerushalmit)         |         |
+|   4/4    |    |          |         |
 |   4/4    |        |            |          |
 
 Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
@@ -25,7 +25,7 @@ Lecture 4/4 13:20
 | #       | Project(Link) | ZFR Page | Remarks |
 |---------|---------------|----------|---------|
 | 1.13:20 | [Hands](https://github.com/Nexxado/ProjectHands)| [ZFR](https://github.com/Nexxado/ProjectHands/wiki/Iteration-0) |         |
-| 2.13:30 |               |          |         |
+| 2.13:30 | [ZFR](https://github.com/talshi/Yerushalmit/wiki/Zero-Feature-Release-(ZFR)) | [Yerushalmit](https://github.com/talshi/Yerushalmit) |         |
 
 Lecture Mahar 4/4 17:10
 
