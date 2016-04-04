@@ -14,7 +14,7 @@
 | 10 | [jerorg](https://github.com/talshi/jerorg) | [azure](http://taldev.azurewebsites.net)
 | 11 | [OutTOLearn] (https://github.com/katiapr/YotzimLilmod) | Undetermined
 | 12 | [DiffSign] (https://github.com/neviko/Different-sign-project.git) | Undetermined
-| 13 | [ChefsForPeace] (https://github.com/monder93/ChefsForPeace) | Undetermined
+| 13 | [ChefsForPeace] (https://github.com/monder93/ChefsForPeace) | [Application](http://chefsforpeace.azurewebsites.net/#/)
 | 14 | [Ein Prat] (https://github.com/Bu1ly/classProject) | Undetermined
 | 15 | [shoulder2shoulder] (https://github.com/oronsa/shoulder2shoulder.git) | Undetermined
 | 16 | [Itorerut] (https://github.com/talgarusi/Itorerut-Project.git) | Undetermined
