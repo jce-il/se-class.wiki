@@ -9,8 +9,8 @@
 |   14/03    |  [Inception][Inception-MadeinJLM-students]    |     [MadeinJLM-students]         |         |		
 |   28/03    |  [SDS][SDS-Itorerut Project]  | [Itorerut Project]         |         |		
 |   28/03    |  [SDS][SDS-Hands]       | [Hands]           |          |		 
-|   4/4    |    |          |         |
-|   4/4    |    |          |         |
+| 4/4 | [Hands](https://github.com/Nexxado/ProjectHands)| [ZFR](https://github.com/Nexxado/ProjectHands/wiki/Iteration-0) |         |
+| 4/4 | [Yerushalmit](https://github.com/talshi/Yerushalmit) | [ZFR](https://github.com/talshi/Yerushalmit/wiki/Zero-Feature-Release-(ZFR)) |         |
 
 Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
 
@@ -18,7 +18,7 @@ Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
 
 | Date  | Review      | Project Link  | Remarks |
 |-------|-------------|---------------|---------|
-|    4/4| [ZFR](https://github.com/oshritush/Speech-Therapy/wiki/iter0-zfr) |[Speech Therapy](https://github.com/oshritush/Speech-Therapy)               |         |
+2|    4/4| [ZFR](https://github.com/oshritush/Speech-Therapy/wiki/iter0-zfr) |[Speech Therapy](https://github.com/oshritush/Speech-Therapy)               |         |
 |    4/4| [ZFR](https://github.com/relimo/JumpAPP/wiki/ZFR) |[Jump_App](https://github.com/relimo/JumpAPP)    |         |
 
 
@@ -27,8 +27,7 @@ Lecture 4/4 13:20
 
 | #       | Project(Link) | ZFR Page | Remarks |
 |---------|---------------|----------|---------|
-| 1.13:20 | [Hands](https://github.com/Nexxado/ProjectHands)| [ZFR](https://github.com/Nexxado/ProjectHands/wiki/Iteration-0) |         |
-| 2.13:30 | [Yerushalmit](https://github.com/talshi/Yerushalmit) | [ZFR](https://github.com/talshi/Yerushalmit/wiki/Zero-Feature-Release-(ZFR)) |         |
+| | | | |
 
 Lecture Mahar 4/4 17:10
 
