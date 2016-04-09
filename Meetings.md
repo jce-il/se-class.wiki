@@ -13,6 +13,7 @@
 | 4/4 | [Yerushalmit](https://github.com/talshi/Yerushalmit) | [ZFR](https://github.com/talshi/Yerushalmit/wiki/Zero-Feature-Release-(ZFR)) |         |
 | 11/4 | [madeinJLM-Company](https://github.com/RoiZundak/madeJLM-Company)| [ZFR](https://github.com/RoiZundak/madeJLM-Company/wiki/ZFR) |         |
 |11/4| [RemindYou]||
+| 11/4 | [EasyVol](https://github.com/tomerach/EasyVol-SWE-Project) | [ZFR](https://github.com/tomerach/EasyVol-SWE-Project/wiki/ZFR) |
 
 Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
 
