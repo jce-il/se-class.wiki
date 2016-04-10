@@ -13,7 +13,6 @@
 | 4/4 | [Yerushalmit](https://github.com/talshi/Yerushalmit) | [ZFR](https://github.com/talshi/Yerushalmit/wiki/Zero-Feature-Release-(ZFR)) |         |
 | 11/4 | [madeinJLM-Company](https://github.com/RoiZundak/madeJLM-Company)| [ZFR](https://github.com/RoiZundak/madeJLM-Company/wiki/ZFR) |         |
 |11/4| [RemindYou]||
-| 11/4 | [EasyVol](https://github.com/tomerach/EasyVol-SWE-Project) | [ZFR](https://github.com/tomerach/EasyVol-SWE-Project/wiki/ZFR) |
 | 11/4 | [Seniors-In-Touchnology](https://github.com/afek590/Seniors-In-Touchnology) | [ZFR](https://github.com/afek590/Seniors-In-Touchnology/wiki/0-ZFR) |
 
 Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
@@ -31,6 +30,7 @@ Lecture 4/4 13:20 + 11/4 14:00
 | #       | Project(Link) | ZFR Page | Remarks |
 |---------|---------------|----------|---------|
 | 1| [Seniors-In-Touchnology](https://github.com/afek590/Seniors-In-Touchnology)| [ZFR](https://github.com/afek590/Seniors-In-Touchnology/wiki/0-ZFR)| |
+|2. 11/4 | [EasyVol](https://github.com/tomerach/EasyVol-SWE-Project) | [ZFR](https://github.com/tomerach/EasyVol-SWE-Project/wiki/ZFR) | |
 
 Lecture Mahar 4/4 17:10 + 11/4 16:00
 
