@@ -25,18 +25,18 @@ Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
 
 
 ## ZFR Reviews 
-Lecture 4/4 13:20
+Lecture 4/4 13:20 + 11/4 14:00
 
 | #       | Project(Link) | ZFR Page | Remarks |
 |---------|---------------|----------|---------|
 | | | | |
 
-Lecture Mahar 4/4 17:10
+Lecture Mahar 4/4 17:10 + 11/4 16:00
 
 | #       | Project(Link) | ZFR Page | Remarks |
 |---------|---------------|----------|---------|
 | 1.17:10 |               |          |         |
-| 3.17:20 |[Click-A-Table](https://github.com/navacohen90/Click-a-Table)| [ZFR](https://github.com/navacohen90/Click-a-Table/wiki/Iter-0-ZFR)         |         |
+| 2.17:20 |[Click-A-Table](https://github.com/navacohen90/Click-a-Table)| [ZFR](https://github.com/navacohen90/Click-a-Table/wiki/Iter-0-ZFR)         |         |
 
 Targil 5/4 10:00 or 14:00
 > Please registered in ordered way, following the last group and dont spread it.
