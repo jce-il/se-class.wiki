@@ -29,8 +29,8 @@ Lecture 4/4 13:20 + 11/4 14:00
 
 | #       | Project(Link) | ZFR Page | Remarks |
 |---------|---------------|----------|---------|
-| 1| [Seniors-In-Touchnology](https://github.com/afek590/Seniors-In-Touchnology)| [ZFR](https://github.com/afek590/Seniors-In-Touchnology/wiki/0-ZFR)| |
-|2. 11/4 | [EasyVol](https://github.com/tomerach/EasyVol-SWE-Project) | [ZFR](https://github.com/tomerach/EasyVol-SWE-Project/wiki/ZFR) | |
+| 1. 11.4| [Seniors-In-Touchnology](https://github.com/afek590/Seniors-In-Touchnology)| [ZFR](https://github.com/afek590/Seniors-In-Touchnology/wiki/0-ZFR)| 14:00 |
+|2. 11/4 | [EasyVol](https://github.com/tomerach/EasyVol-SWE-Project) | [ZFR](https://github.com/tomerach/EasyVol-SWE-Project/wiki/ZFR) |14:10 |
 |3. 11/4| [YotzimLilmod](https://github.com/katiapr/YotzimLilmod)|[ZFR](https://github.com/katiapr/YotzimLilmod/wiki/ZFR)| 14:20|
 |4. 11/4| [shoulder2shoulder](https://github.com/oronsa/shoulder2shoulder)|[ZFR](https://github.com/oronsa/shoulder2shoulder/wiki/ZFR)| 14:30|
 |5. 11/4 | [madeinJLM-Company](https://github.com/RoiZundak/madeJLM-Company)| [ZFR](https://github.com/RoiZundak/madeJLM-Company/wiki/ZFR) | 14:40|
