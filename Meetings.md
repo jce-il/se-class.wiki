@@ -11,9 +11,7 @@
 |   28/03    |  [SDS][SDS-Hands]       | [Hands]           |          |		 
 | 4/4 | [Hands](https://github.com/Nexxado/ProjectHands)| [ZFR](https://github.com/Nexxado/ProjectHands/wiki/Iteration-0) |         |
 | 4/4 | [Yerushalmit](https://github.com/talshi/Yerushalmit) | [ZFR](https://github.com/talshi/Yerushalmit/wiki/Zero-Feature-Release-(ZFR)) |         |
-| 11/4 | [madeinJLM-Company](https://github.com/RoiZundak/madeJLM-Company)| [ZFR](https://github.com/RoiZundak/madeJLM-Company/wiki/ZFR) |         |
-|11/4| [RemindYou]||
-| 11/4 | [Seniors-In-Touchnology](https://github.com/afek590/Seniors-In-Touchnology) | [ZFR](https://github.com/afek590/Seniors-In-Touchnology/wiki/0-ZFR) |
+| 11/4 | | |
 
 Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
 
