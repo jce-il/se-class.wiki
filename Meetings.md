@@ -22,6 +22,23 @@ Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
 |    4/4| [ZFR](https://github.com/relimo/JumpAPP/wiki/ZFR) |[Jump_App](https://github.com/relimo/JumpAPP)    |         |
 |    13/4| [ZFR](https://github.com/avigailab/GrinBOX/wiki/ZFR) |[GrinBOX](https://github.com/avigailab/GrinBOX)   |         |
 
+Iteration Reviews @Targil 
+> Please registered in ordered way, following the last group and dont spread it
+> Each group will register in the class where most of the members are sign into.
+> Do it from the beginning of the class!
+
+| #       | Project(Link) | ZFR Page | Remarks |
+|---------|---------------|----------|---------|
+| 1.      |               |          |         |
+| 2.      |               |          |         |
+
+Iteration Reviews @ Targil Mahar
+
+| #       | Project(Link) | ZFR Page | Remarks |
+|---------|---------------|----------|---------|
+| 1.      |               |          |         |
+| 2.      |               |          |         |
+
 
 ## ZFR Reviews 
 Lecture 4/4 13:20 + 11/4 14:00
@@ -54,24 +71,6 @@ Targil 5/4 10:00 or 14:00
 | 3. 10:20      |    [Itorerut Project](https://github.com/talgarusi/Itorerut-Project)           |  [ZFR](https://github.com/talgarusi/Itorerut-Project/wiki/iteration-0---ZFR)        |         |
 
 
-Targil 6/4 14:00
-> Please registered in ordered way, following the last group and dont spread it
-
-> Each group will register in the class where most of the members are sign into.
-
-> Do it from the beginning of the class!
-
-| #       | Project(Link) | ZFR Page | Remarks |
-|---------|---------------|----------|---------|
-| 1.      |               |          |         |
-| 3.      |               |          |         |
-
-Targil Mahar 6/4 18:??
-
-| #       | Project(Link) | ZFR Page | Remarks |
-|---------|---------------|----------|---------|
-| 1.      |               |          |         |
-| 3.      |               |          |         |
 
  
 [MadeinJLM-students]:https://github.com/moria0525/MadeinJLM-students.git 
