@@ -89,7 +89,7 @@ Targil 5/4 10:00 or 14:00
 
 | Date | Lab 1/2 | Project Link                | Iteration | Remarks |
 |------|---------|-----------------------------|-----------|---------|
-|      |         |                             |           |         |
+|    3/5 10:00  |    1     |         [Itorerut Project MVP Iteration](https://github.com/talgarusi/Itorerut-Project/wiki/Iteration-1---MVP)                  |   1        |         |
 
 ## SRS Reviews 
 21/3 13:00
