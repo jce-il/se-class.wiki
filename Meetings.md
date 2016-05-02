@@ -6,7 +6,7 @@
 | Date  | Time | Review      | Project Link  | Remarks |
 |-------|------|-------------|---------------|---------|
 |   03/05    |  10:00   |             |         |	|
-|   03/05    |  10:15   |   MVP          |    [Pina-Chama]     |	|
+|   03/05    |  10:15   |   [MVP](https://github.com/alonaya/Pina-Chama/wiki/MVP-(Iteration1))          |    [Pina-Chama]     |	|
 |   03/05    |  10:30   |             |         |	|
 |   03/05    |  14:00   |             |         |	|
 |   03/05    |  14:15   |             |         |	|
