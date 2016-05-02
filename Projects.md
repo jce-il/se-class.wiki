@@ -5,7 +5,7 @@
 | 1 | [madeJLM-Company][projectMadeJLM-repo] | [azure][projectMadeJLM-dep1] |
 | 2 | [MadeinJLM-Student] [5-wiki]| [Application] [5-azure] |
 | 3 | ['Hands'](https://github.com/Nexxado/ProjectHands) | Azure
-| 4 | [RemindYOU](https://github.com/flashxyz/RemindYou/) | Undetermined
+| 4 | [BookMe](https://github.com/flashxyz/BookMe/) | Undetermined
 | 5 | [Pina-Chama](https://github.com/alonaya/Pina-Chama) | [azure](http://pina-chama.azurewebsites.net)
 | 6 | [Amigos](https://github.com/einavshazo/Amigos.git) | Undetermined
 | 7 | [15-minutes](https://github.com/mohamadir/15-minutes) |  [azure][linkForAzure15Minutes]
