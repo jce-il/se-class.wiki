@@ -5,7 +5,7 @@
 
 | Date  | Time | Review      | Project Link  | Remarks |
 |-------|------|-------------|---------------|---------|
-|   03/05    |  10:00   |             |         |	|
+|   03/05    |  10:00   |        MVP     |     [Itorerut Project MVP Iteration](https://github.com/talgarusi/Itorerut-Project/wiki/Iteration-1---MVP)     |	|
 |   03/05    |  10:15   |   [MVP](https://github.com/alonaya/Pina-Chama/wiki/MVP-(Iteration1))          |    [Pina-Chama]     |	|
 |   03/05    |  10:30   |             |         |	|
 |   03/05    |  14:00   |             |         |	|
