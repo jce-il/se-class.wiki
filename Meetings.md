@@ -88,6 +88,7 @@ Targil 5/4 10:00 or 14:00
 ## Iteration Reviews - Targil
 
 > *RULES*
+
 > You can only register in Lab hours (need my permission otherwise)
 
 > Lab Hours: Tuesday at 10:00-11:00 , 14:00-15:00
