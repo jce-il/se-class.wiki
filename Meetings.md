@@ -1,6 +1,7 @@
 
 **Please preview before saving the page**
 ## Iterations Reviews at the Lab
+> Please list yourself sequentially from start of each lab 
 | Date  | Time | Review      | Project Link  | Remarks |
 |-------|------|-------------|---------------|---------|
 |   03/05    |  10:00   |             |         |	|
