@@ -87,6 +87,15 @@ Targil 5/4 10:00 or 14:00
 
 ## Iteration Reviews - Targil
 
+> *RULES*
+> You can only register in Lab hours (need my permission otherwise)
+
+> Lab Hours: Tuesday at 10:00-11:00 , 14:00-15:00
+
+> Wednesday at 14:00-15:00
+
+> Please register sequentially   
+
 | Date | Lab 1/2 | Project Link                | Iteration | Remarks |
 |------|---------|-----------------------------|-----------|---------|
 |    3/5 10:00  |    1     |         [Itorerut Project MVP Iteration](https://github.com/talgarusi/Itorerut-Project/wiki/Iteration-1---MVP)                  |   1        |         |
