@@ -1,19 +1,6 @@
 
 **Please preview before saving the page**
-## Iterations Reviews at the Lab
-> Please list yourself sequentially from start of each lab 
 
-| Date  | Time | Review      | Project Link  | Remarks |
-|-------|------|-------------|---------------|---------|
-|   03/05    |  10:00   |        MVP     |     [Itorerut Project MVP Iteration](https://github.com/talgarusi/Itorerut-Project/wiki/Iteration-1---MVP)     |	|
-|   03/05    |  10:15   |   [MVP](https://github.com/alonaya/Pina-Chama/wiki/MVP-(Iteration1))          |    [Pina-Chama]     |	|
-|   03/05    |  10:30   |             |         |	|
-|   03/05    |  14:00   |             |         |	|
-|   03/05    |  14:15   |             |         |	|
-|   03/05    |  14:30   |             |         |	|
-|   04/05    |  14:00   |             |         |	|
-|   04/05    |  14:15   |             |         |	|
-|   04/05    |  14:30   |             |         |	|
 ## Reviews at Class 
 (each project need to register for at least two reviews - not incl. Idea~~, SRS~~ and final)
 
@@ -103,6 +90,7 @@ Targil 5/4 10:00 or 14:00
 | Date | Lab 1/2 | Project Link                | Iteration | Remarks |
 |------|---------|-----------------------------|-----------|---------|
 |    3/5 10:00  |    1     |         [Itorerut Project MVP Iteration](https://github.com/talgarusi/Itorerut-Project/wiki/Iteration-1---MVP)                  |   1        |         |
+10:15   |   [MVP](https://github.com/alonaya/Pina-Chama/wiki/MVP-(Iteration1))          |    [Pina-Chama]     |	1 |
 
 ## SRS Reviews 
 21/3 13:00
