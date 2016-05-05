@@ -7,7 +7,7 @@
 | 3 | ['Hands'](https://github.com/Nexxado/ProjectHands) | Azure
 | 4 | [BookMe](https://github.com/flashxyz/BookMe/) | Undetermined
 | 5 | [Pina-Chama](https://github.com/alonaya/Pina-Chama) | [azure](http://pina-chama.azurewebsites.net)
-| 6 | [Amigos](https://github.com/einavshazo/Amigos.git) | Undetermined
+| 6 | [Naot learning](https://github.com/einavshazo/Naot_learning.git) | Undetermined
 | 7 | [15-minutes](https://github.com/mohamadir/15-minutes) |  [azure][linkForAzure15Minutes]
 | 8 | [Seniors-In-Touchnology](https://github.com/afek590/Seniors-In-Touchnology) | [azure](http://seniorsintouchnology.azurewebsites.net/)
 | 9 | [EasyVol](https://github.com/tomerach/EasyVol-SWE-Project) | Undetermined
