@@ -2,7 +2,8 @@
 **Please preview before saving the page**
 
 ## Reviews at Class 
-(each project need to register for at least two reviews - not incl. Idea~~, SRS~~ and final)
+Max. 2 at each class, ask lecturer if more slots possible.<br/>
+each project need to register for at least two reviews - not incl. Idea~~, SRS~~ and final
 
 | Date  | Review      | Project Link  | Remarks |
 |-------|-------------|---------------|---------|
