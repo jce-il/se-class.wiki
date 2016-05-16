@@ -14,7 +14,7 @@
 | 11/4 | | |
 | 2/5 |[MadeinJLM-students]  | [MVP][MVP-MadeinJLM-students] | |
 |16/5 |[BookMe](https://github.com/flashxyz/BookMe)  | [MVP](https://github.com/flashxyz/BookMe/wiki/Iteration-1-MVP) |
-|16/5 |[shoulder2shoulder](https://github.com/oronsa/shoulder2shoulder)  | [MVP] (https://github.com/oronsa/shoulder2shoulder/wiki/MVP) |
+|23/5 |[shoulder2shoulder](https://github.com/oronsa/shoulder2shoulder)  | [MVP] (https://github.com/oronsa/shoulder2shoulder/wiki/MVP) |
 |23/5 |[Pina-Chama](https://github.com/alonaya/Pina-Chama)  | [Iteration2] (https://github.com/alonaya/Pina-Chama/wiki/MLS-(Iteration2)) ||
 
 Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
