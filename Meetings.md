@@ -109,6 +109,7 @@ Targil 5/4 10:00 or 14:00
 | 10/5 10:00 | 1 | [Yerushalmit](https://github.com/talshi/Yerushalmit/wiki/Itr1_Minimum-Viable-Product-(MVP)) | 1 | |
 | 10/5 10:15 | 1 | [ChefsForPeace](https://github.com/monder93/ChefsForPeace/wiki/Iteration-0---ZFR) | 0 | | 
 | 10/5 10:30 | 1 | [madeinJLM-Company](http://job.madeinjlm.org/madeJLM-Company/ActiveC/V0.1/#/) | 1 | | 
+|17/5 11:00| 1|  [shoulder2shoulder](https://github.com/oronsa/shoulder2shoulder/wiki/MVP)| 1||
 | 17/5 10:00 | 1 | [Yerushalmit](https://github.com/talshi/Yerushalmit/wiki/Itr2_Database-and-Mapify-Plugin) | 2 | | 
 | 17/5 10:15 | 1 | [15 minutes](https://github.com/mohamadir/15-minutes/wiki/MVP) | 1 | |
 |17/5 10:30| 1| [MadeinJLM-students](https://github.com/moria0525/MadeinJLM-students/wiki/Iteration-2)|2||
