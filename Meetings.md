@@ -120,8 +120,8 @@ Targil 5/4 10:00 or 14:00
 ## Iteration Reviews - Targil Machar
 | Date | Lab 1/2 | Project Link                | Iteration | Remarks |
 |------|---------|-----------------------------|-----------|---------|
-|    18/5 20:00  |    1     |         [JumpApp](https://github.com/relimo/JumpAPP)                  |   1        |    
-|    18/5 20:15  |    1     |         [GrinBox](https://github.com/avigailab/GrinBOX)                  |   1        |              |    18/5 20:30  |    1     |            |   1      |
+|    18/5 20:00  |    1     |         [JumpApp](https://github.com/relimo/JumpAPP)                  |   1        | |   
+|    18/5 20:15  |    1     |         [GrinBox](https://github.com/avigailab/GrinBOX)                  |   1        | |             |    18/5 20:30  |    1     |         [Click-A-Table](https://github.com/navacohen90/Click-a-Table)   |   1      ||
 
 ## SRS Reviews 
 21/3 13:00
