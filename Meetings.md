@@ -132,6 +132,7 @@ Targil 5/4 10:00 or 14:00
 | Date  | Project Link                | Iteration | Remarks |
 |------|-----------------------------|-----------|---------|
 |    23/5 15:15     |         [JumpApp](https://github.com/relimo/JumpAPP)                  |  2        | | 
+|    30/5 16:30     |         [Click-A-Table](https://github.com/navacohen90/Click-a-Table) |  2        | | 
 
 
 ## SRS Reviews 
