@@ -117,7 +117,7 @@ Targil 5/4 10:00 or 14:00
 |17/5 10:30| 1| [MadeinJLM-students](https://github.com/moria0525/MadeinJLM-students/wiki/Iteration-2)|2||
 |17/5 14:00| 1|  [Diff-Sign](https://github.com/neviko/Diff-sign-project)| 0||
 |17/5 14:15| 1|  [Ein-Prat](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership)| 1||
-|24/5| 1|  [MadeinJLM-Company] (http://job.madeinjlm.org/madeJLM-Company/ActiveC/V0.1/#/) |2||
+|24/5 14:30| 1|  [MadeinJLM-Company] (http://job.madeinjlm.org/madeJLM-Company/ActiveC/V0.1/#/) |2||
 
 
 ## Iteration Reviews - Targil Machar
