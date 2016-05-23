@@ -25,7 +25,7 @@
 |---|---------------------------|------------|
 | 1 |  [Click-a-Table] [Click-a-Table-repo]  | [azure][project2-depl] |
 | 2 | [GrinBOX][grinbox-repo] |  |
-| 3 | [Paleta] [paleta-repo]|  |
+| 3 | [Paleta] [paleta-repo]| [azure] [paleta-azure] |
 | 4 | [Speech-Therapy] (https://github.com/oshritush/seproject-team-template)|  |
 | 5 | [jump_app](https://github.com/relimo/JumpAPP/) |  |
 | 6 | [tmura](https://github.com/hannahbenhamou94/project-tmura) |  |
@@ -45,5 +45,5 @@ Link example: ```[project1-repo]: https://google.com```
 [5-azure]: http://mockup-jlm.azurewebsites.net/mockup/#/
 
 [paleta-repo]: https://github.com/Buzz2000/Paleta
-
+[paleta-azure]:http://paletapublishing.azurewebsites.net/#/home
 [[PastProjects]]
