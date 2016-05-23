@@ -15,7 +15,6 @@ each project need to register for at least two reviews - not incl. Idea~~, SRS~~
 | 11/4 | | |
 | 2/5 |[MadeinJLM-students]  | [MVP][MVP-MadeinJLM-students] | |
 |16/5 |[BookMe](https://github.com/flashxyz/BookMe)  | [MVP](https://github.com/flashxyz/BookMe/wiki/Iteration-1-MVP) |
-|23/5 |[shoulder2shoulder](https://github.com/oronsa/shoulder2shoulder)  | [MVP] (https://github.com/oronsa/shoulder2shoulder/wiki/MVP) |
 |23/5 |[Pina-Chama](https://github.com/alonaya/Pina-Chama)  | [Iteration2] (https://github.com/alonaya/Pina-Chama/wiki/MLS-(Iteration2)) ||
 |23/5| [EasyVol](https://github.com/tomerach/EasyVol-SWE-Project) | [MVP](https://github.com/tomerach/EasyVol-SWE-Project/wiki/Iter-1) |
 |23/5| [15 minutes](https://github.com/mohamadir/15-minutes) | [MVP](https://github.com/mohamadir/15-minutes/wiki/MVP) |
