@@ -127,7 +127,7 @@ Targil 5/4 10:00 or 14:00
 |    18/5 20:00  |    1     |         [JumpApp](https://github.com/relimo/JumpAPP)                  |   1        | | 
 |    18/5 20:30  |    1     |         [Click-A-Table](https://github.com/navacohen90/Click-a-Table)   |   1      ||  
 |    18/5 20:15  |    1     |         [GrinBox](https://github.com/avigailab/GrinBOX)                  |   1        | | 
-|    18/5 20:15  |    1     |         [Speech Therapy](https://github.com/oshritush/Speech-Therapy)                  |   1        | | 
+|    25/5 20:00  |    1     |         [Speech Therapy](https://github.com/oshritush/Speech-Therapy)                  |   1        | | 
 
 ## Iteration Reviews - Machar
 | Date  | Project Link                | Iteration | Remarks |
