@@ -113,11 +113,12 @@ Targil 5/4 10:00 or 14:00
 |17/5 11:00| 1|  [shoulder2shoulder](https://github.com/oronsa/shoulder2shoulder/wiki/MVP)| 1||
 | 17/5 10:00 | 1 | [Yerushalmit](https://github.com/talshi/Yerushalmit/wiki/Itr2_Database-and-Mapify-Plugin) | 2 | | 
 | 17/5 10:15 | 1 | [15 minutes](https://github.com/mohamadir/15-minutes/wiki/MVP) | 1 | |
-|17/5 10:30| 1| [MadeinJLM-students](https://github.com/moria0525/MadeinJLM-students/wiki/Iteration-2)|2||
+|17/5 10:30| 1| [MadeinJLM-students](https://github.com/moria0525/MadeinJLM-students/wiki/Iteration-2-BPA)|2||
 |17/5 14:00| 1|  [Diff-Sign](https://github.com/neviko/Diff-sign-project)| 0||
 |24/5 14:00| 1|  [Ein-Prat](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership)| 1||
 |24/5 10:30| 1|  [Seniors In Touchnology] (https://github.com/afek590/Seniors-In-Touchnology/wiki/1-MVP) |1||
 |25/5 14:00| 1|  [MadeinJLM-Company] (http://job.madeinjlm.org/madeJLM-Company/ActiveC/V0.1/#/) |2||
+|31/5 10:30| 1| [MadeinJLM-students](https://github.com/moria0525/MadeinJLM-students/wiki/Iteration-3-PES)|3||
 
 
 
