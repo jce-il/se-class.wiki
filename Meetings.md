@@ -29,7 +29,8 @@ Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
 | Date  | Review      | Project Link  | Remarks |
 |-------|-------------|---------------|---------|
 |    4/4| [ZFR](https://github.com/relimo/JumpAPP/wiki/ZFR) |[Jump_App](https://github.com/relimo/JumpAPP)    |         |
-|    13/4| [ZFR](https://github.com/avigailab/GrinBOX/wiki/ZFR) |[GrinBOX](https://github.com/avigailab/GrinBOX)   |         |
+|  23/05| [ZFR](https://github.com/Buzz2000/Paleta/wiki/ZFR)|[Paleta](https://github.com/Buzz2000/Paleta)     |         |
+|  30/05| [MVP](https://github.com/Buzz2000/Paleta/wiki/MVP)|[Paleta](https://github.com/Buzz2000/Paleta)     |         |
 
 Iteration Reviews @Targil 
 > Please registered in ordered way, following the last group and dont spread it
