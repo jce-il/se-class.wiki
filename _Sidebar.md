@@ -1,7 +1,8 @@
-* [[Home]]
+* Wiki [[Home]]
     * [[Projects]] and teams
-	* [[Meetings]]
-* [Materials](http://jce-il.github.io/se-class16b)    
+    * [[Meetings]]
+    * [Template Repo.](https://github.com/robi-y/seproject-team-template)
+* [Materials Site](http://jce-il.github.io/se-class16b)    
     * [Schedule](http://jce-il.github.io/se-class16b/schedule/)
     * [Project](http://jce-il.github.io/se-class16b/project/)
 * **[Peer Evaluation](https://goo.gl/zvzpT1)**
