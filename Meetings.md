@@ -123,6 +123,7 @@ Targil 5/4 10:00 or 14:00
 |24/5 10:30| 1|  [Seniors In Touchnology] (https://github.com/afek590/Seniors-In-Touchnology/wiki/1-MVP) |1||
 |25/5 14:00| 1|  [MadeinJLM-Company] (http://job.madeinjlm.org/madeJLM-Company/ActiveC/V0.1/#/) |2||
 |31/5 10:00| 1| [MadeinJLM-students](https://github.com/moria0525/MadeinJLM-students/wiki/Iteration-3-PES)|3||
+|31/5 10:30| 1| [Yerushalmit](https://github.com/talshi/Yerushalmit/wiki/Itr3_Content,-UI-and-Mapify) |3||
 |31/5 14:00|1|  [Naot Learning](https://github.com/einavshazo/Naot_learning/wiki/MVP)|1||
 |1/6 14:00| 1| [ChefsForPeace](https://github.com/monder93/ChefsForPeace/wiki/Iteration-1---MVP)|1||
 
