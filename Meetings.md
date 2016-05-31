@@ -21,6 +21,7 @@ each project need to register for at least two reviews - not incl. Idea~~, SRS~~
 |30/5| [Yerushalmit](https://github.com/talshi/Yerushalmit) | [Iteration 3 - Content, UI and Mapify](https://github.com/talshi/Yerushalmit/wiki/Itr3_Content,-UI-and-Mapify) |
 |30/5| [shoulder2shoulder](https://github.com/oronsa/shoulder2shoulder) | [TDD](https://github.com/oronsa/shoulder2shoulder/wiki/TDD) |
 |30/5| [PinaChama](https://github.com/alonaya/Pina-Chama) | [Iteration 3](https://github.com/alonaya/Pina-Chama/wiki/GRMP-(Iteration3)) |
+|6/6| [Diff-Sign](https://github.com/neviko/Diff-sign-project) | [Iteration 2](https://github.com/neviko/Diff-sign-project/wiki/iterations-2) |
 
 Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
 
@@ -126,7 +127,6 @@ Targil 5/4 10:00 or 14:00
 |31/5 10:30| 1| [Yerushalmit](https://github.com/talshi/Yerushalmit/wiki/Itr3_Content,-UI-and-Mapify) |3||
 |31/5 14:00|1|  [Naot Learning](https://github.com/einavshazo/Naot_learning/wiki/MVP)|1||
 |1/6 14:00| 1| [ChefsForPeace](https://github.com/monder93/ChefsForPeace/wiki/Iteration-1---MVP)|1||
-|6/6 14:00|1 | [Diff-Sign](https://github.com/neviko/Diff-sign-project)|2|
 
 ## Iteration Reviews - Targil Machar
 | Date | Lab 1/2 | Project Link                | Iteration | Remarks |
