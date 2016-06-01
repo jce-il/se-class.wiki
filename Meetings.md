@@ -144,7 +144,7 @@ Targil 5/4 10:00 or 14:00
 |    23/5 15:15     |         [JumpApp](https://github.com/relimo/JumpAPP)                  |  2        | | 
 |    30/5 16:30     |         [Click-A-Table](https://github.com/navacohen90/Click-a-Table) |  2        | |
 |    30/5 17:15     |         [JumpApp](https://github.com/relimo/JumpAPP)                  |  3        | |
-|    1/6 20:00    |         [Click-A-Table](https://github.com/avigailab/GrinBOX/wiki/Iteration2) |  2        | | 
+|    1/6 20:00    |         [GRINBOX](https://github.com/avigailab/GrinBOX/wiki/Iteration2) |  2        | | 
 
 
 ## SRS Reviews 
