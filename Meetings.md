@@ -33,7 +33,7 @@ Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
 |    4/4| [ZFR](https://github.com/relimo/JumpAPP/wiki/ZFR) |[Jump_App](https://github.com/relimo/JumpAPP)    |         |
 |  23/05| [ZFR](https://github.com/Buzz2000/Paleta/wiki/ZFR)|[Paleta](https://github.com/Buzz2000/Paleta)     |         |
 |  30/05| [MVP](https://github.com/Buzz2000/Paleta/wiki/MVP)|[Paleta](https://github.com/Buzz2000/Paleta)     |         |
-| 01/06| [MVP](https://github.com/hannahbenhamou94/project-tmura/wiki/iter0-zfr)|[tmura](https://github.com/hannahbenhamou94/project-tmura)    |         |
+| 01/06| [ZFR](https://github.com/hannahbenhamou94/project-tmura/wiki/iter0-zfr)|[tmura](https://github.com/hannahbenhamou94/project-tmura)    |         |
 Iteration Reviews @Targil 
 > Please registered in ordered way, following the last group and dont spread it
 > Each group will register in the class where most of the members are sign into.
