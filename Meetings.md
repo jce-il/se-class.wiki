@@ -23,6 +23,7 @@ each project need to register for at least two reviews - not incl. Idea~~, SRS~~
 |30/5| [PinaChama](https://github.com/alonaya/Pina-Chama) | [Iteration 3](https://github.com/alonaya/Pina-Chama/wiki/GRMP-(Iteration3)) |
 |6/6| [Diff-Sign](https://github.com/neviko/Diff-sign-project) | [Iteration 2](https://github.com/neviko/Diff-sign-project/wiki/iterations-2) |
 |13/6| [Seniors-In-Touchnology](https://github.com/afek590/Seniors-In-Touchnology) | [Iteration 2- Client Side Experience](https://github.com/afek590/Seniors-In-Touchnology/wiki/2-CSE) |
+|13/6| [EasyVol](https://github.com/tomerach/EasyVol-SWE-Project) | [Iteration 2](https://github.com/tomerach/EasyVol-SWE-Project/wiki/Iter-2) |
 
 Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
 
