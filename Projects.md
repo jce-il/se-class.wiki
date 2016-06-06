@@ -26,7 +26,7 @@
 | 1 |  [Click-a-Table] [Click-a-Table-repo]  | [azure][project2-depl] |
 | 2 | [GrinBOX][grinbox-repo] |  |
 | 3 | [Paleta] [paleta-repo]| [azure] [paleta-azure] |
-| 4 | [Speech-Therapy] (https://github.com/oshritush/seproject-team-template)|  |
+| 4 | [Speech-Therapy] (https://github.com/oshritush/seproject-team-template)| [azure] (http://speechtherapis.azurewebsites.net/app/#/home ) |
 | 5 | [jump_app](https://github.com/relimo/JumpAPP/) |  |
 | 6 | [tmura](https://github.com/hannahbenhamou94/project-tmura) |  |
 | 7 |[cheseDrive](https://github.com/leaak/cheseDrive/wiki)  |  |
