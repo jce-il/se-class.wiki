@@ -24,6 +24,7 @@ each project need to register for at least two reviews - not incl. Idea~~, SRS~~
 |6/6| [Diff-Sign](https://github.com/neviko/Diff-sign-project) | [Iteration 2](https://github.com/neviko/Diff-sign-project/wiki/iterations-2) |
 |13/6| [Seniors-In-Touchnology](https://github.com/afek590/Seniors-In-Touchnology) | [Iteration 2- Client Side Experience](https://github.com/afek590/Seniors-In-Touchnology/wiki/2-CSE) |
 |13/6| [EasyVol](https://github.com/tomerach/EasyVol-SWE-Project) | [Iteration 2](https://github.com/tomerach/EasyVol-SWE-Project/wiki/Iter-2) |
+|13/6| [Itorerut-Project](https://github.com/talgarusi/Itorerut-Project) | [Iteration 2](https://github.com/talgarusi/Itorerut-Project/wiki/Iteration-2---Events-Feature) |
 
 Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
 
@@ -129,6 +130,8 @@ Targil 5/4 10:00 or 14:00
 |31/5 10:30| 1| [Yerushalmit](https://github.com/talshi/Yerushalmit/wiki/Itr3_Content,-UI-and-Mapify) |3||
 |31/5 14:00|1|  [Naot Learning](https://github.com/einavshazo/Naot_learning/wiki/MVP)|1||
 |1/6 14:00| 1| [ChefsForPeace](https://github.com/monder93/ChefsForPeace/wiki/Iteration-1---MVP)|1||
+|14/6 10:00| 1| [Itorerut-Project](https://github.com/talgarusi/Itorerut-Project/wiki/Iteration-3---Tasks-Feature)|3||
+|15/6 14:00| 1| [Itorerut-Project](https://github.com/talgarusi/Itorerut-Project/wiki/Iteration-4---Dashboard)|4||
 
 ## Iteration Reviews - Targil Machar
 | Date | Lab 1/2 | Project Link                | Iteration | Remarks |
