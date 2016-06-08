@@ -131,8 +131,8 @@ Targil 5/4 10:00 or 14:00
 |31/5 14:00|1|  [Naot Learning](https://github.com/einavshazo/Naot_learning/wiki/MVP)|1||
 |1/6 14:00| 1| [ChefsForPeace](https://github.com/monder93/ChefsForPeace/wiki/Iteration-1---MVP)|1||
 |14/6 10:00| 1| [Itorerut-Project](https://github.com/talgarusi/Itorerut-Project/wiki/Iteration-3---Tasks-Feature)|3||
-|15/6 14:00| 1| [Itorerut-Project](https://github.com/talgarusi/Itorerut-Project/wiki/Iteration-4---Dashboard)|4||
-|15/6 14:30| 1| [MadeinJLM-students](https://github.com/moria0525/MadeinJLM-students/wiki/Iteration-4-SMF)|4||
+|15/6 14:00| 1| [MadeinJLM-students](https://github.com/moria0525/MadeinJLM-students/wiki/Iteration-4-SMF)|4||
+|15/6 14:30| 1| [Itorerut-Project](https://github.com/talgarusi/Itorerut-Project/wiki/Iteration-4---Dashboard)|4||
 
 ## Iteration Reviews - Targil Machar
 | Date | Lab 1/2 | Project Link                | Iteration | Remarks |
