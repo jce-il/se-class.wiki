@@ -142,6 +142,7 @@ Targil 5/4 10:00 or 14:00
 |    18/5 20:15  |    1     |         [GrinBox](https://github.com/avigailab/GrinBOX)                  |   1        | | 
 |    25/5 20:00  |    1     |         [Speech Therapy](https://github.com/oshritush/Speech-Therapy)         | 1||         |    1/6  19:45  |    1     |         [JumpApp](https://github.com/relimo/JumpAPP)|    3     |   |
 |    1/6  20:00  |    1     |         [Speech Therapy](https://github.com/oshritush/Speech-Therapy)         | 1||   
+|     8/6 20:00 |1|                  [Speech Therapy] (https://github.com/oshritush/Speech-Therapy)          |1||
 ## Iteration Reviews - Machar
 | Date  | Project Link                | Iteration | Remarks |
 |------|-----------------------------|-----------|---------|
@@ -149,7 +150,6 @@ Targil 5/4 10:00 or 14:00
 |    30/5 16:30     |         [Click-A-Table](https://github.com/navacohen90/Click-a-Table) |  2        | |
 |    30/5 17:15     |         [JumpApp](https://github.com/relimo/JumpAPP)                  |  3        | |
 |    1/6 20:00    |         [GRINBOX](https://github.com/avigailab/GrinBOX/wiki/Iteration2) |  2        | | 
-
 
 ## SRS Reviews 
 21/3 13:00
