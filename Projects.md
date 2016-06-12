@@ -10,7 +10,7 @@
 | 6 | [Naot learning](https://github.com/einavshazo/Naot_learning.git) | Undetermined
 | 7 | [15-minutes](https://github.com/mohamadir/15-minutes) |  [azure][linkForAzure15Minutes]
 | 8 | [Seniors-In-Touchnology](https://github.com/afek590/Seniors-In-Touchnology) | [azure](http://seniorsintouchnology.azurewebsites.net/)
-| 9 | [EasyVol](https://github.com/tomerach/EasyVol-SWE-Project) | Undetermined
+| 9 | [EasyVol](https://github.com/tomerach/EasyVol-SWE-Project) | [azure](http://easyvol.azurewebsites.net/)
 | 10 | [Yerushalmit](https://github.com/talshi/Yerushalmit) | [GoDaddy](http://yerushalmitmovement.com)
 | 11 | [OutTOLearn] (https://github.com/katiapr/YotzimLilmod) | Undetermined
 | 12 | [DiffSign] (https://github.com/neviko/Different-sign-project.git) | [Azure](http://shay-proj.azurewebsites.net/)
