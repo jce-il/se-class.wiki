@@ -28,7 +28,7 @@ each project need to register for at least two reviews - not incl. Idea~~, SRS~~
 |13/6| [Naot Learning] (https://github.com/einavshazo/Naot_learning) | [Iteration 2](https://github.com/einavshazo/Naot_learning/wiki/HPM---Handling-Passwords-and-Merging)
 |13/6| [MadeInJLM-Company] (https://github.com/RoiZundak/madeJLM-Company) | [Iteration 3](https://github.com/RoiZundak/madeJLM-Company/wiki/SIS)
 |13/6| [Diff-Sign](https://github.com/neviko/Diff-sign-project) | [Iteration 2](https://github.com/neviko/Diff-sign-project/wiki/iterations-2) |
-
+|13/6| [ChefsForPeace](https://github.com/monder93/ChefsForPeace) | [Iteration 2](https://github.com/monder93/ChefsForPeace/wiki/Iteration-2---MAE) |
 
 Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
 
