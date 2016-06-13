@@ -129,7 +129,7 @@ Targil 5/4 10:00 or 14:00
 |14/6 10:00| 1| [Itorerut-Project](https://github.com/talgarusi/Itorerut-Project/wiki/Iteration-3---Tasks-Feature)|3||
 |14/6 10:15| 1| [ChefsForPeace](https://github.com/monder93/ChefsForPeace/wiki/Iteration-3---NGM)|3||
 |14/6 10:30| 1| [Yerushalmit](https://github.com/talshi/Yerushalmit/wiki/Itr4_Wordpress-template,-Plugin-installation-and-tests)|4||
-|14/6 11:00| 1| [PinaChama](https://github.com/alonaya/Pina-Chama/wiki/GVBS-(Iteration4))|4||
+|14/6 12:30| 1| [PinaChama](https://github.com/alonaya/Pina-Chama/wiki/GVBS-(Iteration4))|4||
 |14/6 14:10| 1| [Naot Learning](https://github.com/einavshazo/Naot_learning/wiki/HPM---Handling-Passwords-and-Merging)|3||
 |14/6 14:20| 1| [15 minutes](https://github.com/mohamadir/15-minutes/wiki/CS)|2||
 |14/6 14:30| 1|[YotzimLilmod] (https://github.com/katiapr/YotzimLilmod) |3||
