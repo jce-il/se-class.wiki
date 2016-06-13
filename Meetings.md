@@ -21,7 +21,7 @@ each project need to register for at least two reviews - not incl. Idea~~, SRS~~
 |30/5| [Yerushalmit](https://github.com/talshi/Yerushalmit) | [Iteration 3 - Content, UI and Mapify](https://github.com/talshi/Yerushalmit/wiki/Itr3_Content,-UI-and-Mapify) |
 |30/5| [shoulder2shoulder](https://github.com/oronsa/shoulder2shoulder) | [TDD](https://github.com/oronsa/shoulder2shoulder/wiki/TDD) |
 |30/5| [PinaChama](https://github.com/alonaya/Pina-Chama) | [Iteration 3](https://github.com/alonaya/Pina-Chama/wiki/GRMP-(Iteration3)) |
-|13/6| [Seniors-In-Touchnology](https://github.com/afek590/Seniors-In-Touchnology) | [Iteration 2- Client Side Experience](https://github.com/afek590/Seniors-In-Touchnology/wiki/2-CSE) |
+|13/6| [Seniors-In-Touchnology](https://github.com/afek590/Seniors-In-Touchnology) | [Iteration 2](https://github.com/afek590/Seniors-In-Touchnology/wiki/2-CSE) |
 |13/6| [EasyVol](https://github.com/tomerach/EasyVol-SWE-Project) | [Iteration 3](https://github.com/tomerach/EasyVol-SWE-Project/wiki/Iter-3) |
 |13/6| [Itorerut-Project](https://github.com/talgarusi/Itorerut-Project) | [Iteration 2](https://github.com/talgarusi/Itorerut-Project/wiki/Iteration-2---Events-Feature) |
 |13/6| [Naot Learning] (https://github.com/einavshazo/Naot_learning) | [Iteration 2](https://github.com/einavshazo/Naot_learning/wiki/HPM---Handling-Passwords-and-Merging)
@@ -31,6 +31,7 @@ each project need to register for at least two reviews - not incl. Idea~~, SRS~~
 
 |13/6| [15 minutes](https://github.com/mohamadir/15-minutes) | [Iteration 2](http://www.panet.co.il/series/home/25504/1/230046) |
 |13/6| [shoulder2shoulder](https://github.com/oronsa/shoulder2shoulder) | [Iteration 3](https://github.com/oronsa/shoulder2shoulder/wiki/MAF) |
+|20/6| [Seniors-In-Touchnology](https://github.com/afek590/Seniors-In-Touchnology) | [Iteration 3](https://github.com/afek590/Seniors-In-Touchnology/wiki/3-DUI) |
 
 Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
 
