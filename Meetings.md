@@ -30,7 +30,7 @@ each project need to register for at least two reviews - not incl. Idea~~, SRS~~
 |13/6| [ChefsForPeace](https://github.com/monder93/ChefsForPeace) | [Iteration 2](https://github.com/monder93/ChefsForPeace/wiki/Iteration-2---MAE) |
 |13/6| [YotzimLilmod] (https://github.com/katiapr/YotzimLilmod) | [Iteration 3](https://github.com/katiapr/YotzimLilmod/wiki/Iteration-3)
 |13/6| [15 minutes](https://github.com/mohamadir/15-minutes) | [Iteration 2](http://www.panet.co.il/series/home/25504/1/230046) |
-
+|13/6| [shoulder2shoulder](https://github.com/oronsa/shoulder2shoulder) | [Iteration 3](https://github.com/oronsa/shoulder2shoulder/wiki/MAF) |
 
 Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
 
