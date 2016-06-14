@@ -24,7 +24,7 @@ each project need to register for at least two reviews - not incl. Idea~~, SRS~~
 |13/6| [Seniors-In-Touchnology](https://github.com/afek590/Seniors-In-Touchnology) | [Iteration 2](https://github.com/afek590/Seniors-In-Touchnology/wiki/2-CSE) |
 |13/6| [EasyVol](https://github.com/tomerach/EasyVol-SWE-Project) | [Iteration 3](https://github.com/tomerach/EasyVol-SWE-Project/wiki/Iter-3) |
 |13/6| [Itorerut-Project](https://github.com/talgarusi/Itorerut-Project) | [Iteration 2](https://github.com/talgarusi/Itorerut-Project/wiki/Iteration-2---Events-Feature) |
-|13/6| [Naot Learning] (https://github.com/einavshazo/Naot_learning/wiki/Iter2-HBT) | [Iteration 2](https://github.com/einavshazo/Naot_learning/wiki/HPM---Handling-Passwords-and-Merging)
+|13/6| [Naot Learning] (https://github.com/einavshazo/Naot_learning) | [Iteration 2](https://github.com/einavshazo/Naot_learning/wiki/Iter2-HBT)
 |13/6| [MadeInJLM-Company] (https://github.com/RoiZundak/madeJLM-Company) | [Iteration 3](https://github.com/RoiZundak/madeJLM-Company/wiki/SIS)
 |13/6| [Diff-Sign](https://github.com/neviko/Diff-sign-project) | [Iteration 2](https://github.com/neviko/Diff-sign-project/wiki/iterations-2) |
 |13/6| [ChefsForPeace](https://github.com/monder93/ChefsForPeace) | [Iteration 2](https://github.com/monder93/ChefsForPeace/wiki/Iteration-2---MAE) |
