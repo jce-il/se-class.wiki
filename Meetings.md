@@ -24,7 +24,7 @@ each project need to register for at least two reviews - not incl. Idea~~, SRS~~
 |13/6| [Seniors-In-Touchnology](https://github.com/afek590/Seniors-In-Touchnology) | [Iteration 2](https://github.com/afek590/Seniors-In-Touchnology/wiki/2-CSE) |
 |13/6| [EasyVol](https://github.com/tomerach/EasyVol-SWE-Project) | [Iteration 3](https://github.com/tomerach/EasyVol-SWE-Project/wiki/Iter-3) |
 |13/6| [Itorerut-Project](https://github.com/talgarusi/Itorerut-Project) | [Iteration 2](https://github.com/talgarusi/Itorerut-Project/wiki/Iteration-2---Events-Feature) |
-|13/6| [Naot Learning] (https://github.com/einavshazo/Naot_learning) | [Iteration 2](https://github.com/einavshazo/Naot_learning/wiki/HPM---Handling-Passwords-and-Merging)
+|13/6| [Naot Learning] (https://github.com/einavshazo/Naot_learning/wiki/Iter2-HBT) | [Iteration 2](https://github.com/einavshazo/Naot_learning/wiki/HPM---Handling-Passwords-and-Merging)
 |13/6| [MadeInJLM-Company] (https://github.com/RoiZundak/madeJLM-Company) | [Iteration 3](https://github.com/RoiZundak/madeJLM-Company/wiki/SIS)
 |13/6| [Diff-Sign](https://github.com/neviko/Diff-sign-project) | [Iteration 2](https://github.com/neviko/Diff-sign-project/wiki/iterations-2) |
 |13/6| [ChefsForPeace](https://github.com/monder93/ChefsForPeace) | [Iteration 2](https://github.com/monder93/ChefsForPeace/wiki/Iteration-2---MAE) |
@@ -130,7 +130,7 @@ Targil 5/4 10:00 or 14:00
 |14/6 10:15| 1| [ChefsForPeace](https://github.com/monder93/ChefsForPeace/wiki/Iteration-3---NGM)|3||
 |14/6 10:30| 1| [Yerushalmit](https://github.com/talshi/Yerushalmit/wiki/Itr4_Wordpress-template,-Plugin-installation-and-tests)|4||
 |14/6 12:30| 1| [PinaChama](https://github.com/alonaya/Pina-Chama/wiki/GVBS-(Iteration4))|4||
-|14/6 14:10| 1| [Naot Learning](https://github.com/einavshazo/Naot_learning/wiki/HPM---Handling-Passwords-and-Merging)|3||
+|14/6 14:10| 1| [Naot Learning](https://github.com/einavshazo/Naot_learning/wiki/Iter3---CIX)|3||
 |14/6 14:20| 1| [15 minutes](https://github.com/mohamadir/15-minutes/wiki/CS)|2||
 |14/6 14:30| 1|[YotzimLilmod] (https://github.com/katiapr/YotzimLilmod) |3||
 |15/6 14:00| 1| [MadeinJLM-students](https://github.com/moria0525/MadeinJLM-students/wiki/Iteration-4-SMF)|4||
