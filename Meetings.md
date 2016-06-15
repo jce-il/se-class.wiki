@@ -148,6 +148,7 @@ Targil 5/4 10:00 or 14:00
 |     8/6 20:00 |1|                  [Speech Therapy] (https://github.com/oshritush/Speech-Therapy)          |2||
     8/6 20:15   |1|                 [Click-A-Table] (https://github.com/navacohen90/Click-a-Table)          |3||
 |     8/6 20:30  |1         |         [cheseDrive] (https://github.com/SaritKatz/cheseDrive)          |2||  
+|15/6 20:00|1|   [  Speech  Therapy ] (https://github.com/oshritush/Speech-Therapy)|3||
 ## Iteration Reviews - Machar
 | Date  | Project Link                | Iteration | Remarks |
 |------|-----------------------------|-----------|---------|
