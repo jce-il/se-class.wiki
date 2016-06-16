@@ -13,7 +13,8 @@ Mahar: 19/6 16:00 or 23/6 17:30
 
 | Date | Project      | Iter4 Page or presentation  | Remarks |
 |------|--------------|-----------------------------|---------|
-| 19/6 | [cheseDrive] (https://github.com/SaritKatz/cheseDrive)   | [ProjectX-Iter4]            |        |		
+| 19/6 | [cheseDrive] (https://github.com/SaritKatz/cheseDrive)   | [ProjectX-Iter4]            |        |	
+| 23/6 17:30| [Click-A-Table] (https://github.com/navacohen90/Click-a-Table)   |             |        |		
 
 ## Reviews at Class 
 Max. 2 at each class, ask lecturer if more slots possible.<br/>
