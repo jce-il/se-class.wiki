@@ -1,6 +1,20 @@
 
 **Please preview before saving the page**
 
+## Final Presentations
+Technology for community track: 20/6 12:00 + 21/6 event with customer.<br/>
+Mahar: 19/6 16:00 or 23/6 17:30 
+
+| #  | Project      | Iter4 Page or presentation  | Remarks |
+|----|--------------|-----------------------------|---------|
+|  1 | [ProjectX]   | [ProjectX-Iter4]            |         |		
+
+### MAHAR
+
+| Date | Project      | Iter4 Page or presentation  | Remarks |
+|------|--------------|-----------------------------|---------|
+| 19/6 | [ProjectX]   | [ProjectX-Iter4]            |         |		
+
 ## Reviews at Class 
 Max. 2 at each class, ask lecturer if more slots possible.<br/>
 each project need to register for at least two reviews - not incl. Idea~~, SRS~~ and final
