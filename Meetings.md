@@ -9,6 +9,7 @@ Mahar: 19/6 16:00 or 23/6 17:30
 |----|--------------|-----------------------------|---------|
 |  1 | [PinaChama](http://pina-chama.azurewebsites.net/#/main)   | [presentation](https://github.com/alonaya/Pina-Chama/wiki/Project-Summary)            |         |
 |  2 | [Seniors In Touchnology](http://seniorsintouchnology.azurewebsites.net/)| [Project Summary](https://github.com/afek590/Seniors-In-Touchnology/wiki/Project-Summary) |   |		
+|  3 | [MadeinJLM-Company[VISIT US!]](http://job.madeinjlm.org/madeJLM-Company/ActiveC/V0.1/#/loginAdmin)| [Project Summary](https://github.com/RoiZundak/madeJLM-Company) |   |	
 
 ### MAHAR
 
