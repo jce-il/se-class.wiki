@@ -7,7 +7,8 @@ Mahar: 19/6 16:00 or 23/6 17:30
 
 | #  | Project      | Iter4 Page or presentation  | Remarks |
 |----|--------------|-----------------------------|---------|
-|  1 | [PinaChama](http://pina-chama.azurewebsites.net/#/main)   | [presentation](https://github.com/alonaya/Pina-Chama/wiki/Project-Summary)            |         |		
+|  1 | [PinaChama](http://pina-chama.azurewebsites.net/#/main)   | [presentation](https://github.com/alonaya/Pina-Chama/wiki/Project-Summary)            |         |
+|  2 | [Seniors In Touchnology](http://seniorsintouchnology.azurewebsites.net/)| [Project Summary](https://github.com/afek590/Seniors-In-Touchnology/wiki/Project-Summary) |   |		
 
 ### MAHAR
 
