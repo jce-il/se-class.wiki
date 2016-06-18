@@ -11,6 +11,7 @@ Mahar: 19/6 16:00 or 23/6 17:30
 |  2 | [Seniors In Touchnology](http://seniorsintouchnology.azurewebsites.net/)| [Project Summary](https://github.com/afek590/Seniors-In-Touchnology/wiki/Project-Summary) |   |		
 |  3 | [MadeinJLM-Company](http://job.madeinjlm.org/madeJLM-Company/ActiveC/V0.1/#/)| [Iteration 4](https://github.com/RoiZundak/madeJLM-Company/wiki/FTC) |   |	
 | 4 | [Yerushalmit](http://) | [Presentation](https://github.com/talshi/Yerushalmit/raw/master/Doc/Project%20Summary.pptx)
+| 5 | [Hands](https://github.com/Nexxado/ProjectHands/) | Presentation |
 
 ### MAHAR
 
