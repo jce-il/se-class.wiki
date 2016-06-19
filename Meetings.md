@@ -9,9 +9,9 @@ Mahar: 19/6 16:00 or 23/6 17:30
 |----|--------------|-----------------------------|---------|
 |  1 | [PinaChama](http://pina-chama.azurewebsites.net/#/main)   | [presentation](https://github.com/alonaya/Pina-Chama/wiki/Project-Summary)            |         |
 |  2 | [Seniors In Touchnology](http://seniorsintouchnology.azurewebsites.net/)| [Project Summary](https://github.com/afek590/Seniors-In-Touchnology/wiki/Project-Summary) |   |		
-|  3 | [MadeinJLM-Company](http://job.madeinjlm.org/madeJLM-Company/ActiveC/V0.1/#/)| [Iteration 4](https://github.com/RoiZundak/madeJLM-Company/wiki/FTC), [Presentation] |   |	
+|  3 | [MadeinJLM-Company](http://job.madeinjlm.org/madeJLM-Company/ActiveC/V0.1/#/)| [Iteration 4](https://github.com/RoiZundak/madeJLM-Company/wiki/FTC), [Presentation](https://github.com/RoiZundak/madeJLM-Company/blob/master/SDF-Software%20Ducument%20Folder/ActiveC%20presentation.pptx?raw=true) |   |	
 | 4 | [Yerushalmit](http://) | [Presentation](https://github.com/talshi/Yerushalmit/raw/master/Doc/Project%20Summary.pptx)
-| 5 | [Hands](https://github.com/Nexxado/ProjectHands/) | Presentation(https://github.com/RoiZundak/madeJLM-Company/blob/master/SDF-Software%20Ducument%20Folder/ActiveC%20presentation.pptx?raw=true) |
+| 5 | [Hands](https://github.com/Nexxado/ProjectHands/) | Presentation |
 | 6 | [MadeinJLM-studentS](https://github.com/moria0525/MadeinJLM-students) | [Iteration 4-SMF](https://github.com/moria0525/MadeinJLM-students/wiki/Iteration-4-SMF), [Presentation](https://www.emaze.com/@AZLTZIQZ/presentation-name) |
 | 7 | [Itorerut-Project](https://github.com/talgarusi/Itorerut-Project) | [Iteration 4](https://github.com/talgarusi/Itorerut-Project/wiki/Iteration-4---Dashboard), [Presentation](https://github.com/talgarusi/Itorerut-Project/blob/master/Project-Summary/final%20presentation.pptx?raw=true) |
 | 8 |[Naot Lemida](https://github.com/einavshazo/Naot_learning)   | [Presentation] (https://github.com/einavshazo/Naot_learning)  |
