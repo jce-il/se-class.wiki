@@ -17,6 +17,8 @@ Mahar: 19/6 16:00 or 23/6 17:30
 | 8 |[Naot Lemida](https://github.com/einavshazo/Naot_learning)   | [Presentation] (https://github.com/einavshazo/Naot_learning)  |
 | 9 |[BookMe](https://github.com/flashxyz/BookMe)  | [Presentation] ()  |
 | 10 | [EasyVol](https://github.com/tomerach/EasyVol-SWE-Project)| [Iteration 4](https://github.com/tomerach/EasyVol-SWE-Project/wiki/Iter-4), [Presentation]()|
+| 11 | [ChefsForPeace](https://github.com/monder93/ChefsForPeace/wiki) | [Presentation](https://github.com/monder93/ChefsForPeace/wiki)|
+
 
 
 ### MAHAR
