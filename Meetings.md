@@ -20,7 +20,7 @@ Mahar: 19/6 16:00 or 23/6 17:30
 | 11 | [ChefsForPeace](https://github.com/monder93/ChefsForPeace/wiki) | [Presentation](https://github.com/monder93/ChefsForPeace/blob/master/ChefsForPeace.pptx)|
 | 12 | [shoulder2shoulder](https://github.com/oronsa/shoulder2shoulder/wiki) |  [Iteration 4](https://github.com/oronsa/shoulder2shoulder/wiki/CFR),[Presentation](https://www.powtoon.com/online-presentation/cRezPVLR5fG/?mode=movie#/)|
 | 13 | [OutToLearn](https://github.com/katiapr/YotzimLilmod/wiki) | [Presentation] (https://github.com/katiapr/YotzimLilmod/blob/master/final%20presentation.pptx?raw=true) |
-| 14 | [Just Sign](https://github.com/neviko/Diff-sign-project/wiki) | [iteration 4, ] (https://github.com/neviko/Diff-sign-project/wiki/iterations-4---Final%20Iteration)[Presentation] (working) |
+| 14 | [Just Sign](https://github.com/neviko/Diff-sign-project/wiki) | [iteration 4, ] (https://github.com/neviko/Diff-sign-project/wiki/iterations-4---Final%20Iteration)[Presentation] (https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/%D7%9E%D7%A6%D7%92%D7%AA%20%D7%A1%D7%99%D7%95%D7%9D%20%D7%A4%D7%A8%D7%95%D7%99%D7%A7%D7%98.pptx) |
 |15| [Ein-Prat](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership)|[iteraion 4](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership/wiki/Iteration-4-FFO), [Presentation](https://www.youtube.com/watch?v=7KenZwMk4zw)|
 |16| [15 Minutes](https://github.com/mohamadir/15-minutes)|[iteraion 3](https://github.com/mohamadir/15-minutes/wiki/SS)|
 
