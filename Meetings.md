@@ -17,7 +17,7 @@ Mahar: 19/6 16:00 or 23/6 17:30
 | 8 |[Naot Lemida](https://github.com/einavshazo/Naot_learning)   | [Iteration 4](https://github.com/einavshazo/Naot_learning/wiki/Iter4---MPS), [Presentation] (https://github.com/einavshazo/Naot_learning/blob/master/slideshow/סיכום%20פרוייקט.pptx)  |
 | 9 |[BookMe](https://github.com/flashxyz/BookMe)  | [Presentation] (https://github.com/flashxyz/BookMe/raw/master/docs/bookMe.pptx)  , [Iteration 3] (https://github.com/flashxyz/BookMe/wiki/Iteration-3---Integration#project-summary)|
 | 10 | [EasyVol](https://github.com/tomerach/EasyVol-SWE-Project)| [Iteration 4](https://github.com/tomerach/EasyVol-SWE-Project/wiki/Iter-4)|
-| 11 | [ChefsForPeace](https://github.com/monder93/ChefsForPeace/wiki) | [Presentation](https://github.com/monder93/ChefsForPeace/wiki)|
+| 11 | [ChefsForPeace](https://github.com/monder93/ChefsForPeace/wiki) | [Presentation](https://github.com/monder93/ChefsForPeace/blob/master/ChefsForPeace.pptx)|
 | 12 | [shoulder2shoulder](https://github.com/oronsa/shoulder2shoulder/wiki) |  [Iteration 4](https://github.com/oronsa/shoulder2shoulder/wiki/CFR),[Presentation](https://www.powtoon.com/online-presentation/cRezPVLR5fG/?mode=movie#/)|
 | 13 | [OutToLearn](https://github.com/katiapr/YotzimLilmod/wiki) | [Presentation] (https://github.com/katiapr/YotzimLilmod/blob/master/final%20presentation.pptx?raw=true) |
 | 14 | [Just Sign](https://github.com/neviko/Diff-sign-project/wiki) | [iteration 4, ] (https://github.com/neviko/Diff-sign-project/wiki/iterations-4---Final%20Iteration)[Presentation] (working) |
