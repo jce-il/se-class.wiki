@@ -19,7 +19,7 @@ Mahar: 19/6 16:00 or 23/6 17:30
 | 10 | [EasyVol](https://github.com/tomerach/EasyVol-SWE-Project)| [Iteration 4](https://github.com/tomerach/EasyVol-SWE-Project/wiki/Iter-4), [Presentation]()|
 | 11 | [ChefsForPeace](https://github.com/monder93/ChefsForPeace/wiki) | [Presentation](https://github.com/monder93/ChefsForPeace/wiki)|
 | 12 | [shoulder2shoulder](https://github.com/oronsa/shoulder2shoulder/wiki) | [Presentation](https://www.powtoon.com/online-presentation/cRezPVLR5fG/?mode=movie#/)|
-| 13 | [OutToLearn](https://github.com/katiapr/YotzimLilmod/wiki) | [iteration 4, ] (https://github.com/katiapr/YotzimLilmod/wiki/Iteration-4)[Presentation] (https://github.com/katiapr/YotzimLilmod/blob/master/final%20presentation.pptx?raw=true) |
+| 13 | [OutToLearn](https://github.com/katiapr/YotzimLilmod/wiki) | [Presentation] (https://github.com/katiapr/YotzimLilmod/blob/master/final%20presentation.pptx?raw=true) |
 | 14 | [Just Sign](https://github.com/neviko/Diff-sign-project/wiki) | [iteration 4, ] (https://github.com/neviko/Diff-sign-project/wiki/iterations-4---Final%20Iteration)[Presentation] (working) |
 |15| [Ein-Prat](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership)|[iteraion 4](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership/wiki/Iteration-4-FFO), [Presentation](https://www.youtube.com/watch?v=7KenZwMk4zw)|
 
