@@ -14,7 +14,7 @@ Mahar: 19/6 16:00 or 23/6 17:30
 | 5 | [Hands](https://github.com/Nexxado/ProjectHands/) | Presentation 
 | 6 | [MadeinJLM-students](https://github.com/moria0525/MadeinJLM-students) | [Iteration 4-SMF](https://github.com/moria0525/MadeinJLM-students/wiki/Iteration-4-SMF), [Presentation](https://www.emaze.com/@AZLTZIQZ/presentation-name) |
 | 7 | [Itorerut-Project](https://github.com/talgarusi/Itorerut-Project) | [Iteration 4](https://github.com/talgarusi/Itorerut-Project/wiki/Iteration-4---Dashboard), [Presentation](https://github.com/talgarusi/Itorerut-Project/blob/master/Project-Summary/final%20presentation.pptx?raw=true) |
-| 8 |[Naot Lemida](https://github.com/einavshazo/Naot_learning)   | [Presentation] (https://github.com/einavshazo/Naot_learning/blob/master/slideshow/סיכום%20פרוייקט.pptx)  |
+| 8 |[Naot Lemida](https://github.com/einavshazo/Naot_learning)   | [Iteration 4](https://github.com/einavshazo/Naot_learning/wiki/Iter4---MPS), [Presentation] (https://github.com/einavshazo/Naot_learning/blob/master/slideshow/סיכום%20פרוייקט.pptx)  |
 | 9 |[BookMe](https://github.com/flashxyz/BookMe)  | [Presentation] (https://github.com/flashxyz/BookMe/raw/master/docs/bookMe.pptx)  , [Iteration 3] (https://github.com/flashxyz/BookMe/wiki/Iteration-3---Integration#project-summary)|
 | 10 | [EasyVol](https://github.com/tomerach/EasyVol-SWE-Project)| [Iteration 4](https://github.com/tomerach/EasyVol-SWE-Project/wiki/Iter-4), [Presentation]()|
 | 11 | [ChefsForPeace](https://github.com/monder93/ChefsForPeace/wiki) | [Presentation](https://github.com/monder93/ChefsForPeace/wiki)|
