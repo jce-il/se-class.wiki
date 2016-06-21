@@ -165,6 +165,7 @@ Targil 5/4 10:00 or 14:00
 |15/6 14:00| 1| [MadeinJLM-students](https://github.com/moria0525/MadeinJLM-students/wiki/Iteration-4-SMF)|4||
 |15/6 14:30| 1| [Itorerut-Project](https://github.com/talgarusi/Itorerut-Project/wiki/Iteration-4---Dashboard)|4||
 |21/6 11:00| 1| [ChefsForPeace](https://github.com/monder93/ChefsForPeace/wiki/Iteration-4---CSC)|4||
+|21/6 11:15|1| [Seniors In Touchnology](https://github.com/afek590/Seniors-In-Touchnology) |3||
 |21/6 11:30| 1| [EasyVol](https://github.com/tomerach/EasyVol-SWE-Project)|4||
 
 
