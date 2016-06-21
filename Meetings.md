@@ -167,8 +167,9 @@ Targil 5/4 10:00 or 14:00
 |21/6 11:00| 1| [ChefsForPeace](https://github.com/monder93/ChefsForPeace/wiki/Iteration-4---CSC)|4||
 |21/6 11:15|1| [Seniors In Touchnology](https://github.com/afek590/Seniors-In-Touchnology) |3||
 |21/6 11:30| 1| [EasyVol](https://github.com/tomerach/EasyVol-SWE-Project)|4||
-|21/6| [shoulder2shoulder](https://github.com/oronsa/shoulder2shoulder) | [Iteration 3](https://github.com/oronsa/shoulder2shoulder/wiki/MAF)  [iteration 4] (https://github.com/oronsa/shoulder2shoulder/wiki/CFR)|
-|21/6| [activeC](https://github.com/oronsa/shouldershoulder) | [Iteration 3](https://github.com/oronsa/shouldershoulder/wiki/MAF)  [iteration 4] (https://github.com/oronsa/shouldershoulder/wiki/CFR)|
+|21/6 11:40 |1| [shoulder2shoulder](https://github.com/oronsa/shoulder2shoulder)|3,4|
+|21/6 11:40 |1| [activeC](https://github.com/oronsa/shouldershoulder)|3|
+
 
 
 ## Iteration Reviews - Targil Machar
