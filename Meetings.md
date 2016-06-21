@@ -62,8 +62,7 @@ each project need to register for at least two reviews - not incl. Idea~~, SRS~~
 |13/6| [shoulder2shoulder](https://github.com/oronsa/shoulder2shoulder) | [Iteration 3](https://github.com/oronsa/shoulder2shoulder/wiki/MAF) |
 |21/6| [Seniors-In-Touchnology](https://github.com/afek590/Seniors-In-Touchnology) | [Iteration 3](https://github.com/afek590/Seniors-In-Touchnology/wiki/3-DUI) |
 |21/6| [Ein Prat](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership) | [Iteration 3](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership/wiki/Iteration-3-HMB)  [iteration 4] (https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership/wiki/Iteration-4-FFO)|
-Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
-
+|21/6| [shoulder2shoulder](https://github.com/oronsa/shoulder2shoulder) | [Iteration 3](https://github.com/oronsa/shoulder2shoulder/wiki/MAF)  [iteration 4] (https://github.com/oronsa/shoulder2shoulder/wiki/CFR)|
 ## Reviews at Class - Mahar
 
 | Date  | Review      | Project Link  | Remarks |
