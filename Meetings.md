@@ -62,7 +62,7 @@ each project need to register for at least two reviews - not incl. Idea~~, SRS~~
 |13/6| [shoulder2shoulder](https://github.com/oronsa/shoulder2shoulder) | [Iteration 3](https://github.com/oronsa/shoulder2shoulder/wiki/MAF) |
 |21/6| [Seniors-In-Touchnology](https://github.com/afek590/Seniors-In-Touchnology) | [Iteration 3](https://github.com/afek590/Seniors-In-Touchnology/wiki/3-DUI) |
 |21/6| [Ein Prat](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership) | [Iteration 3](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership/wiki/Iteration-3-HMB)  [iteration 4] (https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership/wiki/Iteration-4-FFO)|
-|21/6| [shoulder2shoulder](https://github.com/oronsa/shoulder2shoulder) | [Iteration 3](https://github.com/oronsa/shoulder2shoulder/wiki/MAF)  [iteration 4] (https://github.com/oronsa/shoulder2shoulder/wiki/CFR)|
+
 ## Reviews at Class - Mahar
 
 | Date  | Review      | Project Link  | Remarks |
@@ -167,6 +167,8 @@ Targil 5/4 10:00 or 14:00
 |21/6 11:00| 1| [ChefsForPeace](https://github.com/monder93/ChefsForPeace/wiki/Iteration-4---CSC)|4||
 |21/6 11:15|1| [Seniors In Touchnology](https://github.com/afek590/Seniors-In-Touchnology) |3||
 |21/6 11:30| 1| [EasyVol](https://github.com/tomerach/EasyVol-SWE-Project)|4||
+|21/6| [shoulder2shoulder](https://github.com/oronsa/shoulder2shoulder) | [Iteration 3](https://github.com/oronsa/shoulder2shoulder/wiki/MAF)  [iteration 4] (https://github.com/oronsa/shoulder2shoulder/wiki/CFR)|
+|21/6| [activeC](https://github.com/oronsa/shouldershoulder) | [Iteration 3](https://github.com/oronsa/shouldershoulder/wiki/MAF)  [iteration 4] (https://github.com/oronsa/shouldershoulder/wiki/CFR)|
 
 
 ## Iteration Reviews - Targil Machar
