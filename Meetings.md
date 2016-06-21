@@ -60,7 +60,7 @@ each project need to register for at least two reviews - not incl. Idea~~, SRS~~
 |13/6| [ChefsForPeace](https://github.com/monder93/ChefsForPeace) | [Iteration 2](https://github.com/monder93/ChefsForPeace/wiki/Iteration-2---MAE) |
 |13/6| [15 minutes](https://github.com/mohamadir/15-minutes) | [Iteration 2](http://www.panet.co.il/series/home/25504/1/230046) |
 |13/6| [shoulder2shoulder](https://github.com/oronsa/shoulder2shoulder) | [Iteration 3](https://github.com/oronsa/shoulder2shoulder/wiki/MAF) |
-|20/6| [Seniors-In-Touchnology](https://github.com/afek590/Seniors-In-Touchnology) | [Iteration 3](https://github.com/afek590/Seniors-In-Touchnology/wiki/3-DUI) |
+|21/6| [Seniors-In-Touchnology](https://github.com/afek590/Seniors-In-Touchnology) | [Iteration 3](https://github.com/afek590/Seniors-In-Touchnology/wiki/3-DUI) |
 |21/6| [Ein Prat](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership) | [Iteration 3](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership/wiki/Iteration-3-HMB)  [iteration 4] (https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership/wiki/Iteration-4-FFO)|
 Example row: ```| 1/1 | Iteraion 1 Review| [MyProject][MyLink]   |      |```
 
