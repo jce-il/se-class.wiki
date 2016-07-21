@@ -392,7 +392,7 @@ Targil 5/4 10:00 or 14:00
 | 5 |   Avigail & Ora |  SuitShop | [Slides][slides-5]|
 | 6 | Batzion & Tamar & Goldi | Paleta | Links - Will come... |  
 | 7 |  Ruth & Adar & Chana & Cheli | Tmura | Links - will come... |  
-| 8 |  Chavi & Yaeli | Calculight |  [Slides][slides-8], [Report][report-8] |  
+| 8 |  Chavy & Yaeli | Calculight |  [Slides][slides-8], [Report][report-8] |  
 | 9 |  Lea Ackerman && Sara Diseldorf    |  PlanEat | [Slides][slides-6], [Report][report-6] |  
 | 10 | Oshrit & Sari & Giti | Speech Therapy | [presentation][slides-7] , [Slides][slides-77]	
 | 11 |  Miri Yakobi && Yafit Hemilton    |  ClickATable| [Slides][slides-11], [Report][report-11] |  
@@ -411,8 +411,8 @@ Targil 5/4 10:00 or 14:00
 [slides-5]:https://github.com/avigailab/se-class/blob/master/SuitShop.pptx
 [slides-6]:https://github.com/sharaak/se-class/blob/master/default.pptx
 [slides-7]:https://github.com/oshritush/se-class/blob/master/speech.therapy.pptx
-[slides-8] :https://github.com/evelev/se-class/blob/master/DietApplication.pptx
-[report-8] :https://github.com/evelev/se-class/blob/master/Document.docx
+[slides-8]:https://github.com/evelev/se-class/blob/master/DietApplication.pptx
+[report-8]:https://github.com/evelev/se-class/blob/master/Document.docx
 [slides-11]:https://github.com/miriyak/se-class/blob/master/clickatable.pptx?raw=true
 [report-11]:https://github.com/miriyak/se-class/blob/master/ClickATable.docx?raw=true
 [slides-13]:https://github.com/jce-il/se-class/blob/master/ideas/2016/Sugia.pptx
