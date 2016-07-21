@@ -411,8 +411,8 @@ Targil 5/4 10:00 or 14:00
 [slides-5]:https://github.com/avigailab/se-class/blob/master/SuitShop.pptx
 [slides-6]:https://github.com/sharaak/se-class/blob/master/default.pptx
 [slides-7]:https://github.com/oshritush/se-class/blob/master/speech.therapy.pptx
-[slides-8] :https://github.com/evelev/se-class/upload
-[report-8] :https://https://github.com/yaelihe/YoAngularOnAzureWebApps/blob/master/Document.docxvv
+[slides-8] :https://github.com/evelev/se-class/blob/master/DietApplication.pptx
+[report-8] :https://github.com/evelev/se-class/blob/master/Document.docx
 [slides-11]:https://github.com/miriyak/se-class/blob/master/clickatable.pptx?raw=true
 [report-11]:https://github.com/miriyak/se-class/blob/master/ClickATable.docx?raw=true
 [slides-13]:https://github.com/jce-il/se-class/blob/master/ideas/2016/Sugia.pptx
