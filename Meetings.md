@@ -392,7 +392,7 @@ Targil 5/4 10:00 or 14:00
 | 5 |   Avigail & Ora |  SuitShop | [Slides][slides-5]|
 | 6 | Batzion & Tamar & Goldi | Paleta | Links - Will come... |  
 | 7 |  Ruth & Adar & Chana & Cheli | Tmura | Links - will come... |  
-| 8 |  Chavi & Yaeli | Calculight | [Slides][slides-8], [Report][report-8] |  
+| 8 |  Chavi & Yaeli | Calculight |  [Slides][slides-8], [Report][report-8] |  
 | 9 |  Lea Ackerman && Sara Diseldorf    |  PlanEat | [Slides][slides-6], [Report][report-6] |  
 | 10 | Oshrit & Sari & Giti | Speech Therapy | [presentation][slides-7] , [Slides][slides-77]	
 | 11 |  Miri Yakobi && Yafit Hemilton    |  ClickATable| [Slides][slides-11], [Report][report-11] |  
