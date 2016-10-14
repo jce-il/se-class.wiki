@@ -2,6 +2,8 @@
     * [[Projects]] and teams
     * [[Meetings]]
     * [Template Repo.](https://github.com/se-class/seproject-team-template)
+* Project Instructions
+    * [[Project/Project1-Idea]]
 * [Materials Site](http://jce-il.github.io/se-class17a)    
     * [Schedule](http://jce-il.github.io/se-class17a/schedule/)
     * [Project](http://jce-il.github.io/se-class17a/project/)
