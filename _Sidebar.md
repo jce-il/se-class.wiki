@@ -5,9 +5,11 @@
 * Project Instructions
     * [[Project1-Idea]]
     * [[Project2-Team]]
-* [Materials Site](http://jce-il.github.io/se-class17a)    
+* Personal Homework
+    * [[hw1-deploy-webapp]]
+* <strike>[Materials Site](http://jce-il.github.io/se-class17a) </strike>   
     * [Schedule](http://jce-il.github.io/se-class17a/schedule/)
     * [Project](http://jce-il.github.io/se-class17a/project/)
-* **[Peer Evaluation](https://goo.gl/zvzpT1)**
+* <strike>**[Peer Evaluation](https://goo.gl/zvzpT1)**</strike>
 * [Course Syllabus](http://jce-il.github.io/se-class/downloads/se17a-syllabus.pdf)
 * [[Links]]
