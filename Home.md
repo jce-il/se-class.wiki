@@ -8,7 +8,7 @@ Course materials (under construction): http://jce-il.github.io/se-class17a/
 
 ### [Shared repository for exam questions](https://github.com/jce-il/se2017a-exam) (private)
 
-### [Weekly Typing Contest](https://www.typing.com/student/scoreboard) <img alt="Weekly Typing Contest" src="http://sunigeria.org/images/trophy.png" height="60"/>
+### [Weekly Typing Contest](https://www.typing.com/student/scoreboard) <img alt="Weekly Typing Contest" src="http://www.pngall.com/wp-content/uploads/2016/04/Trophy-Free-PNG-Image.png" height="40"/>
 
 ### Previous Courses Materials
 - [2016b](http://jce-il.github.io/se-class16b/)
