@@ -61,7 +61,7 @@ TODO:
 ![github project settings](./project/github-project-settings.png)
 
 0. README – בעמוד הראשי של המאגר ישנה בד״כ רשימת קבצי מקור (כרגע ריקה) וביניהם קובץ ה-README. מקובל שקובץ זה מהווה את הדף הראשי לתיעוד ומכיל את עיקר המידע על הפרויקט עם הפניות למידע נוסף. לעריכה שלו יש להיכנס אליו מהקישור לשם הקובץ ואז לעבור למצב עריכה (אייקון בצורת עיפרון Edit). בדף זה ימוקמו הקישורים הנדרשים מהדף הראשי.
-0. ויקי - מתחילים לבנות את אתר ניהול/תיעוד הפרויקט בויקי לפי הפירוט שיופיע בסעיפים הבאים. לכניסה בוחרים בתפריט המאגר: wiki ובוחרים עמוד שברצונכם לערוך. בנוסף הכפתור הירוק New Page מאפשר ליצור עמודים נוספים כנדרש לשלב האתחול (Inception) כדלהלן. בויקי בד"כ כותבים בשפה המשלבת תוכן ועיצוב, במקרה שלנו משתמשים בווריאציה של שפת Markdown בשם GFM (ראו [תיעוד][markdown-help]).
+0. ויקי - מתחילים לבנות את אתר ניהול/תיעוד הפרויקט בויקי לפי הפירוט שיופיע בסעיפים הבאים. לכניסה בוחרים בתפריט המאגר: wiki ובוחרים עמוד שברצונכם לערוך. בנוסף הכפתור הירוק New Page מאפשר ליצור עמודים נוספים כנדרש לשלב האתחול (Inception) כדלהלן. בויקי בד"כ כותבים בשפה המשלבת תוכן ועיצוב, במקרה שלנו משתמשים בווריאציה של שפת Markdown בשם GFM (ראו [תיעוד][markdown-help] [וגם][markdown-guide]).
 לשמירה:  מומלץ לבדוק את עמוד ה- preview ובתחתית העמוד הערה לגבי השינוי שבוצע ולחיצה על כפתור השמירה.
 0. מוסיפים קישור לאתר החדש שלכם [מרשימת הפרויקטים][course-projects] באתר הקורס (לאחר קבלת הרשאות מצוות הקורס ב[משימה אישית 0]({{ site.baseurl }}/assessments/#assessment-personal0-course-tools)).
 
@@ -136,6 +136,7 @@ TODO:
 [github-add-file-issue]: https://help.github.com/articles/file-attachments-on-issues-and-pull-requests/
 [markdown-wiki]: http://en.wikipedia.org/wiki/Markdown
 [markdown-help]: https://help.github.com/articles/about-writing-and-formatting-on-github/
+[markdown-guide]: https://guides.github.com/features/mastering-markdown/
 [fork-help]:  https://help.github.com/articles/fork-a-repo/
 [repo-tamplate]: https://github.com/robi-y/seproject-team-template
 [like-google]: http://blogs.microsoft.co.il/blogs/vprnd/archive/2011/01/22/776217.aspx
