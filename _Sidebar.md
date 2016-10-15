@@ -11,6 +11,10 @@
     * [[proj6-iterations]]
 * Personal Homework
     * [[hw1-deploy-webapp]]
+    * [[hw2-git]]
+    * <strike>[[hw3-tdd]]
+    * [[hw4-legacy]]
+    * [[hw5-typing]] </strike>
 * <strike>[Materials Site](http://jce-il.github.io/se-class17a) </strike>   
     * [Schedule](http://jce-il.github.io/se-class17a/schedule/)
     * [Project](http://jce-il.github.io/se-class17a/project/)
