@@ -7,8 +7,8 @@
     * [[proj2-team]]
     * [[proj3-srs]]
     * [[proj4-sds]]
-    * [[proj5-planning]]
-    * [[proj6-iteration]]
+    * [[proj5-zfr]]
+    * [[proj6-iterations]]
 * Personal Homework
     * [[hw1-deploy-webapp]]
 * <strike>[Materials Site](http://jce-il.github.io/se-class17a) </strike>   
