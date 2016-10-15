@@ -3,8 +3,12 @@
     * [[Meetings]]
     * [Template Repo.](https://github.com/se-class/seproject-team-template)
 * Project Instructions
-    * [[Project1-Idea]]
-    * [[Project2-Team]]
+    * [[proj1-idea]]
+    * [[proj2-team]]
+    * [[proj3-req]]
+    * [[proj4-design]]
+    * [[proj5-planning]]
+    * [[proj6-iteration]]
 * Personal Homework
     * [[hw1-deploy-webapp]]
 * <strike>[Materials Site](http://jce-il.github.io/se-class17a) </strike>   
