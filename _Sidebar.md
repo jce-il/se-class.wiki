@@ -5,8 +5,8 @@
 * Project Instructions
     * [[proj1-idea]]
     * [[proj2-team]]
-    * [[proj3-req]]
-    * [[proj4-design]]
+    * [[proj3-srs]]
+    * [[proj4-sds]]
     * [[proj5-planning]]
     * [[proj6-iteration]]
 * Personal Homework
