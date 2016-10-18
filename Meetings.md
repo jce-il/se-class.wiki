@@ -420,6 +420,7 @@ Targil 5/4 10:00 or 14:00
 [slides-14]:https://github.com/chavayut/se-class/blob/master/ideas/2016/compareable.pptx
 [report-14]:https://github.com/chavayut/se-class/blob/master/ideas/2016/Compareable.docx
 [slides-77]:https://github.com/oshritush/se-class/blob/master/SPEECH%20THERAPY.docx
+
 ## Project Ideas Presentations / Review
 18/3 
 Please register yourself in the table below, and give links to your presentation and suggestion document.
