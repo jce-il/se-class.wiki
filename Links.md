@@ -1,3 +1,34 @@
+Table of Contents
+=================
+
+   * [Table of Contents](#table-of-contents)
+      * [Ideas, Startups](#ideas-startups)
+      * [Team](#team)
+      * [Process / Agile / Scrum](#process--agile--scrum)
+      * [Requirements / Client Development](#requirements--client-development)
+      * [Design and Architecture / OOP](#design-and-architecture--oop)
+      * [Version Control &amp; Git](#version-control--git)
+      * [Testing](#testing)
+      * [Coding](#coding)
+      * [Legacy Code / Refactoring](#legacy-code--refactoring)
+      * [User Experience](#user-experience)
+      * [DevOpc / CI / CD](#devopc--ci--cd)
+      * [Culture, Self-Improvements, Professionalism, etc.,](#culture-self-improvements-professionalism-etc)
+      * [Tools](#tools)
+         * [Git /Github](#git-github)
+            * [Git Clients (Windows)](#git-clients-windows)
+            * [Tutorials etc.](#tutorials-etc)
+            * [Online Courses](#online-courses)
+      * [Web Development](#web-development)
+         * [General](#general)
+         * [Online MEAN courses](#online-mean-courses)
+         * [Online Tutorials](#online-tutorials)
+         * [Books](#books)
+         * [Other Resources](#other-resources)
+      * [Javascript](#javascript)
+         * [Online Courses](#online-courses-1)
+         * [Books](#books-1)
+
 ## Ideas, Startups
 - [How to start a startup](https://www.youtube.com/watch?v=CBYhVcO4WgI), 1st lecture in [Stanford course](http://startupclass.samaltman.com/), 2014
 
@@ -44,7 +75,7 @@
 ## User Experience
 - [Introduction to the Design of Everyday Things](https://www.udacity.com/course/design101), Udacity Course, 2013
 
-## About Tools
+## DevOpc / CI / CD
 - Hubspot blog, [How We Deploy 300 Times a Day](http://dev.hubspot.com/blog/how-we-deploy-300-times-a-day), 2013: "Every minute code lives in a branch, it is aging and dying."
 
 ## Culture, Self-Improvements, Professionalism, etc.,
@@ -58,8 +89,33 @@
 - Jeffries, [The Four Project Values](http://www.xprogramming.com/Practices/PracValues.html)
 - [How to Run a Successful Open Source Project](http://mikehadlow.blogspot.co.uk/2013/12/how-to-run-successful-open-source.html)
 - Pamela Fox (Khan Academy), [Engineering Culture](https://speakerdeck.com/pamelafox/engineering-culture) slides
+- Edmond Lau, [How to Grow from Being Average to a 10x Engineer](http://www.theeffectiveengineer.com/blog/how-to-become-a-10x-engineer), 2016
 
-## Web Programming
+
+
+## Tools
+### Git /Github
+
+#### Git Clients (Windows)
+- Github Desktop
+- SourceTree (BitBucket)
+- GitExtenstions
+- TortoiseGit
+
+#### Tutorials etc.
+- The book: [ProGit](http://www.git-scm.com/book/en/v2)
+- [Github's git cheat sheet](https://training.github.com/kit/downloads/github-git-cheat-sheet.pdf)
+- [Just enough Git to be (less) dangerous](http://eev.ee/blog/2015/04/24/just-enough-git-to-be-less-dangerous/), Blog post, 2015
+- Github collection of links: [Good Resources for Learning Git and GitHub](https://help.github.com/articles/good-resources-for-learning-git-and-github/)
+
+#### Online Courses
+- TryGit [@github](http://try.github.com), [@codeschool](https://www.codeschool.com/courses/try-git)
+- http://gitimmersion.com/
+- Udacity: [How to Use Git and GitHub](https://www.udacity.com/course/how-to-use-git-and-github--ud775)
+
+## Web Development
+
+### General
 - Hebrew Screencasts - [Intro. to Web Programming](http://the-openclass.org/core/topic/6/), Openclass
 - [Modern Web Essentials Using JavaScript and HTML5](http://www.infoq.com/minibooks/javascript-html5-essentials), infoq minibook (incl. a chapter on responsive design)
 - http://playground.html5rocks.com/, hands-on tutorials of html, css, js
@@ -68,6 +124,40 @@
 - [Bootstrap - Components](http://getbootstrap.com/components/)
 - www.w3schools.com
 
-### Play Framework
-- [Play for Java developers](http://www.playframework.com/documentation/2.2.x/JavaHome)
-- [Starting a project in Play](http://www.playframework.com/documentation/2.2.x/JavaGuide1)
+### Online MEAN courses
+- Code School, [Become a MEAN Stack Developer](https://www.codeschool.com/mean) (The Angular part is free)
+- Code School, [Learn AngularJS With Bootstrap](https://www.codeschool.com/learn-angular-js-with-bootstrap)
+- https://courses.edx.org/courses/course-v1:MongoDBx+M101x+3T2015/info
+- http://www.freecodecamp.com/
+- Coursera [WebApp Series](https://www.coursera.org/learn/webapps): 1st course [Concepts](https://www.coursera.org/learn/webapps1)
+- Coursera, Hong-Kong University [Full stcak series](https://www.coursera.org/specializations/full-stack)
+  - [HTML, CSS and JavaScript](https://www.coursera.org/learn/html-css-javascript)
+  - [Front-End Web UI Frameworks and Tools](https://www.coursera.org/learn/web-frameworks)
+  - [Front-End JavaScript Frameworks: AngularJS](https://www.coursera.org/learn/angular-js)
+  - [Multiplatform Mobile App Development with Web Technologies](https://www.coursera.org/learn/hybrid-mobile-development)
+  - [Server-side Development with NodeJS](https://www.coursera.org/learn/server-side-development)
+
+- Pluralsight (subsribtion needed): [Angular](https://app.pluralsight.com/library/courses/angularjs-get-started) [Mean](https://app.pluralsight.com/library/courses/meanjs-introduction/table-of-contents)
+
+### Online Tutorials
+- http://thejackalofjavascript.com/mean-stack-hands-on-tutorial/
+
+### Books
+- JCE library (login requires, 2 concurrrent readers, please logout when finished):
+  - Haviv, [MEAN Web Development](https://safaribooksonline.jce.ac.il/book/web-development/9781783983285)
+  - [Test-Driven JavaScript Development](https://safaribooksonline.jce.ac.il/book/programming/javascript/9781782174929)
+- http://nicholasjohnson.com/angular/book/
+
+### Other Resources
+- https://github.com/ericdouglas/MEAN-Learning
+
+## Javascript
+
+### Online Courses
+- https://www.codecademy.com/en/tracks/javascript
+
+### Books
+- basic book: http://eloquentjavascript.net/ ([code](http://eloquentjavascript.net/code/)
+- https://github.com/getify/You-Dont-Know-JS
+- JCE library:
+   - https://safaribooksonline.jce.ac.il/book/programming/javascript/9781491950289
