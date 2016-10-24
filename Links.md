@@ -136,7 +136,7 @@ Table of Contents
   - [Front-End JavaScript Frameworks: AngularJS](https://www.coursera.org/learn/angular-js)
   - [Multiplatform Mobile App Development with Web Technologies](https://www.coursera.org/learn/hybrid-mobile-development)
   - [Server-side Development with NodeJS](https://www.coursera.org/learn/server-side-development)
-
+- Coursera,  Johns Hopkins University, [Single Page Web Applications with AngularJS](https://www.coursera.org/learn/single-page-web-apps-with-angularjs) (v1)
 - Pluralsight (subsribtion needed): [Angular](https://app.pluralsight.com/library/courses/angularjs-get-started) [Mean](https://app.pluralsight.com/library/courses/meanjs-introduction/table-of-contents)
 
 ### Online Tutorials
