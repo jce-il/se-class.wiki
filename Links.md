@@ -123,6 +123,7 @@ Table of Contents
 - [Bootstrap - getting started](http://getbootstrap.com/2.3.2/getting-started.html)
 - [Bootstrap - Components](http://getbootstrap.com/components/)
 - www.w3schools.com
+- Coursera, [Learn to Design and Create Websites](https://www.coursera.org/specializations/web-design) (4 courses about html5, css3, js & responsive design)
 
 ### Online MEAN courses
 - Code School, [Become a MEAN Stack Developer](https://www.codeschool.com/mean) (The Angular part is free)
