@@ -1,5 +1,5 @@
 ## Welcome to the se-class wiki!
-[![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/jce-il/se-class/2017a)
+[![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/jce-il/se-class-2017a)
 [![GitHub issues](https://img.shields.io/github/issues/jce-il/se-class.svg?style=flat)](https://github.com/jce-il/se-class/issues)
 
 See right sidebar for main course content! 
