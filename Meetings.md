@@ -8,8 +8,8 @@ Please register yourself in the table below, and give links to your presentation
 Each pair has 2 minutes for presentation + 1 minute of questions! [Countdown timer](http://www.online-stopwatch.com/stay-on-top-stopwatch/).
 
 | # | Idea | gh user names | Links |<br/>
-|???|Renovation Site|ayeletza, |-------|
-|---|------|---------------|-------|
+|???|Renovation Site|ayeletza, |-------|<br/>
+|---|------|---------------|-------|<br/>
 
 <!-- links -->
 [link1]: https://github.com/jce-il/se-class/files/file.pptx
