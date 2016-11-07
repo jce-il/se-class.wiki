@@ -10,6 +10,7 @@ Each pair has 2 minutes for presentation + 1 minute of questions! [Countdown tim
 | # | Idea | gh user names | Links |
 |---|------|---------------|-------|
 | 1 | Mezuzah | Sarie S.,<br/>reutnagar | [paper](link1),<br/>[presentation](link2) |
+| 2 | Yeshiva| Leah Rozenbach,<br/>Hodaya Maadizada| [paper],<br/>[presentation] |
 
 <!-- links -->
 [link1]: https://github.com/jce-il/se-class/files/file.pptx
