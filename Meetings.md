@@ -7,13 +7,12 @@ Please register yourself in the table below, and give links to your presentation
 
 Each pair has 2 minutes for presentation + 1 minute of questions! [Countdown timer](http://www.online-stopwatch.com/stay-on-top-stopwatch/).
 
-| # | Idea | gh user names | Links |<br/>
-| 1 | Renovation Site | ayeletza, | Later... |<br/>
-|---|------|---------------|-------|<br/>
+| # | Idea | gh user names | Links |
+|---|------|---------------|-------|
 
 <!-- links -->
 [link1]: https://github.com/jce-il/se-class/files/file.pptx
 
 
 template for new row, copy to table above and insert your details:<br/>
-| # | <idea> | Name1,<br/>Name2 | [paper][link1],<br/>[presentation][link2]) |
+| # | <idea> | Name1,<br/>Name2 | [paper](link1),<br/>[presentation](link2) |
