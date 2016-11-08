@@ -23,4 +23,3 @@ Each pair has 2 minutes for presentation + 1 minute of questions! [Countdown tim
 
 
 template for new row, copy to table above and insert your details:<br/>
-| # | <idea> | Name1,<br/>Name2 | [paper](link1),<br/>[presentation](link2) |
