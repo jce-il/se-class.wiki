@@ -20,7 +20,7 @@ Each pair has 2 minutes for presentation + 1 minute of questions! [Countdown tim
 | 9 | Shaon-bacatallog| TzofiaCohen, <br/>| [paper],<br/>[presentation] |
 | 10 | CookIT| Chani Fridler, <br/> Racheli Zaksh| [paper],<br/>[presentation] |
 | 11 | Reserve OnLine| efratke, <br/> taliyazdi| [paper],<br/>[presentation] |
-
+| 12 | Bartering Services| Shoshana Shapiro, <br/> Tova Klugman| [paper],<br/>[presentation] |
 <!-- links -->
 [link1]: https://github.com/jce-il/se-class/files/file.pptx
 
