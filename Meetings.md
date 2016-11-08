@@ -15,7 +15,8 @@ Each pair has 2 minutes for presentation + 1 minute of questions! [Countdown tim
 | 4 | ApropoTrip| Zehava Feldman,<br/>Adina Coopersmith | [paper](link1),<br/>[slides](link2) |
 | 5| Safe-Way | Sarah Leibovitz ,<br/>Chedva Klinger | [paper](link1),<br/>[presentation](link2) |
 |6 | easyway | hodayamar,<br/>shoamco | [paper],<br/>[presentation] |
-|6 | Quick Park| Zehava Libi Vilman,<br/>Ruty Simony| [Slides],<br/>[report] |
+|7 | Quick Park| Zehava Libi Vilman,<br/>Ruty Simony| [Slides],<br/>[report] |
+|8 | Nigun| chanage,<br/>chagitniss| [paper],<br/>[slides] |
 <!-- links -->
 [link1]: https://github.com/jce-il/se-class/files/file.pptx
 
