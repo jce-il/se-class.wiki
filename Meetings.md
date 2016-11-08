@@ -11,7 +11,7 @@ Each pair has 2 minutes for presentation + 1 minute of questions! [Countdown tim
 |---|------|---------------|-------|
 | 1 | Yeshiva| Leah Rozenbach,<br/>Hodaya Maadizada| [paper],<br/>[presentation] |
 | 2 | 3D site | ayeletza,<br/>tamarke | [paper],<br/>[presentation] |
-| 3 | ApropoTrip| Zehava Feldman,<br/>Adina Coopersmith |[paper]:https://drive.google.com/drive/folders/0B6227LIAQWLtZWIxRW9KdUtIS0E,<br/>[slides]:https://drive.google.com/drive/folders/0B6227LIAQWLtZWIxRW9KdUtIS0E |
+| 3 | ApropoTrip| Zehava Feldman,<br/>Adina Coopersmith |[[paper](https://drive.google.com/file/d/0B6227LIAQWLta2VuYkVIWEFVcFk/view?usp=sharing),<br/>[slides]|
 | 4 | Safe-Way | Sarah Leibovitz ,<br/>Chedva Klinger | [paper](link1),<br/>[presentation](link2) |
 | 5 | easyway | hodayamar,<br/>shoamco | [paper],<br/>[presentation] |
 | 6 | Quick Park| Zehava Libi Vilman,<br/>Ruty Simony| [Slides][https://drive.google.com/file/d/0B1-RvbY0SK-ILW1DQXdzZmd0V2t5azRTYnhieFgyek1KVm1j/view?usp=sharing]<br/>[report] https://drive.google.com/file/d/0B1-RvbY0SK-IUEJJc0MycFFHbmtQb2I4dDlrVWYtTnpBRXpr/view?usp=sharing|
