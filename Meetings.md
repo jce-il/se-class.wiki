@@ -9,14 +9,14 @@ Each pair has 2 minutes for presentation + 1 minute of questions! [Countdown tim
 
 | # | Idea | gh user names | Links |
 |---|------|---------------|-------|
-| 1 | Saynit | sararo, <br/>reutnagar | [paper],<br/>[presentation] |
-| 2 | Yeshiva| Leah Rozenbach,<br/>Hodaya Maadizada| [paper],<br/>[presentation] |
-| 3 | 3D site | ayeletza,<br/>tamarke | [paper],<br/>[presentation] |
-| 4 | ApropoTrip| Zehava Feldman,<br/>Adina Coopersmith | [paper](link1),<br/>[slides](link2) |
-| 5| Safe-Way | Sarah Leibovitz ,<br/>Chedva Klinger | [paper](link1),<br/>[presentation](link2) |
-|6 | easyway | hodayamar,<br/>shoamco | [paper],<br/>[presentation] |
-|7 | Quick Park| Zehava Libi Vilman,<br/>Ruty Simony| [Slides],<br/>[report] |
-|8 | Nigun| chanage,<br/>chagitniss| [paper],<br/>[slides] |
+| 1 | Yeshiva| Leah Rozenbach,<br/>Hodaya Maadizada| [paper],<br/>[presentation] |
+| 2 | 3D site | ayeletza,<br/>tamarke | [paper],<br/>[presentation] |
+| 3 | ApropoTrip| Zehava Feldman,<br/>Adina Coopersmith | [paper](link1),<br/>[slides](link2) |
+| 4 | Safe-Way | Sarah Leibovitz ,<br/>Chedva Klinger | [paper](link1),<br/>[presentation](link2) |
+| 5 | easyway | hodayamar,<br/>shoamco | [paper],<br/>[presentation] |
+| 6 | Quick Park| Zehava Libi Vilman,<br/>Ruty Simony| [Slides],<br/>[report] |
+| 7 | Nigun| chanage,<br/>chagitniss| [paper],<br/>[slides] |
+| 8 | Saynit | sararo, <br/>reutnagar | [paper],<br/>[presentation] |
 <!-- links -->
 [link1]: https://github.com/jce-il/se-class/files/file.pptx
 
