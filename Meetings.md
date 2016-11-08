@@ -1,6 +1,12 @@
 
 **Please preview before saving the page**
 
+## Class Reviews
+
+| Date  | Review    | Project | Review Page |
+|-------|-----------|---------|-------------|
+| 15/11 | Inception | | |
+| 15/11 | Inception | | |
 
 ## 8/11 Project Ideas Presentations / Review
 Please register yourself in the table below, and give links to your presentation and suggestion document.
