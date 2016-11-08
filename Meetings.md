@@ -15,7 +15,7 @@ Each pair has 2 minutes for presentation + 1 minute of questions! [Countdown tim
 
 | # | Idea | gh user names | Links |
 |---|------|---------------|-------|
-| 1 | Yeshiva| Leah Rozenbach,<br/>Hodaya Maadizada| [paper],<br/>[presentation] |
+| 1 | Yeshiva| Leah Rozenbach,<br/>Hodaya Maadizada| [paper],<br/>[presentation](https://github.com/ayeletza/se-class-materials/blob/master/YedidOn.pptx) |
 | 2 | 3D site | ayeletza,<br/>tamarke | [paper](https://github.com/jce-il/ex1-webapp-deployment-ayeletza/blob/master/3D_site.docx),<br/>[Presentation](https://github.com/ayeletza/se-class-materials/blob/master/3d_site.ppsx) |
 | 3 | ApropoTrip| Zehava Feldman,<br/>Adina Coopersmith |[[paper](https://drive.google.com/file/d/0B6227LIAQWLta2VuYkVIWEFVcFk/view?usp=sharing),<br/>[[slides](https://drive.google.com/open?id=0B6227LIAQWLtaG5MY1JQQkkxazQ)]|
 | 4 | Safe-Way | Sarah Leibovitz ,<br/>Chedva Klinger | [paper](https://drive.google.com/open?id=0B6zy4sDn99YSRWlob3pmUnphOFk),<br/>[presentation](https://drive.google.com/open?id=0B6zy4sDn99YSQkp1aFNEVjBTNEU) |
