@@ -26,7 +26,7 @@ Each pair has 2 minutes for presentation + 1 minute of questions! [Countdown tim
 | 9 | Shaon-bacatallog| TzofiaCohen, <br/>| [paper],<br/>[presentation] |
 | 10 | CookIT| Chani Fridler, <br/> Racheli Zaksh| [[paper](https://drive.google.com/open?id=0B1rw0i-6m8Kfajg3WkZsVVhvdG8)],<br/>[[presentation](https://drive.google.com/open?id=0B1rw0i-6m8KfdFlqUHYtbnhhRXc)] |
 | 11 | Reserve OnLine| efratke, <br/> taliyazdi| [paper],<br/>[presentation] |
-| 12 | Bartering Services| Shoshana Shapiro, <br/> Tova Klugman| [paper],<br/>[presentation] |
+| 12 | Bartering Services| Shoshana Shapiro, <br/> Tova Klugman| [paper],<br/>[presentation](https://github.com/jce-il/ex1-webapp-deployment-tovakl/blob/master/Bartering%20services.pptx) |
 | 13 | flowers online| hila dori, <br/> rivka armoni| [paper],<br/>[presentation] |
 | 14 | molchut hasefer| zohar perets, <br/> adina zohar| [paper],<br/>[presentation] |
 [link1]: https://github.com/jce-il/se-class/files/file.pptx
