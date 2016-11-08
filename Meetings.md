@@ -17,6 +17,7 @@ Each pair has 2 minutes for presentation + 1 minute of questions! [Countdown tim
 | 6 | Quick Park| Zehava Libi Vilman,<br/>Ruty Simony| [Slides],<br/>[report] |
 | 7 | Nigun| chanage,<br/>chagitniss| [paper],<br/>[slides] |
 | 8 | Saynit | sararo, <br/>reutnagar | [paper],<br/>[presentation] |
+| 9 | Shaon-bacatallog| TzofiaCohen, <br/>| [paper],<br/>[presentation] |
 <!-- links -->
 [link1]: https://github.com/jce-il/se-class/files/file.pptx
 
