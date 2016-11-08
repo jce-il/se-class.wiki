@@ -14,6 +14,7 @@ Each pair has 2 minutes for presentation + 1 minute of questions! [Countdown tim
 | 3 | 3D site | ayeletza,<br/>tamarke | [paper],<br/>[presentation] |
 | 4 | ApropoTrip| Zehava Feldman,<br/>Adina Coopersmith | [paper](link1),<br/>[slides](link2) |
 | 5| Safe-Way | Sarah Leibovitz ,<br/>Chedva Klinger | [paper](link1),<br/>[presentation](link2) |
+|6 | easyway | hodayamar,<br/>shoamco | [paper],<br/>[presentation] |
 <!-- links -->
 [link1]: https://github.com/jce-il/se-class/files/file.pptx
 
