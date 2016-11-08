@@ -19,7 +19,7 @@ Each pair has 2 minutes for presentation + 1 minute of questions! [Countdown tim
 | 2 | 3D site | ayeletza,<br/>tamarke | [paper],<br/>[presentation] |
 | 3 | ApropoTrip| Zehava Feldman,<br/>Adina Coopersmith |[[paper](https://drive.google.com/file/d/0B6227LIAQWLta2VuYkVIWEFVcFk/view?usp=sharing),<br/>[[slides](https://drive.google.com/open?id=0B6227LIAQWLtaG5MY1JQQkkxazQ)]|
 | 4 | Safe-Way | Sarah Leibovitz ,<br/>Chedva Klinger | [paper](link1),<br/>[presentation](link2) |
-| 5 | easyway | hodayamar,<br/>shoamco | [paper],<br/>[presentation] |
+| 5 | easyway | hodayamar,<br/>shoamco | [paper],<br/>[presentation] (https://github.com/jce-il/ex1-webapp-deployment-shoamco/blob/master/%D7%94%D7%A6%D7%92%D7%94.pptx)|
 | 6 | Quick Park| Zehava Libi Vilman,<br/>Ruty Simony| [Slides](https://drive.google.com/open?id=0B1-RvbY0SK-ILW1DQXdzZmd0V2t5azRTYnhieFgyek1KVm1j)<br/>[Repot](https://drive.google.com/file/d/0B1-RvbY0SK-IUEJJc0MycFFHbmtQb2I4dDlrVWYtTnpBRXpr/view?usp=sharing)|
 | 7 | Nigun| chanage,<br/>chagitniss| [paper],<br/>[slides] |
 | 8 | Saynit | sararo, <br/>reutnagar | [paper],<br/>[presentation] |
