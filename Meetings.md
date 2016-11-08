@@ -9,7 +9,7 @@ Each pair has 2 minutes for presentation + 1 minute of questions! [Countdown tim
 
 | # | Idea | gh user names | Links |
 |---|------|---------------|-------|
-| 1 | Mezuzah | Sarie S.,<br/>reutnagar | [paper](link1),<br/>[presentation](link2) |
+| 1 | Mezuzah | Sarie S.,<br/>reutnagar | [paper],<br/>[presentation] |
 | 2 | Yeshiva| Leah Rozenbach,<br/>Hodaya Maadizada| [paper],<br/>[presentation] |
 | 3 | 3D site | ayeletza,<br/>tamarke | [paper],<br/>[presentation] |
 
