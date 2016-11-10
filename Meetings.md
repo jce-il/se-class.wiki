@@ -25,7 +25,9 @@ Each pair has 2 minutes for presentation + 1 minute of questions! [Countdown tim
 | 8 | Saynit | sararo, <br/>reutnagar | [paper](https://github.com/reutnagar/tar1-docs/blob/master/Saynit-%20SOW.docx),<br/>[presentation](https://github.com/reutnagar/tar1-docs/blob/master/Saynit.pptx) |
 | 9 | Shaon-bacatallog| TzofiaCohen, <br/>| [paper](https://drive.google.com/open?id=0B4k_15Pd490fVHZJVzNmTmZINzg),<br/>[presentation](https://drive.google.com/open?id=0B4k_15Pd490fcXFHbUlGVkptT1k) |
 | 10 | CookIT| Chani Fridler, <br/> Racheli Zaksh| [[paper](https://drive.google.com/open?id=0B1rw0i-6m8Kfajg3WkZsVVhvdG8)],<br/>[[presentation](https://drive.google.com/open?id=0B1rw0i-6m8KfdFlqUHYtbnhhRXc)] |
-| 11 | Reserve OnLine| efratke, <br/> taliyazdi| [paper],<br/>[presentation] |
+| 11 | Reserve OnLine| efratke, <br/> taliyazdi| [paper]https://github.com/jce-il/ex1-webapp-deployment-TaliYazdi/blob/master/RESERVE%20ONLINE.pptx
+,<br/>[presentation]https://github.com/jce-il/ex1-webapp-deployment-TaliYazdi/blob/master/RESERVE.docx
+ |
 | 12 | Bartering Services| Shoshana Shapiro, <br/> Tova Klugman| [paper](https://github.com/jce-il/ex1-webapp-deployment-tovakl/blob/master/%D7%AA%D7%A8%D7%92%D7%99%D7%9C%201%20%D7%91%D7%94%D7%A0%D7%93%D7%A1%D7%AA%20%20%D7%AA%D7%95%D7%9B%D7%A0%D7%94%20!!.docx),<br/>[presentation](https://github.com/jce-il/ex1-webapp-deployment-tovakl/blob/master/Bartering%20services.pptx) |
 | 13 | flowers online| hila dori, <br/> rivka armoni| [paper],<br/>[presentation] |
 | 14 | molchut hasefer| zohar perets, <br/> adina zohar| [paper],<br/>[presentation] |
