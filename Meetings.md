@@ -39,6 +39,7 @@ Each pair has 2 minutes for presentation + 1 minute of questions! [Countdown tim
 | 12 | Bartering Services| Shoshana Shapiro, <br/> Tova Klugman| [paper](https://github.com/jce-il/ex1-webapp-deployment-tovakl/blob/master/%D7%AA%D7%A8%D7%92%D7%99%D7%9C%201%20%D7%91%D7%94%D7%A0%D7%93%D7%A1%D7%AA%20%20%D7%AA%D7%95%D7%9B%D7%A0%D7%94%20!!.docx),<br/>[presentation](https://github.com/jce-il/ex1-webapp-deployment-tovakl/blob/master/Bartering%20services.pptx) |
 | 13 | flowers online| hila dori, <br/> rivka armoni| [paper],<br/>[presentation] |
 | 14 | molchut hasefer| zohar perets, <br/> adina zohar| [paper],<br/>[presentation] |
+| 14 | smart school| yael fuxbrumer, <br/> chanami tarshish| [paper](https://github.com/jce-il/ex1-webapp-deployment-fuxity/blob/master/%D7%93%D7%95%D7%97%20%20%D7%A1%D7%9E%D7%90%D7%A8%D7%98%20%D7%A1%D7%A7%D7%95%D7%9C1.docx),<br/>[presentation](https://github.com/jce-il/ex1-webapp-deployment-fuxity/blob/master/%D7%94%D7%A6%D7%92%D7%94.pptx) |
 [link1]: https://github.com/jce-il/se-class/files/file.pptx
 
 
