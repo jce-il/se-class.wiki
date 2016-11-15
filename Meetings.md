@@ -6,7 +6,17 @@
 | Date  | Review    | Project | Review Page |
 |-------|-----------|---------|-------------|
 | 15/11 | Inception | Watch-It | https://github.com/sSarahlei/Watch-It |
-| 15/11 | Inception | | |
+| 29/11 | SDS | | |
+
+## 22/11 SRS Reviews
+| # | Project | SRS |
+|---|---------|-----|
+| Lecture | | |
+| 1 | | |
+| 2 | | |
+| Tirgul | | |
+| 1 | | |
+| 2 | | |
 
 ## 8/11 Project Ideas Presentations / Review
 Please register yourself in the table below, and give links to your presentation and suggestion document.
