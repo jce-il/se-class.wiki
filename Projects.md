@@ -3,6 +3,8 @@
 | # | Project (Name&Repo.)      | Deployment |
 |---|---------------------------|------------|
 | 1 | [Watch-It][Watch-It-repo] |[azure][Watch-It-deploy] |
+|---|---------------------------|------------|
+|2| [smart school-reshit][] |[azure][Watch-It-deploy] |
 
 Table row example: ```| 1 | [project1][project1-repo] | [azure][project1-depl] |```<br/>
 
