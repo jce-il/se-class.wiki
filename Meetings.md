@@ -12,7 +12,7 @@
 | # | Project | SRS |
 |---|---------|-----|
 | Lecture | | |
-| 1 | | |
+| 1 | YedidOn | Will be added later |
 | 2 | | |
 | Tirgul | | |
 | 1 | | |
