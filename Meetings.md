@@ -13,7 +13,7 @@
 |---|---------|-----|
 | Lecture | | |
 | 1 | YedidOn | (https://github.com/tamarke/Final_Project_Yeshiva/blob/master/YedidOnSRS.docx) |
-| 2 | | |
+| 2 | Whatch-it| |
 | Tirgul | | |
 | 1 | | |
 | 2 | | |
