@@ -13,9 +13,9 @@
 |---|---------|-----|
 | Lecture | | |
 | 1 | YedidOn | (https://github.com/tamarke/Final_Project_Yeshiva/blob/master/YedidOnSRS.docx) |
-| 2 | Whatch-it| |
+| 2 | | |
 | Tirgul | | |
-| 1 | | |
+| 1 |Watch-it| |
 | 2 | | |
 
 ## 8/11 Project Ideas Presentations / Review
