@@ -5,15 +5,16 @@
 
 | Date  | Review    | Project | Review Page |
 |-------|-----------|---------|-------------|
-| 15/11 | Inception | Watch-It | https://github.com/sSarahlei/Watch-It |
+| 15/11 | Inception | Watch-It | [Readme](https://github.com/sSarahlei/Watch-It) |
 | 29/11 | SDS | | |
 
 ## 22/11 SRS Reviews
 | # | Project | SRS |
 |---|---------|-----|
 | Lecture | | |
-| 1 | YedidOn | (https://github.com/tamarke/Final_Project_Yeshiva/blob/master/YedidOnSRS.docx) |
-| 2 | Plastic table-ware| קישור יעלה בהמשך היום|
+| 1 | YedidOn | [SRS](https://github.com/tamarke/Final_Project_Yeshiva/blob/master/YedidOnSRS.docx) |
+| 2 | Plastic table-ware| Soon... |
+| 3 | | |
 | Tirgul | | |
 | 1 |Watch-it| |
 | 2 | | |
