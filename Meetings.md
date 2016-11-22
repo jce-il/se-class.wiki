@@ -14,7 +14,7 @@
 | Lecture | | |
 | 1 | YedidOn | [SRS](https://github.com/tamarke/Final_Project_Yeshiva/blob/master/YedidOnSRS.docx) |
 | 2 | Plastic table-ware| Soon... |
-| 3 | smart school-Reshit |[srs](https://github.com/shoamco/smart-school-resheit/issues/new)|
+| 3 | smart school-Reshit |[srs](https://github.com/shoamco/smart-school-resheit/issues/2#issue-191012606)|
 | Tirgul | | |
 | 1 |Watch-it| |
 | 2 | | |
