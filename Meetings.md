@@ -17,7 +17,7 @@
 | 2 | Plastic table-ware| Soon... |
 | 3 | smart school-Reshit |[srs](https://github.com/shoamco/smart-school-resheit/issues/2#issue-191012606)|
 | Tirgul | | |
-| 1 |Watch-it| |
+| 1 |Watch-it| [SRS](https://github.com/sSarahlei/Watch-It/wiki/SRS)|
 | 2 |NIGUN | [srs](https://github.com/chagitniss/nigun/issues/1)|
 
 ## 8/11 Project Ideas Presentations / Review
