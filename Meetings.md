@@ -17,7 +17,7 @@
 | 3 | smart school-Reshit |[srs](https://github.com/shoamco/smart-school-resheit/issues/2#issue-191012606)|
 | Tirgul | | |
 | 1 |Watch-it| |
-| 2 | | |
+| 2 |NIGUN | [srs](https://github.com/chagitniss/nigun/issues/1)|
 
 ## 8/11 Project Ideas Presentations / Review
 Please register yourself in the table below, and give links to your presentation and suggestion document.
