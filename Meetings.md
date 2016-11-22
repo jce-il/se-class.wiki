@@ -8,7 +8,6 @@
 | 15/11 | Inception | Watch-It | [Readme](https://github.com/sSarahlei/Watch-It) |
 | 22/11 | SRS | YedidOn | [Readme](https://github.com/tamarke/Final_Project_Yeshiva/blob/master/YedidOnSRS.pdf) |
 | 29/11 | SDS | | |
-
 ## 22/11 SRS Reviews
 | # | Project | SRS |
 |---|---------|-----|
