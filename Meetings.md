@@ -7,7 +7,7 @@
 |-------|-----------|---------|-------------|
 | 15/11 | Inception | Watch-It | [Readme](https://github.com/sSarahlei/Watch-It) |
 | 22/11 | SRS | YedidOn | [ YedidOn/SRS ](https://github.com/tamarke/Final_Project_Yeshiva/blob/master/YedidOnSRS.pdf) |
-| 29/11 | SDS | | |
+| 29/11 | SDS | smart school reshit|[sds](https://github.com/shoamco/Smart-School-reshit/wiki/SDS) |
 ## 22/11 SRS Reviews
 | # | Project | SRS |
 |---|---------|-----|
