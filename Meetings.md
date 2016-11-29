@@ -19,6 +19,16 @@
 | 1 |Watch-it| [SRS](https://github.com/sSarahlei/Watch-It/wiki/SRS)|
 | 2 |NIGUN | [srs](https://github.com/chagitniss/nigun/issues/1)|
 
+| # | Project | SDS|
+|---|---------|-----|
+| Lecture | | |
+| 1 | |Plastic table-ware|[sds](https://github.com/reutnagar/plastic-tableware/wiki/sds) |
+| 2 | 
+| 3 | 
+| Tirgul | | |
+| 1 |||
+| 2 | ||
+
 ## 8/11 Project Ideas Presentations / Review
 Please register yourself in the table below, and give links to your presentation and suggestion document.
 
