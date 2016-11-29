@@ -22,7 +22,7 @@
 | # | Project | SDS|
 |---|---------|-----|
 | Lecture | | |
-| 1 | |Plastic table-ware|[sds](https://github.com/reutnagar/plastic-tableware/wiki/sds) |
+| 1 | Plastic table-ware|[sds](https://github.com/reutnagar/plastic-tableware/wiki/sds) |
 | 2 | 
 | 3 | 
 | Tirgul | | |
