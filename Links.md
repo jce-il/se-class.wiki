@@ -160,5 +160,6 @@ Table of Contents
 ### Books
 - basic book: http://eloquentjavascript.net/ ([code](http://eloquentjavascript.net/code/)
 - https://github.com/getify/You-Dont-Know-JS
+- Eric Elliott, [Programming JavaScript Applications](http://chimera.labs.oreilly.com/books/1234000000262/index.html), 2014
 - JCE library:
    - https://safaribooksonline.jce.ac.il/book/programming/javascript/9781491950289
