@@ -16,7 +16,7 @@
 | 1 |  | |
 | 2 |  | |
 | Tirgul | | |
-| 1 | ZFR | Nigun|
+| 1 |Nigun |ZFR |
 | 2 |  | |
 
 
