@@ -14,7 +14,7 @@
 |---|---------|-----|
 | Lecture | | |
 | 1 |  | |
-| 2 |  | |
+| 2 | smart achool reshit| [zfr](https://github.com/chagitniss/nigun/wiki/ZFR)|
 | Tirgul | | |
 | 1 |Nigun |ZFR |
 | 2 |  | |
