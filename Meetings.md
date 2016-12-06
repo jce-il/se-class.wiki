@@ -16,7 +16,7 @@
 | 1 |  | |
 | 2 | smart achool reshit| [zfr](https://github.com/chagitniss/nigun/wiki/ZFR)|
 | Tirgul | | |
-| 1 |Nigun |ZFR |
+| 1 |Nigun |[ZFR](https://github.com/chagitniss/nigun/wiki/ZFR) |
 | 2 | Watch-It |[zfr](https://github.com/sSarahlei/Watch-It/wiki/ZFR) |
 
 
