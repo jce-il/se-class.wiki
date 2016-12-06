@@ -13,7 +13,7 @@
 | # | Project | ZFR |
 |---|---------|-----|
 | Lecture | | |
-| 1 |  | |
+| 1 |YedidOn  |[ZFR](https://github.com/chagitniss/nigun/wiki/ZFR) |
 | 2 | smart achool reshit| [zfr](https://github.com/chagitniss/nigun/wiki/ZFR)|
 | Tirgul | | |
 | 1 |Nigun |[ZFR](https://github.com/chagitniss/nigun/wiki/ZFR) |
