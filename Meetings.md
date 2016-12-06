@@ -13,12 +13,12 @@
 | # | Project | ZFR |
 |---|---------|-----|
 | Lecture | | |
-| 1 |YedidOn  |[ZFR](https://github.com/chagitniss/nigun/wiki/ZFR) |
+| 1 | Plastic-table-ware  |[zfr](https://github.com/reutnagar/plastic-tableware/wiki/iter0-zfr) |
 | 2 | smart achool reshit| [zfr](https://github.com/chagitniss/nigun/wiki/ZFR)|
 | Tirgul | | |
 | 1 |Nigun |[ZFR](https://github.com/chagitniss/nigun/wiki/ZFR) |
 | 2 | Watch-It |[zfr](https://github.com/sSarahlei/Watch-It/wiki/ZFR) |
-
+| 3 |YedidOn  |[ZFR](https://github.com/tamarke/Final_Project_Yeshiva/wiki/ZFR)|
 
 ## 22/11 SRS Reviews
 | # | Project | SRS |
