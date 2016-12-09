@@ -14,7 +14,7 @@
 |---|---------|-----|
 | Lecture | | |
 | 1 | Plastic-table-ware  |[zfr](https://github.com/reutnagar/plastic-tableware/wiki/iter0-zfr) |
-| 2 | smart achool reshit| [zfr](https://github.com/chagitniss/nigun/wiki/ZFR)|
+| 2 | smart achool reshit| [zfr](https://github.com/shoamco/Smart-School-reshit/wiki/Iteration-0-ZFR)|
 | Tirgul | | |
 | 1 |Nigun |[ZFR](https://github.com/chagitniss/nigun/wiki/ZFR) |
 | 2 | Watch-It |[zfr](https://github.com/sSarahlei/Watch-It/wiki/ZFR) |
