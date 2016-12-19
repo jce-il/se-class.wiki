@@ -9,6 +9,18 @@
 | 22/11 | SRS | YedidOn | [ YedidOn/SRS ](https://github.com/tamarke/Final_Project_Yeshiva/blob/master/YedidOnSRS.pdf) |
 | 29/11 | SDS | smart school reshit|[sds](https://github.com/shoamco/Smart-School-reshit/wiki/SDS) |
 | 06/12 | ZFR | Plastic-table-ware | [zfr](https://github.com/reutnagar/plastic-tableware/wiki/iter0-zfr) |
+
+## 20/12 Iteration 1
+| # | Project | SRS |
+|---|---------|-----|
+| Lecture | | |
+| 1 |   | [link](https:// ) |
+| 2 |   |[link](https:// )|
+| Tirgul | | |
+| 1 |   | [link](https:// ) |
+| 2 |   |[link](https:// )|
+
+
 ## 6/12 ZFR Reviews
 | # | Project | ZFR |
 |---|---------|-----|
