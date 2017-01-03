@@ -15,7 +15,7 @@
 |---|---------|-----|
 | Lecture | | |
 | 1 |   | [link](https:// ) |
-| 2 |smart school reshit |[Iteration 1](https://github.com/shoamco/Smart-School-reshit/wiki/Iteration-2 )|
+| 2 |smart school reshit |[Iteration 2](https://github.com/shoamco/Smart-School-reshit/wiki/Iteration-2 )|
 | Tirgul | | |
 | 1 |   | [link](https:// ) |
 | 2 |   |[link](https:// )|
