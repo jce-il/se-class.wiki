@@ -10,6 +10,18 @@
 | 29/11 | SDS | smart school reshit|[sds](https://github.com/shoamco/Smart-School-reshit/wiki/SDS) |
 | 06/12 | ZFR | Plastic-table-ware | [zfr](https://github.com/reutnagar/plastic-tableware/wiki/iter0-zfr) |
 
+## 03/01 Iteration 2
+| # | Project | Iteration 2 |
+|---|---------|-----|
+| Lecture | | |
+| 1 |   | [link](https:// ) |
+| 2 |smart school reshit |[Iteration 1](https://github.com/shoamco/Smart-School-reshit/wiki/Iteration-2 )|
+| Tirgul | | |
+| 1 |   | [link](https:// ) |
+| 2 |   |[link](https:// )|
+
+
+
 ## 20/12 Iteration 1
 | # | Project | SRS |
 |---|---------|-----|
