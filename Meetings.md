@@ -9,7 +9,7 @@
 | 22/11 | SRS | YedidOn | [ YedidOn/SRS ](https://github.com/tamarke/Final_Project_Yeshiva/blob/master/YedidOnSRS.pdf) |
 | 29/11 | SDS | smart school reshit|[sds](https://github.com/shoamco/Smart-School-reshit/wiki/SDS) |
 | 06/12 | ZFR | Plastic-table-ware | [zfr](https://github.com/reutnagar/plastic-tableware/wiki/iter0-zfr) |
-| 17/01 | Iteration 3 | smart school reshit | [Iteration 2](https://github.com/shoamco/Smart-School-reshit/wiki/Iteration-3)|
+| 17/01 | Iteration 3 | smart school reshit | [Iteration 3](https://github.com/shoamco/Smart-School-reshit/wiki/Iteration-3)|
 
 ## 03/01 Iteration 2
 | # | Project | Iteration 2 |
