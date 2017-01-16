@@ -18,7 +18,7 @@
 | # | Project | Iteration 3 |
 |---|---------|-----|
 | Lecture | | |
-| 1 | smart school reshit  | |[Iteration 2](https://github.com/shoamco/Smart-School-reshit/wiki/Iteration-3 )|
+| 1 | smart school reshit  | [Iteration 3](https://github.com/shoamco/Smart-School-reshit/wiki/Iteration-3 )|
 | 2 | | [link](https:// ) |
 | Tirgul | | 
 | 1 | |
