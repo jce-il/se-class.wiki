@@ -11,6 +11,19 @@
 | 06/12 | ZFR | Plastic-table-ware | [zfr](https://github.com/reutnagar/plastic-tableware/wiki/iter0-zfr) |
 | 17/01 | Iteration 3 | smart school reshit | [Iteration 3](https://github.com/shoamco/Smart-School-reshit/wiki/Iteration-3)|
 
+
+
+
+## 17/01 Iteration 3
+| # | Project | Iteration 3 |
+|---|---------|-----|
+| Lecture | | |
+| 1 | smart school reshit  | |[Iteration 2](https://github.com/shoamco/Smart-School-reshit/wiki/Iteration-3 )|
+| 2 | | [link](https:// ) |
+| Tirgul | | 
+| 1 | |
+| 2 |   |[link](https:// )|
+
 ## 03/01 Iteration 2
 | # | Project | Iteration 2 |
 |---|---------|-----|
