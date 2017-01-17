@@ -19,7 +19,7 @@
 | 1 | smart school reshit  | [Iteration 4](https://github.com/shoamco/Smart-School-reshit/wiki/Iteration-4 )|
 | 2 | |  |
 | Tirgul | | 
-| 1 |Nigun |[Iteration 3](https://github.com/chagitniss/nigun/wiki/Iteration-3)|
+| 1 |||
 | 2 |   |[link](https:// )|
 
 ## 17/01 Iteration 3
