@@ -21,7 +21,7 @@
 | 1 | smart school reshit  | [Iteration 3](https://github.com/shoamco/Smart-School-reshit/wiki/Iteration-3 )|
 | 2 |Watch-It | [link](https:// ) |
 | Tirgul | | 
-| 1 |Nigun |[Iteration 3]()|
+| 1 |Nigun |[Iteration 3](https://github.com/chagitniss/nigun/wiki/Iteration-3)|
 | 2 |   |[link](https:// )|
 
 ## 03/01 Iteration 2
