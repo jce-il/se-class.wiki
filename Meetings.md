@@ -18,6 +18,7 @@
 | Lecture | | |
 | 1 | smart school reshit  | [Iteration 4](https://github.com/shoamco/Smart-School-reshit/wiki/Iteration-4 )|
 | 2 |Watch-It | [iteration 3](https://github.com/sSarahlei/Watch-It/wiki/iteration-3) |
+| 3 |Nigun | [iteration 3]() |
 | Tirgul | | 
 | 1 |||
 | 2 |   |[link](https:// )|
