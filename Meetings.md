@@ -6,7 +6,7 @@
 | # | Project | Summary Page |
 |---|---------|-----|
 | 1 | YedidOn | Will add later... |
-| 2 |    |    |
+| 2 |  Plastic-table-ware  |    |
 
 ## Class Reviews
 
