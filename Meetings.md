@@ -81,7 +81,7 @@
 |---|---------|-----|
 | Lecture | | |
 | 1 | YedidOn | [SRS](https://github.com/tamarke/Final_Project_Yeshiva/blob/master/YedidOnSRS.docx) |
-| 2 | Plastic table-ware|[srs](https://github.com/reutnagar/plastic-tableware/blob/master/docs/se-proj03-srs-plastic-tableware%20.docx)|
+| 2 | Plastic table-ware|[srs](https://github.com/reutnagar/plastic-tableware/blob/master/docs/se-proj03-srs-plastic-tableware.docx)|
 | 3 | smart school-Reshit |[srs](https://github.com/shoamco/Smart-School/issues/1)|
 | Tirgul | | |
 | 1 |Watch-it| [SRS](https://github.com/sSarahlei/Watch-It/wiki/SRS)|
