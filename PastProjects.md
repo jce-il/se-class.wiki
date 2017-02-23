@@ -1,5 +1,20 @@
 Links are provided so you can also learn from past projects.
 
+#2017a
+
+| # | Project (Name&Repo.)      | Deployment |
+|---|---------------------------|------------|
+| 1 | [Watch-It][Watch-It-repo] |[azure][Watch-It-deploy] |
+| 2 | [smart school-reshit](https://github.com/shoamco/Smart-School) | link |
+| 3 | [Plastic-Tableware](https://github.com/reutnagar/plastic-tableware) |[azure](https://plastic-tableware.herokuapp.com/)|
+| 4 | [Nigun](https://github.com/chagitniss/nigun) | link |
+| 5 | [YedidOn](https://github.com/tamarke/Final_Project_Yeshiva)| link |
+
+<!-- Links -->
+[Watch-It-repo]: https://github.com/sSarahlei/Watch-It
+[poject1-repo]: http://github.com/student/repo
+
+
 #2016b
 
 | # | Project (Name&Repo.)      | Deployment |
