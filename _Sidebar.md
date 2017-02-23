@@ -1,5 +1,5 @@
 * Wiki [[Home]]
-    * [[Projects]] and teams
+    * [[Teams]]
     * [[Meetings]]
 * [Course Materials](https://github.com/jce-il/se-class-materials)
 * [Board](https://github.com/jce-il/se-class/projects/2)
