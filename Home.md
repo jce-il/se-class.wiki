@@ -4,7 +4,7 @@
 
 See right sidebar for main course content! 
 
-### [Shared repository for exam questions](https://github.com/jce-il/se2017a-exam) (private)
+### [Shared repository for exam questions](https://github.com/jce-il/se2017b-exam) (private)
 
 ### [Weekly Typing Contest](https://www.typing.com/student/scoreboard) <img alt="Weekly Typing Contest" src="http://www.pngall.com/wp-content/uploads/2016/04/Trophy-Free-PNG-Image.png" height="40"/>
 
