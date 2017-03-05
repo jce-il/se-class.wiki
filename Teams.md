@@ -10,7 +10,7 @@
 [poject1-deply]: https://my-project.herokuapp.com/
 [poject1-repo]: http://github.com/student/repo
 
-[bishvil-repo]: google.com
-[bishvil-deply]: google.com
+[bishvil-repo]: https://google.com/
+[bishvil-deply]: https://google.com/
 
 [[PastProjects]]
