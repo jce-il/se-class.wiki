@@ -3,6 +3,7 @@
 | # | Team (Name&Repo.)      | Deployment |
 |---|---------------------------|------------|
 | 1 | [Watch-It][poject1-repo] |[azure][poject1-deply] |
+| 1 | [Bishvil][poject1-repo] |[azure][poject1-deply] |
 
 
 <!-- Links -->
