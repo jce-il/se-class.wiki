@@ -7,7 +7,7 @@
 
 | Date  | Review    | Project | Review Page |
 |-------|-----------|---------|-------------|
-| 19/3| Inception |lev-isha |https://github.com/yakirwin/lev-isha|
+| 19/3| Inception |lev-isha |[link](https://github.com/yakirwin/lev-isha)|
 | 19/3| Inception | |  |
 
 
