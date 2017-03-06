@@ -3,13 +3,17 @@
 | # | Team (Name&Repo.)      | Deployment |
 |---|---------------------------|------------|
 | 1 | [Bishvil][bishvil-repo] |[Bishvil][bishvil-deploy] |
+| 2 | [lev-isha][lev-isha-repo] |[website][lev-isha-deploy] |
 
 
 <!-- Links -->
-[poject1-deply]: https://my-project.herokuapp.com/
+[poject1-deploy]: https://my-project.herokuapp.com/
 [poject1-repo]: http://github.com/student/repo
 
 [bishvil-repo]: https://github.com/Nir-Cohen/Bishvil
 [bishvil-deploy]: http://bishvil.org/he/
+
+[lev-isha-repo]: https://github.com/yakirwin/lev-isha
+[lev-isha-deploy]: http://www.lev-isha.org/
 
 [[PastProjects]]
