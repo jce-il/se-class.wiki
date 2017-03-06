@@ -2,7 +2,7 @@
 
 | # | Team (Name&Repo.)      | Deployment |
 |---|---------------------------|------------|
-| 1 | [Bishvil][bishvil-repo] |[vs][bishvil-deploy] |
+| 1 | [Bishvil][bishvil-repo] |[Bishvil][bishvil-deploy] |
 
 
 <!-- Links -->
