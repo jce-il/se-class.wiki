@@ -9,7 +9,7 @@
 [poject1-deply]: https://my-project.herokuapp.com/
 [poject1-repo]: http://github.com/student/repo
 
-[bishvil-repo]: https://google.com/
-[bishvil-deploy]: https://google.com/
+[bishvil-repo]: https://github.com/Nir-Cohen/Bishvil
+[bishvil-deploy]: http://bishvil.org/he/
 
 [[PastProjects]]
