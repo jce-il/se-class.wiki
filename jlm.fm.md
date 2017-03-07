@@ -1,1 +1,0 @@
-![](http://jlm.fm/home/wp-content/uploads/2014/07/%D7%9B%D7%91%D7%99%D7%A1%D7%94-%D7%A2%D7%A8%D7%95%D7%9A.jpg)
