@@ -19,4 +19,7 @@
 [DSM-repo]: https://github.com/AlaaZme/DSM-Democratic-Shop-Managment
 [DSM-deploy]: http://www.beshutaf.org/
 
+[Hahot-Hameshulash-repo]: https://github.com/orbardugo/Hahot-Hameshulash
+[Hahot-Hameshulash-deploy]: http://meshulash.org/he/homepage/
+
 [[PastProjects]]
