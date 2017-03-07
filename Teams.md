@@ -17,6 +17,6 @@
 [lev-isha-deploy]: http://www.lev-isha.org/
 
 [DSM-repo]: https://github.com/AlaaZme/DSM-Democratic-Shop-Managment
-[bishvil-deploy]: http://www.beshutaf.org/
+[DSM-deploy]: http://www.beshutaf.org/
 
 [[PastProjects]]
