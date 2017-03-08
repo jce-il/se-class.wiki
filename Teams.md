@@ -21,6 +21,9 @@
 [DSM-repo]: https://github.com/AlaaZme/DSM-Democratic-Shop-Managment
 [DSM-deploy]: http://www.beshutaf.org/
 
+[Open-house-jerusalem-repo]: https://github.com/yeseg11/Let-it-know/wiki
+[Open-house-jerusalem-deploy]: https://www.glbt.org.il/yesh
+
 [Hahot-Hameshulash-repo]: https://github.com/orbardugo/Hahot-Hameshulash
 [Hahot-Hameshulash-deploy]: http://meshulash.org/he/homepage/
 
