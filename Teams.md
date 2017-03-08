@@ -24,7 +24,7 @@
 [Hahot-Hameshulash-repo]: https://github.com/orbardugo/Hahot-Hameshulash
 [Hahot-Hameshulash-deploy]: http://meshulash.org/he/homepage/
 
-[jlm.fm-repo]: https://github.com/doron297/jlm.fm
+[jlm.fm-repo]: https://github.com/mazmaz2k/jlm.fm
 [jlm.fm-deploy]: http://jlm.fm/home/
 
 [[PastProjects]]
