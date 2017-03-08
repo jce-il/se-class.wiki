@@ -7,7 +7,7 @@
 | 3 | [DSM][DSM-repo] |[website][DSM-deploy] |
 | 4 | [Hahot-Hameshulash][Hahot-Hameshulash-repo] |[website][Hahot-Hameshulash-deploy] |
 | 5 | [jlm.fm][jlm.fm-repo] |[website][jlm.fm-deploy] |
-
+| 6 | [Open-house-jerusalem][Open-house-jerusalem-repo] |[website][Open-house-jerusalem-deploy] |
 <!-- Links -->
 [poject1-deploy]: https://my-project.herokuapp.com/
 [poject1-repo]: http://github.com/student/repo
