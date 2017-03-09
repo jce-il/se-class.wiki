@@ -8,6 +8,7 @@
 | 4 | [Hahot-Hameshulash][Hahot-Hameshulash-repo] |[website][Hahot-Hameshulash-deploy] |
 | 5 | [jlm.fm][jlm.fm-repo] |[website][jlm.fm-deploy] |
 | 6 | [Open-house-jerusalem][Open-house-jerusalem-repo] |[website][Open-house-jerusalem-deploy] |
+| 7 | [tenPartners][tenPartners-repo] |[website][tenPartners-deploy] |
 <!-- Links -->
 [poject1-deploy]: https://my-project.herokuapp.com/
 [poject1-repo]: http://github.com/student/repo
@@ -29,5 +30,8 @@
 
 [jlm.fm-repo]: https://github.com/mazmaz2k/jlm.fm
 [jlm.fm-deploy]: http://jlm.fm/home/
+
+[tenPartners-deploy]: http://www.tenprogram.org/Partners
+[tenPartners-repo]: https://github.com/Hadas135
 
 [[PastProjects]]
