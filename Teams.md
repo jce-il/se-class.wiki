@@ -9,6 +9,8 @@
 | 5 | [jlm.fm][jlm.fm-repo] |[website][jlm.fm-deploy] |
 | 6 | [Open-house-jerusalem][Open-house-jerusalem-repo] |[website][Open-house-jerusalem-deploy] |
 | 7 | [tenPartners][tenPartners-repo] |[website][tenPartners-deploy] |
+| 8 | [Tene-Yerushalmi][Tene-Yerushalmi-repo] |[Tene-Yerushalmi Alumni][Tene-Yerushalmi-deploy] |
+
 <!-- Links -->
 [poject1-deploy]: https://my-project.herokuapp.com/
 [poject1-repo]: http://github.com/student/repo
@@ -33,5 +35,8 @@
 
 [tenPartners-deploy]: http://www.tenprogram.org/Partners
 [tenPartners-repo]: https://github.com/ayeletda/tenPartners
+
+[Tene-Yerushalmi-deploy]: https://www.hayerushalmit.co.il/about1
+[Tene-Yerushalmi-repo]: https://github.com/AvihaiV/Tene-Yerushalmi
 
 [[PastProjects]]
