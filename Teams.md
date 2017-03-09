@@ -32,6 +32,6 @@
 [jlm.fm-deploy]: http://jlm.fm/home/
 
 [tenPartners-deploy]: http://www.tenprogram.org/Partners
-[tenPartners-repo]: https://github.com/Hadas135
+[tenPartners-repo]: https://github.com/ayeletda/tenPartners
 
 [[PastProjects]]
