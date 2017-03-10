@@ -10,6 +10,7 @@
 | 6 | [Open-house-jerusalem][Open-house-jerusalem-repo] |[website][Open-house-jerusalem-deploy] |
 | 7 | [tenPartners][tenPartners-repo] |[website][tenPartners-deploy] |
 | 8 | [Tene-Yerushalmi][Tene-Yerushalmi-repo] |[Tene-Yerushalmi Alumni][Tene-Yerushalmi-deploy] |
+| 9 | [Tlushi][Tlushi-repo] |[website][Tlushi-deploy] |
 
 <!-- Links -->
 [poject1-deploy]: https://my-project.herokuapp.com/
@@ -38,5 +39,8 @@
 
 [Tene-Yerushalmi-deploy]: https://www.hayerushalmit.co.il/about1
 [Tene-Yerushalmi-repo]: https://github.com/AvihaiV/Tene-Yerushalmi
+
+[Tlushi-deploy]: https://www.tlooshy.com/
+[Tlushi-repo]: https://github.com/batz91/Tlushi
 
 [[PastProjects]]
