@@ -8,6 +8,5 @@
 | Date  | Review    | Project | Review Page |
 |-------|-----------|---------|-------------|
 | 19/3| Inception |lev-isha |[lev-isha github](https://github.com/yakirwin/lev-isha)|
-| 19/3| Inception | |  |
-
+| 19/3| Inception | Let it know "the open house"| [Let it know github](https://github.com/yeseg11/Let-it-know) |
 
