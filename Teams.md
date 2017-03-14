@@ -11,6 +11,7 @@
 | 7 | [tenPartners][tenPartners-repo] |[website][tenPartners-deploy] |
 | 8 | [Tene-Yerushalmi][Tene-Yerushalmi-repo] |[Tene-Yerushalmi Alumni][Tene-Yerushalmi-deploy] |
 | 9 | [Tlushi][Tlushi-repo] |[website][Tlushi-deploy] |
+| 10 |[Mifalot][Mifalot-repo] |[website][Mifalot-deploy] |
 
 <!-- Links -->
 [poject1-deploy]: https://my-project.herokuapp.com/
@@ -42,5 +43,8 @@
 
 [Tlushi-deploy]: https://www.tlooshy.com/
 [Tlushi-repo]: https://github.com/batz91/Tlushi
+
+[Mifalot-deploy]: http://mifalot.co.il/
+[Mifalot-repo]: https://github.com/benhuri/Mifalot
 
 [[PastProjects]]
