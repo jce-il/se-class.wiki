@@ -33,6 +33,7 @@ Table of Contents
 - [How to start a startup](https://www.youtube.com/watch?v=CBYhVcO4WgI), 1st lecture in [Stanford course](http://startupclass.samaltman.com/), 2014
 
 ## Team
+- [Stuff You Don't Learn in Engineering School](https://courses.edx.org/courses/course-v1:IEEEx+IEEEStuff.x+T1_2017/info), Edx Soft Skills Course, 2017
 - Atwood, [Cultivate Teams, Not Ideas](http://blog.codinghorror.com/cultivate-teams-not-ideas), Coding Horror Blog, 2010
 
 ## Process / Agile / Scrum
