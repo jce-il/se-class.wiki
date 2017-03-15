@@ -12,7 +12,7 @@
 | 8 | [Tene-Yerushalmi][Tene-Yerushalmi-repo] |[Tene-Yerushalmi Alumni][Tene-Yerushalmi-deploy] |
 | 9 | [Tlushi][Tlushi-repo] |[website][Tlushi-deploy] |
 | 10 |[Mifalot][Mifalot-repo] |[website][Mifalot-deploy] |
-| 11 |[A-Home-For-Every-Child][(https://github.com/arik-le/A-Home-For-Every-Child)] |[website][(http://www.bily.org.il/)] |
+| 11 |[A-Home-For-Every-Child](https://github.com/arik-le/A-Home-For-Every-Child) |[website](http://www.bily.org.il/) |
 
 <!-- Links -->
 [poject1-deploy]: https://my-project.herokuapp.com/
