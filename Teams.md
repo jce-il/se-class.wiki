@@ -8,7 +8,7 @@
 | 4 | [Hahot-Hameshulash][Hahot-Hameshulash-repo] |[website][Hahot-Hameshulash-deploy] |
 | 5 | [jlm.fm][jlm.fm-repo] |[website][jlm.fm-deploy] |
 | 6 | [Open-house-jerusalem][Open-house-jerusalem-repo] |[website][Open-house-jerusalem-deploy] |
-| 7 | [tenPartners][tenPartners-repo] |[website][tenPartners-deploy] |
+| 7 | [TenPartners][tenPartners-repo] |[website][tenPartners-deploy] |
 | 8 | [Tene-Yerushalmi][Tene-Yerushalmi-repo] |[Tene-Yerushalmi Alumni][Tene-Yerushalmi-deploy] |
 | 9 | [Tlushi][Tlushi-repo] |[website][Tlushi-deploy] |
 | 10 |[Mifalot][Mifalot-repo] |[website][Mifalot-deploy] |
