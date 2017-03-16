@@ -14,6 +14,7 @@
 | 10 |[Mifalot][Mifalot-repo] |[website][Mifalot-deploy] |
 | 11 |[A-Home-For-Every-Child](https://github.com/arik-le/A-Home-For-Every-Child) |[website](http://www.bily.org.il/) |
 | 12 |[Milestones][Milestones-repo] |[website][Milestones-deploy] |
+| 12 |[Shabus](https://github.com/Shaileh/Shabus-INFO-APP) |[website](https://www.shabus.co.il/) |
 
 <!-- Links -->
 [poject1-deploy]: https://my-project.herokuapp.com/
