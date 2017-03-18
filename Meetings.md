@@ -1,8 +1,6 @@
 
 **Please preview before saving the page**
 
-## 14/02 Final Presentations
-
 ## Class Reviews
 
 - Usually, up to 2 reviews per lecture
