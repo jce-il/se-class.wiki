@@ -55,6 +55,6 @@
 [Milestones-deploy]:http://www.zioneiderech.org.il/
 [Milestones-repo]: https://github.com/itamargs/Milestones
 
-[Megilot-deploy]: http://www.dead-sea.org.il/?item=937&section=181/
+[Megilot-deploy]: http://www.dead-sea.org.il/?item=937&section=181
 [Megilot-repo]: https://github.com/SergeiLevine/Rescue
 [[PastProjects]]
