@@ -16,7 +16,7 @@
 | 12 |[Milestones][Milestones-repo] |[website][Milestones-deploy] |
 | 12 |[Shabus](https://github.com/Shaileh/Shabus-INFO-APP) |[website](https://www.shabus.co.il/) |
 | 14 |[Salametcom](https://github.com/ZeinaAbuSwai/Salametcom) | [Organization's website] http://www.slametkom.org/english.html) |
-| 15 |[Megilot](https://github.com/SergeiLevine/Rescue) | [website] [http://www.dead-sea.org.il/?item=937&section=181]|
+| 15 |[Megilot](https://github.com/SergeiLevine/Rescue) | [website] [http://www.dead-sea.org.il/?item=937&section=181/]|
 
 <!-- Links -->
 [poject1-deploy]: https://my-project.herokuapp.com/
