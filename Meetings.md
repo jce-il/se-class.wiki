@@ -5,6 +5,8 @@
 
 ## Class Reviews
 
+- Usually, up to 2 reviews per lecture
+
 | Date  | Review    | Project | Review Page |
 |-------|-----------|---------|-------------|
 | 19/3| Inception |lev-isha |[lev-isha github](https://github.com/yakirwin/lev-isha)|
