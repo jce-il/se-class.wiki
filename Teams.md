@@ -15,9 +15,8 @@
 | 11 |[A-Home-For-Every-Child](https://github.com/arik-le/A-Home-For-Every-Child) |[website](http://www.bily.org.il/) |
 | 12 |[Milestones][Milestones-repo] |[website][Milestones-deploy] |
 | 12 |[Shabus](https://github.com/Shaileh/Shabus-INFO-APP) |[website](https://www.shabus.co.il/) |
-| 14 |[Salametcom](https://github.com/ZeinaAbuSwai/Salametcom) | [Organization's website]
-| 15 |[Megilot](https://github.com/SergeiLevine/Rescue) | [Organization's website]
-(http://www.slametkom.org/english.html) |
+| 14 |[Salametcom](https://github.com/ZeinaAbuSwai/Salametcom) | [Organization's website] http://www.slametkom.org/english.html) |
+| 15 |[Megilot](https://github.com/SergeiLevine/Rescue) | [Organization's website] |
 
 <!-- Links -->
 [poject1-deploy]: https://my-project.herokuapp.com/
