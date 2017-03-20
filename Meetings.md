@@ -22,13 +22,13 @@
 | 26/3 11:30 | 4 | | | |
 | 26/3 11:40 | 5 | | | |
 | - |  | | | |
-| 28/3 9:00 | 1 | Mifalot | [SRS](https://github.com/benhuri/Mifalot/wiki/srs) | [Mifalot github](https://github.com/benhuri/Mifalot) |
+| 28/3 9:00 | 1 | | | |
 | 28/3 9:10 | 2 | | | |
 | 28/3 9:20 | 3 | | | |
 | 28/3 9:30 | 4 | | | |
 | 28/3 9:40 | 5 | | | |
 | - |  | | | |
-| 28/3 11:00 | 1 | | | |
+| 28/3 11:00 | 1 | Mifalot | [SRS](https://github.com/benhuri/Mifalot/wiki/srs) | [Mifalot github](https://github.com/benhuri/Mifalot) |
 | 28/3 11:10 | 2 | | | |
 | 28/3 11:20 | 3 | | | |
 | 28/3 11:30 | 4 | | | |
