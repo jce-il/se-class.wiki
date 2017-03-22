@@ -24,7 +24,7 @@
 | 26/3 11:40 | 5 | | | |
 | - |  | | | |
 | 28/3 9:00 | 1 |Anti Drugs Jerusalem |[SRS](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/SRS)| [ADJ Github](https://github.com/eranhd/Anti-Drug-Jerusalem)|
-| 28/3 9:10 | 2 |Bishvil | [SRS](https://github.com/yakirwin/Nir-Cohen/wiki/srs)|[Bishvil](https://github.com/Nir-Cohen/Bishvil) | | | |
+| 28/3 9:10 | 2 |Bishvil | [SRS](https://github.com/Nir-Cohen/Bishvil/wiki/SRS)|[Bishvil](https://github.com/Nir-Cohen/Bishvil) | | | |
 | 28/3 9:20 | 3 | lev-ish | [SRS](https://github.com/yakirwin/lev-isha/wiki/SRS) | [lev-isha github](https://github.com/yakirwin/lev-isha) |
 | 28/3 9:30 | 4 | JLM.FM | [SRS](https://github.com/mazmaz2k/jlm.fm/wiki/SRS) | [JLM.FM github](https://github.com/mazmaz2k/jlm.fm) |
 | 28/3 9:40 | 5 | | | |
