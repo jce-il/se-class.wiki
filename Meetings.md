@@ -19,7 +19,7 @@
 | Date  | #    | Project | SRS Page | Review Page |
 |-------|-----------|---------|-------------|-----|
 | 26/3 11:00 | 1 | Tene-Yerushalmi |[SRS](https://github.com/AvihaiV/Tene-Yerushalmi/wiki/srs) |[Tene-Yerushalmi](https://github.com/AvihaiV/Tene-Yerushalmi) |
-| 26/3 11:10 | 2 | | |
+| 26/3 11:10 | 2 |A-Home-For-Every Child |[SRS](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Software-Requirements-Specification) |
 | 26/3 11:20 | 3 | Salametcom | [SRS](https://github.com/ZeinaAbuSwai/Salametcom/wiki/srs) |[Salametcom](https://github.com/ZeinaAbuSwai/Salametcom) |
 | 26/3 11:30 | 4 | | | |
 | 26/3 11:40 | 5 | | | |
