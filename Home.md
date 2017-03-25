@@ -5,14 +5,15 @@
 See right sidebar for main course content! 
 
 ### Assignment Deadlines:
-- [HW6 - Typing]() - 28/6/17
-- [Project5 - Planning](https://github.com/jce-il/se-class-materials/blob/master/docs/proj5-zfr.md) - 22/4/17
-- [Project4 - Design](https://github.com/jce-il/se-class-materials/blob/master/docs/proj4-sds.md) - 22/4/17
-- [Project3 - Requirements](https://github.com/jce-il/se-class-materials/blob/master/docs/proj3-srs.md) - 25/3/17
-- [Project2 - Team/Inception](https://github.com/jce-il/se-class-materials/blob/master/docs/proj2-inception.md) - 18/3/17
-- [HW2 - Angular Components](https://github.com/jce-il/se-class-materials/blob/master/docs/hw2-wireframing-angular.md) - 13/3/17
-- [HW1 - Deploy Webapp](https://github.com/jce-il/se-class-materials/blob/master/docs/hw1-deploy-webapp.md) - 6/3/17
-- [Project1 - Idea](https://github.com/jce-il/se-class-materials/blob/master/docs/proj1-idea.md) - 28/2/17
+- [HW6 - Typing](https://github.com/jce-il/se-class-materials/blob/master/docs/instructions/personal/hw6-typing.md) - 28/6/17
+- [HW3 - Git](https://github.com/jce-il/se-class-materials/blob/master/docs/instructions/personal/hw3-git.md) - 6/5/17
+- [Project5 - Planning](https://github.com/jce-il/se-class-materials/blob/master/docs/instructions/team/proj5-zfr.md) - 22/4/17
+- [Project4 - Design](https://github.com/jce-il/se-class-materials/blob/master/docs/instructions/team/proj4-sds.md) - 22/4/17
+- [Project3 - Requirements](https://github.com/jce-il/se-class-materials/blob/master/docs/instructions/team/proj3-srs.md) - 25/3/17
+- [Project2 - Team/Inception](https://github.com/jce-il/se-class-materials/blob/master/docs/instructions/team/proj2-inception.md) - 18/3/17
+- [HW2 - Angular Components](https://github.com/jce-il/se-class-materials/blob/master/docs/instructions/personal/hw2-wireframing-angular.md) - 13/3/17
+- [HW1 - Deploy Webapp](https://github.com/jce-il/se-class-materials/blob/master/docs/instructions/personal/hw1-deploy-webapp.md) - 6/3/17
+- [Project1 - Idea](https://github.com/jce-il/se-class-materials/blob/master/docs/instructions/team/proj1-idea.md) - 28/2/17
 
 ### Exam [Shared repository for questions](https://github.com/jce-il/se2017b-exam) (private)
 
