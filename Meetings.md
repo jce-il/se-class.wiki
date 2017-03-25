@@ -34,7 +34,7 @@
 | - |  | | | |
 | 28/3 11:00 | 1 | Mifalot | [SRS](https://github.com/benhuri/Mifalot/wiki/srs) | [Mifalot github](https://github.com/benhuri/Mifalot) |
 | 28/3 11:10 | 2 |Let it know "the open house" |[SRS](https://github.com/yeseg11/Let-it-know/wiki/SRS) |[Let it know](https://github.com/yeseg11/Let-it-know) |
-| 28/3 11:20 | 3 |  TenPartners | [TenPartners github](https://github.com/ayeletda/tenPartners/wiki/SRS)|[TenPartners](https://github.com/ayeletda/tenPartners)
+| 28/3 11:20 | 3 |  TenPartners | [SRS](https://github.com/ayeletda/tenPartners/wiki/SRS)|[TenPartners](https://github.com/ayeletda/tenPartners)
 | 28/3 11:30 | 4 | | | |
 | 28/3 11:40 | 5 | Hahut-Hameshulash | [SRS](https://github.com/orbardugo/Hahot-Hameshulash) |[Hahut-Hameshulash](https://github.com/orbardugo/Hahot-Hameshulash) |
 | - |  | | | |
