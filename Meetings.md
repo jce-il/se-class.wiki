@@ -3,19 +3,18 @@
 
 ## Class Reviews
 
-- Usually, up to 2 reviews per lecture
+- Usually, up to 3 reviews per lecture
 
 | Date  | Review    | Project | Review Page |
 |-------|-----------|---------|-------------|
 | 19/3| Inception |lev-isha |[lev-isha github](https://github.com/yakirwin/lev-isha)|
 | 19/3| Inception | Let it know "the open house"| [Let it know github](https://github.com/yeseg11/Let-it-know) |
 | 26/3| SRS | TenPartners | [TenPartners github](https://github.com/ayeletda/tenPartners) |
-| 26/3| SRS | Hahot-Hameshulash | [Hahot-Hameshulash](https://github.com/orbardugo/Hahot-Hameshulash) |
 | 26/3| SRS | Salametcom | [Salametcom](https://github.com/ZeinaAbuSwai/Salametcom) |
 | 26/3| SRS | Bishvil | [Bishvil](https://github.com/Nir-Cohen/Bishvil) |
 | 23/4| SRS | Mifalot | [Mifalot](https://github.com/benhuri/Mifalot) |
-| 23/4| SRS | A-Home-For-Every Child | [A-Home-For-Every Child](https://github.com/arik-le/A-Home-For-Every-Child) |
-| 30/4| SRS | JLM.FM | [JLM.FM](https://github.com/mazmaz2k/jlm.fm)
+| 23/4| | A-Home-For-Every Child | [A-Home-For-Every Child](https://github.com/arik-le/A-Home-For-Every-Child) |
+| 30/4| | JLM.FM | [JLM.FM](https://github.com/mazmaz2k/jlm.fm)
 ## SRS Reviews (all teams)
 
 | Date  | #    | Project | SRS Page | Review Page |
