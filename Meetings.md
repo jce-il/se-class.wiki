@@ -9,10 +9,7 @@
 |-------|-----------|---------|-------------|
 | 19/3| Inception |lev-isha |[lev-isha github](https://github.com/yakirwin/lev-isha)|
 | 19/3| Inception | Let it know "the open house"| [Let it know github](https://github.com/yeseg11/Let-it-know) |
-| 26/3| SRS | TenPartners | [TenPartners github](https://github.com/ayeletda/tenPartners) |
-| 26/3| SRS | Salametcom | [Salametcom](https://github.com/ZeinaAbuSwai/Salametcom) |
-| 26/3| SRS | Bishvil | [Bishvil](https://github.com/Nir-Cohen/Bishvil) |
-| 23/4| SRS | Mifalot | [Mifalot](https://github.com/benhuri/Mifalot) |
+| 26/3| SRS | Tene-Yerushalmi| [SRS](https://github.com/AvihaiV/Tene-Yerushalmi/wiki/srs) |
 | 23/4| | A-Home-For-Every Child | [A-Home-For-Every Child](https://github.com/arik-le/A-Home-For-Every-Child) |
 | 30/4| | JLM.FM | [JLM.FM](https://github.com/mazmaz2k/jlm.fm)
 ## SRS Reviews (all teams)
