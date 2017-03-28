@@ -34,7 +34,7 @@
 | 25/4 9:40 | 5 | | |
 | - |  | | |
 | 25/4 11:00 | 1 | Mifalot |[ZFR](https://github.com/benhuri/Mifalot/wiki/iter0-zfr) |
-| 25/4 11:10 | 2 | | |
+| 25/4 11:10 | 2 | TenPartners | [ZFR](https://github.com/ayeletda/TenPartners/wiki/iter0-zfr) |
 | 25/4 11:20 | 3 | | |
 | 25/4 11:30 | 4 | | |
 | 25/4 11:40 | 5 | | |
