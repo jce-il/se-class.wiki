@@ -30,7 +30,7 @@
 | 25/4 9:00 | 1 | | |
 | 25/4 9:10 | 2 | | |
 | 25/4 9:20 | 3 | | |
-| 25/4 9:30 | 4 | | |
+| 25/4 9:30 | 4 | Lev-Isha | [ZFR](https://github.com/yakirwin/lev-isha/wiki/Iteration-0) |
 | 25/4 9:40 | 5 | | |
 | - |  | | |
 | 25/4 11:00 | 1 | Mifalot |[ZFR](https://github.com/benhuri/Mifalot/wiki/iter0-zfr) |
