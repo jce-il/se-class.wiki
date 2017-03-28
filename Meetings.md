@@ -15,7 +15,7 @@
 | 23/4| | Hahot-Hameshulash | [Hahot-Hameshulash](https://github.com/orbardugo/Hahot-Hameshulash) |
 | 30/4| | JLM.FM | [JLM.FM](https://github.com/mazmaz2k/jlm.fm)
 | 30/4| | Salametcom |
-| 30/4| prototype | TenPartners |
+| 30/4| prototype | TenPartners | [TenPartners](https://github.com/ayeletda/TenPartners)
 
 ## ZFR Reviews (all teams, week of 23/4)
 
