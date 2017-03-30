@@ -21,7 +21,7 @@
 
 | Date  | #    | Project | ZFR Page | 
 |-------|-----------|---------|-------------|
-| 23/4 11:00 | 1 | | |
+| 23/4 11:00 | 1 |Bshutaf - DSM | [ZFR](https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/ZFR-itr0) |
 | 23/4 11:00 | 2 | | |
 | 23/4 11:00 | 3 | | |
 | 23/4 11:00 | 4 | | |
