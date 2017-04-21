@@ -28,7 +28,7 @@
 | 23/4 11:00 | 5 | | |
 | - |  | | |
 | 25/4 9:00 | 1 | Hahot-Hameshulash | [ZFR](https://github.com/orbardugo/Hahot-Hameshulash) |
-| 25/4 9:10 | 2 | | |
+| 25/4 9:10 | 2 | Tene-Yerushalmi | |
 | 25/4 9:20 | 3 | | |
 | 25/4 9:30 | 4 | Lev-Isha | [ZFR](https://github.com/yakirwin/lev-isha/wiki/Iteration-0) |
 | 25/4 9:40 | 5 | | |
