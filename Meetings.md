@@ -15,7 +15,7 @@
 | 30/4| | JLM.FM | [JLM.FM](https://github.com/mazmaz2k/jlm.fm)
 | 30/4| | Salametcom |
 | 30/4| prototype | TenPartners | [TenPartners](https://github.com/ayeletda/TenPartners)
-| 1/5| prototype | Bishvil | [Bishvil](https://github.com/Nir-Cohen/Bishvil)
+| 8/5| prototype | Bishvil | [Bishvil](https://github.com/Nir-Cohen/Bishvil)
 
 ## ZFR Reviews (all teams, week of 23/4)
 
