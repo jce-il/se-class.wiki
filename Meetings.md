@@ -28,7 +28,7 @@
 | 23/4 11:00 | 5 | | |
 | - |  | | |
 | 25/4 9:00 | 1 | Hahot-Hameshulash | [ZFR](https://github.com/orbardugo/Hahot-Hameshulash) |
-| 25/4 9:10 | 2 | Tene-Yerushalmi | |
+| 25/4 9:10 | 2 | Tene-Yerushalmi | [ZFR](https://github.com/AvihaiV/Tene-Yerushalmi/wiki/Iteration-0---ZFR) |
 | 25/4 9:20 | 3 | Bishvil | [ZFR](https://github.com/Nir-Cohen/Bishvil/wiki/Iteration-0---ZFR) |
 | 25/4 9:30 | 4 | Lev-Isha | [ZFR](https://github.com/yakirwin/lev-isha/wiki/Iteration-0) |
 | 25/4 9:40 | 5 | Let it know "the open house" |[ZFR](https://github.com/yeseg11/Let-it-know/wiki/Iteration-0-ZFR)|
