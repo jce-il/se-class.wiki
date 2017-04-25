@@ -13,7 +13,7 @@
 | 23/4| ZFR | Mifalot | [Mifalot](https://github.com/benhuri/Mifalot/wiki/iter0-zfr) |
 | 23/4| SDS | Hahot-Hameshulash | [Hahot-Hameshulash](https://github.com/orbardugo/Hahot-Hameshulash) |
 | 30/4| | JLM.FM | [JLM.FM](https://github.com/mazmaz2k/jlm.fm)
-| 30/4| | Salametcom |
+| 30/4| ZFR | Salametcom | [ZFR](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-0---ZFR)|
 | 30/4| prototype | TenPartners | [TenPartners](https://github.com/ayeletda/TenPartners)
 | 8/5| prototype | Bishvil | [Bishvil](https://github.com/Nir-Cohen/Bishvil)
 
@@ -36,7 +36,7 @@
 | 25/4 11:00 | 1 | Mifalot |[ZFR](https://github.com/benhuri/Mifalot/wiki/iter0-zfr) |
 | 25/4 11:10 | 2 | TenPartners | [ZFR](https://github.com/ayeletda/TenPartners/wiki/iter0-zfr) |
 | 25/4 11:20 | 3 | Home-For-Every-Child|[ZFR](https://github.com/arik-le/A-Home-For-Every-Child/wiki/iter0-zfr) |
-| 25/4 11:30 | 4 | Salametcom | [ZFR](https://github.com/ZeinaAbuSwai/Salametcom/wiki/iter0-zfr)|
+| 25/4 11:30 | 4 | Salametcom | [ZFR](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-0---ZFR)|
 | 25/4 11:40 | 5 | Milestones | [ZFR](https://github.com/itamargs/Milestones/wiki/Iter0-ZFR)|
 | - |  | | |
 ## SRS Reviews (all teams)
