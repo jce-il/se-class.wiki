@@ -16,6 +16,7 @@
 | 30/4| ZFR | Salametcom | [ZFR](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-0---ZFR)|
 | 30/4| prototype | TenPartners | [TenPartners](https://github.com/ayeletda/TenPartners)
 | 8/5| prototype | Bishvil | [Bishvil](https://github.com/Nir-Cohen/Bishvil)
+| 8/5| prototype | MEgilot Rescue | [Rescue](https://github.com/SergeiLevine/Rescue)
 
 ## ZFR Reviews (all teams, week of 23/4)
 
