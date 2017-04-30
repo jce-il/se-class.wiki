@@ -14,6 +14,7 @@
 | 23/4| SDS | Hahot-Hameshulash | [Hahot-Hameshulash](https://github.com/orbardugo/Hahot-Hameshulash) |
 | 30/4| ZFR | JLM.FM | [ZFR](https://github.com/mazmaz2k/jlm.fm/wiki/Iteration-0-ZFR#Iteration-0-ZFR)
 | 30/4| ZFR | Salametcom | [ZFR](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-0---ZFR)|
+| 30/4| ZFR | Lev-isha | [ZFR](https://github.com/yakirwin/lev-isha/wiki/Iter0-ZFR)|
 | 30/4| prototype | TenPartners | [TenPartners](https://github.com/ayeletda/TenPartners)
 | 8/5| prototype | Bishvil | [Bishvil](https://github.com/Nir-Cohen/Bishvil)
 | 8/5| prototype | MEgilot Rescue | [Rescue](https://github.com/SergeiLevine/Rescue)
