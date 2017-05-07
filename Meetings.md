@@ -19,6 +19,7 @@
 | 7/5| ZFR | Bishvil | [Bishvil](https://github.com/Nir-Cohen/Bishvil)|
 | 7/5| ZFR | MEgilot Rescue | [Rescue](https://github.com/SergeiLevine/Rescue)|
 | 7/5| ZFR | DSM| [DSM](https://github.com/AlaaZme/DSM-Democratic-Shop-Managment)|
+| 7/5| ZFR | Let it know "the open house"| [Let it know github](https://github.com/yeseg11/Let-it-know) |
 |14/5| Iter1| |
 
 ## Tirgul Meetings 9/5
