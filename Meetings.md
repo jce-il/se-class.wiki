@@ -37,7 +37,7 @@
 | 10:15 |Let it know | | 
 | 10:30 | Tene-Yerushalmi | |
 | 10:45 | Lev-isha | |
-| 11:00 | | |
+| 11:00 | TenPartners | |
 | 11:15 | | |
 | 11:30 | | |
 
