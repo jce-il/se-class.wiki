@@ -20,7 +20,25 @@
 | 7/5| prototype | MEgilot Rescue | [Rescue](https://github.com/SergeiLevine/Rescue)
 | 7/5| prototype | DSM| [DSM](https://github.com/AlaaZme/DSM-Democratic-Shop-Managment)
 
+## Tirgul Meetings 9/5
 
+| #    | Project | Page Comments | 
+|------|------|---------|
+| 8:00 | | | 
+| 8:15 | | | 
+| 8:30 | | | 
+| 8:45 | | | 
+| 9:00 | | | 
+| 9:15 | | | 
+| 9:30 | | | 
+|------|-|-|
+| 10:00 | Mifalot| |
+| 10:15 | | | 
+| 10:30 | | |
+| 10:45 | | |
+| 11:00 | | |
+| 11:15 | | |
+| 11:30 | | |
 
 ## ZFR Reviews (all teams, week of 23/4)
 
