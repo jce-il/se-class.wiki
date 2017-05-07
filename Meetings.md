@@ -39,7 +39,7 @@
 | 10:30 | Tene-Yerushalmi | |
 | 10:45 | Lev-isha | |
 | 11:00 | TenPartners | |
-| 11:15 | | |
+| 11:15 | Hahot-Hameshulash | |
 | 11:30 | | |
 
 ## ZFR Reviews (all teams, week of 23/4)
