@@ -21,6 +21,7 @@
 | 7/5| ZFR | DSM| [DSM](https://github.com/AlaaZme/DSM-Democratic-Shop-Managment)|
 | 7/5| ZFR | Let it know "the open house"| [Let it know github](https://github.com/yeseg11/Let-it-know) |
 |14/5| Iter1| Home-For-Every-Child | |
+|14/5| Iter1 | [Tlushi(https://github.com/batz91/Tlushi) |
 
 ## Tirgul Meetings 9/5
 
