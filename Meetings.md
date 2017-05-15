@@ -24,7 +24,7 @@
 |14/5| Iter1 | Tlushi |[Tlushi](https://github.com/batz91/Tlushi) |
 | 21/5| | |
 | 21/5| Iter1 | DSM | [DSM](https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/itr2--UE&PS-&-PN) |
-| 28/5| Iter1 | Mifalot | [Mifalot](https://github.com/benhuri/Mifalot/wiki/iter0-zfr) |
+| 28/5| Iter1 | Mifalot | [Mifalot](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template) |
 ## Tirgul Meetings 16/5
 
 | #    | Project | Page Comments | 
