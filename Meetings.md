@@ -24,25 +24,25 @@
 |14/5| Iter1 | Tlushi |[Tlushi](https://github.com/batz91/Tlushi) |
 | 21/5| | Mifalot | [Mifalot](https://github.com/benhuri/Mifalot/wiki/iter0-zfr) |
 | 21/5| Iter1 | DSM | [DSM](https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/itr2--UE&PS-&-PN) |
-## Tirgul Meetings 9/5
+## Tirgul Meetings 16/5
 
 | #    | Project | Page Comments | 
 |------|------|---------|
 | 8:00 | | | 
 | 8:15 | | | 
-| 8:30 | Bishvil | | 
-| 8:45 | Megilot | | 
-| 9:00 | DSM | | 
-| 9:15 | Shabus| | 
-| 9:30 |JLM.FM | | 
+| 8:30 |  | | 
+| 8:45 |  | | 
+| 9:00 |  | | 
+| 9:15 | | | 
+| 9:30 || | 
 |------|-|-|
-| 10:00 | Mifalot| |
-| 10:15 |Let it know | | 
-| 10:30 | Tene-Yerushalmi | |
-| 10:45 | Lev-isha | |
-| 11:00 | TenPartners | |
-| 11:15 | Hahot-Hameshulash | |
-| 11:30 | Home-For-Every-Child| |
+| 10:00 | Megilot| |
+| 10:15 || | 
+| 10:30 |  | |
+| 10:45 |  | |
+| 11:00 |  | |
+| 11:15 |  | |
+| 11:30 | | |
 
 ## ZFR Reviews (all teams, week of 23/4)
 
