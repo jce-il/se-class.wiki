@@ -42,7 +42,7 @@
 | 10:30 |  | |
 | 10:45 |  | |
 | 11:00 | SALAMETCOM | |
-| 11:15 |  | |
+| 11:15 | TENE-YERUSHALMI | |
 | 11:30 | | |
 
 ## ZFR Reviews (all teams, week of 23/4)
