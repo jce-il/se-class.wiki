@@ -25,6 +25,7 @@
 | 21/5| Iter1 | Bishvil | [Bishvil](https://github.com/Nir-Cohen/Bishvil) |
 | 21/5| Iter1 | DSM | [DSM](https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/itr2--UE&PS-&-PN) |
 | 28/5| Iter1 | Mifalot | [Mifalot](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template) |
+| 28/5| Iter2 | Megilot | [Megilot](https://github.com/SergeiLevine/Rescue/wiki/ISD) |
 ## Tirgul Meetings 16/5
 
 | #    | Project | Page Comments | 
