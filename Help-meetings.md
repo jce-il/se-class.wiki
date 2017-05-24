@@ -1,7 +1,7 @@
 
 ## Help Meetings 29/5
 
-| #    | Project | Issues | 
+| #    | Project | Issues (separated by commas | 
 |------|------|---------|
 | 17:00 | | | 
 | 17:30 | | | 
