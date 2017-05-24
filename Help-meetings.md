@@ -12,3 +12,12 @@ Every bug issue should contain (but not only):
 | 17:30 | | | 
 | 18:00 |  | | 
 | 18:30 |  | | 
+
+## Help Meetings 05/06
+
+| #    | Project | Issues (separated by commas) | 
+|------|------|---------|
+| 17:00 | | | 
+| 17:30 | | | 
+| 18:00 |  | | 
+| 18:30 |  | | 
