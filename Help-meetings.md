@@ -1,8 +1,7 @@
-Every issue should contain (but not only): 
+Every bug issue should contain (but not only): 
 - What is the problem
 - what you have tried to do 
 - what is the result
-- What is the result
 - What the result was supposed to be
 
 ## Help Meetings 29/5
