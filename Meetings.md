@@ -23,10 +23,10 @@
 |14/5| Iter1| Home-For-Every-Child | [MVP ](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1-MVP)|
 |14/5| Iter1 | Tlushi |[Tlushi](https://github.com/batz91/Tlushi) |
 | 21/5| Iter1 | DSM | [DSM](https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/itr2--UE&PS-&-PN) |
-| 28/5| Iter1 | Mifalot | [Mifalot](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template) |
 | 28/5| Iter2 | Megilot | [Megilot](https://github.com/SergeiLevine/Rescue/wiki/ISD) |
 | 28/5| Iter1 | Shabus | [Shabus](https://github.com/Shaileh/Shabus-Terminal-APP) |
-|28/5| Iter2 | Salametcom | [iter2](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-2---FUNCTIONALITY)
+|28/5| Iter2 | Salametcom | [iter2](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-2---FUNCTIONALITY) |
+| 4/6| Iter2 | Mifalot | [Mifalot](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template) |
 |11/6| Iter3 | Salametcom |
 
 
