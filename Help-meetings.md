@@ -8,7 +8,7 @@ Every bug issue should contain (but not only):
 
 | #    | Project | Issues (separated by commas) | 
 |------|------|---------|
-| 17:00 | | | 
+| 17:00 | Mifalot |[subscribe](https://github.com/benhuri/Mifalot/issues/38), [local storage](https://github.com/benhuri/Mifalot/issues/39) | 
 | 17:30 | | | 
 | 18:00 |  | | 
 | 18:30 |  | | 
