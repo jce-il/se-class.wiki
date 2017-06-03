@@ -6,6 +6,7 @@ See right sidebar for main course content!
 
 ### Assignment Deadlines:
 - [HW6 - Typing](https://github.com/jce-il/se-class-materials/blob/master/docs/instructions/personal/hw6-typing.md) - 28/6/17
+- [HW5 - Legacy Code](https://github.com/jce-il/se-class-materials/blob/master/docs/instructions/personal/hw5-legacy.md) - 28/6/17
 - [HW4 - TDD](https://github.com/jce-il/se-class-materials/blob/master/docs/instructions/personal/hw4-tdd.md) - 3/6/17
 - [HW3 - Git](https://github.com/jce-il/se-class-materials/blob/master/docs/instructions/personal/hw3-git.md) - ~6/5/17~ -> 16/5/17
 - [Project5 - Planning](https://github.com/jce-il/se-class-materials/blob/master/docs/instructions/team/proj5-zfr.md) - ~22/4/17~ -> 24/4/17
