@@ -30,7 +30,7 @@
 |28/5| Iter2 | Salametcom | [iter2](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-2---FUNCTIONALITY) |
 | 28/5| Iter2 | anti-drug-jerusalem| [anti-drug](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki) |
 | 4/6| Iter2 | Mifalot | [Mifalot](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template) |
-| 4/6| Iter2 | Hahot-Hameshulash | [Hahot-Hameshulash](https://github.com/orbardugo/Hahot-Hameshulash) |
+| 11/6| Iter2 | Hahot-Hameshulash | [Hahot-Hameshulash](https://github.com/orbardugo/Hahot-Hameshulash) |
 |11/6| Iter3 | Salametcom |
 
 
