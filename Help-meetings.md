@@ -17,7 +17,7 @@ Every bug issue should contain (but not only):
 
 | #    | Project | Issues (separated by commas) | 
 |------|------|---------|
-| 17:00 | | | 
+| 17:00 | Megilot Rescue|[Function in ngFor](https://github.com/SergeiLevine/Rescue/issues/11) | 
 | 17:30 | | | 
 | 18:00 |  | | 
 | 18:30 |  | | 
