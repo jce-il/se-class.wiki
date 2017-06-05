@@ -30,9 +30,9 @@
 |28/5| Iter2 | Salametcom | [iter2](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-2---FUNCTIONALITY) |
 | 28/5| Iter2 | anti-drug-jerusalem| [anti-drug](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki) |
 | 4/6| Iter2 | Mifalot | [Mifalot](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template) |
+|11/6| Iter3 | Salametcom |
 | 11/6| Iter2 | JLM.FM | [JLM.FM](https://github.com/mazmaz2k/jlm.fm/wiki/Iteration-1--MVP#Iteration-1---MVP) |
 | 11/6| Iter2 | Hahot-Hameshulash | [Hahot-Hameshulash](https://github.com/orbardugo/Hahot-Hameshulash) |
-|11/6| Iter3 | Salametcom |
 |11/6| Iter2 | Shabus |[Shabus](https://github.com/Shaileh/Shabus-Terminal-APP)
 
 ## Tirgul Meetings 16/5
