@@ -32,8 +32,8 @@
 | 4/6| Iter2 | Mifalot | [Mifalot](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template) |
 |11/6| Iter3 | Salametcom |
 | 11/6| Iter2 | JLM.FM | [JLM.FM](https://github.com/mazmaz2k/jlm.fm/wiki/Iteration-1--MVP#Iteration-1---MVP) |
-| 11/6| Iter2 | Hahot-Hameshulash | [Hahot-Hameshulash](https://github.com/orbardugo/Hahot-Hameshulash) |
 |11/6| Iter2 | Shabus |[Shabus](https://github.com/Shaileh/Shabus-Terminal-APP)
+| 18/6| Iter4 | Hahot-Hameshulash | [Hahot-Hameshulash](https://github.com/orbardugo/Hahot-Hameshulash) |
 |18/6| Iter2\3 | Bishvil |[Bishvil](https://github.com/Nir-Cohen/Bishvil)
 
 ## Tirgul Meetings 16/5
