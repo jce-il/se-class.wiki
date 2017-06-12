@@ -37,6 +37,25 @@
 |18/6| Iter2\3 | Bishvil |[Bishvil](https://github.com/Nir-Cohen/Bishvil)
 | 18/6| Iter3 | Home-For-Every-Child | [BilyISR](https://github.com/arik-le/A-Home-For-Every-Child) |
 
+## Tirgul Meetings 13/06
+
+| #    | Project | Page Comments | 
+|------|------|---------|
+| 8:00 | | | 
+| 8:15 | | | 
+| 8:30 | | | 
+| 8:45 | | | 
+| 9:00 | | | 
+| 9:15 | | | 
+| 9:30 | | | 
+|------|-|-|
+| 10:00 | | |
+| 10:15 | | | 
+| 10:30 | | |
+| 10:45 | | |
+| 11:00 | | |
+| 11:15 | | |
+| 11:30 | | |
 
 ## Tirgul Meetings 16/5
 
