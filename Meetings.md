@@ -53,7 +53,7 @@
 | 10:00 | Mifalot | |
 | 10:15 | Salametcom | | 
 | 10:30 | Tene-Yerushalmi | |
-| 10:45 | | |
+| 10:45 | | Hahot-Hameshulash |
 | 11:00 | | |
 | 11:15 | | |
 | 11:30 | | |
