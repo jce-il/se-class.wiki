@@ -98,7 +98,7 @@
 | 10:45 |  | |
 | 11:00 | SALAMETCOM | |
 | 11:15 | TENE-YERUSHALMI | |
-| 11:30 | | |
+| 11:30 |Open-House Jerusalem | |
 
 ## Tirgul Meetings 23/5
 
