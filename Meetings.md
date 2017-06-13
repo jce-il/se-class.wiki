@@ -77,7 +77,7 @@
 | 10:30 | Tene-Yerushalmi | |
 | 10:45 | | Hahot-Hameshulash |
 | 11:00 | | |
-| 11:15 | | |
+| 11:15 | Open-House Jerusalem | |
 | 11:30 | | |
 
 ## Tirgul Meetings 16/5
