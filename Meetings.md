@@ -78,7 +78,7 @@
 | 10:45 | | Hahot-Hameshulash |
 | 11:00 | | |
 | 11:15 | Open-House Jerusalem | |
-| 11:30 | | |
+| 11:30 | Tlushi| |
 
 ## Tirgul Meetings 16/5
 
