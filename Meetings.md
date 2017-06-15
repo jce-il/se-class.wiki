@@ -55,7 +55,7 @@
 | 9:30 | | | 
 |------|-|-|
 | 10:00 | Megilot | |
-| 10:15 | | | 
+| 10:15 | Mifalot | | 
 | 10:30 | Milestones | |
 | 10:45 |Hahot-Hameshulash | |
 | 11:00 | | |
