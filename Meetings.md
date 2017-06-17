@@ -38,9 +38,8 @@
 | 18/6| Iter3 | Home-For-Every-Child | [BilyISR](https://github.com/arik-le/A-Home-For-Every-Child) |
 | 18/6| Iter2-Iter3 | TenPartners |  [TenPartners](https://github.com/ayeletda/TenPartners) |
 | 18/6| Iter3 | Anti-Drug Jerusalem | [anti-drug](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki) |
-| 18/6| Iter3 | Tene-Yerushalmi| [Iteration 3](https://github.com/AvihaiV/Tene-Yerushalmi/wiki/Iteration-3-Need-Something-&-Newspaper) |
 | 18/6| Iter3 | Tlushi |  [Tlushi](https://github.com/batz91/Tlushi) |
-
+| 18/6| Iter3 | Tene-Yerushalmi| [Iteration 3](https://github.com/AvihaiV/Tene-Yerushalmi/wiki/Iteration-3-Need-Something-&-Newspaper) |
 
 ## Tirgul Meetings 20/06
 
