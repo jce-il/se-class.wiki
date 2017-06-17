@@ -58,7 +58,7 @@
 | 10:15 | Mifalot | | 
 | 10:30 | Milestones | |
 | 10:45 |Hahot-Hameshulash | |
-| 11:00 | | |
+| 11:00 | A-Home-For-Every-Child | |
 | 11:15 | | |
 | 11:30 | | |
 
