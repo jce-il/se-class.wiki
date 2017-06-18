@@ -58,7 +58,7 @@
 | 10:30 | Milestones | |
 | 10:45 |Hahot-Hameshulash | |
 | 11:00 | A-Home-For-Every-Child | |
-| 11:15 | | |
+| 11:15 | Shabus| |
 | 11:30 | | |
 
 ## Tirgul Meetings 13/06
