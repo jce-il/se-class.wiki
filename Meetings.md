@@ -59,7 +59,7 @@
 | 10:45 |Hahot-Hameshulash | |
 | 11:00 | A-Home-For-Every-Child | |
 | 11:15 | Shabus| |
-| 11:30 | | |
+| 11:30 | Tlushi| |
 
 ## Tirgul Meetings 13/06
 
