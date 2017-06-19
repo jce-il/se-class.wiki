@@ -50,7 +50,7 @@
 | 8:30 | | | 
 | 8:45 | | | 
 | 9:00 | | | 
-| 9:15 | | | 
+| 9:15 | Salametcom | | 
 | 9:30 | TenPartners | [TenPartners](https://github.com/ayeletda/TenPartners) | 
 |------|-|-|
 | 10:00 | Megilot | |
