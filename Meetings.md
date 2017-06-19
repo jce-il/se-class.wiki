@@ -49,7 +49,7 @@
 | 8:15 | | | 
 | 8:30 | | | 
 | 8:45 | | | 
-| 9:00 | |Tene-Yerushalmi | 
+| 9:00 | Tene-Yerushalmi | |
 | 9:15 | Salametcom | | 
 | 9:30 | TenPartners | [TenPartners](https://github.com/ayeletda/TenPartners) | 
 |------|-|-|
