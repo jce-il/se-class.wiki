@@ -41,6 +41,33 @@
 | 18/6| Iter3 | Tlushi |  [Tlushi](https://github.com/batz91/Tlushi) |
 | 25/6| Iter3 | Tene-Yerushalmi| [Iteration 3](https://github.com/AvihaiV/Tene-Yerushalmi/wiki/Iteration-3-Need-Something-&-Newspaper) |
 
+## Office Hours D114 19/7 15:45-16:45
+
+| #| Student | Team | 
+|--|---------|------|
+|1 | | | 
+|2 | | | 
+|3 | | | 
+|4 | | | 
+|5 | | | 
+|6 | | | 
+
+## Office Hours D114 30/7 09:00-10:30
+
+| #| Student | Team | 
+|--|---------|------|
+|1 | | | 
+|2 | | | 
+|3 | | | 
+|4 | | | 
+|5 | | | 
+|6 | | | 
+|7 | | | 
+|8 | | | 
+|9 | | | 
+
+
+
 ## Tirgul Meetings 20/06
 
 | #    | Project | Page Comments | 
