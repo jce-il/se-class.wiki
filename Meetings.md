@@ -58,7 +58,7 @@
 |--|---------|------|------|
 |1 | All team | TenPartners | 9:30 | 
 |2 | All team | Mifalot | 9:45 | 
-|3 | | | |
+|3 | All team | home for every child | 10:00 |
 |4 | | | |
 |5 | | | |
 |6 | | | |
