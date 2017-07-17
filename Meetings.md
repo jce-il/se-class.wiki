@@ -60,7 +60,7 @@
 |2 | All team | Mifalot | 9:45 | 
 |3 | Arik levy | home for every child | 10:00 |
 |4 | Omri Alex| JLM.FM|10:15 |
-|5 | Hadas | TenPartners | 10:30 | 
+|5 | Hadas | TenPartners | 10:10 | 
 |6 | Ayelet Daniel|TenPartners|10:05 |
 |7 | Avishai Attia| Tene Yerushalmi| 9:20| 
 |8 | Hodaya Attia| Tene Yerushalmi| 9:25 |
