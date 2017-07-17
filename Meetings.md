@@ -46,7 +46,7 @@
 | #| Student | Team | Hour |
 |--|---------|------| ----- |
 |1 |All Team | Bishvil | 16:30 |
-|2 | | | |
+|2 |Eran Hadad | Anti Drugs Jerusalem | 16:40 |
 |3 | | | |
 |4 | | | |
 |5 | | | |
