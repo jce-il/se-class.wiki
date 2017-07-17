@@ -62,9 +62,9 @@
 |4 | Omri Alex| JLM.FM|10:15 |
 |5 | Hadas | TenPartners | 10:30 | 
 |6 | Ayelet Daniel|TenPartners|10:05 |
-|7 | | | | 
-|8 | | | |
-|9 | | | | 
+|7 | Avishai Attia| Tene Yerushalmi| 9:20| 
+|8 | Hodaya Attia| Tene Yerushalmi| 9:25 |
+|9 | All Team| Tene Yerushalmi| 10:25| 
 
 
 
