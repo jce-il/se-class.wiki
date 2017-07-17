@@ -59,8 +59,8 @@
 |1 | All team | TenPartners | 9:30 | 
 |2 | All team | Mifalot | 9:45 | 
 |3 | All team | home for every child | 10:00 |
-|4 | Hadas | TenPartners | 10:15 | 
-|5 | | | |
+|4 | | | |
+|5 | Hadas | TenPartners | 10:30 | 
 |6 | | | |
 |7 | | | | 
 |8 | | | |
