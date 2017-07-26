@@ -57,7 +57,7 @@
 | #| Student | Team | Hour | 
 |--|---------|------|------|
 |1 | | | | 
-|2 | | | | 
+|2 | Itamar Goldstein | Milestones | 09:45 | 
 |3 | Arik levy | home for every child | 10:00 |
 |4 | Omri Alex| JLM.FM|10:15 |
 |5 | Hadas | TenPartners | 10:10 | 
