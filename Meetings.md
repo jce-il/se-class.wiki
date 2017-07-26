@@ -64,7 +64,9 @@
 |6 | Ayelet Daniel|TenPartners|10:05 |
 |7 | Avishai Attia| Tene Yerushalmi| 9:20| 
 |8 | Hodaya Attia| Tene Yerushalmi| 9:25 |
-|9 | All Team| Tene Yerushalmi| 10:25| 
+|9 | All Team| Tene Yerushalmi| 10:25|
+|10 | Or Bardugo| Hahot-Hameshulash| 10:20| 
+
 
 
 
