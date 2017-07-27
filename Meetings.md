@@ -56,12 +56,12 @@
 
 | #| Student | Team | Hour | 
 |--|---------|------|------|
-|1 | | | | 
+|1 | Ayelet Daniel | TenPartners | 09:30 | 
 |2 | Itamar Goldstein | Milestones | 09:45 | 
 |3 | Arik levy | home for every child | 10:00 |
 |4 | Omri Alex| JLM.FM|10:15 |
 |5 | Hadas | TenPartners | 10:10 | 
-|6 | Ayelet Daniel|TenPartners|10:05 |
+|6 | || |
 |7 | Avishai Attia| Tene Yerushalmi| 9:20| 
 |8 | Hodaya Attia| Tene Yerushalmi| 9:25 |
 |9 | All Team| Tene Yerushalmi| 10:25|
