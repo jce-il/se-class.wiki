@@ -66,6 +66,7 @@
 |8 | Hodaya Attia| Tene Yerushalmi| 9:25 |
 |9 | All Team| Tene Yerushalmi| 10:25|
 |10 | Or Bardugo| Hahot-Hameshulash| 10:20| 
+|11 | Eran Hadad| Anti Drugs Jerusalem| 10:30| 
 
 
 
