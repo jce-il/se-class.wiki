@@ -1,16 +1,33 @@
 # Ideas From Previous Semesters
 
-## 2016-7 New ideas suggested by course team
+## 2017-8 New ideas suggested by course team
 
-| # | Idea | Link | Examined by |
-|---|------|--------------|-------|
-| 1 | Grade Submission System for elementary School | |
-| 2 | Analyze team activity @github | |
-| 3 | Learning Management System for Final Project above Github | [slides](http://robi-y.github.io/presentations/SeKinneret2016) |
+| # | Idea  | Link     | Examined by |
+|---|-------|----------|-------------|
+| 1 | עיר יער |  [yaar] |             |      
+| 1 | Grade Submission System for elementary School | | |
+| 3 | Analyze team activity @github | | |
+
+[yaar]: https://docs.google.com/document/d/1DnkEB3hMq0od6fpIcWbbEHZ8ldD4miCZ2Z-xf-bjmf0/edit?usp=sharing
+
+
+## 2018a Project Ideas
+
+| # | Names                | Project Idea  | Links |
+|---|----------------------|---------------|-------|
+| 1 |  student1 & student2 |  New Idea     | [Slides][slides1] [Report][report1] |
+
+<!-- links go here -->
+[slides1]:
+[report1]:
+
+
+## 2017b
+[טבלת סקרים]
+
+[טבלת סקרים]: https://docs.google.com/spreadsheets/d/1y_sOGkOHcNAArdgfGEl27wuxQ_TnzfLDeO0PTW708ks/edit#gid=603015203
 
 ## 2016b
-
-## Project Ideas
 
 | # | Names      | Project Idea  | Links |
 |---|------------|---------------|-------|
