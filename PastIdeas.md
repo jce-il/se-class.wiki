@@ -11,17 +11,6 @@
 [yaar]: https://docs.google.com/document/d/1DnkEB3hMq0od6fpIcWbbEHZ8ldD4miCZ2Z-xf-bjmf0/edit?usp=sharing
 
 
-## 2018a Project Ideas
-
-| # | Names                | Project Idea  | Links |
-|---|----------------------|---------------|-------|
-| 1 |  student1 & student2 |  New Idea     | [Slides][slides1] [Report][report1] |
-
-<!-- links go here -->
-[slides1]:
-[report1]:
-
-
 ## 2017b
 [טבלת סקרים]
 
