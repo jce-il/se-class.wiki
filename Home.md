@@ -19,7 +19,7 @@ See right sidebar for main course content!
 - [HW1 - Deploy Webapp](https://github.com/jce-il/se-class-materials/blob/master/docs/personal/hw1-deploy-webapp.md) - 1/11/17
 - [Project1 - Idea](https://github.com/jce-il/se-class-materials/blob/master/docs/team/proj1-idea.md) - 23/10/17
 
-### Exam [Shared repository for questions](https://github.com/jce-il/se2018a-exam) (private)
+### Exam [Shared repository for questions](https://github.com/jce-il/exam-se2018a) (private)
 
 ### [Weekly Typing Contest](https://www.typing.com/student/scoreboard) <img alt="Weekly Typing Contest" src="http://www.pngall.com/wp-content/uploads/2016/04/Trophy-Free-PNG-Image.png" height="40"/>
 
