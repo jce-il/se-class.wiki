@@ -1,8 +1,6 @@
 
 **Please preview before saving the page**
 
-## [[Help Meetings]] page
-
 ## Class Reviews
 
 - Usually, up to 2 reviews per lecture
@@ -11,7 +9,7 @@
 |-------|-----------|---------|-------------|
 | | | | |
 
-## 2018a Project Ideas Reviews
+## 2018a Project Ideas Reviews - 23/10 (or after the strike)
 
 | # | Names                | Project Idea  | Links |
 |---|----------------------|---------------|-------|
