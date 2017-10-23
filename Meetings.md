@@ -43,5 +43,5 @@
 [report8]:https://drive.google.com/open?id=0ByHOqcCCD6PGTzk0OU9zNEhtQjg
 [slides9]:https://github.com/jce-il/se-class/blob/443c25fb427b154c86eb2a3572e4a7c930b220f9/Dar.pptx
 [report9]:https://github.com/jce-il/se-class/blob/443c25fb427b154c86eb2a3572e4a7c930b220f9/Darc.docx
-[slides10]:https:
-[report10]:https:
+[slides10]:
+[report10]:
