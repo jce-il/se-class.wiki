@@ -46,5 +46,5 @@
 [report9]:https://github.com/jce-il/se-class/blob/443c25fb427b154c86eb2a3572e4a7c930b220f9/Darc.docx
 [slides10]:https://github.com/jce-il/se-class/blob/8d131415b99fadb09d70d579b077ccb996d94d89/Organeasier.pptx
 [report10]:
-[slides11]:https://docs.google.com/presentation/d/17U3g7VM-Vy3PTh3-c0nINm0Vazk34uqlvkU23dCqSSM
+[slides11]:https://docs.google.com/presentation/d/17U3g7VM-Vy3PTh3-c0nINm0Vazk34uqlvkU23dCqSSM/edit#slide=id.p3
 [report11]:https://docs.google.com/document/d/11GPibf9tU2k6JE-L0ewWUYaHQml9c8q_3oMHle6PNQU
