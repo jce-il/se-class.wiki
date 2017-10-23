@@ -20,6 +20,7 @@
 |  5| shira aloy &aviya buskila |american laser | [Slides][slides5] [Report][report5] |
 |  6| Noami Jofen & Tamar Klor  | hyperCare  | [Slides][slides6] [Report][report6]  |
 |  7|Michal & sapir |Image Talk| [slides7] [report7]
+|  8|  Tamar & Sara |  Dr Bank   | [Slides][slides8] [Report][report8] |
 <!-- links go here -->
 [slides1]:https://github.com/jce-il/se-class/blob/master/EZ_Support_s.pdf
 [report1]:https://github.com/jce-il/se-class/blob/master/Yedidim.pdf
@@ -35,3 +36,5 @@
 [report6]:https://github.com/jce-il/se-class/blob/master/hyperCare.docx
 [slides7]:https://mail.google.com/mail/u/0/?ui=2&view=btop&ver=1fgay5d0tt4uk#attid%253Datt_15f495dffe5fbba3_0.1
 [report7]:file:///C:/Users/win-7/Desktop/Downloads/Image%20talk.pdf
+[slides8]:https://mail.google.com/mail/u/0/?ui=2&view=btop&ver=1fgay5d0tt4uk#attid%253Datt_15f495dffe5fbba3_0.1
+[report8]:file:///C:/Users/win-7/Desktop/Downloads/Image%20talk.pdf
