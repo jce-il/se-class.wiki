@@ -32,8 +32,8 @@
 [report3]:https://github.com/jce-il/se-class/blob/dad5003ec7737ec3d5fce729f376b0ee4fc33d08/ideas/2018/Digital%20signed%20form-doc.pdf
 [slides4]:
 [report4]:
-[slides5]:https://drive.google.com/drive/my-drive
-[report5]:https://drive.google.com/drive/my-drive
+[slides5]:https://drive.google.com/open?id=0B9bslbKBoP3WNUI2aEl6S3ktSGd3V2hYeHczazM3ZV9YY3VN
+[report5]:https://drive.google.com/open?id=0B9bslbKBoP3Wd0tURTJWOGI0Mjh0MkV1Qm5ZS3B1REVuQWFn
 [slides6]:https://github.com/jce-il/se-class/blob/master/%D7%94%D7%99%D7%A4%D7%95-%D7%94%D7%99%D7%A4%D7%A8.pptx
 [report6]:https://github.com/jce-il/se-class/blob/master/hyperCare.docx
 [slides7]:https://mail.google.com/mail/u/0/?ui=2&view=btop&ver=1fgay5d0tt4uk#attid%253Datt_15f495dffe5fbba3_0.1
