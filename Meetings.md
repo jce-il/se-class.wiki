@@ -24,8 +24,8 @@
 |  9|  Tamar & Sari |  DARCEI MIRIAM   | [Slides][slides9]   [Report][report9] |
 
 <!-- links go here -->
-[slides1]:https://drive.google.com/open?id=0ByckaStEeMspWG5hUjcyeTJKZm8
-[report1]:https://github.com/jce-il/se-class/blob/master/Yedidim.pdf
+[slides1]:https://drive.google.com/open?id=0ByckaStEeMspTXF4VU8yMVlnTGc
+[report1]:https://drive.google.com/open?id=0ByckaStEeMspWG5hUjcyeTJKZm8
 [slides2]:https://github.com/jce-il/se-class/blob/master/ideas/2018/TM%20COSMETICS.pptx
 [report2]:https://github.com/jce-il/se-class/blob/master/ideas/2018/TM%20COSMETICS.docx
 [slides3]:https://github.com/jce-il/se-class/blob/dad5003ec7737ec3d5fce729f376b0ee4fc33d08/ideas/2018/Digital%20signed%20form-slide.pdf
