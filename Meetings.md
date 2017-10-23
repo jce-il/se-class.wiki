@@ -13,7 +13,7 @@
 
 | # | Names                | Project Idea  | Links |
 |---|----------------------|---------------|-------|
-| 1 |  student1 & student2 |  New Idea     | [Slides][slides1] [Report][report1] |
+| 4 |  malky & bat 7 |  EZ Support   | [Slides][slides1] [Report][report1] |
 
 <!-- links go here -->
 [slides1]:
