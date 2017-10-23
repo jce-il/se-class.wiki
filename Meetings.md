@@ -18,6 +18,7 @@
 |  3|  Chemda Garber & Malka Neustadt | Digital signed form | [Slides][slides3] [Report][report3] |
 |  4| sara-el &yaelfl |smart cities | [Slides][slides4] [Report][report4] |
 |  5| shira aloy &aviya buskila |american laser | [Slides][slides5] [Report][report5] |
+|  6| Noami Jofen & Tamar Klor  | hyperCare  | [Slides][slides6] [Report][report6]  |
 <!-- links go here -->
 [slides1]:https://github.com/jce-il/se-class/blob/master/EZ_Support_s.pdf
 [report1]:https://github.com/jce-il/se-class/blob/master/Yedidim.pdf
@@ -29,3 +30,5 @@
 [report4]:
 [slides5]:
 [report5]:
+[slides6]:https://github.com/jce-il/se-class/blob/master/%D7%94%D7%99%D7%A4%D7%95-%D7%94%D7%99%D7%A4%D7%A8.pptx
+[report6]:https://github.com/jce-il/se-class/blob/master/hyperCare.docx
