@@ -13,7 +13,7 @@
 
 | # | Names                | Project Idea  | Links |
 |---|----------------------|---------------|-------|
-|  1|  malky & bat 7 |  EZ Support   | [Slides][slides1] [Report][report1] |
+|  1|  malky & bat 7 |  Yedidim| [Slides][slides1] [Report][report1] |
 |  2|  Rut Biton&Yael Yazdi | TM COSMETICS   | [Slides][slides2] [Report][report2] |
 |  3|  Chemda Garber & Malka Neustadt | Digital signed form | [Slides][slides3] [Report][report3] |
 |  4| sara-el &yaelfl |smart cities | [Slides][slides4] [Report][report4] |
