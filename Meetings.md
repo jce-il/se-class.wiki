@@ -13,11 +13,11 @@
 
 | # | Names                | Project Idea  | Links |
 |---|----------------------|---------------|-------|
-|  4|  malky & bat 7 |  EZ Support   | [Slides][slides4] [Report][report4] |
-|  5|  Rut Biton&Yael Yazdi | TM COSMETICS   | [Slides][slides5] [Report][report5] |
+|  1|  malky & bat 7 |  EZ Support   | [Slides][slides1] [Report][report1] |
+|  2|  Rut Biton&Yael Yazdi | TM COSMETICS   | [Slides][slides2] [Report][report2] |
 
 <!-- links go here -->
-[slides4]:https://github.com/jce-il/se-class/blob/master/EZ_Support_s.pdf
-[report4]:https://github.com/jce-il/se-class/blob/master/Yedidim.pdf
-[slides5]:https://github.com/jce-il/se-class/blob/master/ideas/2018/TM%20COSMETICS.pptx
-[report5]:https://github.com/jce-il/se-class/blob/master/ideas/2018/TM%20COSMETICS.docx
+[slides1]:https://github.com/jce-il/se-class/blob/master/EZ_Support_s.pdf
+[report1]:https://github.com/jce-il/se-class/blob/master/Yedidim.pdf
+[slides2]:https://github.com/jce-il/se-class/blob/master/ideas/2018/TM%20COSMETICS.pptx
+[report2]:https://github.com/jce-il/se-class/blob/master/ideas/2018/TM%20COSMETICS.docx
