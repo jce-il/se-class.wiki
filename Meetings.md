@@ -36,7 +36,7 @@
 [report5]:https://drive.google.com/open?id=0B9bslbKBoP3Wd0tURTJWOGI0Mjh0MkV1Qm5ZS3B1REVuQWFn
 [slides6]:https://github.com/jce-il/se-class/blob/master/%D7%94%D7%99%D7%A4%D7%95-%D7%94%D7%99%D7%A4%D7%A8.pptx
 [report6]:https://github.com/jce-il/se-class/blob/master/hyperCare.docx
-[slides7]:https://mail.google.com/mail/u/0/?ui=2&view=btop&ver=1fgay5d0tt4uk#attid%253Datt_15f495dffe5fbba3_0.1
+[slides7]:https://drive.google.com/file/d/0B5qMhThwleJZOGhCSXJ2d2tmRUk/view
 [report7]:https://drive.google.com/file/d/0B5qMhThwleJZcVpsM3hUQzA1cWs/view
 [slides8]:https://github.com/jce-il/se-class/blob/master/
 [report8]:https://github.com/jce-il/se-class/blob/master/
