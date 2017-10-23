@@ -34,4 +34,4 @@
 [slides6]:https://github.com/jce-il/se-class/blob/master/%D7%94%D7%99%D7%A4%D7%95-%D7%94%D7%99%D7%A4%D7%A8.pptx
 [report6]:https://github.com/jce-il/se-class/blob/master/hyperCare.docx
 [slides7]:https://mail.google.com/mail/u/0/?ui=2&view=btop&ver=1fgay5d0tt4uk#attid%253Datt_15f495dffe5fbba3_0.1
-[report7]:https://drive.google.com/file/d/0B5qMhThwleJZcVpsM3hUQzA1cWs/view
+[report7]:file:///C:/Users/win-7/Desktop/Downloads/Image%20talk.pdf
