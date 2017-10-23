@@ -16,5 +16,5 @@
 |  4|  malky & bat 7 |  EZ Support   | [Slides][slides4] [Report][report4] |
 
 <!-- links go here -->
-[slides4]:https://github.com/jce-il/se-class/blob/master/Yedidim.pdf
-[report4]:
+[slides4]:https://github.com/jce-il/se-class/blob/master/EZ_Support_s.pdf
+[report4]:https://github.com/jce-il/se-class/blob/master/Yedidim.pdf
