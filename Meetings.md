@@ -8,7 +8,7 @@
 | Date  | Review    | Project | Review Page |
 |-------|-----------|---------|-------------|
 | 06/11/17| Display idea and plan |Say Cook Book | [Review][review1] |
-| 06/11/17| Display idea and plan |DARCEI MIRIAM | [Review][review1] |
+| 13/11/17| Display idea and plan |DARCEI MIRIAM | [Review][review1] |
 
 ## 2018a Project Ideas Reviews - 23/10 (or after the strike)
 
