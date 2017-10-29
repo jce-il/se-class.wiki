@@ -12,7 +12,7 @@
 [example-repo]: http://github.com/student/repo
 [example-deploy]: https://my-project.herokuapp.com/
 [SayCookBookRepo]: https://github.com/sarabuc/SayCookBook
-[TM_COSMETICS]:https://github.com/Rut-B/TM-COSMETICS
+[TM_COSMETICS]:https://github.com/Rut-B/TM-COSMETICS/blob/master/README.md
 [DARCEI MIRIAM]:https:
 [Y]:https://github.com/malkals/our-project
 [Image_Talk]:https:
