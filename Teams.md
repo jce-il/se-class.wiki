@@ -15,4 +15,4 @@
 [TM_COSMETICS]:https://github.com/Rut-B/TM-COSMETICS
 [DARCEI MIRIAM]:https:
 [Y]:https://github.com/malkals/our-project
-[Image_Talk]:
+[Image_Talk]:https:
