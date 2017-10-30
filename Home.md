@@ -12,10 +12,9 @@ See right sidebar for main course content!
 - [HW3 - Git](https://github.com/jce-il/se-class-materials/blob/master/docs/personal/hw3-git.md) - ~6/5/17~ -> 16/5/17
 - [Project5 - Planning](https://github.com/jce-il/se-class-materials/blob/master/docs/team/proj5-zfr.md) - ~22/4/17~ -> 24/4/17
 - [Project4 - Design](https://github.com/jce-il/se-class-materials/blob/master/docs/team/proj4-sds.md) - ~22/4/17~ -> 24/4/17
-- [Project3 - Requirements](https://github.com/jce-il/se-class-materials/blob/master/docs/team/proj3-srs.md) - 25/3/
 - [HW2 - Angular Components](https://github.com/jce-il/se-class-materials/blob/master/docs/personal/hw2-wireframing-angular.md) - 13/3/17
 -->
-
+- [Project3 - Requirements](https://github.com/jce-il/se-class-materials/blob/master/docs/team/proj3-srs.md) - 6/11/17
 - [Project2 - Team/Inception](https://github.com/jce-il/se-class-materials/blob/master/docs/team/proj2-inception.md) - 30/10/17
 - [HW1 - Deploy Webapp](https://github.com/jce-il/se-class-materials/blob/master/docs/personal/hw1-deploy-webapp.md) - 1/11/17
 - [Project1 - Idea](https://github.com/jce-il/se-class-materials/blob/master/docs/team/proj1-idea.md) - 23/10/17
