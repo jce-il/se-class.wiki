@@ -3,7 +3,7 @@
 | # | Team (Name&Repo.)       | Deployment |
 |---|-------------------------|------------|
 | 0 | [Example][example-repo] |[Heroku][example-deploy] |
-| 1 | [Say CookBook][SayCookBookRepo] | [Heroku][example-deploy1]
+| 1 | [Say CookBook][SayCookBookRepo] | [Say CookBook][example-deploy1]
 | 2 | [TM COSMETICS][TM_COSMETICS] | 
 | 3 | [DARCEI MIRIAM][DARCEI MIRIAM] |
 | 2 | [Yedidim][Y] | 
