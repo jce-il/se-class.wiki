@@ -24,7 +24,7 @@
 |  9|  Tamar & Sari |  DARCEI MIRIAM   | [Slides][slides9]   [Report][report9] |
 |  10|  bracha & hodaya|  organeasier   | [Slides][slides10]   [Report][report10] |
 |  11|  Devorha & Shira|  Say CookBook| [Slides][slides11]   [Report][report11] |
-
+|12|shira |cheap least|[Slides][slides12]   [Report][report12] |
 <!-- links go here -->
 [slides1]:https://drive.google.com/open?id=0ByckaStEeMspTXF4VU8yMVlnTGc
 [report1]:https://drive.google.com/open?id=0ByckaStEeMspWG5hUjcyeTJKZm8
@@ -48,3 +48,5 @@
 [report10]:https://github.com/jce-il/se-class/blob/8727e695b33a22ae480eaacbef24961d818d62a7/b%26h.docx
 [slides11]:https://docs.google.com/presentation/d/17U3g7VM-Vy3PTh3-c0nINm0Vazk34uqlvkU23dCqSSM
 [report11]:https://docs.google.com/document/d/11GPibf9tU2k6JE-L0ewWUYaHQml9c8q_3oMHle6PNQU
+[slides12]:https://drive.google.com/open?id=0B4uCq7fN13SwMG9hY1FuakFObk0
+[report12]:https://drive.google.com/open?id=0B4uCq7fN13SwWTFwVm5LcFVsT0U
