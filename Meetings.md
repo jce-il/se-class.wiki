@@ -40,7 +40,7 @@
 [slides6]:https://github.com/jce-il/se-class/blob/master/%D7%94%D7%99%D7%A4%D7%95-%D7%94%D7%99%D7%A4%D7%A8.pptx
 [report6]:https://github.com/jce-il/se-class/blob/master/hyperCare.docx
 [slides7]:https://drive.google.com/file/d/0B5qMhThwleJZOGhCSXJ2d2tmRUk/view
-[report7]:https://drive.google.com/file/d/0B5qMhThwleJZcVpsM3hUQzA1cWs/view
+[report7]:https://github.com/MichaLasry/ImageTalke/blob/master/Image%20talk.pdf
 [slides8]:https://drive.google.com/open?id=0ByHOqcCCD6PGLUxWc0pDUm8yTFE
 [report8]:https://drive.google.com/open?id=0ByHOqcCCD6PGTzk0OU9zNEhtQjg
 [slides9]:https://github.com/jce-il/se-class/blob/443c25fb427b154c86eb2a3572e4a7c930b220f9/Dar.pptx
