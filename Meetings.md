@@ -20,14 +20,14 @@
 |---|-----------  |----------|
 | 1 |TM COSMETICS | [ZFR](https://github.com/Rut-B/TM-COSMETICS/wiki/iter0-zfr )|
 | 2 |             |          |
-| 3 |             |          |
+| 3 |[Say CookBook]| [ZER](https://github.com/sarabuc/SayCookBook/wiki/ZFR)        |
 
 ## SRS Reviews
 #### 6/11
 | # | Team      | SRS Page |
 |---|-----------|----------|
 | 1 | TM COSMETICS|[SRS](https://github.com/Rut-B/TM-COSMETICS/wiki/srs)|
-| 2 | SayCookBook |[SRS](https://github.com/sarabuc/SayCookBook/wiki/SRS---requirements)|
+| 2 | [Say CookBook] |[SRS](https://github.com/sarabuc/SayCookBook/wiki/SRS---requirements)|
 
 
 ## 2018a Project Ideas Reviews - 23/10 (or after the strike)
@@ -72,3 +72,4 @@
 [report11]:https://docs.google.com/document/d/11GPibf9tU2k6JE-L0ewWUYaHQml9c8q_3oMHle6PNQU
 [slides12]:https://drive.google.com/open?id=0B4uCq7fN13SwMG9hY1FuakFObk0
 [report12]:https://drive.google.com/open?id=0B4uCq7fN13SwWTFwVm5LcFVsT0U
+[say cookbook]: https://github.com/sarabuc/SayCookBook
