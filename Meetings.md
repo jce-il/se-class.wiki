@@ -16,11 +16,11 @@
 
 ## ZFR Reviews
 #### 20/11
-| # | Team      | ZFR Page |
-|---|-----------|----------|
-| 1 |           |          |
-| 2 |           |          |
-| 3 |           |          |
+| # | Team        | ZFR Page |
+|---|-----------  |----------|
+| 1 |TM COSMETICS | [ZFR](https://github.com/Rut-B/TM-COSMETICS/wiki/iter0-zfr )|
+| 2 |             |          |
+| 3 |             |          |
 
 ## SRS Reviews
 #### 6/11
