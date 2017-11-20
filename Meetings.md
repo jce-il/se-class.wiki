@@ -19,7 +19,7 @@
 | # | Team        | ZFR Page |
 |---|-----------  |----------|
 | 1 |TM COSMETICS | [ZFR](https://github.com/Rut-B/TM-COSMETICS/wiki/iter0-zfr )|
-| 2 |             |          |
+| 2 |Yedidim      |[ZFR](https://github.com/malkals/Yedidim/wiki/Iteration-0-ZFR)          |
 | 3 |[Say CookBook]| [ZER](https://github.com/sarabuc/SayCookBook/wiki/ZFR)        |
 
 ## SRS Reviews
