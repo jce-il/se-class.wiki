@@ -34,8 +34,8 @@
 #### 22/11
 | # | Team      | Page | Time
 |---|-----------|----------|------
-| 1 | TM COSMETICS|SRS,SDS | 22:00
-| 2 | Say CookBook |SRS,SDS| 22:15
+| 1 | TM COSMETICS|SRS,SDS | 22:15
+| 2 | Say CookBook |SRS,SDS| 21:55
 
 ## LAB- EXERCISE OVERVIEW
 #### 29/11
