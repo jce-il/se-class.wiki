@@ -41,8 +41,8 @@
 #### 29/11
 | # | Team      | Page | Time
 |---|-----------|----------|------
-| 1 | Say CookBook |SRS,SDS| 21:30
-| 2 | TM COSMETICS|----- | 21:45
+| 1 | TM COSMETICS |  SRS,SDS    | 21:50 -****first!!!!****
+| 2 |  Say CookBook | SRS,SDS | 22:10
 
 
 ## 2018a Project Ideas Reviews - 23/10 (or after the strike)
