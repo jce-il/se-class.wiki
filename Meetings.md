@@ -31,11 +31,11 @@
 
 
 ## SRS Reviews- lab exercise
-#### 6/11
+#### 22/11
 | # | Team      | SRS Page | Time
 |---|-----------|----------|
-| 1 | TM COSMETICS|[SRS](https://github.com/Rut-B/TM-COSMETICS/wiki/srs)|10:00
-| 2 | [Say CookBook] |[SRS](https://github.com/sarabuc/SayCookBook/wiki/SRS---requirements)|10:15
+| 1 | TM COSMETICS|[SRS](https://github.com/Rut-B/TM-COSMETICS/wiki/srs) |10:00
+| 2 | [Say CookBook] |[SRS](https://github.com/sarabuc/SayCookBook/wiki/SRS---requirements) |10:15
 
 
 ## 2018a Project Ideas Reviews - 23/10 (or after the strike)
