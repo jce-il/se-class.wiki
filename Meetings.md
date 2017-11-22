@@ -30,12 +30,12 @@
 | 2 | [Say CookBook] |[SRS](https://github.com/sarabuc/SayCookBook/wiki/SRS---requirements)|
 
 
-## SRS Reviews- lab exercise
+## SRS Reviews- lab OVERVIEW
 #### 22/11
 | # | Team      | SRS Page | Time
 |---|-----------|----------|------
-| 1 | TM COSMETICS|SRS,SDS | 10:00
-| 2 | Say CookBook |SRS,SDS| 10:15
+| 1 | TM COSMETICS|SRS,SDS | 22:00
+| 2 | Say CookBook |SRS,SDS| 22:15
 
 
 ## 2018a Project Ideas Reviews - 23/10 (or after the strike)
