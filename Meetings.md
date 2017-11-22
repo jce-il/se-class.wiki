@@ -37,6 +37,12 @@
 | 1 | TM COSMETICS|SRS,SDS | 22:00
 | 2 | Say CookBook |SRS,SDS| 22:15
 
+##  lab OVERVIEW
+#### 29/11
+| # | Team      | SRS Page | Time
+|---|-----------|----------|------
+| 1 | TM COSMETICS|----- | 21:45
+
 
 ## 2018a Project Ideas Reviews - 23/10 (or after the strike)
 
