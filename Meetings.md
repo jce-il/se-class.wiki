@@ -53,6 +53,12 @@
 | 3 |  imageTalk | :) | 21:00
 
 
+## LAB- EXERCISE OVERVIEW
+#### 6/12
+| # | Team      | Page | Time
+|---|-----------|----------|------
+| 1 | imageTalk |  zar0    | 21:40 
+
 
 ## 2018a Project Ideas Reviews - 23/10 (or after the strike)
 
