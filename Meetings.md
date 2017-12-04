@@ -7,14 +7,10 @@
 
 | Date  | Review    | Project | Review Page |
 |-------|-----------|---------|-------------|
-
 | 30/10/17| Inception |TM COSMETICS | [Readme](https://github.com/Rut-B/TM-COSMETICS/blob/master/README.md) |
 | 6/11  | SRS | ImageTalk |[ReadMe](https://github.com/MichaLasry/ImageTalke/blob/master/README.md) |
-| 6/11  | SRS |Yedidim |[ReadMe](https://github.com/malkals/Yedidim/blob/master/README.md) |             
-                                                                                                                           
+| 6/11  | SRS |Yedidim |[ReadMe](https://github.com/malkals/Yedidim/blob/master/README.md) |                                                                                                                                    
 | 13/11  | SDS |Say CookBook|[ReadMe](https://github.com/sarabuc/SayCookBook/blob/master/README.md) |
-
-
 | 20/11  | ZFR |[Say CookBook]| [ZFR](https://github.com/sarabuc/SayCookBook/wiki/ZFR)        | 
 | 3/12/17| itr1 |YEDIDIM | [itr1](https://github.com/malkals/Yedidim/wiki/Iteration-1-MVP) |
 
