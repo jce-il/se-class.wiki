@@ -13,7 +13,7 @@
 | 13/11  | SDS |Say CookBook|[ReadMe](https://github.com/sarabuc/SayCookBook/blob/master/README.md) |
 | 20/11  | ZFR |[Say CookBook]| [ZFR](https://github.com/sarabuc/SayCookBook/wiki/ZFR)        | 
 | 3/12/17| itr1 |YEDIDIM | [itr1](https://github.com/malkals/Yedidim/wiki/Iteration-1-MVP) |
-| 3/12/17| itr1 |TM COSMETICS | [itr1](https://github.com/Rut-B/TM-COSMETICS/wiki/MVP-iter-1) |
+
 
 ## ZFR Reviews
 #### 27/11
