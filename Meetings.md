@@ -58,7 +58,7 @@
 #### 6/12
 | # | Team      | Page | Time
 |---|-----------|----------|------
-| 1 | imageTalk |  ZFR    | 21:40 
+| 1 | imageTalk |  ZFR    | first! 
 
 
 ## 2018a Project Ideas Reviews - 23/10 (or after the strike)
