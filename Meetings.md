@@ -61,6 +61,17 @@
 | 1 | imageTalk |  ZFR    | first! 
 
 
+
+##  LAB- OVERVIEW MEETING THURSDAY.(meeting in the college with Eran)
+
+| # | Team      | date | Time
+|---|-----------|----------|------
+| 1 |YEDIDIM    |7/12/17 | ----
+| 2 | TM COSMETICS |7/12/17| ----
+
+
+
+
 ## 2018a Project Ideas Reviews - 23/10 (or after the strike)
 
 | # | Names                | Project Idea  | Links |
