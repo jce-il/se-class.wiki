@@ -8,12 +8,12 @@ See right sidebar for main course content!
 <!--
 - [HW6 - Typing](https://github.com/jce-il/se-class-materials/blob/master/docs/personal/hw6-typing.md) - 28/6/17
 - [HW5 - Legacy Code](https://github.com/jce-il/se-class-materials/blob/master/docs/personal/hw5-legacy.md) - 28/6/17
-- [HW4 - TDD](https://github.com/jce-il/se-class-materials/blob/master/docs/personal/hw4-tdd.md) - 3/6/17
 - [HW3 - Git](https://github.com/jce-il/se-class-materials/blob/master/docs/personal/hw3-git.md) - ~6/5/17~ -> 16/5/17
 - [Project5 - Planning](https://github.com/jce-il/se-class-materials/blob/master/docs/team/proj5-zfr.md) - ~22/4/17~ -> 24/4/17
 - [Project4 - Design](https://github.com/jce-il/se-class-materials/blob/master/docs/team/proj4-sds.md) - ~22/4/17~ -> 24/4/17
 - [HW2 - Angular Components](https://github.com/jce-il/se-class-materials/blob/master/docs/personal/hw2-wireframing-angular.md) - 13/3/17
 -->
+- [HW4 - TDD](https://github.com/jce-il/se-class-materials/blob/master/docs/personal/hw4-tdd.md) - 8/1/18
 - [Project3 - Requirements](https://github.com/jce-il/se-class-materials/blob/master/docs/team/proj3-srs.md) - 6/11/17
 - [Project2 - Team/Inception](https://github.com/jce-il/se-class-materials/blob/master/docs/team/proj2-inception.md) - 30/10/17
 - [HW1 - Deploy Webapp](https://github.com/jce-il/se-class-materials/blob/master/docs/personal/hw1-deploy-webapp.md) - 1/11/17
