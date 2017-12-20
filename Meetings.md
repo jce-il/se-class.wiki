@@ -76,7 +76,7 @@
 |---|-----------|
 | 1 | Yedidim  | 
 | 2 | Imagetalk | 
-
+| 3 | TM Cosmetics |
 
 
 ## 2018a Project Ideas Reviews - 23/10 (or after the strike)
