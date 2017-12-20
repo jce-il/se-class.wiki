@@ -75,6 +75,8 @@
 | # | Team      | 
 |---|-----------|
 | 1 | Yedidim  | 
+| 2 | Imagetalk | 
+
 
 
 ## 2018a Project Ideas Reviews - 23/10 (or after the strike)
