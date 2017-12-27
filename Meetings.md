@@ -77,6 +77,11 @@
 | 1 | Yedidim  | 
 | 2 | Imagetalk | 
 | 3 | TM Cosmetics |
+## LAB- EXERCISE OVERVIEW
+#### 27/12
+| # | Team      | 
+|---|-----------|
+|1 | TM Cosmetics |
 
 
 ## 2018a Project Ideas Reviews - 23/10 (or after the strike)
