@@ -84,6 +84,11 @@
 |---|-----------|
 |1 | TM Cosmetics |
 |2 |ImageTalk |
+## LAB- EXERCISE OVERVIEW
+#### 03/01/18
+| # | Team      | 
+|---|-----------|
+|1 | ImageTalk |
 
 
 ## 2018a Project Ideas Reviews - 23/10 (or after the strike)
