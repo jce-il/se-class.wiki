@@ -90,6 +90,7 @@
 |---|-----------|
 |1 | ImageTalk |
 |2 | TM-COSMETICS|
+|3 | DARCHEI MIRIAM|
 
 ## 2018a Project Ideas Reviews - 23/10 (or after the strike)
 
