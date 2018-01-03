@@ -93,6 +93,13 @@
 |3 | DARCHEI MIRIAM|
 |4 | Yedidim|
 
+## LAB- EXERCISE OVERVIEW
+#### 10/01/18
+| # | Team      | 
+|---|-----------|
+|1 | ImageTalk |
+
+
 ## 2018a Project Ideas Reviews - 23/10 (or after the strike)
 
 | # | Names                | Project Idea  | Links |
