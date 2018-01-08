@@ -98,6 +98,8 @@
 | # | Team      | 
 |---|-----------|
 |1 | ImageTalk |
+|2 | TM cosmetics |
+
 
 
 ## 2018a Project Ideas Reviews - 23/10 (or after the strike)
