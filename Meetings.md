@@ -90,8 +90,7 @@
 |---|-----------|
 |1 | ImageTalk |
 |2 | TM-COSMETICS|
-|3 | DARCHEI MIRIAM|
-|4 | Yedidim|
+|3 | Yedidim|
 
 ## LAB- EXERCISE OVERVIEW
 #### 10/01/18
