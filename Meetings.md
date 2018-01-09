@@ -99,6 +99,13 @@
 |---|-----------|
 |1 | ImageTalk |
 |2 | TM cosmetics |
+|3 | DARCHEI MIRIAM|
+
+#### 15/01/18
+| # | Team      | 
+|---|-----------|
+|1 | DARCHEI MIRIAM|
+
 
 
 
