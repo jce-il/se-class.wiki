@@ -104,6 +104,7 @@
 | # | Team      | 
 |---|-----------|
 |1 | DARCHEI MIRIAM|
+|2 | ImageTalk |
 
 
 
