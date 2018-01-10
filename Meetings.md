@@ -96,9 +96,11 @@
 #### 10/01/18
 | # | Team      | 
 |---|-----------|
+|0 | SayCookBook - only to show (10 min)|
 |1 | ImageTalk |
 |2 | TM cosmetics |
 |3 | DARCHEI MIRIAM|
+|4 | SayCookBook |
 
 #### 17/01/18
 | # | Team      | 
