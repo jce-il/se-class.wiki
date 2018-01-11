@@ -108,7 +108,11 @@
 |1 | DARCHEI MIRIAM|
 |2 | ImageTalk |
 
-
+#### meetings in the MICHLALA
+| # | Team      | 
+|---|-----------|
+|1 | TM-COSMETICS|
+|2 |  |
 
 
 ## 2018a Project Ideas Reviews - 23/10 (or after the strike)
