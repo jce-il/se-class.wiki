@@ -108,10 +108,10 @@
 |1 | DARCHEI MIRIAM|
 |2 | ImageTalk |
 
-#### meetings in the MICHLALA
-| # | Team      | 
-|---|-----------|
-|1 | TM-COSMETICS|
+## meetings in the MICHLALA (sunday 14.01)
+| # | Team      | time |
+|---|-----------|------|
+|1 | TM-COSMETICS| 9:00 |
 |2 |  |
 
 
