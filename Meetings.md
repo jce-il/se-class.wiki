@@ -108,6 +108,8 @@
 |1 | DARCHEI MIRIAM|
 |2 | ImageTalk |
 | 3 | TM Cosmetics |include iter-3
+|4 | YEDIDIM |
+
 ## meetings in the MICHLALA (sunday 14.01)
 | # | Team      | time |
 |---|-----------|------|
