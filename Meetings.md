@@ -43,7 +43,7 @@ Iter 3- review.
 | # | Team      | link |
 |---|-----------|----------|
 | 1 | TM COSMETICS|https://tmcosm-48ed4.firebaseapp.com/
-|2 |ImageTalke|https://github.com/MichaLasry/ImageTalke|
+|2 |ImageTalke|https://github.com/MichaLasry/ImageTalke/wiki/Iteration-3---Functionality|
 
 
 
