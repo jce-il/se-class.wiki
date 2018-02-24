@@ -7,7 +7,7 @@
 |---|-----------  |---------------------------|
 | 1 | TM-COSMETICS | [Presentation]()|
 | 2 | דרכי מרים | [Presentation]()|
-| 3 | Team3 | [Presentation]()|
+| 3 | YEDIDIM | [Presentation]()|
 | 4 | Team4 | [Presentation]()|
 | 5 | Team5 | [Presentation]()|
 
