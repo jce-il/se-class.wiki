@@ -8,7 +8,7 @@
 | 1 | TM-COSMETICS | [Presentation]()|
 | 2 | דרכי מרים | [Presentation]()|
 | 3 | YEDIDIM | [Presentation]()|
-| 4 | Team4 | [Presentation]()|
+| 4 | ImageTalk | [Presentation]()|
 | 5 | SayCookBook- תלוי בשעות ההגשה | [Presentation]()|
 
 ## Class Reviews
