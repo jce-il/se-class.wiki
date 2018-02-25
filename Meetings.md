@@ -9,7 +9,7 @@
 | 2 | דרכי מרים | [Presentation]()|
 | 3 | YEDIDIM | [Presentation]()|
 | 4 | ImageTalk | [Presentation]()|
-| 5 | SayCookBook- תלוי בשעות ההגשה | [Presentation]()|
+| 5 | SayCookBook | [Presentation]()|
 
 ## Class Reviews
 
