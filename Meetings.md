@@ -7,7 +7,7 @@
 |---|-----------  |---------------------------|
 | 1 | TM-COSMETICS | [Presentation]()|
 | 2 | דרכי מרים | [Presentation]()|
-| 3 | YEDIDIM | [Presentation]()|
+| 3 | YEDIDIM | [Presentation](https://github.com/jce-il/se-class/blob/master/ideas/2018/%D7%9E%D7%A6%D7%92%D7%AA.pptx)|
 | 4 | ImageTalk | [Presentation]()|
 | 5 | SayCookBook | [Presentation]()|
 
