@@ -7,6 +7,9 @@
 | 3 | [DARCEI MIRIAM][DARCEI MIRIAM] |
 | 2 | [Yedidim][Y] | 
 | 5 | [Image Talk][Image_Talk] | 
+
+[[PastProjects]]
+
 <!-- Links -->
 [example-repo]: http://github.com/student/repo
 [example-deploy]: https://my-project.herokuapp.com/
