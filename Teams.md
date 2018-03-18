@@ -3,10 +3,11 @@
 | # | Team (Name&Repo.)       | Deployment |
 |---|-------------------------|------------|
 | 1 | [Team1][example-repo]   | [Deploy1][example-deploy] |
-| 2 | [OODAD] | [Deploy2]
+| 2 | [OODAD][OODAD-repo]     | [Deploy2]
 
 <!-- Links -->
 [example-repo]: http://github.com/student/repo
 [example-deploy]: https://my-project.herokuapp.com/
-
+[OODAD-repo]: http://www.google.com
+`
 [[PastProjects]]
