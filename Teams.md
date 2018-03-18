@@ -11,7 +11,7 @@
 [example-repo]: http://github.com/student/repo
 [example-deploy]: https://my-project.herokuapp.com/
 [OODAD-repo]: http://www.google.com
-[TeamAwesome-repo]: http://www.qsubs.net
+[TeamAwesome-repo]: https://github.com/ChananM/AgudaJce
 [Team_7-repo]: www.jce.ac.il
 
 [[PastProjects]]
