@@ -4,7 +4,7 @@
 |---|---------------------------------|------------|
 | 1 | [Team1][example-repo]           | [Deploy1][example-deploy]              |
 | 2 | [OODAD][OODAD-repo]             | [OODAD - site][OODAD-repo]             |
-[ 3 | [TeamAwesome][TeamAwesome-repo] | [TeamAwesome - site][TeamAwesome-repo] |
+| 3 | [TeamAwesome][TeamAwesome-repo] | [TeamAwesome - site][TeamAwesome-repo] |
 
 <!-- Links -->
 [example-repo]: http://github.com/student/repo
