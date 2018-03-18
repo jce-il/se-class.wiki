@@ -12,5 +12,6 @@
 [example-deploy]: https://my-project.herokuapp.com/
 [OODAD-repo]: http://www.google.com
 [TeamAwesome-repo]: http://www.qsubs.net
+[Team_7-repo]: www.jce.ac.il
 
 [[PastProjects]]
