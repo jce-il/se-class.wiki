@@ -3,7 +3,7 @@
 | # | Team (Name&Repo.)       | Deployment |
 |---|-------------------------|------------|
 | 1 | [Team1][example-repo]   | [Deploy1][example-deploy] |
-
+| 2 | [OODAD] | [Deploy2]
 
 <!-- Links -->
 [example-repo]: http://github.com/student/repo
