@@ -8,6 +8,7 @@
 | 3 | [Parents-Patrol][Parents-Patrol-repo]|         |
 | 4 | [Reshit][Reshit-repo] |
 | 5 | [IsrHope][IsrHope-repo] |
+| 6 | [ScientistsCompetition][ScientistsCompetition-repo] |
 <!-- Links -->
 [example-repo]: http://github.com/student/repo
 [example-deploy]: https://my-project.herokuapp.com/
@@ -16,5 +17,5 @@
 [Parents-Patrol-repo]:https://github.com/ShiraCahen/Parents-Patrol
 [Reshit-repo]: https://github.com/danielhaffuta/Reshit-Project
 [IsrHope-repo]: https://github.com/alkerr/JCE-Indoor-Nav
-
+[ScientistsCompetition-repo]: https://github.com/Itay-Hefetz/ScientistsCompetition
 [[PastProjects]]
