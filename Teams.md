@@ -10,7 +10,7 @@
 | 5 | [IsrHope][IsrHope-repo] |
 | 6 | [ScientistsCompetition][ScientistsCompetition-repo] |
 | 7 | [QUALITA][QUALITA-repo] |
-| 8 | [STORY OF LIFE][STORY OF LIFE-repo]      |         |
+| 8 | [ORT][STORY-OF-LIFE-repo]  |         |
 
 <!-- Links -->
 [example-repo]: http://github.com/student/repo
@@ -23,4 +23,4 @@
 [ScientistsCompetition-repo]: https://github.com/Itay-Hefetz/ScientistsCompetition
 [QUALITA-repo]: https://github.com/YonaMilstein/QUALITA
 [[PastProjects]]
-[STORY OF LIFE-repo]: https://github.com/esty6u/STORY-OF-LIFE
+[STORY-OF-LIFE-repo]: https://github.com/esty6u/STORY-OF-LIFE
