@@ -10,7 +10,8 @@
 | 5 | [IsrHope][IsrHope-repo] |
 | 6 | [ScientistsCompetition][ScientistsCompetition-repo] |
 | 7 | [QUALITA][QUALITA-repo] |
-| 8 | [STORY-OF-LIFE][STORY-OF-LIFE-repo] |
+| 8 | [STORY OF LIFE][STORY-OF-LIFE-repo]      |         |
+
 <!-- Links -->
 [example-repo]: http://github.com/student/repo
 [example-deploy]: https://my-project.herokuapp.com/
