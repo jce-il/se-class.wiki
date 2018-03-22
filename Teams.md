@@ -9,6 +9,7 @@
 | 4 | [Reshit][Reshit-repo] |
 | 5 | [IsrHope][IsrHope-repo] |
 | 6 | [ScientistsCompetition][ScientistsCompetition-repo] |
+| 7 | [QUALITA][QUALITA-repo] |
 <!-- Links -->
 [example-repo]: http://github.com/student/repo
 [example-deploy]: https://my-project.herokuapp.com/
@@ -18,4 +19,5 @@
 [Reshit-repo]: https://github.com/danielhaffuta/Reshit-Project
 [IsrHope-repo]: https://github.com/alkerr/JCE-Indoor-Nav
 [ScientistsCompetition-repo]: https://github.com/Itay-Hefetz/ScientistsCompetition
+[QUALITA-repo]: https://github.com/YonaMilstein/QUALITA
 [[PastProjects]]
