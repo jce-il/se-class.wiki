@@ -22,5 +22,6 @@
 [IsrHope-repo]: https://github.com/alkerr/JCE-Indoor-Nav
 [ScientistsCompetition-repo]: https://github.com/Itay-Hefetz/ScientistsCompetition
 [QUALITA-repo]: https://github.com/YonaMilstein/QUALITA
-[[PastProjects]]
 [STORY-OF-LIFE-repo]: https://github.com/esty6u/STORY-OF-LIFE
+[[PastProjects]]
+
