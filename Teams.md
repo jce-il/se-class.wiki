@@ -11,6 +11,7 @@
 | 6 | [ScientistsCompetition][ScientistsCompetition-repo] |
 | 7 | [QUALITA][QUALITA-repo] |
 | 8 | [ORT][STORY-OF-LIFE-repo]  |         |
+| 9 | [Celiac-israel][Celiac-israel-repo]  |         |
 
 <!-- Links -->
 [example-repo]: http://github.com/student/repo
@@ -23,5 +24,6 @@
 [ScientistsCompetition-repo]: https://github.com/Itay-Hefetz/ScientistsCompetition
 [QUALITA-repo]: https://github.com/YonaMilstein/QUALITA
 [STORY-OF-LIFE-repo]: https://github.com/esty6u/STORY-OF-LIFE
+[Celiac-israel-repo]:https://github.com/Eliyayalon/Celiac-Israel
 [[PastProjects]]
 
