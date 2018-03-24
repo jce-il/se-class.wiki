@@ -14,7 +14,7 @@
 | 9 | [Celiac-Israel][Celiac-Israel-repo]  |         |
 | 10 | [Adopt-Saba][Adopt-Saba-repo]  |         |
 | 11 | [Hostel Harmony][HH-repo]               | [Hostel Harmony][HH-site]                 |
-| 12 | [Team_7][Project_Yedidim_Team_7-repo] | [Deploy][Deploy]  |
+| 12 | [Team_7][Project_Yedidim_Team_7-repo] | [Deploy][Yedidim-site]  |
 <!-- Links -->
 [example-repo]: http://github.com/student/repo
 [example-deploy]: https://my-project.herokuapp.com/
@@ -30,5 +30,6 @@
 [Adopt-Saba-repo]:https://github.com/mutasemNidal/Adopt-Saba
 [HH-repo]: https://github.com/l-0-l/Hostel-Harmony
 [HH-site]: https://www.theuselesswebindex.com/error/
+[yedidim-site]: https://github.com/Mercury-Leo/Project_Yedidim_Team_7
 [[PastProjects]]
 
