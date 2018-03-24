@@ -30,7 +30,7 @@
 [Adopt-Saba-repo]:https://github.com/mutasemNidal/Adopt-Saba
 [HH-repo]: https://github.com/l-0-l/Hostel-Harmony
 [HH-site]: https://www.theuselesswebindex.com/error/
-[A-Maze]: https://github.com/Mercury-Leo/Yedidim-Team-7
+[Yedidim-Team-7-repo]: https://github.com/Mercury-Leo/Yedidim-Team-7
 [yedidim-site]: https://github.com/Mercury-Leo/Project_Yedidim_Team_7
 [[PastProjects]]
 
