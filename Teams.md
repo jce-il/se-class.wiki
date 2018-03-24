@@ -14,7 +14,7 @@
 | 9 | [Celiac-Israel][Celiac-Israel-repo]  |         |
 | 10 | [Adopt-Saba][Adopt-Saba-repo]  |         |
 | 11 | [Hostel Harmony][HH-repo]               | [Hostel Harmony][HH-site]                 |
-| 12 | [A-Maze][Yedidim-Team-7-repo]   | [Yedidim_Project][Yedidim-site]           |
+| 12 | [Hostel Harmony][HH-repo]               | [Hostel Harmony][HH-site]                 |
 <!-- Links -->
 [example-repo]: http://github.com/student/repo
 [example-deploy]: https://my-project.herokuapp.com/
