@@ -15,7 +15,7 @@
 | 10 | [Adopt-Saba][Adopt-Saba-repo]  |         |
 | 11 | [Hostel Harmony][HH-repo]               | [Hostel Harmony][HH-site]                 |
 | 12 | [A-Maze][Yedidim-Team-7-repo]               | [A-mazing-site][yedidim-site]                 |
-| 13 | [Animals-shelter][Animals-shelter-repo]               | [][]                 |
+| 13 | [Animals-shelter][Animals-shelter-repo]               |              |
 <!-- Links -->
 [example-repo]: http://github.com/student/repo
 [example-deploy]: https://my-project.herokuapp.com/
