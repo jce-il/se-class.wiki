@@ -11,7 +11,7 @@
 | 25/3  | Inception | Hadasa | [Hadasa-Readme][Hadasa-Readme] |
 | 25/3  | Inception | Parents-Patrol     |[Parents-Patrol][Parents-Patrol-repo] |
 |  8/4  | SRS | Adopt-Saba     |[Adopt-Saba ][Adopt-Saba-repo] |
-|  8/4  | SRS | | |
+|  8/4  | SRS | AgudaJce | AgudaJce-repo |
 |  15/4  | SDS | Adopt-Saba     |[Adopt-Saba ][Adopt-Saba-repo] |
 |  15/4  | SDS | | |
 |  22/4  | ZFR | | |
@@ -23,6 +23,7 @@
 [Hadasa-Readme]: https://github.com/DavidDr90/Hadasa-Rehabilitation/blob/master/README.md
 [the-race-maps-repo]: https://github.com/Mercury-Leo/Yedidim-Team-7
 [Adopt-Saba-repo]: https://github.com/mutasemNidal/Adopt-Saba
+[AgudaJce-repo]: https://github.com/ChananM/AgudaJce
 ### 8/4 SRS Review Lecture
 
 | #  | Team      | SRS Page            |
