@@ -11,7 +11,7 @@
 | 25/3  | Inception | Hadasa | [Hadasa-Readme][Hadasa-Readme] |
 | 25/3  | Inception | Parents-Patrol     |[Parents-Patrol][Parents-Patrol-repo] |
 |  8/4  | SRS | Adopt-Saba     |[Adopt-Saba ][Adopt-Saba-repo] |
-|  8/4  | SRS | AgudaJce | AgudaJce-repo |
+|  8/4  | SRS | AgudaJce | [AgudaJce][AgudaJce-repo] |
 |  15/4  | SDS | Adopt-Saba     |[Adopt-Saba ][Adopt-Saba-repo] |
 |  15/4  | SDS | | |
 |  22/4  | ZFR | | |
