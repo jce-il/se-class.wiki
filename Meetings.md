@@ -7,7 +7,7 @@
 
 | Date  | Review    | Team      | Review Page            |
 |-------|-----------|-----------|------------------------|
-| 25/3  | Inception | Hadasa | [Hadasa-Readme] [Hadasa-Readme] |
+| 25/3  | Inception | Hadasa | [Hadasa-Readme][Hadasa-Readme] |
 | 25/3  | Inception | Team2     |[Parents-Patrol][Parents-Patrol-repo] |
 
 <!-- links go here -->
