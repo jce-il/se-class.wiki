@@ -29,14 +29,14 @@
 | #  | Team      | SRS Page            |
 |----|-----------|--|
 | 1  | Hadasa  | [Hadasa-SRS][Hadasa-SRS] |
-| 2 | | |
+| 2 |  Parents-Patrol| [Parents-Patrol][Parents-Patrol-srs]|
 | 3 | | |
 | 4 | | |
 | 5 | | |
 
 <!-- links go here -->
 [Hadasa-SRS]:https://github.com/DavidDr90/Hadasa-Rehabilitation/wiki/SRS
-
+[Parents-Patrol-srs]:https://github.com/ShiraCahen/Parents-Patrol/wiki/SRS
 ### 11/4 SRS Review Tirgul
 
 | #  | Team      | SRS Page            |
@@ -47,4 +47,3 @@
 | 4 | | |
 | 5 | | |
 | 6 | | |
-
