@@ -13,8 +13,8 @@
 |  8/4  | SRS | Adopt-Saba     |[Adopt-Saba ][Adopt-Saba-repo] |
 |  8/4  | SRS | Aguda | [AgudaJce][AgudaJce-repo] |
 |  15/4  | SDS | Adopt-Saba     |[Adopt-Saba ][Adopt-Saba-repo] |
-|  15/4  | SDS | | |
-|  22/4  | ZFR | | |
+|  15/4  | SDS | Animals-Shelter|[Animals-Shelter][Animals-Shelter-repo] |
+|  22/4  | ZFR | Animals-Shelter|[Animals-Shelter][Animals-Shelter-repo] |
 |  22/4  | ZFR | | |
 
 
@@ -24,6 +24,7 @@
 [the-race-maps-repo]: https://github.com/Mercury-Leo/Yedidim-Team-7
 [Adopt-Saba-repo]: https://github.com/mutasemNidal/Adopt-Saba
 [AgudaJce-repo]: https://github.com/ChananM/AgudaJce
+[Animals-Shelter-repo]:https://github.com/ahmad2806/Animals-shelter
 ### 8/4 SRS Review Lecture
 
 | #  | Team      | SRS Page            |
