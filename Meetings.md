@@ -27,6 +27,7 @@
 [AgudaJce-repo]: https://github.com/ChananM/AgudaJce
 [Animals-Shelter-repo]:https://github.com/ahmad2806/Animals-shelter
 [Reshit-repo]:https://github.com/danielhaffuta/Reshit-Project
+
 ### 8/4 SRS Review Lecture
 
 | #  | Team      | SRS Page            |
@@ -34,7 +35,7 @@
 | 1  | Hadasa  | [Hadasa-SRS][Hadasa-SRS] |
 | 2  | Parents-Patrol| [Parents-Patrol][Parents-Patrol-srs]|
 | 3  | Aguda | [AgudaJce-SRS][AgudaJce-SRS] |
-| 4  | | |
+| 4  | ORT |[ORT-SRS][STORY-OF-LIFE-SRS]  |
 | 5  | | |
 
 <!-- links go here -->
