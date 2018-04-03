@@ -4,7 +4,7 @@
 |---|---------------------------------|------------|
 | 0 | [Example][example-repo]           | [Deploy of Example][example-deploy]              |
 | 1 | [Hadasa][Hadasa-repo]      |         |
-| 2 | [Aguda][TeamAwesome-repo]  |         |
+| 2 | [Aguda][Aguda-repo]  | [AgudaJCE][Aguda-site]        |
 | 3 | [Parents-Patrol][Parents-Patrol-repo]|         |
 | 4 | [Reshit][Reshit-repo] |
 | 5 | [IsrHope][IsrHope-repo] |
@@ -20,7 +20,8 @@
 [example-repo]: http://github.com/student/repo
 [example-deploy]: https://my-project.herokuapp.com/
 [Hadasa-repo]: https://github.com/DavidDr90/Hadasa-Rehabilitation
-[TeamAwesome-repo]: https://github.com/ChananM/AgudaJce
+[Aguda-repo]: https://github.com/ChananM/AgudaJce
+[Aguda-site]: https://agudajce-2018.firebaseapp.com/
 [Parents-Patrol-repo]:https://github.com/ShiraCahen/Parents-Patrol
 [Reshit-repo]: https://github.com/danielhaffuta/Reshit-Project
 [IsrHope-repo]: https://github.com/alkerr/JCE-Indoor-Nav
