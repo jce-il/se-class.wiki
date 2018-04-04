@@ -49,7 +49,7 @@
 
 | #  | Team      | SRS Page            |
 |----|-----------|--|
-| 1 | | |
+| 1 |ScientistsCompetition| |
 | 2 | | |
 | 3 | | |
 | 4 | | |
