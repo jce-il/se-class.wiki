@@ -49,10 +49,13 @@
 
 | #  | Team      | SRS Page            |
 |----|-----------|--|
-| 1 |ScientistsCompetition| |
+| 1 |ScientistsCompetition|[ScientistsCompetitiion-SRS] |
 | 2 | | |
 | 3 | | |
 | 4 | | |
 | 5 | | |
 | 6 | | |
+
+<!-- links go here -->
+[ScientistsCompetitiion-SRS]:https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SRS
 
