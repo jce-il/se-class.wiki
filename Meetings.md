@@ -48,9 +48,11 @@
 
 | #  | Team      | SRS Page            |
 |----|-----------|--|
-| 1  | T1 | [SRS Page]() |
+| 1  | ScientistsCompetition | [ScientistsCompetition - SRS] |
 | 2 | | |
 | 3 | | |
 | 4 | | |
 | 5 | | |
 | 6 | | |
+
+[ScientistsCompetition - SRS]:https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SRS
