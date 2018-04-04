@@ -15,6 +15,7 @@
 |  8/4  | SRS | Animals-Shelter|[Animals-Shelter][Animals-Shelter-repo] |
 |  15/4  | SDS | Adopt-Saba     |[Adopt-Saba ][Adopt-Saba-repo] |
 |  15/4  | SDS | Animals-Shelter|[Animals-Shelter][Animals-Shelter-repo] |
+|  15/4  | SDS | ScientistsCompetition|[ScientistsCompetition][ScientistsCompetition-repo] |
 |  22/4  | ZFR | Reshit |[Reshit][Reshit-repo]|
 |  22/4  | ZFR | | |
 
@@ -27,7 +28,7 @@
 [AgudaJce-repo]: https://github.com/ChananM/AgudaJce
 [Animals-Shelter-repo]:https://github.com/ahmad2806/Animals-shelter
 [Reshit-repo]:https://github.com/danielhaffuta/Reshit-Project
-
+[ScientistsCompetition-repo]:https://github.com/Itay-Hefetz/ScientistsCompetition
 ### 8/4 SRS Review Lecture
 
 | #  | Team      | SRS Page            |
