@@ -17,7 +17,7 @@
 |  15/4  | SDS | Animals-Shelter|[Animals-Shelter][Animals-Shelter-repo] |
 |  15/4  | SDS | ScientistsCompetition|[ScientistsCompetition][ScientistsCompetition-repo] |
 |  22/4  | ZFR | Reshit |[Reshit][Reshit-repo]|
-|  22/4  | ZFR | Celiac-Israel | [Celiac-Israel][Celiac-Israel-repo] |
+|  22/4  | ZFR | Celiac-Israel |[Celiac-Israel][Celiac-Israel-repo]|
 
 
 <!-- links go here -->
