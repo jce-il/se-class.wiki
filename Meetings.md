@@ -29,6 +29,7 @@
 [Animals-Shelter-repo]:https://github.com/ahmad2806/Animals-shelter
 [Reshit-repo]:https://github.com/danielhaffuta/Reshit-Project
 [ScientistsCompetition-repo]:https://github.com/Itay-Hefetz/ScientistsCompetition
+[Celiac-israel-repo]:https://github.com/Eliyayalon/Celiac-Israel
 ### 8/4 SRS Review Lecture
 
 | #  | Team      | SRS Page            |
