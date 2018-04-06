@@ -8,7 +8,7 @@
 | 3 | [Parents-Patrol][Parents-Patrol-repo]|         |
 | 4 | [Reshit][Reshit-repo] |
 | 5 | [IsrHope][IsrHope-repo] |
-| 6 | [ScientistsCompetition][ScientistsCompetition-repo] |
+| 6 | [ScientistsCompetition][ScientistsCompetition-prototype] |
 | 7 | [QUALITA][QUALITA-repo] |
 | 8 | [ORT][STORY-OF-LIFE-repo]  |         |
 | 9 | [Celiac-Israel][Celiac-Israel-repo]  |         |
