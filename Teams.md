@@ -25,7 +25,7 @@
 [Parents-Patrol-repo]:https://github.com/ShiraCahen/Parents-Patrol
 [Reshit-repo]: https://github.com/danielhaffuta/Reshit-Project
 [IsrHope-repo]: https://github.com/alkerr/JCE-Indoor-Nav
-[ScientistsCompetition-repo]: https://github.com/Itay-Hefetz/ScientistsCompetition
+[ScientistsCompetition-prototype]: https://proto-d8703.firebaseapp.com/#/screens/d12245cc-1680-458d-89dd-4f0d7fb22724
 [QUALITA-repo]: https://github.com/YonaMilstein/QUALITA
 [STORY-OF-LIFE-repo]: https://github.com/esty6u/STORY-OF-LIFE
 [Celiac-israel-repo]:https://github.com/Eliyayalon/Celiac-Israel
