@@ -8,7 +8,7 @@
 | 3 | [Parents-Patrol][Parents-Patrol-repo]|         |
 | 4 | [Reshit][Reshit-repo] |
 | 5 | [IsrHope][IsrHope-repo] |
-| 6 | [ScientistsCompetition][ScientistsCompetition-prototype] |
+| 6 | [ScientistsCompetition][ScientistsCompetition-repo] |[ScientistsCompetition-Prototype][ScientistsCompetition-prototype] |
 | 7 | [QUALITA][QUALITA-repo] |
 | 8 | [ORT][STORY-OF-LIFE-repo]  |         |
 | 9 | [Celiac-Israel][Celiac-Israel-repo]  |         |
@@ -25,6 +25,7 @@
 [Parents-Patrol-repo]:https://github.com/ShiraCahen/Parents-Patrol
 [Reshit-repo]: https://github.com/danielhaffuta/Reshit-Project
 [IsrHope-repo]: https://github.com/alkerr/JCE-Indoor-Nav
+[ScientistsCompetition-repo]:https://github.com/Itay-Hefetz/ScientistsCompetition
 [ScientistsCompetition-prototype]: https://proto-d8703.firebaseapp.com/#/screens/d12245cc-1680-458d-89dd-4f0d7fb22724
 [QUALITA-repo]: https://github.com/YonaMilstein/QUALITA
 [STORY-OF-LIFE-repo]: https://github.com/esty6u/STORY-OF-LIFE
