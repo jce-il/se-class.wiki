@@ -52,7 +52,7 @@
 |----|-----------|--|
 | 1 |ScientistsCompetition|[ScientistsCompetitiion-SRS] |
 | 2 | Celiac-Israel |[Celiac-Israel][Celiac-Israel-repo] |
-| 3 | | |
+| 3 |IsrHope |[Isr-Hope-SRS] |
 | 4 | | |
 | 5 | | |
 | 6 | | |
@@ -60,3 +60,4 @@
 <!-- links go here -->
 [ScientistsCompetitiion-SRS]:https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SRS
 [Celiac-israel-repo]:https://github.com/Eliyayalon/Celiac-Israel
+[Isr-Hope-SRS]:https://github.com/alkerr/JCE-Indoor-Nav/wiki/SRS
