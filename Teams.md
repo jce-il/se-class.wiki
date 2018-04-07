@@ -14,7 +14,7 @@
 | 9 | [Celiac-Israel][Celiac-Israel-repo]  |         |
 | 10 | [Adopt-Saba][Adopt-Saba-repo]  |         |
 | 11 | [Hostel Harmony][HH-repo]               | [Hostel Harmony][HH-site]                 |
-| 12 | [A-Maze][Yedidim-Team-7-repo]               | [A-mazing-site][yedidim-site]                 |
+| 12 | [The-Race-of-yedidim ][The-Race-of-yedidim-repo]               | [A-mazing-site][yedidim-site]                 |
 | 13 | [Animals-shelter][Animals-shelter-repo]               |              |
 <!-- Links -->
 [example-repo]: http://github.com/student/repo
@@ -33,7 +33,7 @@
 [Adopt-Saba-repo]:https://github.com/mutasemNidal/Adopt-Saba
 [HH-repo]: https://github.com/l-0-l/Hostel-Harmony
 [HH-site]: https://www.theuselesswebindex.com/error/
-[Yedidim-Team-7-repo]: https://github.com/Mercury-Leo/Yedidim-Team-7
+[The-Race-of-yedidim-repo]: https://github.com/Mercury-Leo/Yedidim-Team-7
 [yedidim-site]: https://github.com/Mercury-Leo/Project_Yedidim_Team_7
 [Animals-shelter-repo]: https://github.com/ahmad2806/Animals-shelter
 [[PastProjects]]
