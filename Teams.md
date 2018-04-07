@@ -14,7 +14,7 @@
 | 9 | [Celiac-Israel][Celiac-Israel-repo]  |         |
 | 10 | [Adopt-Saba][Adopt-Saba-repo]  |         |
 | 11 | [Hostel Harmony][HH-repo]               | [Hostel Harmony][HH-site]                 |
-| 12 | [The-Race-of-yedidim ][The-Race-of-yedidim-repo]               | [A-mazing-site][yedidim-site]                 |
+| 12 | [The-Race-of-yedidim ][The-Race-of-yedidim-repo]               | [Yedidim-site][yedidim-site]                 |
 | 13 | [Animals-shelter][Animals-shelter-repo]               |              |
 <!-- Links -->
 [example-repo]: http://github.com/student/repo
