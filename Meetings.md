@@ -53,7 +53,7 @@
 | 1 |ScientistsCompetition|[ScientistsCompetitiion-SRS] |
 | 2 | Celiac-Israel |[Celiac-Israel][Celiac-Israel-repo] |
 | 3 |IsrHope |[Isr-Hope-SRS] |
-| 4 | | |
+| 4 | Hostel Harmony|[Hostel-Harmony-SRS] |
 | 5 | | |
 | 6 | | |
 
@@ -61,3 +61,5 @@
 [ScientistsCompetitiion-SRS]:https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SRS
 [Celiac-israel-repo]:https://github.com/Eliyayalon/Celiac-Israel
 [Isr-Hope-SRS]:https://github.com/alkerr/JCE-Indoor-Nav/wiki/SRS
+[Hostel-Harmony-SRS]:https://github.com/elchi28/Hostel-Harmony/wiki/srs
+
