@@ -38,7 +38,7 @@
 | 2  | Parents-Patrol| [Parents-Patrol][Parents-Patrol-srs]|
 | 3  | Reshit | [Reshit-SRS][Reshit-SRS]|
 | 4  | Team-7-Yedidim | [The Race of Yedidim][Yedidim-SRS] |
-| 5 | Animals-Shelter|[Animals-Shelter][Animals-Shelter-SRS] |
+| 5 | Animals-Shelter| [Animals-Shelter][Animals-Shelter-SRS] |
 
 
 <!-- links go here -->
@@ -47,7 +47,7 @@
 [AgudaJce-SRS]:https://github.com/ChananM/AgudaJce/wiki/SRS
 [Reshit-SRS]:https://github.com/danielhaffuta/Reshit-Project/wiki/SRS
 [Yedidim-SRS]: https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS
-[Animals-Shelter-repo]:https://github.com/ahmad2806/Animals-shelter/SRS
+[Animals-Shelter-SRS]:https://github.com/ahmad2806/Animals-shelter/SRS
 
 
 ### 11/4 SRS Review Tirgul
