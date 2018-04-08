@@ -37,7 +37,7 @@
 | 1  | Hadasa  | [Hadasa-SRS][Hadasa-SRS] |
 | 2  | Parents-Patrol| [Parents-Patrol][Parents-Patrol-srs]|
 | 3  | Reshit | [Reshit-SRS][Reshit-SRS]|
-| 4  | | |
+| 4  | Team-7-Yedidim | [The Race of Yedidim][Yedidim-SRS] |
 | 5  | | |
 
 <!-- links go here -->
@@ -45,6 +45,7 @@
 [Parents-Patrol-srs]:https://github.com/ShiraCahen/Parents-Patrol/wiki/SRS
 [AgudaJce-SRS]:https://github.com/ChananM/AgudaJce/wiki/SRS
 [Reshit-SRS]:https://github.com/danielhaffuta/Reshit-Project/wiki/SRS
+[Yedidim-SRS]: https://github.com/Mercury-Leo/Yedidim-Team-7
 
 ### 11/4 SRS Review Tirgul
 
