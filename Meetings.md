@@ -45,7 +45,7 @@
 [Parents-Patrol-srs]:https://github.com/ShiraCahen/Parents-Patrol/wiki/SRS
 [AgudaJce-SRS]:https://github.com/ChananM/AgudaJce/wiki/SRS
 [Reshit-SRS]:https://github.com/danielhaffuta/Reshit-Project/wiki/SRS
-[Yedidim-SRS]: https://github.com/Mercury-Leo/Yedidim-Team-7
+[Yedidim-SRS]: https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS
 
 ### 11/4 SRS Review Tirgul
 
