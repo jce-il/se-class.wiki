@@ -15,14 +15,15 @@
 |  8/4  | SRS | Animals-Shelter|[Animals-Shelter][Animals-Shelter-repo] |
 |  15/4  | SDS | Adopt-Saba     |[Adopt-Saba ][Adopt-Saba-repo] |
 |  15/4  | SDS | Animals-Shelter|[Animals-Shelter][Animals-Shelter-repo] |
-|  15/4  | SDS | | |
+|  15/4  | SDS | IsrHope|[Isr-Hope] |
 |  22/4  | ZFR | Reshit |[Reshit][Reshit-repo]|
 |  22/4  | ZFR | Celiac-Israel |[Celiac-Israel][Celiac-Israel-repo] |
- |  22/4  | ZFR | IsrHope ||
+ |  22/4  | ZFR | IsrHope |[Isr-Hope]|
 
 
 
 <!-- links go here -->
+[Isr-Hope]:https://github.com/alkerr/JCE-Indoor-Nav
 [Parents-Patrol-repo]:https://github.com/ShiraCahen/Parents-Patrol
 [Hadasa-Readme]: https://github.com/DavidDr90/Hadasa-Rehabilitation/blob/master/README.md
 [the-race-maps-repo]: https://github.com/Mercury-Leo/Yedidim-Team-7
