@@ -39,6 +39,7 @@
 | #  | Team      | ZFR Page |
 |----|-----------|----------
 | 1  |Parents-Patrol |[Parents-Patrol-ZFR]|
+| 2  |Aguda |[Aguda-ZFR]|
 
 
 ### 8/4 SRS Review Lecture
@@ -78,4 +79,7 @@
 [Isr-Hope-SRS]:https://github.com/alkerr/JCE-Indoor-Nav/wiki/SRS
 [Hostel-Harmony-SRS]:https://github.com/elchi28/Hostel-Harmony/wiki/srs
 [ORT-SRS]:https://github.com/esty6u/STORY-OF-LIFE/wiki/SRS
+
+<!-- links go here -->
 [Parents-Patrol-ZFR]:https://github.com/ShiraCahen/Parents-Patrol/wiki/Iteration-0-ZFR
+[Aguda-ZFR]:https://github.com/ChananM/AgudaJce/wiki/Iter0-ZFR
