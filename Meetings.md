@@ -20,6 +20,7 @@
 |  22/4  | ZFR | Celiac-Israel |[Celiac-Israel][Celiac-Israel-repo] |
  |  22/4  | ZFR | IsrHope |[Isr-Hope]|
 |29/4| Iterations|Team-7    |[the-race-maps][The-race-maps-repo] |
+|29/4| Iterations|ScientistsCompetition    |[ScientistsCompetition][ScientistsCompetition-repo] |
 
 
 <!-- links go here -->
