@@ -38,7 +38,7 @@
 
 | #  | Team      | ZFR Page |
 |----|-----------|----------
-| 1  |Parents-Patrol |[parents-zfr] |
+| 1  |Parents-Patrol |[Parents-Patrol-ZFR]|
 
 
 ### 8/4 SRS Review Lecture
@@ -78,4 +78,4 @@
 [Isr-Hope-SRS]:https://github.com/alkerr/JCE-Indoor-Nav/wiki/SRS
 [Hostel-Harmony-SRS]:https://github.com/elchi28/Hostel-Harmony/wiki/srs
 [ORT-SRS]:https://github.com/esty6u/STORY-OF-LIFE/wiki/SRS
-[parents-zfr]:https://github.com/ShiraCahen/Parents-Patrol/wiki/Iteration-0-ZFR
+[Parents-Patrol-ZFR]:https://github.com/ShiraCahen/Parents-Patrol/wiki/Iteration-0-ZFR
