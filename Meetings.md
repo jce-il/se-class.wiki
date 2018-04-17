@@ -41,7 +41,7 @@
 |----|-----------|----------
 | 1  |Parents-Patrol |[Parents-Patrol-ZFR]|
 | 2  |Aguda |[Aguda-ZFR]|
-| 3  | | |
+| 3  |ScientistsCompetitiion|[ScientistsCompetitiion-ZFR]|
 
 
 ### 8/4 SRS Review Lecture
@@ -85,3 +85,5 @@
 <!-- links go here -->
 [Parents-Patrol-ZFR]:https://github.com/ShiraCahen/Parents-Patrol/wiki/Iteration-0-ZFR
 [Aguda-ZFR]:https://github.com/ChananM/AgudaJce/wiki/Iter0-ZFR
+[ScientistsCompetitiion-ZFR]:https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/iter0-ZFR
+
