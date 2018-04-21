@@ -30,7 +30,7 @@
 <!-- links go here -->
 [Isr-Hope]:https://github.com/alkerr/JCE-Indoor-Nav
 [Parents-Patrol-repo]:https://github.com/ShiraCahen/Parents-Patrol
-[Hadasa-Readme]: https://github.com/DavidDr90/Hadasa-Rehabilitation/blob/master/README.md
+[Hadasa-Readme]: https://github.com/DavidDr90/Lets-Talk/wiki/Iter-0---ZFR
 [the-race-maps-repo]: https://github.com/Mercury-Leo/Yedidim-Team-7
 [Adopt-Saba-repo]: https://github.com/mutasemNidal/Adopt-Saba
 [AgudaJce-repo]: https://github.com/ChananM/AgudaJce
@@ -55,6 +55,8 @@
 |----|-----------|----------
 | 1  | Hostel Harmony | [Hostel-Harmony-ZFR]  |
 | 5 | ORT|[ORT-ZFR]|
+| 6 | Hadasa | [Hadasa-zfr][Hadasa-Readme] |
+
 
 ### 8/4 SRS Review Lecture
 
