@@ -27,19 +27,6 @@
 
 
 
-<!-- links go here -->
-[Isr-Hope]:https://github.com/alkerr/JCE-Indoor-Nav
-[Parents-Patrol-repo]:https://github.com/ShiraCahen/Parents-Patrol
-[Hadasa-Readme]: https://github.com/DavidDr90/Lets-Talk/wiki/Iter-0---ZFR
-[the-race-maps-repo]: https://github.com/Mercury-Leo/Yedidim-Team-7
-[Adopt-Saba-repo]: https://github.com/mutasemNidal/Adopt-Saba
-[AgudaJce-repo]: https://github.com/ChananM/AgudaJce
-[Animals-Shelter-repo]:https://github.com/ahmad2806/Animals-shelter
-[Reshit-repo]:https://github.com/danielhaffuta/Reshit-Project
-[ScientistsCompetition-repo]:https://github.com/Itay-Hefetz/ScientistsCompetition
-[Celiac-israel-repo]:https://github.com/Eliyayalon/Celiac-Israel
-[Hostel-Harmony-repo]:https://github.com/elchi28/Hostel-Harmony
-[ORT-repo]: https://github.com/esty6u/STORY-OF-LIFE/wiki
 
 ### 22/4 ZFR Review Lecture
 
@@ -49,7 +36,7 @@
 | 2  |Aguda |[Aguda-ZFR]|
 | 3  |ScientistsCompetitiion|[ScientistsCompetitiion-ZFR]|
 | 4  |Adopt-Saba     |[Adopt-Saba-ZFR] |
-| 5  | Animals-Shelter| [Animals-Shelter-ZFR]| 
+| 5  | ~~Animals-Shelter~~| [Animals-Shelter-ZFR]| 
 
 ### 25/4 ZFR Review Targil
 
@@ -92,14 +79,24 @@
 | 6 | | |
 
 <!-- links go here -->
+[Isr-Hope]:https://github.com/alkerr/JCE-Indoor-Nav
+[Parents-Patrol-repo]:https://github.com/ShiraCahen/Parents-Patrol
+[Hadasa-Readme]: https://github.com/DavidDr90/Lets-Talk/wiki/Iter-0---ZFR
+[the-race-maps-repo]: https://github.com/Mercury-Leo/Yedidim-Team-7
+[Adopt-Saba-repo]: https://github.com/mutasemNidal/Adopt-Saba
+[AgudaJce-repo]: https://github.com/ChananM/AgudaJce
+[Animals-Shelter-repo]:https://github.com/ahmad2806/Animals-shelter
+[Reshit-repo]:https://github.com/danielhaffuta/Reshit-Project
+[ScientistsCompetition-repo]:https://github.com/Itay-Hefetz/ScientistsCompetition
+[Celiac-israel-repo]:https://github.com/Eliyayalon/Celiac-Israel
+[Hostel-Harmony-repo]:https://github.com/elchi28/Hostel-Harmony
+[ORT-repo]: https://github.com/esty6u/STORY-OF-LIFE/wiki
 [ScientistsCompetitiion-SRS]:https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SRS
 [Celiac-israel-repo]:https://github.com/Eliyayalon/Celiac-Israel
 [Isr-Hope-SRS]:https://github.com/alkerr/JCE-Indoor-Nav/wiki/SRS
 [Hostel-Harmony-SRS]:https://github.com/elchi28/Hostel-Harmony/wiki/srs
 [ORT-SRS]:https://github.com/esty6u/STORY-OF-LIFE/wiki
 [ORT-ZFR]:https://github.com/esty6u/STORY-OF-LIFE/wiki
-
-<!-- links go here -->
 [Parents-Patrol-ZFR]:https://github.com/ShiraCahen/Parents-Patrol/wiki/Iteration-0-ZFR
 [Aguda-ZFR]:https://github.com/ChananM/AgudaJce/wiki/Iter0-ZFR
 [ScientistsCompetitiion-ZFR]:https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/iter0-ZFR
