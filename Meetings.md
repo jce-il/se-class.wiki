@@ -22,7 +22,7 @@
 |  22/4  | ~~ZFR~~ | ORT |[ORT-ZFR][ORT-repo] |
 |29/4| Iteration1|Team-7    |[the-race-maps][The-race-maps-repo] |
 |29/4| Iteration1|ScientistsCompetition    |[ScientistsCompetition][ScientistsCompetition-repo] |
-|29/4| Iteration?|Hostel Harmony    |[Hostel-Harmony][Hostel-Harmony-repo] |
+|29/4| ~~Iteration?~~|Hostel Harmony    |[Hostel-Harmony][Hostel-Harmony-repo] |
 |29/4| Iteration?|ORT    |[ORT-Iterations][ORT-repo] |
 
 
