@@ -36,15 +36,16 @@
 | 2  |Aguda |[Aguda-ZFR]|
 | 3  |ScientistsCompetitiion|[ScientistsCompetitiion-ZFR]|
 | 4  |Adopt-Saba     |[Adopt-Saba-ZFR] |
-| 5  | ~~Animals-Shelter~~| [Animals-Shelter-ZFR]| 
 
 ### 25/4 ZFR Review Targil
 
 | #  | Team      | ZFR Page |
 |----|-----------|----------
 | 1  | Hostel Harmony | [Hostel-Harmony-ZFR]  |
+| 2  | Animals-Shelter| [Animals-Shelter-ZFR]| 
 | 5 | ORT|[ORT-ZFR]|
 | 6 | Hadasa | [Hadasa-zfr][Hadasa-Readme] |
+
 
 
 ### 8/4 SRS Review Lecture
