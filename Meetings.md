@@ -41,7 +41,7 @@
 | #  | Team      | ZFR Page |
 |----|-----------|----------
 | 1 | Hadasa | [Hadasa-iter1][Hadasa-Readme] |
-|2|Celiac-israel|[Celiac-israel-repo]:https://github.com/Eliyayalon/Celiac-Israel|
+|2|Celiac-israel|[Celiac-Israel][Celiac-Israel-repo]|
 
 
 ### 22/4 ZFR Review Lecture
