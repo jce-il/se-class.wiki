@@ -2,6 +2,7 @@ Table of Contents
 =================
 
    * [Table of Contents](#table-of-contents)
+      * [ Software Engineering](software-engineering)
       * [Ideas, Startups](#ideas-startups)
       * [Team](#team)
       * [Process / Agile / Scrum](#process--agile--scrum)
@@ -28,6 +29,9 @@ Table of Contents
       * [Javascript](#javascript)
          * [Online Courses](#online-courses-1)
          * [Books](#books-1)
+
+## Software Engineering
+-  Samer Buna, [Software Engineering is different from Programming](https://medium.com/@samerbuna/software-engineering-is-different-from-programming-b108c135af26), 2017
 
 ## Ideas, Startups
 - [How to start a startup](https://www.youtube.com/watch?v=CBYhVcO4WgI), 1st lecture in [Stanford course](http://startupclass.samaltman.com/), 2014
@@ -57,6 +61,7 @@ Table of Contents
 - A [comparison](https://code.google.com/p/support/wiki/DVCSAnalysis) between Git and Mercurial for distributing google-code, 2008.
 
 ## Testing
+
 - Arialdo Martini, [You won’t believe how old TDD is](http://arialdomartini.wordpress.com/2012/07/20/you-wont-believe-how-old-tdd-is/), Blog, 2012
 - Mike Bland, ["Goto Fail, Heartbleed, and Unit Testing Culture"](http://martinfowler.com/articles/testing-culture.html), 2014, excellent long post about TDD, unit testing and connections to other tools and practices.
 - Reversim Summit 2014: [Proper Unit Tests / Omer Lachish](http://www.reversim.com/2014/04/summit-2014-proper-unit-tests-omer.html), excellent Hebrew talk, 2014.
