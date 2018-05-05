@@ -62,6 +62,8 @@ Table of Contents
 
 ## Testing
 
+-  Kostis Kapelonis, [Software Testing Anti-patterns](http://blog.codepipes.com/testing/software-testing-antipatterns.html), 2017
+- Ham Vocke, [The Practical Test Pyramid](https://martinfowler.com/articles/practical-test-pyramid.html), 2018
 - Arialdo Martini, [You won’t believe how old TDD is](http://arialdomartini.wordpress.com/2012/07/20/you-wont-believe-how-old-tdd-is/), Blog, 2012
 - Mike Bland, ["Goto Fail, Heartbleed, and Unit Testing Culture"](http://martinfowler.com/articles/testing-culture.html), 2014, excellent long post about TDD, unit testing and connections to other tools and practices.
 - Reversim Summit 2014: [Proper Unit Tests / Omer Lachish](http://www.reversim.com/2014/04/summit-2014-proper-unit-tests-omer.html), excellent Hebrew talk, 2014.
