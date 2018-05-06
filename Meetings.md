@@ -26,11 +26,10 @@
 |29/4| Iteration?|ORT    |[ORT-Iterations][ORT-repo] |
 |6/5| SRS | QULITA | [QULITA - SRS](https://github.com/YonaMilstein/QUALITA/wiki/Software-Requirements-Specification) |
 |6/5| SDS | QULITA | [QULITA - SDS](https://github.com/YonaMilstein/QUALITA/wiki/Software-Design-Specification) |
-|6/5| Iteration 1| ORT |[ORT][ORT-repo]|
-|6/5| Iteration 1| ORT |[ORT][ORT-repo]|
 |6/5| Iteration 1| isr-hope |[isr-hope][ORT-repo]|
 |13/5| Iteration 1| Parents-Patrol |[Parents-Patrol](https://github.com/ShiraCahen/Parents-Patrol/wiki/iteration-1-MVP)|
 |13/5| Iteration 1| Reshit |[Reshit][Reshit-repo]|
+|13/5| Iteration 1| ORT |[ORT][ORT-repo]|
 
 
 ### 6/5 Iter1 Review Lecture
