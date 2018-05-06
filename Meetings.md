@@ -24,7 +24,7 @@
 |29/4| Iteration1|ScientistsCompetition    |[ScientistsCompetition][ScientistsCompetition-repo] |
 |29/4| ~~Iteration?~~|Hostel Harmony    |[Hostel-Harmony][Hostel-Harmony-repo] |
 |29/4| Iteration?|ORT    |[ORT-Iterations][ORT-repo] |
-|6/5| SRS + SDS| QULITA | [https://github.com/YonaMilstein/QUALITA](QULITA) |
+|6/5| SRS + SDS| QULITA | [QULITA](https://github.com/YonaMilstein/QUALITA) |
 |6/5| Iteration 1| ORT |[ORT][ORT-repo]|
 |6/5| Iteration 1| ORT |[ORT][ORT-repo]|
 |6/5| Iteration 1| isr-hope |[isr-hope][ORT-repo]|
