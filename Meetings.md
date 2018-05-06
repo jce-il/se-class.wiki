@@ -34,9 +34,9 @@
 
 ### 6/5 Iter1 Review Lecture
 
-| #  | Team      | ZFR Page |
+| #  | Team      | Iter1 MVP Page |
 |----|-----------|----------
-| 1  | temp |[temp]|
+| 1  | ScientistsCompetition|[ScientistsCompetition-Iter1 MVP]|
 
 
 ### 9/5 Iter1 Review Targil
@@ -112,6 +112,7 @@
 [Hostel-Harmony-repo]:https://github.com/elchi28/Hostel-Harmony
 [ORT-repo]: https://github.com/esty6u/STORY-OF-LIFE/wiki
 [ScientistsCompetitiion-SRS]:https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SRS
+[ScientistsCompetition-Iter1 MVP]:https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter1-MVP
 [Celiac-israel-repo]:https://github.com/Eliyayalon/Celiac-Israel
 [Isr-Hope-SRS]:https://github.com/alkerr/JCE-Indoor-Nav/wiki/SRS
 [Hostel-Harmony-SRS]:https://github.com/elchi28/Hostel-Harmony/wiki/srs
