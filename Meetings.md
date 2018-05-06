@@ -22,13 +22,14 @@
 |  22/4  | ~~ZFR~~ | ORT |[ORT-ZFR][ORT-repo] |
 |29/4| Iteration1|Team-7    |[the-race-maps][The-race-maps-repo] |
 |29/4| Iteration1|ScientistsCompetition    |[ScientistsCompetition][ScientistsCompetition-repo] |
-|29/4| ~~Iteration?~~|Hostel Harmony    |[Hostel-Harmony][Hostel-Harmony-repo] |
+
 |29/4| ~~Iteration?~~|ORT    |[ORT-Iterations][ORT-repo] |
 |6/5| Iteration 1| AgudaJCE| [AgudaJCE - Iter1](https://github.com/ChananM/AgudaJce/wiki/Iter1-MVP)|
 |6/5| Iteration 1| isr-hope |[isr-hope][ORT-repo]|
 |13/5| Iteration 1| Parents-Patrol |[Parents-Patrol](https://github.com/ShiraCahen/Parents-Patrol/wiki/iteration-1-MVP)|
 |13/5| Iteration 1| Reshit |[Reshit][Reshit-repo]|
 |13/5| Iteration 1| ORT |[ORT][ORT-repo]|
+|13/5| Iteration 1|Hostel Harmony    |[Hostel-Harmony][Hostel-Harmony-repo] |
 
 
 ### 6/5 Iter1 Review Lecture
