@@ -37,7 +37,7 @@
 | 3 | Hadasa - has requested by the course teacher we need to present iter1 and 2 so we go first| [Hadasa-iter2][Hadasa-Readme] |
 | 1  | AgudaJCE|[AgudaJCE - Alpha](https://github.com/ChananM/AgudaJce/wiki/Iter2-Alpha-Version)|
 | 2  | Animals-shelter | [Iteration 2 - Functionality](https://github.com/ahmad2806/Animals-shelter/wiki/Iteration2-Feature's-Functionality)|
-| 4  | Reshit| [Iteration 1-2-3 - Functionality](https://github.com/danielhaffuta/Reshit-Project/wiki/Iteration2-Principal_Page)|
+| 4  | Reshit| [Iteration 1-2-3](https://github.com/danielhaffuta/Reshit-Project/wiki/Iteration2-Principal_Page)|
 
 
 ### 6/5 Iter1 Review Lecture
