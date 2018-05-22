@@ -30,7 +30,7 @@
 |13/5| Iteration 1| ORT |[ORT][ORT-repo]|
 |13/5| Iteration 1|Hostel Harmony    |[Hostel-Harmony][Hostel-Harmony-repo] |
 
-### 23/5 Iter2 Review Tirgul
+### 23/5 Iter1+2 Review Tirgul with Lecturer
 
 | #  | Team      | Iter2 Page |
 |----|-----------|----------
