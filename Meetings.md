@@ -29,6 +29,7 @@
 |13/5| Iteration 1| Reshit |[Reshit][Reshit-repo]|
 |13/5| Iteration 1| ORT |[ORT][ORT-repo]|
 |13/5| Iteration 1|Hostel Harmony    |[Hostel-Harmony][Hostel-Harmony-repo] |
+|27/5| Iteration 2|ScientistsCompetition    |[ScientistsCompetition][ScientistsCompetition-repo] |
 
 
 
