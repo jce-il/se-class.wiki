@@ -33,7 +33,11 @@
 | 3/6 | Iteration 3 | Hadasa | [Hadasa-Readme][Hadasa-Readme] |
 |3/6| Iteration 2| ORT |[ORT][ORT-repo]|
 
+### 6/6 Iter 3 Review Tirgul
 
+| #  | Team      | SRS Page            |
+|----|-----------|--|
+| 1 |AgudaJCE| [Beta Version Document](https://github.com/ChananM/AgudaJce/wiki/Iter3-Beta-Version)|
 
 ### 30/5 Iter 1+2 Review Tirgul
 
@@ -43,10 +47,6 @@
 | 2 |Hostel-Harmony    |[Hostel-Harmony][Hostel-Harmony-repo]|
 | 3 | ORT |[ORT][ORT-repo]|
 | 4 | ScientistsCompetition|[ScientistsCompetition][ScientistsCompetition-repo] |
-
-
-
-
 
 ### 23/5 Iter1+2 Review Tirgul with Lecturer
 
