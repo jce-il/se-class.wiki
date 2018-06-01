@@ -36,13 +36,13 @@
 
 ### 6/6 Iter 3 Review Tirgul
 
-| #  | Team      | SRS Page            |
+| #  | Team      | Iteration Page           |
 |----|-----------|--|
 | 1 |AgudaJCE| [Beta Version Document](https://github.com/ChananM/AgudaJce/wiki/Iter3-Beta-Version)|
 
 ### 30/5 Iter 1+2 Review Tirgul
 
-| #  | Team      | SRS Page            |
+| #  | Team      | Iteration Page            |
 |----|-----------|--|
 | 1 |Parents-Patrol| [Parents-Patrol][Parents-Patrol-iter1]|
 | 2 |Hostel-Harmony    |[Hostel-Harmony][Hostel-Harmony-repo]|
