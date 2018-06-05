@@ -37,11 +37,11 @@
 
 ### 6/6 Iter 3 Review Tirgul
 
-| #  | Team      | Iteration Page           |
-|----|-----------|--|
-| 1 |AgudaJCE| [Beta Version Document](https://github.com/ChananM/AgudaJce/wiki/Iter3-Beta-Version)|
-| 2 |ParentsPatrol| [Paernts-Patrol-iter3] 
-| 3 |Hostel-Harmony    |[Hostel-Harmony][Hostel-Harmony-repo]|
+| #  | Team | Iteration Page | Time |
+|-|-|-|-|
+| 1 |AgudaJCE| [Beta Version Document](https://github.com/ChananM/AgudaJce/wiki/Iter3-Beta-Version)| 9:00 |
+| 2 |ParentsPatrol| [Paernts-Patrol-iter3] | 16:00 |
+| 3 |Hostel-Harmony    |[Hostel-Harmony][Hostel-Harmony-repo]| - |
 
 ### 30/5 Iter 1+2 Review Tirgul
 
