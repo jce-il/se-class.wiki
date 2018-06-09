@@ -35,13 +35,21 @@
 |10/6| Iteration 2| Celiac-israel |[Celiac-Israel][Celiac-Israel-repo]|
 |10/6| Iteration 2| ORT |[ORT][ORT-repo]|
 
+
+### 13/6 Iter 3 Review Tirgul
+
+| #  | Team | Iteration Page | Time |
+|-|-|-|-|
+| 1 |ParentsPatrol| [Paernts-Patrol-iter3] | 16:00 |
+
+
 ### 6/6 Iter 3 Review Tirgul
 
 | #  | Team | Iteration Page | Time |
 |-|-|-|-|
 | 1 |AgudaJCE| [Beta Version Document](https://github.com/ChananM/AgudaJce/wiki/Iter3-Beta-Version)| 9:00 |
-| 2 |ParentsPatrol| [Paernts-Patrol-iter3] | 16:00 |
-| 3 |Hostel-Harmony    |[Hostel-Harmony][Hostel-Harmony-repo]| - |
+
+| 2 |Hostel-Harmony    |[Hostel-Harmony][Hostel-Harmony-repo]| - |
 
 ### 30/5 Iter 1+2 Review Tirgul
 
