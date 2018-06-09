@@ -41,7 +41,7 @@
 | #  | Team | Iteration Page | Time |
 |-|-|-|-|
 | 1 |ParentsPatrol| [Paernts-Patrol-iter3] | 16:00 |
-| 2 | Hadasa | [Hadasa-iter2][Hadasa-Readme] | |
+| 2 | Hadasa | [Hadasa-iter3][Hadasa-Readme] | |
 
 
 
