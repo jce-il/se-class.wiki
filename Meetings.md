@@ -41,6 +41,8 @@
 | #  | Team | Iteration Page | Time |
 |-|-|-|-|
 | 1 |ParentsPatrol| [Paernts-Patrol-iter3] | 16:00 |
+| 2 | Hadasa | [Hadasa-iter2][Hadasa-Readme] | |
+
 
 
 ### 6/6 Iter 3 Review Tirgul
