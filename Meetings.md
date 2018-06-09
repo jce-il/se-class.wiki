@@ -48,7 +48,6 @@
 | #  | Team | Iteration Page | Time |
 |-|-|-|-|
 | 1 |AgudaJCE| [Beta Version Document](https://github.com/ChananM/AgudaJce/wiki/Iter3-Beta-Version)| 9:00 |
-
 | 2 |Hostel-Harmony    |[Hostel-Harmony][Hostel-Harmony-repo]| - |
 
 ### 30/5 Iter 1+2 Review Tirgul
