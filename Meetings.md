@@ -43,6 +43,7 @@
 |-|-|-|-|
 | 1 |ParentsPatrol| [Paernts-Patrol-iter3] | 16:00 |
 | 2 | Hadasa | [Hadasa-iter3][Hadasa-Readme] | |
+| 3 | QUALITA | [QUALITA-iter3](https://github.com/YonaMilstein/QUALITA/wiki) | 9:00 |
 
 
 
