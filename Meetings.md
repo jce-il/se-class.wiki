@@ -37,13 +37,19 @@
 |10/6| Iteration 1+2 | QUALITA | [QUALITA](https://github.com/YonaMilstein/QUALITA/wiki)| 
 
 
+### 20/6 Iter 4 Review Tirgul
+
+| #  | Team | Iteration Page | Time |
+|-|-|-|-|
+
 ### 13/6 Iter 3 Review Tirgul
 
 | #  | Team | Iteration Page | Time |
 |-|-|-|-|
+| 1 | Hadasa | [Hadasa-iter3][Hadasa-Readme] | |
+| 2 | QUALITA | [QUALITA-iter3](https://github.com/YonaMilstein/QUALITA/wiki) | 9:00 |
+| - | - | - |
 | 1 |ParentsPatrol| [Paernts-Patrol-iter3] | 16:00 |
-| 2 | Hadasa | [Hadasa-iter3][Hadasa-Readme] | |
-| 3 | QUALITA | [QUALITA-iter3](https://github.com/YonaMilstein/QUALITA/wiki) | 9:00 |
 
 
 
