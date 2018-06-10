@@ -52,6 +52,7 @@
 | - | - | - |
 | 1 |ParentsPatrol| [Paernts-Patrol-iter3] | 16:00 |
 | 4 | Celiac-Israel |[CeliacIsrael-iter3](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-3) |8:30|
+| 3 |Hostel-Harmony    |[Hostel-Harmony][Hostel-Harmony-repo]| 16:15 |
 
 
 ### 6/6 Iter 3 Review Tirgul
