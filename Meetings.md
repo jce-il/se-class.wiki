@@ -41,7 +41,7 @@
 
 | #  | Team | Iteration Page | Time |
 |-|-|-|-|
-| 1 |ParentsPatrol| | [ParentsPatrol-iter4](https://github.com/ShiraCahen/Parents-Patrol/wiki/iteration-4-finishing-the-app) | 16:00 |
+| 1 |ParentsPatrol | [ParentsPatrol-iter4](https://github.com/ShiraCahen/Parents-Patrol/wiki/iteration-4-finishing-the-app) | 16:00 |
 
 ### 13/6 Iter 3 Review Tirgul
 
