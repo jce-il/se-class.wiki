@@ -50,7 +50,7 @@
 | 2 | QUALITA | [QUALITA-iter3](https://github.com/YonaMilstein/QUALITA/wiki) | 9:00 |
 | - | - | - |
 | 1 |ParentsPatrol| [Paernts-Patrol-iter3] | 16:00 |
-
+| 4 | Celiac-Israel |[Celiac-Israel][Celiac-Israel-repo] |
 
 
 ### 6/6 Iter 3 Review Tirgul
