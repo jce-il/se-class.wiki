@@ -34,6 +34,7 @@
 |10/6| Iteration 2| Hostel-Harmony|[Hostel-Harmony][Hostel-Harmony-repo]|
 |10/6| Iteration 2| Celiac-israel |[Celiac-Israel][Celiac-Israel-repo]|
 |10/6| Iteration 2| ORT |[ORT][ORT-repo]|
+|10/6| Iteration 1+2 | QUALITA | |
 
 
 ### 13/6 Iter 3 Review Tirgul
