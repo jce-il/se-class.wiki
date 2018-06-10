@@ -41,6 +41,8 @@
 
 | #  | Team | Iteration Page | Time |
 |-|-|-|-|
+| 1 |AgudaJCE| [Release Version Document](https://github.com/ChananM/AgudaJce/wiki/Iter4-Release)| 8:30 |
+| - | - | - | - |
 | 1 |ParentsPatrol | [ParentsPatrol-iter4](https://github.com/ShiraCahen/Parents-Patrol/wiki/iteration-4-finishing-the-app) | 16:00 |
 
 ### 13/6 Iter 3 Review Tirgul
@@ -48,11 +50,11 @@
 | #  | Team | Iteration Page | Time |
 |-|-|-|-|
 | 1 | Hadasa | [Hadasa-iter3][Hadasa-Readme] | |
-| 2 | QUALITA | [QUALITA-iter3](https://github.com/YonaMilstein/QUALITA/wiki) | 9:00 |
-| - | - | - |
+| 2 | Celiac-Israel |[CeliacIsrael-iter3](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-3) |8:30|
+| 3 | QUALITA | [QUALITA-iter3](https://github.com/YonaMilstein/QUALITA/wiki) | 9:00 |
+| - | - | - | - |
 | 1 |ParentsPatrol| [Paernts-Patrol-iter3] | 16:00 |
-| 4 | Celiac-Israel |[CeliacIsrael-iter3](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-3) |8:30|
-| 3 |Hostel-Harmony    |[Hostel-Harmony][Hostel-Harmony-repo]| 16:15 |
+| 2 |Hostel-Harmony    |[Hostel-Harmony][Hostel-Harmony-repo]| 16:15 |
 
 
 ### 6/6 Iter 3 Review Tirgul
