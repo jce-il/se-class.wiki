@@ -41,7 +41,7 @@
 
 | #  | Team | Iteration Page | Time |
 |-|-|-|-|
-| 1 |AgudaJCE| [Release Version Document](https://github.com/ChananM/AgudaJce/wiki/Iter4-Release)| 8:30 |
+| 1 |AgudaJCE| [Release Version Document](https://github.com/ChananM/AgudaJce/wiki/Iter4-Release)| 9:00 |
 | - | - | - | - |
 | 1 |ParentsPatrol | [ParentsPatrol-iter4](https://github.com/ShiraCahen/Parents-Patrol/wiki/iteration-4-finishing-the-app) | 16:00 |
 
