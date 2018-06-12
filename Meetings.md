@@ -55,6 +55,7 @@
 | - | - | - | - |
 | 1 |ParentsPatrol| [Paernts-Patrol-iter3] | 16:00 |
 | 2 |Hostel-Harmony    |[Hostel-Harmony][Hostel-Harmony-repo]| 16:15 |
+| 3 |Reshit    |[Reshit-iteration3](https://github.com/danielhaffuta/Reshit-Project/wiki/Iteration3-Teachers_Interface)| 16:30 |
 
 
 ### 6/6 Iter 3 Review Tirgul
