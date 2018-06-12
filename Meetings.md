@@ -52,10 +52,11 @@
 | 1 | Hadasa | [Hadasa-iter3][Hadasa-Readme] | |
 | 2 | Celiac-Israel |[CeliacIsrael-iter3](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-3) |8:30|
 | 3 | QUALITA | [QUALITA-iter3](https://github.com/YonaMilstein/QUALITA/wiki) | 9:00 |
+| 4 |Reshit    |[Reshit-iteration3](https://github.com/danielhaffuta/Reshit-Project/wiki/Iteration3-Teachers_Interface)| 9:30 |
 | - | - | - | - |
 | 1 |ParentsPatrol| [Paernts-Patrol-iter3] | 16:00 |
 | 2 |Hostel-Harmony    |[Hostel-Harmony][Hostel-Harmony-repo]| 16:15 |
-| 3 |Reshit    |[Reshit-iteration3](https://github.com/danielhaffuta/Reshit-Project/wiki/Iteration3-Teachers_Interface)| 16:30 |
+
 
 
 ### 6/6 Iter 3 Review Tirgul
