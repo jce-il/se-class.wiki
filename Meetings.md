@@ -49,6 +49,7 @@
 | #  | Team | Iteration Page | Time |
 |-|-|-|-|
 | 1 | Hadasa | [Hadasa-iter3][Hadasa-Readme] | 16:00 |
+| 2 | Hostel-Harmony | [Hostel-Harmony][Hostel-Harmony-repo] | 16:30 |
 
 ### 13/6 Iter 3 Review Tirgul
 
