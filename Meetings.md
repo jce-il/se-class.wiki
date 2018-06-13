@@ -52,6 +52,7 @@
 | 1 | Hadasa | [Hadasa-iter3][Hadasa-Readme] | 16:00 |
 | 2 | Hostel-Harmony | [Hostel-Harmony][Hostel-Harmony-repo] | 16:30 |
 | 3 | A-Maze| [A-Maze-iter3](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter3) | 17:00 |
+| 4 | ParentsPatrol | | 17:30 |
 
 ### 13/6 Iter 3 Review Tirgul
 
