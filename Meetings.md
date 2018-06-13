@@ -42,8 +42,8 @@
 | #  | Team | Iteration Page | Time |
 |-|-|-|-|
 | 1 |AgudaJCE| [Release Version Document](https://github.com/ChananM/AgudaJce/wiki/Iter4-Release)| 9:00 |
-| - | - | - | - |
-| 1 |ParentsPatrol | [ParentsPatrol-iter4](https://github.com/ShiraCahen/Parents-Patrol/wiki/iteration-4-finishing-the-app) | 16:00 |
+| 2 |ParentsPatrol | [ParentsPatrol-iter4](https://github.com/ShiraCahen/Parents-Patrol/wiki/iteration-4-finishing-the-app) | 16:00 |
+| 3 | A-Maze| [A-Maze-iter3](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter3) | 09:30 |
 
 ### 17/6 Iter 3 Review Tirgul
 | #  | Team | Iteration Page | Time |
