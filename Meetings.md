@@ -48,6 +48,7 @@
 ### 17/6 Iter 3 Review Tirgul
 | #  | Team | Iteration Page | Time |
 |-|-|-|-|
+| 1 | A-Maze| [Hadasa-iter3][https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter3] | 09:00 |
 | 1 | Hadasa | [Hadasa-iter3][Hadasa-Readme] | 16:00 |
 | 2 | Hostel-Harmony | [Hostel-Harmony][Hostel-Harmony-repo] | 16:30 |
 
