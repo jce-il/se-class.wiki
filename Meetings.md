@@ -61,8 +61,8 @@
 | 6 | Celiac-Israel | | 18:30  |
 | 7 | ORT| [ORT][ORT-repo]|19:00|
 | 8 | ScientistsCompetition|[ScientistsCompetition][ScientistsCompetition-repo] |19:30|
-| 8 | Animals-Shelter |[Animals-Shelter-itr3][Animals-Shelter-itr3] |20:00|
-
+| 9 | Animals-Shelter |[Animals-Shelter-itr3][Animals-Shelter-itr3] |20:00|
+| 10 | Adopt-Saba|[Adopt-Saba][Adopt-Saba-repo] |20:30|
 
 ### 13/6 Iter 3 Review Tirgul
 
