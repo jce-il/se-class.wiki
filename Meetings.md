@@ -61,6 +61,8 @@
 | 6 | Celiac-Israel | | 18:30  |
 | 7 | ORT| [ORT][ORT-repo]|19:00|
 | 8 | ScientistsCompetition|[ScientistsCompetition][ScientistsCompetition-repo] |19:30|
+| 8 | Animals-Shelter |[Animals-Shelter-itr3][Animals-Shelter-itr3] |20:00|
+
 
 ### 13/6 Iter 3 Review Tirgul
 
@@ -202,3 +204,4 @@
 [Hostel-Harmony-ZFR]:https://github.com/elchi28/Hostel-Harmony/wiki/iter0-zfr
 [Adopt-Saba-ZFR]:https://github.com/mutasemNidal/Adopt-Saba/wiki/ZFR
 [Animals-Shelter-ZFR]:https://github.com/ahmad2806/Animals-shelter/wiki/ZFR
+[Animals-Shelter-itr3]:https://github.com/ahmad2806/Animals-shelter/wiki/Iteration3-Back-End
