@@ -57,7 +57,8 @@
 | 4 | ParentsPatrol | | 17:30 |
 | 5 |Reshit    |[Reshit-iteration4](https://github.com/danielhaffuta/Reshit-Project/wiki/Iteration4-Evaluations)| 18:00 |
 | 6 | Celiac-Israel | | 18:30  |
-|7  | ORT| [ORT][ORT-repo]|19:00|
+| 7 | ORT| [ORT][ORT-repo]|19:00|
+| 8 | ScientistsCompetition|[ScientistsCompetition][ScientistsCompetition-repo] |19:30|
 
 ### 13/6 Iter 3 Review Tirgul
 
