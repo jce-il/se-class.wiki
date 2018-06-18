@@ -41,8 +41,9 @@
 
 | #  | Team | Iteration Page | Time |
 |-|-|-|-|
-| 1 |AgudaJCE| [Release Version Document](https://github.com/ChananM/AgudaJce/wiki/Iter4-Release)| 9:00 |
-| 2 | A-Maze| [A-Maze-iter3](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter3) | 09:30 |
+| 1 |Reshit    |[Reshit-iteration4](https://github.com/danielhaffuta/Reshit-Project/wiki/Iteration4-Evaluations)| 08:30 |
+| 2 |AgudaJCE| [Release Version Document](https://github.com/ChananM/AgudaJce/wiki/Iter4-Release)| 9:00 |
+| 3 | A-Maze| [A-Maze-iter3](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter3) | 09:30 |
 | 3 |ParentsPatrol | [ParentsPatrol-iter4](https://github.com/ShiraCahen/Parents-Patrol/wiki/iteration-4-finishing-the-app) | 16:00 |
 | 4 | Hostel-Harmony | [Hostel-Harmony][Hostel-Harmony-repo] | 16:30 |
 | 5 | ORT | [ORT][ORT-repo]| 17:00 |
