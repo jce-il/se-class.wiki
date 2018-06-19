@@ -26,7 +26,7 @@
 [Reshit-repo]: https://github.com/danielhaffuta/Reshit-Project
 [IsrHope-repo]: https://github.com/alkerr/JCE-Indoor-Nav
 [ScientistsCompetition-repo]:https://github.com/Itay-Hefetz/ScientistsCompetition
-[ScientistsCompetition-Deployment]: https://scientistscompetitionv1.firebaseapp.com/loginScreen
+[ScientistsCompetition-Deployment]: https://scientistscompetition.firebaseapp.com
 [QUALITA-repo]: https://github.com/YonaMilstein/QUALITA
 [STORY-OF-LIFE-repo]: https://github.com/esty6u/STORY-OF-LIFE
 [Celiac-israel-repo]:https://github.com/Eliyayalon/Celiac-Israel
