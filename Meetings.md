@@ -50,6 +50,8 @@
 | 5 | ORT | [ORT][ORT-repo]| 17:00 |
 | 6 | ScientistsCompetition|[ScientistsCompetition][ScientistsCompetition-repo] |17:30|
 | 7 | Hadasa | [Hadasa-iter4][Hadasa-Readme] |  |
+| 2 | Animals-shelter | [Iteration 4 - debugging ](https://github.com/ahmad2806/Animals-shelter/wiki/iter4-Bug-and-Datatbase-continue)| 18:00|
+
 
 
 
